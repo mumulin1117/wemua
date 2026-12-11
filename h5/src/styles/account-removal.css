@@ -1,0 +1,28 @@
+/* L7 annotation baseline 375 x 812. Header uses the real system Safe Area;
+   4x source pixels do not multiply the 109pt illustration or 28pt back icon.
+   Font versions, exact card radii and gradient stops remain documented gaps. */
+.removal-header{min-height:48px;padding-block:0 6px}
+.removal-scroll{padding-inline:9px;padding-bottom:12px}
+.removal-warning{display:block;width:109px;height:109px;margin:0 auto 13px;flex:none}
+.removal-card{display:block;width:100%;padding:14px 16px;margin:0 0 12px;border-radius:16px;background:rgba(34,34,45,1);text-align:start;color:rgba(243,241,255,1)}
+.removal-card h2{font-size:13px;line-height:20px;font-weight:700;margin:0 0 4px;overflow-wrap:anywhere}
+.removal-card p{font-size:11px;line-height:17px;font-weight:400;color:rgba(165,166,185,1);margin:0;overflow-wrap:anywhere}
+.removal-card-action{min-height:0}
+.removal-footer{flex:none;padding:8px 7px calc(var(--safe-bottom) + clamp(16px,calc(var(--visible-height,100dvh) - 734px),78px))}
+.removal-footer .primary{line-height:24px;color:rgba(255,255,255,1)}
+.removal-progress{padding:12px 16px;text-align:center;overflow-wrap:anywhere}
+.removal-progress h2{font-size:18px;line-height:28px}.removal-progress p{font-size:13px;line-height:21px;color:var(--secondary)}
+.removal-mask{padding-top:calc(var(--safe-top) + 8px)}
+.removal-dialog{width:100%;max-height:100%;display:flex;flex-direction:column;min-height:0;padding:20px max(24px,var(--safe-right)) calc(var(--safe-bottom) + 12px) max(24px,var(--safe-left));background:rgba(34,34,45,1);border-radius:24px 24px 0 0}
+.removal-dialog-scroll{flex:1;min-height:0;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;scroll-padding-block:12px;padding:2px}
+.removal-dialog h2{font-size:18px;line-height:27px;margin:0 0 12px;overflow-wrap:anywhere}
+.removal-dialog p{font-size:12px;line-height:19px;margin:0 0 12px;color:var(--secondary);overflow-wrap:anywhere}
+.removal-password-label{display:block;font-size:12px;line-height:18px;margin-bottom:6px}
+.removal-dialog input{border:1px solid rgba(175,156,255,.5);background:rgba(16,16,23,1);font-size:14px;line-height:21px}
+.removal-dialog input:focus{outline:2px solid var(--purple);outline-offset:1px}
+.removal-show-password{font-size:12px;color:var(--purple);min-height:44px;margin-top:2px}
+.removal-dialog-actions{flex:none;padding-top:12px;display:flex;flex-direction:column;gap:4px}
+.removal-page .error{font-size:12px;line-height:19px;color:#ffb3d8}
+.removal-page .removal-waiting{font-size:11px;line-height:18px;color:var(--secondary);margin:4px 0}
+.removal-page button:focus-visible{outline:2px solid var(--purple);outline-offset:2px}
+.thai .removal-card h2{line-height:22px}.thai .removal-card p{line-height:19px}

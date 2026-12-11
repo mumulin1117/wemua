@@ -1,0 +1,32 @@
+{
+  "timeUTC": "2026-11-11T17:55:56.436873+00:00",
+  "decision": "blocked-eligible after at least three goal turns",
+  "consecutiveGoalTurnsWithSameColdKeyboardBlockerAtLeast": 3,
+  "previousTurn": "progress: 42 targeted cases passed; full regression incomplete; stronger probe added",
+  "thisTurn": "progress: verified complete 401-case regression with temporary display assertion; normal Max full keys proven; two actual Max batches passed; four cold states still accessory-only",
+  "authoritativeMacObservation": "cua Simulator.getAXState returned Mac locked and automatic unlock failed after manual inspection windows; brief earlier menu access did not remain available",
+  "remainingMandatoryGate": "Pro Max EN/TH text/poll full rendered software keyboard after cold restore",
+  "scopeBoundary": "H2 L10/L17/L18 only; do not expand publishing, chat, draw or IAP",
+  "currentSources": "manual-cold/source-hashes.json",
+  "productSourceChanged": false,
+  "testHarnessChange": "Opt-in inspection pause, default zero, maximum 30 seconds; no assertion removed",
+  "newQARepliesThisTurn": {
+    "SE": 0,
+    "Max": 8
+  },
+  "data": "manual-cold/data-integrity.json",
+  "bundle": "manual-cold/bundle-check.json",
+  "powerAssertionsReleased": true,
+  "liveTestWork": "none; all sessions terminal",
+  "unblock": [
+    "Manually unlock the Mac and keep it operable during the cold keyboard inspection window",
+    "Use the existing opt-in runner window to inspect/toggle software keyboard on the dedicated Max, capture full keys, then repeat relevant flows",
+    "Obtain exact font/gradient/full Schema and independent L17 slices when design access is available; physical iPhone/iOS17.0 remain separately unverified"
+  ],
+  "wholeH2Complete": false,
+  "historical": true,
+  "current": false,
+  "resolvedBy": "../resumed-final-max/README.md",
+  "resolvedUTC": "2026-11-12T03:21:04.318541+00:00",
+  "resolution": "Fresh resumed run progressed: direct cold photo full keyboard, then all four EN/TH text/poll cold states show full keys in normal zero-pause test05. Old count applies only to original blocked period."
+}

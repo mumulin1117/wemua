@@ -1,0 +1,108 @@
+{
+  "date": "2026-11-12",
+  "scope": "L7 Vue BusinessRuntime, explanation/password/confirmation and persisted recovery/completion flow",
+  "status": "functional-subitems-verified-keyboard-and-fidelity-gates-open",
+  "newProductionNativeCode": false,
+  "nativeMethods": 14,
+  "schemaVersion": 1,
+  "businessRuntimeImplemented": true,
+  "productEntryOpen": true,
+  "fullL7Accepted": false,
+  "wholeH2Accepted": false,
+  "wholeH3Accepted": false,
+  "wholeP6Accepted": false,
+  "web": {
+    "fullBeforeFinalWhiteTextFix": {
+      "passed": 508,
+      "failed": 0,
+      "evidence": "full-web.json"
+    },
+    "finalAffectedGraphRuntimeUIAndGeometry": {
+      "passed": 37,
+      "failed": 0,
+      "evidence": "final-web.json"
+    }
+  },
+  "nativeReleaseUI": {
+    "se": {
+      "A": {
+        "passed": 1,
+        "failed": 0,
+        "evidence": "A-resumed-se-summary.json"
+      },
+      "B": {
+        "passed": 1,
+        "failed": 0,
+        "evidence": "B-se-summary.json"
+      },
+      "C": {
+        "passed": 1,
+        "failed": 0,
+        "evidence": "C-se-summary.json"
+      }
+    },
+    "max": {
+      "A": {
+        "passed": 1,
+        "failed": 0,
+        "evidence": "A-max-summary.json"
+      },
+      "B": {
+        "passed": 1,
+        "failed": 0,
+        "evidence": "B-max-summary.json"
+      },
+      "C": {
+        "passed": 1,
+        "failed": 0,
+        "evidence": "C-max-summary.json"
+      }
+    }
+  },
+  "previousNativePlatformTests": {
+    "perDevice": 63,
+    "rerunThisBatch": false,
+    "record": "../platform/README.md"
+  },
+  "productionBuild": true,
+  "syncIOS": true,
+  "iosTestBuild": true,
+  "iosAppReleaseBuild": true,
+  "bundleAudit": "bundle-check.json",
+  "dataAudit": "data-check.json",
+  "screenshots": "SCREENSHOTS.md",
+  "screenshotCount": 52,
+  "QAChanges": {
+    "originalAccountsDeleted": 0,
+    "dedicatedAccountsDeletedPerDevice": 1,
+    "newQAAccountRetainedPerDevice": 1,
+    "finalAccounts": {
+      "se": 4,
+      "max": 6
+    },
+    "oldOwnedPhotoCopiesRemoved": true,
+    "originalMediaBytesKept": true,
+    "sameEmailNewID": true
+  },
+  "fullSoftwareKeyboardVerified": {
+    "se": false,
+    "max": false
+  },
+  "pending": [
+    "Restore and actually touch the full visible software keyboard in L7 password state on dedicated QA simulators",
+    "System selection/copy/paste and VoiceOver checks",
+    "Exact font version and missing gradient/radius/shadow annotations",
+    "iOS 17.0 boundary runtime evidence",
+    "Physical devices deferred by user",
+    "Real microphone capture and voice removal UI hardware evidence",
+    "Future messages/wallet/draw model ownership coverage when implemented",
+    "Full H2/H3/P4/P6/project acceptance"
+  ],
+  "executionNotes": [
+    "508-test full run precedes final scoped button text color fix; final affected run is 37, not another full suite",
+    "Max A prepares data with prior button color; Max B/C and SE A/B/C use final installed audited resources",
+    "SE A resumed two failed QA attempts without deleting/resetting the partially registered account",
+    "Release test-target Scheme invocation failed; final App Scheme Release passed without changing production Testability",
+    "Actual disk failure recovery uses previous protected native temporary-directory tests plus current Vue platform doubles, not injected corruption in QA App data"
+  ]
+}

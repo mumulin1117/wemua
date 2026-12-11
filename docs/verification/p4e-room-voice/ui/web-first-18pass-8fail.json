@@ -1,0 +1,1290 @@
+{
+  "config": {
+    "argv": [
+      "/usr/local/bin/node",
+      "/Users/linqian/Documents/wemua/h5/node_modules/.bin/playwright",
+      "test",
+      "tests/room-voice-ui.spec.ts",
+      "tests/voice-ui.spec.ts",
+      "--workers=1",
+      "--reporter=json"
+    ],
+    "configFile": "/Users/linqian/Documents/wemua/h5/playwright.config.ts",
+    "rootDir": "/Users/linqian/Documents/wemua/h5/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/Users/linqian/Documents/wemua/h5/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "/Users/linqian/Documents/wemua/h5/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/Users/linqian/Documents/wemua/h5/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "",
+        "testDir": "/Users/linqian/Documents/wemua/h5/tests",
+        "snapshotDir": "/Users/linqian/Documents/wemua/h5/tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "browserName": "webkit",
+          "baseURL": "http://127.0.0.1:4173",
+          "trace": "retain-on-failure"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.0",
+    "workers": 1,
+    "webServer": {
+      "command": "npm run preview",
+      "url": "http://127.0.0.1:4173",
+      "reuseExistingServer": false
+    }
+  },
+  "suites": [
+    {
+      "title": "room-voice-ui.spec.ts",
+      "file": "room-voice-ui.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "room voice 320 en: local recorder, preview, explicit send, own bubble and real summary",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 1674,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 2\u001b[39m\n\u001b[31m+ Received  + 2\u001b[39m\n\n\u001b[2m  Array [\u001b[22m\n\u001b[32m-   \"mediaID\",\u001b[39m\n\u001b[32m-   \"duration\",\u001b[39m\n\u001b[2m    \"disguise\",\u001b[22m\n\u001b[31m+   \"duration\",\u001b[39m\n\u001b[31m+   \"mediaID\",\u001b[39m\n\u001b[2m  ]\u001b[22m",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 2\u001b[39m\n\u001b[31m+ Received  + 2\u001b[39m\n\n\u001b[2m  Array [\u001b[22m\n\u001b[32m-   \"mediaID\",\u001b[39m\n\u001b[32m-   \"duration\",\u001b[39m\n\u001b[2m    \"disguise\",\u001b[22m\n\u001b[31m+   \"duration\",\u001b[39m\n\u001b[31m+   \"mediaID\",\u001b[39m\n\u001b[2m  ]\u001b[22m\n    at /Users/linqian/Documents/wemua/h5/tests/room-voice-ui.spec.ts:22:174",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/room-voice-ui.spec.ts",
+                      "column": 174,
+                      "line": 22
+                    },
+                    "snippet": " \u001b[90m 20 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mscreenshot({path\u001b[33m:\u001b[39m\u001b[32m`${directory}/${width}-${language}-confirm.png`\u001b[39m})\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'chat.voice.send'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'chat.voice.editor'\u001b[39m))\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 21 |\u001b[39m  \u001b[36mconst\u001b[39m row\u001b[33m=\u001b[39mpage\u001b[33m.\u001b[39mlocator(\u001b[32m'.chat-content>.voice-note'\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(row)\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(row\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m)\u001b[33m.\u001b[39mfirst())\u001b[33m.\u001b[39mtoBeEnabled()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 22 |\u001b[39m  \u001b[36mconst\u001b[39m current\u001b[33m=\u001b[39m\u001b[36mawait\u001b[39m document(page)\u001b[33m,\u001b[39msent\u001b[33m=\u001b[39mcurrent\u001b[33m.\u001b[39mroomChats\u001b[33m.\u001b[39mmessages\u001b[33m.\u001b[39mfilter((m\u001b[33m:\u001b[39many)\u001b[33m=>\u001b[39mm\u001b[33m.\u001b[39mkind\u001b[33m===\u001b[39m\u001b[32m'voice'\u001b[39m)\u001b[33m;\u001b[39mexpect(sent)\u001b[33m.\u001b[39mtoHaveLength(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39mexpect(\u001b[33mObject\u001b[39m\u001b[33m.\u001b[39mkeys(sent[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mvoice)\u001b[33m.\u001b[39msort())\u001b[33m.\u001b[39mtoEqual([\u001b[32m'mediaID'\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'duration'\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'disguise'\u001b[39m])\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                                                                                              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 23 |\u001b[39m  expect(current\u001b[33m.\u001b[39mroomChatByAccount[qa\u001b[33m.\u001b[39maccountA]\u001b[33m.\u001b[39mdrafts[chatRoomID]\u001b[33m.\u001b[39mtext)\u001b[33m.\u001b[39mtoBe(\u001b[32m'Keep these room words.'\u001b[39m)\u001b[33m;\u001b[39mexpect(current\u001b[33m.\u001b[39mroomDirectory\u001b[33m.\u001b[39mrooms\u001b[33m.\u001b[39mfind((r\u001b[33m:\u001b[39many)\u001b[33m=>\u001b[39mr\u001b[33m.\u001b[39mid\u001b[33m===\u001b[39mchatRoomID)\u001b[33m.\u001b[39mmemberIDs\u001b[33m.\u001b[39mfilter((id\u001b[33m:\u001b[39mstring)\u001b[33m=>\u001b[39mid\u001b[33m===\u001b[39mqa\u001b[33m.\u001b[39maccountA))\u001b[33m.\u001b[39mtoHaveLength(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 24 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mscreenshot({path\u001b[33m:\u001b[39m\u001b[32m`${directory}/${width}-${language}-sent.png`\u001b[39m})\u001b[33m;\u001b[39mexpect(\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39mdocument\u001b[33m.\u001b[39mdocumentElement\u001b[33m.\u001b[39mscrollWidth\u001b[33m<=\u001b[39minnerWidth))\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 25 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'navigation.back'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'main.messages'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'conversation.'\u001b[39m\u001b[33m+\u001b[39mchatRoomID))\u001b[33m.\u001b[39mtoContainText(language\u001b[33m===\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m?\u001b[39m\u001b[32m'Voice note'\u001b[39m\u001b[33m:\u001b[39m\u001b[32m'ข้อความเสียง'\u001b[39m)\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/room-voice-ui.spec.ts",
+                        "column": 174,
+                        "line": 22
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 2\u001b[39m\n\u001b[31m+ Received  + 2\u001b[39m\n\n\u001b[2m  Array [\u001b[22m\n\u001b[32m-   \"mediaID\",\u001b[39m\n\u001b[32m-   \"duration\",\u001b[39m\n\u001b[2m    \"disguise\",\u001b[22m\n\u001b[31m+   \"duration\",\u001b[39m\n\u001b[31m+   \"mediaID\",\u001b[39m\n\u001b[2m  ]\u001b[22m\n\n  20 |  await page.screenshot({path:`${directory}/${width}-${language}-confirm.png`});await page.getByTestId('chat.voice.send').click();await expect(page.getByTestId('chat.voice.editor')).toHaveCount(0);\n  21 |  const row=page.locator('.chat-content>.voice-note');await expect(row).toBeVisible();await expect(row.getByRole('button').first()).toBeEnabled();\n> 22 |  const current=await document(page),sent=current.roomChats.messages.filter((m:any)=>m.kind==='voice');expect(sent).toHaveLength(1);expect(Object.keys(sent[0].voice).sort()).toEqual(['mediaID','duration','disguise']);\n     |                                                                                                                                                                              ^\n  23 |  expect(current.roomChatByAccount[qa.accountA].drafts[chatRoomID].text).toBe('Keep these room words.');expect(current.roomDirectory.rooms.find((r:any)=>r.id===chatRoomID).memberIDs.filter((id:string)=>id===qa.accountA)).toHaveLength(1);\n  24 |  await page.screenshot({path:`${directory}/${width}-${language}-sent.png`});expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);\n  25 |  await page.getByTestId('navigation.back').click();await page.getByTestId('main.messages').click();await expect(page.getByTestId('conversation.'+chatRoomID)).toContainText(language==='en'?'Voice note':'ข้อความเสียง');\n    at /Users/linqian/Documents/wemua/h5/tests/room-voice-ui.spec.ts:22:174"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T09:24:25.171Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/room-voice-ui-room-voice-3-4ec1f-own-bubble-and-real-summary/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/room-voice-ui-room-voice-3-4ec1f-own-bubble-and-real-summary/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/room-voice-ui.spec.ts",
+                    "column": 174,
+                    "line": 22
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "823b4dacb920a77a08f4-dc0112071e7f3d20b901",
+          "file": "room-voice-ui.spec.ts",
+          "line": 9,
+          "column": 72
+        },
+        {
+          "title": "room voice 320 th: local recorder, preview, explicit send, own bubble and real summary",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 1404,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 2\u001b[39m\n\u001b[31m+ Received  + 2\u001b[39m\n\n\u001b[2m  Array [\u001b[22m\n\u001b[32m-   \"mediaID\",\u001b[39m\n\u001b[32m-   \"duration\",\u001b[39m\n\u001b[2m    \"disguise\",\u001b[22m\n\u001b[31m+   \"duration\",\u001b[39m\n\u001b[31m+   \"mediaID\",\u001b[39m\n\u001b[2m  ]\u001b[22m",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 2\u001b[39m\n\u001b[31m+ Received  + 2\u001b[39m\n\n\u001b[2m  Array [\u001b[22m\n\u001b[32m-   \"mediaID\",\u001b[39m\n\u001b[32m-   \"duration\",\u001b[39m\n\u001b[2m    \"disguise\",\u001b[22m\n\u001b[31m+   \"duration\",\u001b[39m\n\u001b[31m+   \"mediaID\",\u001b[39m\n\u001b[2m  ]\u001b[22m\n    at /Users/linqian/Documents/wemua/h5/tests/room-voice-ui.spec.ts:22:174",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/room-voice-ui.spec.ts",
+                      "column": 174,
+                      "line": 22
+                    },
+                    "snippet": " \u001b[90m 20 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mscreenshot({path\u001b[33m:\u001b[39m\u001b[32m`${directory}/${width}-${language}-confirm.png`\u001b[39m})\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'chat.voice.send'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'chat.voice.editor'\u001b[39m))\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 21 |\u001b[39m  \u001b[36mconst\u001b[39m row\u001b[33m=\u001b[39mpage\u001b[33m.\u001b[39mlocator(\u001b[32m'.chat-content>.voice-note'\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(row)\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(row\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m)\u001b[33m.\u001b[39mfirst())\u001b[33m.\u001b[39mtoBeEnabled()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 22 |\u001b[39m  \u001b[36mconst\u001b[39m current\u001b[33m=\u001b[39m\u001b[36mawait\u001b[39m document(page)\u001b[33m,\u001b[39msent\u001b[33m=\u001b[39mcurrent\u001b[33m.\u001b[39mroomChats\u001b[33m.\u001b[39mmessages\u001b[33m.\u001b[39mfilter((m\u001b[33m:\u001b[39many)\u001b[33m=>\u001b[39mm\u001b[33m.\u001b[39mkind\u001b[33m===\u001b[39m\u001b[32m'voice'\u001b[39m)\u001b[33m;\u001b[39mexpect(sent)\u001b[33m.\u001b[39mtoHaveLength(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39mexpect(\u001b[33mObject\u001b[39m\u001b[33m.\u001b[39mkeys(sent[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mvoice)\u001b[33m.\u001b[39msort())\u001b[33m.\u001b[39mtoEqual([\u001b[32m'mediaID'\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'duration'\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'disguise'\u001b[39m])\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                                                                                              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 23 |\u001b[39m  expect(current\u001b[33m.\u001b[39mroomChatByAccount[qa\u001b[33m.\u001b[39maccountA]\u001b[33m.\u001b[39mdrafts[chatRoomID]\u001b[33m.\u001b[39mtext)\u001b[33m.\u001b[39mtoBe(\u001b[32m'Keep these room words.'\u001b[39m)\u001b[33m;\u001b[39mexpect(current\u001b[33m.\u001b[39mroomDirectory\u001b[33m.\u001b[39mrooms\u001b[33m.\u001b[39mfind((r\u001b[33m:\u001b[39many)\u001b[33m=>\u001b[39mr\u001b[33m.\u001b[39mid\u001b[33m===\u001b[39mchatRoomID)\u001b[33m.\u001b[39mmemberIDs\u001b[33m.\u001b[39mfilter((id\u001b[33m:\u001b[39mstring)\u001b[33m=>\u001b[39mid\u001b[33m===\u001b[39mqa\u001b[33m.\u001b[39maccountA))\u001b[33m.\u001b[39mtoHaveLength(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 24 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mscreenshot({path\u001b[33m:\u001b[39m\u001b[32m`${directory}/${width}-${language}-sent.png`\u001b[39m})\u001b[33m;\u001b[39mexpect(\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39mdocument\u001b[33m.\u001b[39mdocumentElement\u001b[33m.\u001b[39mscrollWidth\u001b[33m<=\u001b[39minnerWidth))\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 25 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'navigation.back'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'main.messages'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'conversation.'\u001b[39m\u001b[33m+\u001b[39mchatRoomID))\u001b[33m.\u001b[39mtoContainText(language\u001b[33m===\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m?\u001b[39m\u001b[32m'Voice note'\u001b[39m\u001b[33m:\u001b[39m\u001b[32m'ข้อความเสียง'\u001b[39m)\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/room-voice-ui.spec.ts",
+                        "column": 174,
+                        "line": 22
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 2\u001b[39m\n\u001b[31m+ Received  + 2\u001b[39m\n\n\u001b[2m  Array [\u001b[22m\n\u001b[32m-   \"mediaID\",\u001b[39m\n\u001b[32m-   \"duration\",\u001b[39m\n\u001b[2m    \"disguise\",\u001b[22m\n\u001b[31m+   \"duration\",\u001b[39m\n\u001b[31m+   \"mediaID\",\u001b[39m\n\u001b[2m  ]\u001b[22m\n\n  20 |  await page.screenshot({path:`${directory}/${width}-${language}-confirm.png`});await page.getByTestId('chat.voice.send').click();await expect(page.getByTestId('chat.voice.editor')).toHaveCount(0);\n  21 |  const row=page.locator('.chat-content>.voice-note');await expect(row).toBeVisible();await expect(row.getByRole('button').first()).toBeEnabled();\n> 22 |  const current=await document(page),sent=current.roomChats.messages.filter((m:any)=>m.kind==='voice');expect(sent).toHaveLength(1);expect(Object.keys(sent[0].voice).sort()).toEqual(['mediaID','duration','disguise']);\n     |                                                                                                                                                                              ^\n  23 |  expect(current.roomChatByAccount[qa.accountA].drafts[chatRoomID].text).toBe('Keep these room words.');expect(current.roomDirectory.rooms.find((r:any)=>r.id===chatRoomID).memberIDs.filter((id:string)=>id===qa.accountA)).toHaveLength(1);\n  24 |  await page.screenshot({path:`${directory}/${width}-${language}-sent.png`});expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);\n  25 |  await page.getByTestId('navigation.back').click();await page.getByTestId('main.messages').click();await expect(page.getByTestId('conversation.'+chatRoomID)).toContainText(language==='en'?'Voice note':'ข้อความเสียง');\n    at /Users/linqian/Documents/wemua/h5/tests/room-voice-ui.spec.ts:22:174"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T09:24:28.800Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/room-voice-ui-room-voice-3-c7b6b-own-bubble-and-real-summary/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/room-voice-ui-room-voice-3-c7b6b-own-bubble-and-real-summary/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/room-voice-ui.spec.ts",
+                    "column": 174,
+                    "line": 22
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "823b4dacb920a77a08f4-a81cb07734d120ef5938",
+          "file": "room-voice-ui.spec.ts",
+          "line": 9,
+          "column": 72
+        },
+        {
+          "title": "room voice 375 en: local recorder, preview, explicit send, own bubble and real summary",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 1608,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 2\u001b[39m\n\u001b[31m+ Received  + 2\u001b[39m\n\n\u001b[2m  Array [\u001b[22m\n\u001b[32m-   \"mediaID\",\u001b[39m\n\u001b[32m-   \"duration\",\u001b[39m\n\u001b[2m    \"disguise\",\u001b[22m\n\u001b[31m+   \"duration\",\u001b[39m\n\u001b[31m+   \"mediaID\",\u001b[39m\n\u001b[2m  ]\u001b[22m",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 2\u001b[39m\n\u001b[31m+ Received  + 2\u001b[39m\n\n\u001b[2m  Array [\u001b[22m\n\u001b[32m-   \"mediaID\",\u001b[39m\n\u001b[32m-   \"duration\",\u001b[39m\n\u001b[2m    \"disguise\",\u001b[22m\n\u001b[31m+   \"duration\",\u001b[39m\n\u001b[31m+   \"mediaID\",\u001b[39m\n\u001b[2m  ]\u001b[22m\n    at /Users/linqian/Documents/wemua/h5/tests/room-voice-ui.spec.ts:22:174",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/room-voice-ui.spec.ts",
+                      "column": 174,
+                      "line": 22
+                    },
+                    "snippet": " \u001b[90m 20 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mscreenshot({path\u001b[33m:\u001b[39m\u001b[32m`${directory}/${width}-${language}-confirm.png`\u001b[39m})\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'chat.voice.send'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'chat.voice.editor'\u001b[39m))\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 21 |\u001b[39m  \u001b[36mconst\u001b[39m row\u001b[33m=\u001b[39mpage\u001b[33m.\u001b[39mlocator(\u001b[32m'.chat-content>.voice-note'\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(row)\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(row\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m)\u001b[33m.\u001b[39mfirst())\u001b[33m.\u001b[39mtoBeEnabled()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 22 |\u001b[39m  \u001b[36mconst\u001b[39m current\u001b[33m=\u001b[39m\u001b[36mawait\u001b[39m document(page)\u001b[33m,\u001b[39msent\u001b[33m=\u001b[39mcurrent\u001b[33m.\u001b[39mroomChats\u001b[33m.\u001b[39mmessages\u001b[33m.\u001b[39mfilter((m\u001b[33m:\u001b[39many)\u001b[33m=>\u001b[39mm\u001b[33m.\u001b[39mkind\u001b[33m===\u001b[39m\u001b[32m'voice'\u001b[39m)\u001b[33m;\u001b[39mexpect(sent)\u001b[33m.\u001b[39mtoHaveLength(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39mexpect(\u001b[33mObject\u001b[39m\u001b[33m.\u001b[39mkeys(sent[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mvoice)\u001b[33m.\u001b[39msort())\u001b[33m.\u001b[39mtoEqual([\u001b[32m'mediaID'\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'duration'\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'disguise'\u001b[39m])\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                                                                                              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 23 |\u001b[39m  expect(current\u001b[33m.\u001b[39mroomChatByAccount[qa\u001b[33m.\u001b[39maccountA]\u001b[33m.\u001b[39mdrafts[chatRoomID]\u001b[33m.\u001b[39mtext)\u001b[33m.\u001b[39mtoBe(\u001b[32m'Keep these room words.'\u001b[39m)\u001b[33m;\u001b[39mexpect(current\u001b[33m.\u001b[39mroomDirectory\u001b[33m.\u001b[39mrooms\u001b[33m.\u001b[39mfind((r\u001b[33m:\u001b[39many)\u001b[33m=>\u001b[39mr\u001b[33m.\u001b[39mid\u001b[33m===\u001b[39mchatRoomID)\u001b[33m.\u001b[39mmemberIDs\u001b[33m.\u001b[39mfilter((id\u001b[33m:\u001b[39mstring)\u001b[33m=>\u001b[39mid\u001b[33m===\u001b[39mqa\u001b[33m.\u001b[39maccountA))\u001b[33m.\u001b[39mtoHaveLength(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 24 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mscreenshot({path\u001b[33m:\u001b[39m\u001b[32m`${directory}/${width}-${language}-sent.png`\u001b[39m})\u001b[33m;\u001b[39mexpect(\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39mdocument\u001b[33m.\u001b[39mdocumentElement\u001b[33m.\u001b[39mscrollWidth\u001b[33m<=\u001b[39minnerWidth))\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 25 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'navigation.back'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'main.messages'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'conversation.'\u001b[39m\u001b[33m+\u001b[39mchatRoomID))\u001b[33m.\u001b[39mtoContainText(language\u001b[33m===\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m?\u001b[39m\u001b[32m'Voice note'\u001b[39m\u001b[33m:\u001b[39m\u001b[32m'ข้อความเสียง'\u001b[39m)\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/room-voice-ui.spec.ts",
+                        "column": 174,
+                        "line": 22
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 2\u001b[39m\n\u001b[31m+ Received  + 2\u001b[39m\n\n\u001b[2m  Array [\u001b[22m\n\u001b[32m-   \"mediaID\",\u001b[39m\n\u001b[32m-   \"duration\",\u001b[39m\n\u001b[2m    \"disguise\",\u001b[22m\n\u001b[31m+   \"duration\",\u001b[39m\n\u001b[31m+   \"mediaID\",\u001b[39m\n\u001b[2m  ]\u001b[22m\n\n  20 |  await page.screenshot({path:`${directory}/${width}-${language}-confirm.png`});await page.getByTestId('chat.voice.send').click();await expect(page.getByTestId('chat.voice.editor')).toHaveCount(0);\n  21 |  const row=page.locator('.chat-content>.voice-note');await expect(row).toBeVisible();await expect(row.getByRole('button').first()).toBeEnabled();\n> 22 |  const current=await document(page),sent=current.roomChats.messages.filter((m:any)=>m.kind==='voice');expect(sent).toHaveLength(1);expect(Object.keys(sent[0].voice).sort()).toEqual(['mediaID','duration','disguise']);\n     |                                                                                                                                                                              ^\n  23 |  expect(current.roomChatByAccount[qa.accountA].drafts[chatRoomID].text).toBe('Keep these room words.');expect(current.roomDirectory.rooms.find((r:any)=>r.id===chatRoomID).memberIDs.filter((id:string)=>id===qa.accountA)).toHaveLength(1);\n  24 |  await page.screenshot({path:`${directory}/${width}-${language}-sent.png`});expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);\n  25 |  await page.getByTestId('navigation.back').click();await page.getByTestId('main.messages').click();await expect(page.getByTestId('conversation.'+chatRoomID)).toContainText(language==='en'?'Voice note':'ข้อความเสียง');\n    at /Users/linqian/Documents/wemua/h5/tests/room-voice-ui.spec.ts:22:174"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T09:24:30.708Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/room-voice-ui-room-voice-3-fd96e-own-bubble-and-real-summary/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/room-voice-ui-room-voice-3-fd96e-own-bubble-and-real-summary/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/room-voice-ui.spec.ts",
+                    "column": 174,
+                    "line": 22
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "823b4dacb920a77a08f4-bb0eb1b9d0ce69926c2b",
+          "file": "room-voice-ui.spec.ts",
+          "line": 9,
+          "column": 72
+        },
+        {
+          "title": "room voice 375 th: local recorder, preview, explicit send, own bubble and real summary",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 1474,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 2\u001b[39m\n\u001b[31m+ Received  + 2\u001b[39m\n\n\u001b[2m  Array [\u001b[22m\n\u001b[32m-   \"mediaID\",\u001b[39m\n\u001b[32m-   \"duration\",\u001b[39m\n\u001b[2m    \"disguise\",\u001b[22m\n\u001b[31m+   \"duration\",\u001b[39m\n\u001b[31m+   \"mediaID\",\u001b[39m\n\u001b[2m  ]\u001b[22m",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 2\u001b[39m\n\u001b[31m+ Received  + 2\u001b[39m\n\n\u001b[2m  Array [\u001b[22m\n\u001b[32m-   \"mediaID\",\u001b[39m\n\u001b[32m-   \"duration\",\u001b[39m\n\u001b[2m    \"disguise\",\u001b[22m\n\u001b[31m+   \"duration\",\u001b[39m\n\u001b[31m+   \"mediaID\",\u001b[39m\n\u001b[2m  ]\u001b[22m\n    at /Users/linqian/Documents/wemua/h5/tests/room-voice-ui.spec.ts:22:174",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/room-voice-ui.spec.ts",
+                      "column": 174,
+                      "line": 22
+                    },
+                    "snippet": " \u001b[90m 20 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mscreenshot({path\u001b[33m:\u001b[39m\u001b[32m`${directory}/${width}-${language}-confirm.png`\u001b[39m})\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'chat.voice.send'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'chat.voice.editor'\u001b[39m))\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 21 |\u001b[39m  \u001b[36mconst\u001b[39m row\u001b[33m=\u001b[39mpage\u001b[33m.\u001b[39mlocator(\u001b[32m'.chat-content>.voice-note'\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(row)\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(row\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m)\u001b[33m.\u001b[39mfirst())\u001b[33m.\u001b[39mtoBeEnabled()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 22 |\u001b[39m  \u001b[36mconst\u001b[39m current\u001b[33m=\u001b[39m\u001b[36mawait\u001b[39m document(page)\u001b[33m,\u001b[39msent\u001b[33m=\u001b[39mcurrent\u001b[33m.\u001b[39mroomChats\u001b[33m.\u001b[39mmessages\u001b[33m.\u001b[39mfilter((m\u001b[33m:\u001b[39many)\u001b[33m=>\u001b[39mm\u001b[33m.\u001b[39mkind\u001b[33m===\u001b[39m\u001b[32m'voice'\u001b[39m)\u001b[33m;\u001b[39mexpect(sent)\u001b[33m.\u001b[39mtoHaveLength(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39mexpect(\u001b[33mObject\u001b[39m\u001b[33m.\u001b[39mkeys(sent[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mvoice)\u001b[33m.\u001b[39msort())\u001b[33m.\u001b[39mtoEqual([\u001b[32m'mediaID'\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'duration'\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'disguise'\u001b[39m])\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                                                                                              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 23 |\u001b[39m  expect(current\u001b[33m.\u001b[39mroomChatByAccount[qa\u001b[33m.\u001b[39maccountA]\u001b[33m.\u001b[39mdrafts[chatRoomID]\u001b[33m.\u001b[39mtext)\u001b[33m.\u001b[39mtoBe(\u001b[32m'Keep these room words.'\u001b[39m)\u001b[33m;\u001b[39mexpect(current\u001b[33m.\u001b[39mroomDirectory\u001b[33m.\u001b[39mrooms\u001b[33m.\u001b[39mfind((r\u001b[33m:\u001b[39many)\u001b[33m=>\u001b[39mr\u001b[33m.\u001b[39mid\u001b[33m===\u001b[39mchatRoomID)\u001b[33m.\u001b[39mmemberIDs\u001b[33m.\u001b[39mfilter((id\u001b[33m:\u001b[39mstring)\u001b[33m=>\u001b[39mid\u001b[33m===\u001b[39mqa\u001b[33m.\u001b[39maccountA))\u001b[33m.\u001b[39mtoHaveLength(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 24 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mscreenshot({path\u001b[33m:\u001b[39m\u001b[32m`${directory}/${width}-${language}-sent.png`\u001b[39m})\u001b[33m;\u001b[39mexpect(\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39mdocument\u001b[33m.\u001b[39mdocumentElement\u001b[33m.\u001b[39mscrollWidth\u001b[33m<=\u001b[39minnerWidth))\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 25 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'navigation.back'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'main.messages'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'conversation.'\u001b[39m\u001b[33m+\u001b[39mchatRoomID))\u001b[33m.\u001b[39mtoContainText(language\u001b[33m===\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m?\u001b[39m\u001b[32m'Voice note'\u001b[39m\u001b[33m:\u001b[39m\u001b[32m'ข้อความเสียง'\u001b[39m)\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/room-voice-ui.spec.ts",
+                        "column": 174,
+                        "line": 22
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 2\u001b[39m\n\u001b[31m+ Received  + 2\u001b[39m\n\n\u001b[2m  Array [\u001b[22m\n\u001b[32m-   \"mediaID\",\u001b[39m\n\u001b[32m-   \"duration\",\u001b[39m\n\u001b[2m    \"disguise\",\u001b[22m\n\u001b[31m+   \"duration\",\u001b[39m\n\u001b[31m+   \"mediaID\",\u001b[39m\n\u001b[2m  ]\u001b[22m\n\n  20 |  await page.screenshot({path:`${directory}/${width}-${language}-confirm.png`});await page.getByTestId('chat.voice.send').click();await expect(page.getByTestId('chat.voice.editor')).toHaveCount(0);\n  21 |  const row=page.locator('.chat-content>.voice-note');await expect(row).toBeVisible();await expect(row.getByRole('button').first()).toBeEnabled();\n> 22 |  const current=await document(page),sent=current.roomChats.messages.filter((m:any)=>m.kind==='voice');expect(sent).toHaveLength(1);expect(Object.keys(sent[0].voice).sort()).toEqual(['mediaID','duration','disguise']);\n     |                                                                                                                                                                              ^\n  23 |  expect(current.roomChatByAccount[qa.accountA].drafts[chatRoomID].text).toBe('Keep these room words.');expect(current.roomDirectory.rooms.find((r:any)=>r.id===chatRoomID).memberIDs.filter((id:string)=>id===qa.accountA)).toHaveLength(1);\n  24 |  await page.screenshot({path:`${directory}/${width}-${language}-sent.png`});expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);\n  25 |  await page.getByTestId('navigation.back').click();await page.getByTestId('main.messages').click();await expect(page.getByTestId('conversation.'+chatRoomID)).toContainText(language==='en'?'Voice note':'ข้อความเสียง');\n    at /Users/linqian/Documents/wemua/h5/tests/room-voice-ui.spec.ts:22:174"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T09:24:33.024Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/room-voice-ui-room-voice-3-c584f-own-bubble-and-real-summary/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/room-voice-ui-room-voice-3-c584f-own-bubble-and-real-summary/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/room-voice-ui.spec.ts",
+                    "column": 174,
+                    "line": 22
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "823b4dacb920a77a08f4-46437c0053dcd568ab73",
+          "file": "room-voice-ui.spec.ts",
+          "line": 9,
+          "column": 72
+        },
+        {
+          "title": "room voice 390 en: local recorder, preview, explicit send, own bubble and real summary",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 1353,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 2\u001b[39m\n\u001b[31m+ Received  + 2\u001b[39m\n\n\u001b[2m  Array [\u001b[22m\n\u001b[32m-   \"mediaID\",\u001b[39m\n\u001b[32m-   \"duration\",\u001b[39m\n\u001b[2m    \"disguise\",\u001b[22m\n\u001b[31m+   \"duration\",\u001b[39m\n\u001b[31m+   \"mediaID\",\u001b[39m\n\u001b[2m  ]\u001b[22m",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 2\u001b[39m\n\u001b[31m+ Received  + 2\u001b[39m\n\n\u001b[2m  Array [\u001b[22m\n\u001b[32m-   \"mediaID\",\u001b[39m\n\u001b[32m-   \"duration\",\u001b[39m\n\u001b[2m    \"disguise\",\u001b[22m\n\u001b[31m+   \"duration\",\u001b[39m\n\u001b[31m+   \"mediaID\",\u001b[39m\n\u001b[2m  ]\u001b[22m\n    at /Users/linqian/Documents/wemua/h5/tests/room-voice-ui.spec.ts:22:174",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/room-voice-ui.spec.ts",
+                      "column": 174,
+                      "line": 22
+                    },
+                    "snippet": " \u001b[90m 20 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mscreenshot({path\u001b[33m:\u001b[39m\u001b[32m`${directory}/${width}-${language}-confirm.png`\u001b[39m})\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'chat.voice.send'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'chat.voice.editor'\u001b[39m))\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 21 |\u001b[39m  \u001b[36mconst\u001b[39m row\u001b[33m=\u001b[39mpage\u001b[33m.\u001b[39mlocator(\u001b[32m'.chat-content>.voice-note'\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(row)\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(row\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m)\u001b[33m.\u001b[39mfirst())\u001b[33m.\u001b[39mtoBeEnabled()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 22 |\u001b[39m  \u001b[36mconst\u001b[39m current\u001b[33m=\u001b[39m\u001b[36mawait\u001b[39m document(page)\u001b[33m,\u001b[39msent\u001b[33m=\u001b[39mcurrent\u001b[33m.\u001b[39mroomChats\u001b[33m.\u001b[39mmessages\u001b[33m.\u001b[39mfilter((m\u001b[33m:\u001b[39many)\u001b[33m=>\u001b[39mm\u001b[33m.\u001b[39mkind\u001b[33m===\u001b[39m\u001b[32m'voice'\u001b[39m)\u001b[33m;\u001b[39mexpect(sent)\u001b[33m.\u001b[39mtoHaveLength(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39mexpect(\u001b[33mObject\u001b[39m\u001b[33m.\u001b[39mkeys(sent[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mvoice)\u001b[33m.\u001b[39msort())\u001b[33m.\u001b[39mtoEqual([\u001b[32m'mediaID'\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'duration'\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'disguise'\u001b[39m])\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                                                                                              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 23 |\u001b[39m  expect(current\u001b[33m.\u001b[39mroomChatByAccount[qa\u001b[33m.\u001b[39maccountA]\u001b[33m.\u001b[39mdrafts[chatRoomID]\u001b[33m.\u001b[39mtext)\u001b[33m.\u001b[39mtoBe(\u001b[32m'Keep these room words.'\u001b[39m)\u001b[33m;\u001b[39mexpect(current\u001b[33m.\u001b[39mroomDirectory\u001b[33m.\u001b[39mrooms\u001b[33m.\u001b[39mfind((r\u001b[33m:\u001b[39many)\u001b[33m=>\u001b[39mr\u001b[33m.\u001b[39mid\u001b[33m===\u001b[39mchatRoomID)\u001b[33m.\u001b[39mmemberIDs\u001b[33m.\u001b[39mfilter((id\u001b[33m:\u001b[39mstring)\u001b[33m=>\u001b[39mid\u001b[33m===\u001b[39mqa\u001b[33m.\u001b[39maccountA))\u001b[33m.\u001b[39mtoHaveLength(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 24 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mscreenshot({path\u001b[33m:\u001b[39m\u001b[32m`${directory}/${width}-${language}-sent.png`\u001b[39m})\u001b[33m;\u001b[39mexpect(\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39mdocument\u001b[33m.\u001b[39mdocumentElement\u001b[33m.\u001b[39mscrollWidth\u001b[33m<=\u001b[39minnerWidth))\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 25 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'navigation.back'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'main.messages'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'conversation.'\u001b[39m\u001b[33m+\u001b[39mchatRoomID))\u001b[33m.\u001b[39mtoContainText(language\u001b[33m===\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m?\u001b[39m\u001b[32m'Voice note'\u001b[39m\u001b[33m:\u001b[39m\u001b[32m'ข้อความเสียง'\u001b[39m)\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/room-voice-ui.spec.ts",
+                        "column": 174,
+                        "line": 22
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 2\u001b[39m\n\u001b[31m+ Received  + 2\u001b[39m\n\n\u001b[2m  Array [\u001b[22m\n\u001b[32m-   \"mediaID\",\u001b[39m\n\u001b[32m-   \"duration\",\u001b[39m\n\u001b[2m    \"disguise\",\u001b[22m\n\u001b[31m+   \"duration\",\u001b[39m\n\u001b[31m+   \"mediaID\",\u001b[39m\n\u001b[2m  ]\u001b[22m\n\n  20 |  await page.screenshot({path:`${directory}/${width}-${language}-confirm.png`});await page.getByTestId('chat.voice.send').click();await expect(page.getByTestId('chat.voice.editor')).toHaveCount(0);\n  21 |  const row=page.locator('.chat-content>.voice-note');await expect(row).toBeVisible();await expect(row.getByRole('button').first()).toBeEnabled();\n> 22 |  const current=await document(page),sent=current.roomChats.messages.filter((m:any)=>m.kind==='voice');expect(sent).toHaveLength(1);expect(Object.keys(sent[0].voice).sort()).toEqual(['mediaID','duration','disguise']);\n     |                                                                                                                                                                              ^\n  23 |  expect(current.roomChatByAccount[qa.accountA].drafts[chatRoomID].text).toBe('Keep these room words.');expect(current.roomDirectory.rooms.find((r:any)=>r.id===chatRoomID).memberIDs.filter((id:string)=>id===qa.accountA)).toHaveLength(1);\n  24 |  await page.screenshot({path:`${directory}/${width}-${language}-sent.png`});expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);\n  25 |  await page.getByTestId('navigation.back').click();await page.getByTestId('main.messages').click();await expect(page.getByTestId('conversation.'+chatRoomID)).toContainText(language==='en'?'Voice note':'ข้อความเสียง');\n    at /Users/linqian/Documents/wemua/h5/tests/room-voice-ui.spec.ts:22:174"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T09:24:35.038Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/room-voice-ui-room-voice-3-79bd8-own-bubble-and-real-summary/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/room-voice-ui-room-voice-3-79bd8-own-bubble-and-real-summary/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/room-voice-ui.spec.ts",
+                    "column": 174,
+                    "line": 22
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "823b4dacb920a77a08f4-2248046fa817eca4ffd4",
+          "file": "room-voice-ui.spec.ts",
+          "line": 9,
+          "column": 72
+        },
+        {
+          "title": "room voice 390 th: local recorder, preview, explicit send, own bubble and real summary",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 1372,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 2\u001b[39m\n\u001b[31m+ Received  + 2\u001b[39m\n\n\u001b[2m  Array [\u001b[22m\n\u001b[32m-   \"mediaID\",\u001b[39m\n\u001b[32m-   \"duration\",\u001b[39m\n\u001b[2m    \"disguise\",\u001b[22m\n\u001b[31m+   \"duration\",\u001b[39m\n\u001b[31m+   \"mediaID\",\u001b[39m\n\u001b[2m  ]\u001b[22m",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 2\u001b[39m\n\u001b[31m+ Received  + 2\u001b[39m\n\n\u001b[2m  Array [\u001b[22m\n\u001b[32m-   \"mediaID\",\u001b[39m\n\u001b[32m-   \"duration\",\u001b[39m\n\u001b[2m    \"disguise\",\u001b[22m\n\u001b[31m+   \"duration\",\u001b[39m\n\u001b[31m+   \"mediaID\",\u001b[39m\n\u001b[2m  ]\u001b[22m\n    at /Users/linqian/Documents/wemua/h5/tests/room-voice-ui.spec.ts:22:174",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/room-voice-ui.spec.ts",
+                      "column": 174,
+                      "line": 22
+                    },
+                    "snippet": " \u001b[90m 20 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mscreenshot({path\u001b[33m:\u001b[39m\u001b[32m`${directory}/${width}-${language}-confirm.png`\u001b[39m})\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'chat.voice.send'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'chat.voice.editor'\u001b[39m))\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 21 |\u001b[39m  \u001b[36mconst\u001b[39m row\u001b[33m=\u001b[39mpage\u001b[33m.\u001b[39mlocator(\u001b[32m'.chat-content>.voice-note'\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(row)\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(row\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m)\u001b[33m.\u001b[39mfirst())\u001b[33m.\u001b[39mtoBeEnabled()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 22 |\u001b[39m  \u001b[36mconst\u001b[39m current\u001b[33m=\u001b[39m\u001b[36mawait\u001b[39m document(page)\u001b[33m,\u001b[39msent\u001b[33m=\u001b[39mcurrent\u001b[33m.\u001b[39mroomChats\u001b[33m.\u001b[39mmessages\u001b[33m.\u001b[39mfilter((m\u001b[33m:\u001b[39many)\u001b[33m=>\u001b[39mm\u001b[33m.\u001b[39mkind\u001b[33m===\u001b[39m\u001b[32m'voice'\u001b[39m)\u001b[33m;\u001b[39mexpect(sent)\u001b[33m.\u001b[39mtoHaveLength(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39mexpect(\u001b[33mObject\u001b[39m\u001b[33m.\u001b[39mkeys(sent[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mvoice)\u001b[33m.\u001b[39msort())\u001b[33m.\u001b[39mtoEqual([\u001b[32m'mediaID'\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'duration'\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'disguise'\u001b[39m])\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                                                                                              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 23 |\u001b[39m  expect(current\u001b[33m.\u001b[39mroomChatByAccount[qa\u001b[33m.\u001b[39maccountA]\u001b[33m.\u001b[39mdrafts[chatRoomID]\u001b[33m.\u001b[39mtext)\u001b[33m.\u001b[39mtoBe(\u001b[32m'Keep these room words.'\u001b[39m)\u001b[33m;\u001b[39mexpect(current\u001b[33m.\u001b[39mroomDirectory\u001b[33m.\u001b[39mrooms\u001b[33m.\u001b[39mfind((r\u001b[33m:\u001b[39many)\u001b[33m=>\u001b[39mr\u001b[33m.\u001b[39mid\u001b[33m===\u001b[39mchatRoomID)\u001b[33m.\u001b[39mmemberIDs\u001b[33m.\u001b[39mfilter((id\u001b[33m:\u001b[39mstring)\u001b[33m=>\u001b[39mid\u001b[33m===\u001b[39mqa\u001b[33m.\u001b[39maccountA))\u001b[33m.\u001b[39mtoHaveLength(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 24 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mscreenshot({path\u001b[33m:\u001b[39m\u001b[32m`${directory}/${width}-${language}-sent.png`\u001b[39m})\u001b[33m;\u001b[39mexpect(\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39mdocument\u001b[33m.\u001b[39mdocumentElement\u001b[33m.\u001b[39mscrollWidth\u001b[33m<=\u001b[39minnerWidth))\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 25 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'navigation.back'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'main.messages'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'conversation.'\u001b[39m\u001b[33m+\u001b[39mchatRoomID))\u001b[33m.\u001b[39mtoContainText(language\u001b[33m===\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m?\u001b[39m\u001b[32m'Voice note'\u001b[39m\u001b[33m:\u001b[39m\u001b[32m'ข้อความเสียง'\u001b[39m)\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/room-voice-ui.spec.ts",
+                        "column": 174,
+                        "line": 22
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 2\u001b[39m\n\u001b[31m+ Received  + 2\u001b[39m\n\n\u001b[2m  Array [\u001b[22m\n\u001b[32m-   \"mediaID\",\u001b[39m\n\u001b[32m-   \"duration\",\u001b[39m\n\u001b[2m    \"disguise\",\u001b[22m\n\u001b[31m+   \"duration\",\u001b[39m\n\u001b[31m+   \"mediaID\",\u001b[39m\n\u001b[2m  ]\u001b[22m\n\n  20 |  await page.screenshot({path:`${directory}/${width}-${language}-confirm.png`});await page.getByTestId('chat.voice.send').click();await expect(page.getByTestId('chat.voice.editor')).toHaveCount(0);\n  21 |  const row=page.locator('.chat-content>.voice-note');await expect(row).toBeVisible();await expect(row.getByRole('button').first()).toBeEnabled();\n> 22 |  const current=await document(page),sent=current.roomChats.messages.filter((m:any)=>m.kind==='voice');expect(sent).toHaveLength(1);expect(Object.keys(sent[0].voice).sort()).toEqual(['mediaID','duration','disguise']);\n     |                                                                                                                                                                              ^\n  23 |  expect(current.roomChatByAccount[qa.accountA].drafts[chatRoomID].text).toBe('Keep these room words.');expect(current.roomDirectory.rooms.find((r:any)=>r.id===chatRoomID).memberIDs.filter((id:string)=>id===qa.accountA)).toHaveLength(1);\n  24 |  await page.screenshot({path:`${directory}/${width}-${language}-sent.png`});expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);\n  25 |  await page.getByTestId('navigation.back').click();await page.getByTestId('main.messages').click();await expect(page.getByTestId('conversation.'+chatRoomID)).toContainText(language==='en'?'Voice note':'ข้อความเสียง');\n    at /Users/linqian/Documents/wemua/h5/tests/room-voice-ui.spec.ts:22:174"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T09:24:36.824Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/room-voice-ui-room-voice-3-9df0b-own-bubble-and-real-summary/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/room-voice-ui-room-voice-3-9df0b-own-bubble-and-real-summary/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/room-voice-ui.spec.ts",
+                    "column": 174,
+                    "line": 22
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "823b4dacb920a77a08f4-48c32822322ed799a52d",
+          "file": "room-voice-ui.spec.ts",
+          "line": 9,
+          "column": 72
+        },
+        {
+          "title": "room voice 430 en: local recorder, preview, explicit send, own bubble and real summary",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 6,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 1322,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 2\u001b[39m\n\u001b[31m+ Received  + 2\u001b[39m\n\n\u001b[2m  Array [\u001b[22m\n\u001b[32m-   \"mediaID\",\u001b[39m\n\u001b[32m-   \"duration\",\u001b[39m\n\u001b[2m    \"disguise\",\u001b[22m\n\u001b[31m+   \"duration\",\u001b[39m\n\u001b[31m+   \"mediaID\",\u001b[39m\n\u001b[2m  ]\u001b[22m",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 2\u001b[39m\n\u001b[31m+ Received  + 2\u001b[39m\n\n\u001b[2m  Array [\u001b[22m\n\u001b[32m-   \"mediaID\",\u001b[39m\n\u001b[32m-   \"duration\",\u001b[39m\n\u001b[2m    \"disguise\",\u001b[22m\n\u001b[31m+   \"duration\",\u001b[39m\n\u001b[31m+   \"mediaID\",\u001b[39m\n\u001b[2m  ]\u001b[22m\n    at /Users/linqian/Documents/wemua/h5/tests/room-voice-ui.spec.ts:22:174",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/room-voice-ui.spec.ts",
+                      "column": 174,
+                      "line": 22
+                    },
+                    "snippet": " \u001b[90m 20 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mscreenshot({path\u001b[33m:\u001b[39m\u001b[32m`${directory}/${width}-${language}-confirm.png`\u001b[39m})\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'chat.voice.send'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'chat.voice.editor'\u001b[39m))\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 21 |\u001b[39m  \u001b[36mconst\u001b[39m row\u001b[33m=\u001b[39mpage\u001b[33m.\u001b[39mlocator(\u001b[32m'.chat-content>.voice-note'\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(row)\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(row\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m)\u001b[33m.\u001b[39mfirst())\u001b[33m.\u001b[39mtoBeEnabled()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 22 |\u001b[39m  \u001b[36mconst\u001b[39m current\u001b[33m=\u001b[39m\u001b[36mawait\u001b[39m document(page)\u001b[33m,\u001b[39msent\u001b[33m=\u001b[39mcurrent\u001b[33m.\u001b[39mroomChats\u001b[33m.\u001b[39mmessages\u001b[33m.\u001b[39mfilter((m\u001b[33m:\u001b[39many)\u001b[33m=>\u001b[39mm\u001b[33m.\u001b[39mkind\u001b[33m===\u001b[39m\u001b[32m'voice'\u001b[39m)\u001b[33m;\u001b[39mexpect(sent)\u001b[33m.\u001b[39mtoHaveLength(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39mexpect(\u001b[33mObject\u001b[39m\u001b[33m.\u001b[39mkeys(sent[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mvoice)\u001b[33m.\u001b[39msort())\u001b[33m.\u001b[39mtoEqual([\u001b[32m'mediaID'\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'duration'\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'disguise'\u001b[39m])\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                                                                                              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 23 |\u001b[39m  expect(current\u001b[33m.\u001b[39mroomChatByAccount[qa\u001b[33m.\u001b[39maccountA]\u001b[33m.\u001b[39mdrafts[chatRoomID]\u001b[33m.\u001b[39mtext)\u001b[33m.\u001b[39mtoBe(\u001b[32m'Keep these room words.'\u001b[39m)\u001b[33m;\u001b[39mexpect(current\u001b[33m.\u001b[39mroomDirectory\u001b[33m.\u001b[39mrooms\u001b[33m.\u001b[39mfind((r\u001b[33m:\u001b[39many)\u001b[33m=>\u001b[39mr\u001b[33m.\u001b[39mid\u001b[33m===\u001b[39mchatRoomID)\u001b[33m.\u001b[39mmemberIDs\u001b[33m.\u001b[39mfilter((id\u001b[33m:\u001b[39mstring)\u001b[33m=>\u001b[39mid\u001b[33m===\u001b[39mqa\u001b[33m.\u001b[39maccountA))\u001b[33m.\u001b[39mtoHaveLength(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 24 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mscreenshot({path\u001b[33m:\u001b[39m\u001b[32m`${directory}/${width}-${language}-sent.png`\u001b[39m})\u001b[33m;\u001b[39mexpect(\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39mdocument\u001b[33m.\u001b[39mdocumentElement\u001b[33m.\u001b[39mscrollWidth\u001b[33m<=\u001b[39minnerWidth))\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 25 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'navigation.back'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'main.messages'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'conversation.'\u001b[39m\u001b[33m+\u001b[39mchatRoomID))\u001b[33m.\u001b[39mtoContainText(language\u001b[33m===\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m?\u001b[39m\u001b[32m'Voice note'\u001b[39m\u001b[33m:\u001b[39m\u001b[32m'ข้อความเสียง'\u001b[39m)\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/room-voice-ui.spec.ts",
+                        "column": 174,
+                        "line": 22
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 2\u001b[39m\n\u001b[31m+ Received  + 2\u001b[39m\n\n\u001b[2m  Array [\u001b[22m\n\u001b[32m-   \"mediaID\",\u001b[39m\n\u001b[32m-   \"duration\",\u001b[39m\n\u001b[2m    \"disguise\",\u001b[22m\n\u001b[31m+   \"duration\",\u001b[39m\n\u001b[31m+   \"mediaID\",\u001b[39m\n\u001b[2m  ]\u001b[22m\n\n  20 |  await page.screenshot({path:`${directory}/${width}-${language}-confirm.png`});await page.getByTestId('chat.voice.send').click();await expect(page.getByTestId('chat.voice.editor')).toHaveCount(0);\n  21 |  const row=page.locator('.chat-content>.voice-note');await expect(row).toBeVisible();await expect(row.getByRole('button').first()).toBeEnabled();\n> 22 |  const current=await document(page),sent=current.roomChats.messages.filter((m:any)=>m.kind==='voice');expect(sent).toHaveLength(1);expect(Object.keys(sent[0].voice).sort()).toEqual(['mediaID','duration','disguise']);\n     |                                                                                                                                                                              ^\n  23 |  expect(current.roomChatByAccount[qa.accountA].drafts[chatRoomID].text).toBe('Keep these room words.');expect(current.roomDirectory.rooms.find((r:any)=>r.id===chatRoomID).memberIDs.filter((id:string)=>id===qa.accountA)).toHaveLength(1);\n  24 |  await page.screenshot({path:`${directory}/${width}-${language}-sent.png`});expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);\n  25 |  await page.getByTestId('navigation.back').click();await page.getByTestId('main.messages').click();await expect(page.getByTestId('conversation.'+chatRoomID)).toContainText(language==='en'?'Voice note':'ข้อความเสียง');\n    at /Users/linqian/Documents/wemua/h5/tests/room-voice-ui.spec.ts:22:174"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T09:24:38.616Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/room-voice-ui-room-voice-4-5964c-own-bubble-and-real-summary/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/room-voice-ui-room-voice-4-5964c-own-bubble-and-real-summary/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/room-voice-ui.spec.ts",
+                    "column": 174,
+                    "line": 22
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "823b4dacb920a77a08f4-4df0f31e9caa374d7563",
+          "file": "room-voice-ui.spec.ts",
+          "line": 9,
+          "column": 72
+        },
+        {
+          "title": "room voice 430 th: local recorder, preview, explicit send, own bubble and real summary",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 7,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 1255,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 2\u001b[39m\n\u001b[31m+ Received  + 2\u001b[39m\n\n\u001b[2m  Array [\u001b[22m\n\u001b[32m-   \"mediaID\",\u001b[39m\n\u001b[32m-   \"duration\",\u001b[39m\n\u001b[2m    \"disguise\",\u001b[22m\n\u001b[31m+   \"duration\",\u001b[39m\n\u001b[31m+   \"mediaID\",\u001b[39m\n\u001b[2m  ]\u001b[22m",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 2\u001b[39m\n\u001b[31m+ Received  + 2\u001b[39m\n\n\u001b[2m  Array [\u001b[22m\n\u001b[32m-   \"mediaID\",\u001b[39m\n\u001b[32m-   \"duration\",\u001b[39m\n\u001b[2m    \"disguise\",\u001b[22m\n\u001b[31m+   \"duration\",\u001b[39m\n\u001b[31m+   \"mediaID\",\u001b[39m\n\u001b[2m  ]\u001b[22m\n    at /Users/linqian/Documents/wemua/h5/tests/room-voice-ui.spec.ts:22:174",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/room-voice-ui.spec.ts",
+                      "column": 174,
+                      "line": 22
+                    },
+                    "snippet": " \u001b[90m 20 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mscreenshot({path\u001b[33m:\u001b[39m\u001b[32m`${directory}/${width}-${language}-confirm.png`\u001b[39m})\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'chat.voice.send'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'chat.voice.editor'\u001b[39m))\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 21 |\u001b[39m  \u001b[36mconst\u001b[39m row\u001b[33m=\u001b[39mpage\u001b[33m.\u001b[39mlocator(\u001b[32m'.chat-content>.voice-note'\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(row)\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(row\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m)\u001b[33m.\u001b[39mfirst())\u001b[33m.\u001b[39mtoBeEnabled()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 22 |\u001b[39m  \u001b[36mconst\u001b[39m current\u001b[33m=\u001b[39m\u001b[36mawait\u001b[39m document(page)\u001b[33m,\u001b[39msent\u001b[33m=\u001b[39mcurrent\u001b[33m.\u001b[39mroomChats\u001b[33m.\u001b[39mmessages\u001b[33m.\u001b[39mfilter((m\u001b[33m:\u001b[39many)\u001b[33m=>\u001b[39mm\u001b[33m.\u001b[39mkind\u001b[33m===\u001b[39m\u001b[32m'voice'\u001b[39m)\u001b[33m;\u001b[39mexpect(sent)\u001b[33m.\u001b[39mtoHaveLength(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39mexpect(\u001b[33mObject\u001b[39m\u001b[33m.\u001b[39mkeys(sent[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mvoice)\u001b[33m.\u001b[39msort())\u001b[33m.\u001b[39mtoEqual([\u001b[32m'mediaID'\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'duration'\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'disguise'\u001b[39m])\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                                                                                              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 23 |\u001b[39m  expect(current\u001b[33m.\u001b[39mroomChatByAccount[qa\u001b[33m.\u001b[39maccountA]\u001b[33m.\u001b[39mdrafts[chatRoomID]\u001b[33m.\u001b[39mtext)\u001b[33m.\u001b[39mtoBe(\u001b[32m'Keep these room words.'\u001b[39m)\u001b[33m;\u001b[39mexpect(current\u001b[33m.\u001b[39mroomDirectory\u001b[33m.\u001b[39mrooms\u001b[33m.\u001b[39mfind((r\u001b[33m:\u001b[39many)\u001b[33m=>\u001b[39mr\u001b[33m.\u001b[39mid\u001b[33m===\u001b[39mchatRoomID)\u001b[33m.\u001b[39mmemberIDs\u001b[33m.\u001b[39mfilter((id\u001b[33m:\u001b[39mstring)\u001b[33m=>\u001b[39mid\u001b[33m===\u001b[39mqa\u001b[33m.\u001b[39maccountA))\u001b[33m.\u001b[39mtoHaveLength(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 24 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mscreenshot({path\u001b[33m:\u001b[39m\u001b[32m`${directory}/${width}-${language}-sent.png`\u001b[39m})\u001b[33m;\u001b[39mexpect(\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39mdocument\u001b[33m.\u001b[39mdocumentElement\u001b[33m.\u001b[39mscrollWidth\u001b[33m<=\u001b[39minnerWidth))\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 25 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'navigation.back'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'main.messages'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'conversation.'\u001b[39m\u001b[33m+\u001b[39mchatRoomID))\u001b[33m.\u001b[39mtoContainText(language\u001b[33m===\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m?\u001b[39m\u001b[32m'Voice note'\u001b[39m\u001b[33m:\u001b[39m\u001b[32m'ข้อความเสียง'\u001b[39m)\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/room-voice-ui.spec.ts",
+                        "column": 174,
+                        "line": 22
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 2\u001b[39m\n\u001b[31m+ Received  + 2\u001b[39m\n\n\u001b[2m  Array [\u001b[22m\n\u001b[32m-   \"mediaID\",\u001b[39m\n\u001b[32m-   \"duration\",\u001b[39m\n\u001b[2m    \"disguise\",\u001b[22m\n\u001b[31m+   \"duration\",\u001b[39m\n\u001b[31m+   \"mediaID\",\u001b[39m\n\u001b[2m  ]\u001b[22m\n\n  20 |  await page.screenshot({path:`${directory}/${width}-${language}-confirm.png`});await page.getByTestId('chat.voice.send').click();await expect(page.getByTestId('chat.voice.editor')).toHaveCount(0);\n  21 |  const row=page.locator('.chat-content>.voice-note');await expect(row).toBeVisible();await expect(row.getByRole('button').first()).toBeEnabled();\n> 22 |  const current=await document(page),sent=current.roomChats.messages.filter((m:any)=>m.kind==='voice');expect(sent).toHaveLength(1);expect(Object.keys(sent[0].voice).sort()).toEqual(['mediaID','duration','disguise']);\n     |                                                                                                                                                                              ^\n  23 |  expect(current.roomChatByAccount[qa.accountA].drafts[chatRoomID].text).toBe('Keep these room words.');expect(current.roomDirectory.rooms.find((r:any)=>r.id===chatRoomID).memberIDs.filter((id:string)=>id===qa.accountA)).toHaveLength(1);\n  24 |  await page.screenshot({path:`${directory}/${width}-${language}-sent.png`});expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);\n  25 |  await page.getByTestId('navigation.back').click();await page.getByTestId('main.messages').click();await expect(page.getByTestId('conversation.'+chatRoomID)).toContainText(language==='en'?'Voice note':'ข้อความเสียง');\n    at /Users/linqian/Documents/wemua/h5/tests/room-voice-ui.spec.ts:22:174"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T09:24:40.348Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/room-voice-ui-room-voice-4-0cd1f-own-bubble-and-real-summary/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/room-voice-ui-room-voice-4-0cd1f-own-bubble-and-real-summary/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/room-voice-ui.spec.ts",
+                    "column": 174,
+                    "line": 22
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "823b4dacb920a77a08f4-aaf26bfaefc7e29879e4",
+          "file": "room-voice-ui.spec.ts",
+          "line": 9,
+          "column": 72
+        },
+        {
+          "title": "room voice ready save failure recovers same capture, selection failure keeps editor, and send failure preserves attachment",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 8,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 789,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T09:24:42.027Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "823b4dacb920a77a08f4-1ca95c86e08cecaa3a46",
+          "file": "room-voice-ui.spec.ts",
+          "line": 27,
+          "column": 1
+        },
+        {
+          "title": "room permission refusal and explicit editor discard retain original attachment and independent text",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 8,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 677,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T09:24:42.967Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "823b4dacb920a77a08f4-c0e7cc6ab9f7135ece66",
+          "file": "room-voice-ui.spec.ts",
+          "line": 35,
+          "column": 1
+        },
+        {
+          "title": "confirmed private attachment survives cold-view data reload without re-recording or joining",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 8,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 897,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T09:24:43.649Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "823b4dacb920a77a08f4-3c78d492cd56e333453c",
+          "file": "room-voice-ui.spec.ts",
+          "line": 41,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "voice-ui.spec.ts",
+      "file": "voice-ui.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "320 en real-slice recorder states and selected voice publishing",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 8,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1351,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T09:24:44.563Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "869ca9dd7bdac2c6dac1-4f9997d56e3aa69c3863",
+          "file": "voice-ui.spec.ts",
+          "line": 6,
+          "column": 72
+        },
+        {
+          "title": "320 th real-slice recorder states and selected voice publishing",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 8,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1554,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T09:24:45.923Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "869ca9dd7bdac2c6dac1-1ba662e6e98de8543cc3",
+          "file": "voice-ui.spec.ts",
+          "line": 6,
+          "column": 72
+        },
+        {
+          "title": "375 en real-slice recorder states and selected voice publishing",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 8,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1256,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T09:24:47.484Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "869ca9dd7bdac2c6dac1-6e96e73f8f44dbd04d0f",
+          "file": "voice-ui.spec.ts",
+          "line": 6,
+          "column": 72
+        },
+        {
+          "title": "375 th real-slice recorder states and selected voice publishing",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 8,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1263,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T09:24:48.745Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "869ca9dd7bdac2c6dac1-28c5c2e944f25b1055f1",
+          "file": "voice-ui.spec.ts",
+          "line": 6,
+          "column": 72
+        },
+        {
+          "title": "390 en real-slice recorder states and selected voice publishing",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 8,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1565,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T09:24:50.012Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "869ca9dd7bdac2c6dac1-cfaeef3deebeb6716ba4",
+          "file": "voice-ui.spec.ts",
+          "line": 6,
+          "column": 72
+        },
+        {
+          "title": "390 th real-slice recorder states and selected voice publishing",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 8,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1305,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T09:24:51.584Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "869ca9dd7bdac2c6dac1-f447763283a384f0b35c",
+          "file": "voice-ui.spec.ts",
+          "line": 6,
+          "column": 72
+        },
+        {
+          "title": "430 en real-slice recorder states and selected voice publishing",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 8,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1256,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T09:24:52.897Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "869ca9dd7bdac2c6dac1-209ed8e1c4430a6ba7c9",
+          "file": "voice-ui.spec.ts",
+          "line": 6,
+          "column": 72
+        },
+        {
+          "title": "430 th real-slice recorder states and selected voice publishing",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 8,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1251,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T09:24:54.162Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "869ca9dd7bdac2c6dac1-fd1294a1d3cf61c33a49",
+          "file": "voice-ui.spec.ts",
+          "line": 6,
+          "column": 72
+        },
+        {
+          "title": "ready-file write failure retains completion for retry and acknowledges only after saving",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 8,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 595,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T09:24:55.418Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "869ca9dd7bdac2c6dac1-4155d3e9159ef88da92b",
+          "file": "voice-ui.spec.ts",
+          "line": 18,
+          "column": 1
+        },
+        {
+          "title": "permission refusal is actionable and returns without losing the original moment",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 8,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 569,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T09:24:56.021Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "869ca9dd7bdac2c6dac1-5cee7bbeb4951df6abfe",
+          "file": "voice-ui.spec.ts",
+          "line": 22,
+          "column": 1
+        },
+        {
+          "title": "375×812 original-design anchors use genuine cuts with expanded touch targets",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 8,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 527,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T09:24:56.595Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "measured-original-anchors",
+                      "contentType": "application/json",
+                      "body": "WwogIHsKICAgICJzZWxlY3RvciI6ICIudm9pY2Utc2Nyb2xsPmgyIiwKICAgICJ4IjogMjAsCiAgICAieSI6IDExMCwKICAgICJ3aWR0aCI6IDMzNSwKICAgICJoZWlnaHQiOiAzNgogIH0sCiAgewogICAgInNlbGVjdG9yIjogIi52b2ljZS1tYWluIiwKICAgICJ4IjogMTEzLjUsCiAgICAieSI6IDIyMywKICAgICJ3aWR0aCI6IDE0OCwKICAgICJoZWlnaHQiOiAxNDgKICB9LAogIHsKICAgICJzZWxlY3RvciI6ICIudm9pY2Utc2V0dGluZ3MiLAogICAgIngiOiAyMCwKICAgICJ5IjogNTYxLAogICAgIndpZHRoIjogMzM1LAogICAgImhlaWdodCI6IDc2CiAgfSwKICB7CiAgICAic2VsZWN0b3IiOiAiLnZvaWNlLWZvb3Rlcj4ucHJpbWFyeSIsCiAgICAieCI6IDIyLAogICAgInkiOiA3MTMsCiAgICAid2lkdGgiOiAzMzEsCiAgICAiaGVpZ2h0IjogNTQKICB9Cl0="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "869ca9dd7bdac2c6dac1-e33ea3c77879bf57ead5",
+          "file": "voice-ui.spec.ts",
+          "line": 25,
+          "column": 1
+        },
+        {
+          "title": "failed attachment selection shows feedback in recorder and retains the saved private clip",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 8,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 623,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T09:24:57.130Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "869ca9dd7bdac2c6dac1-347c3929f696cdb49a22",
+          "file": "voice-ui.spec.ts",
+          "line": 34,
+          "column": 1
+        },
+        {
+          "title": "replacing a poll with voice can cancel without altering the poll, then confirm atomically",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 8,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 742,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T09:24:57.760Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "869ca9dd7bdac2c6dac1-ff113da4ff7959bd47e4",
+          "file": "voice-ui.spec.ts",
+          "line": 38,
+          "column": 1
+        },
+        {
+          "title": "failed disguise retains original selection and can be turned off without recording again",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 8,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 781,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T09:24:58.509Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "869ca9dd7bdac2c6dac1-7d97acb3d7d1e64b981f",
+          "file": "voice-ui.spec.ts",
+          "line": 43,
+          "column": 1
+        },
+        {
+          "title": "dragging off the start control cancels the touch rather than asking for microphone access",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 8,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 517,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T09:24:59.296Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "869ca9dd7bdac2c6dac1-805e400c13f771044f27",
+          "file": "voice-ui.spec.ts",
+          "line": 47,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-11-13T09:24:23.978Z",
+    "duration": 35913.777,
+    "expected": 18,
+    "skipped": 0,
+    "unexpected": 8,
+    "flaky": 0
+  }
+}

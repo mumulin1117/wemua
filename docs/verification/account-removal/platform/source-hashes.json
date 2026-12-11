@@ -1,0 +1,134 @@
+{
+  "recordedAt": "2026-11-12T12:42:23.029382+00:00",
+  "scope": "L7 transaction prerequisite checkpoint; excludes later implementation changes",
+  "files": {
+    "AGENTS.md": {
+      "bytes": 34320,
+      "sha256": "c7c7c409c563ee969491d9e6d6d65f6d372083c96697e06726378a8e21b26c1d"
+    },
+    "h5/src/data/ownership-schema-v1.json": {
+      "bytes": 8303,
+      "sha256": "4f0eb38821a6de0374d0cae9679c483eea02d0d94026ddb9f07cb64f022b3d98"
+    },
+    "h5/src/business/accountRemoval.ts": {
+      "bytes": 5213,
+      "sha256": "cf1b7969b69763cadbdb91535fb5dc6812e9c1064ae5dfda35dee352efc16782"
+    },
+    "h5/scripts/prepare-resources.py": {
+      "bytes": 2613,
+      "sha256": "bca8f28d799d0c54b9ae91705e7af4ff958bcf37f3b59aaca598ab87daf54ffd"
+    },
+    "h5/src/locales/en.json": {
+      "bytes": 27011,
+      "sha256": "96c67423d89b8731cf41c40084e1d321774124e1ca6be35bb6a6f6fab66bae59"
+    },
+    "h5/src/locales/th.json": {
+      "bytes": 52687,
+      "sha256": "49b450ec1eff24b33f85b73f37b2df982f6289fae149ad42c3e1647fb5315a89"
+    },
+    "h5/tests/account-removal.spec.ts": {
+      "bytes": 7379,
+      "sha256": "08c1c601f9408f5b30330e7f5d2714a879cfc68aed7ad8d2409e2eb85675a309"
+    },
+    "h5/tests/fixtures/platform.json": {
+      "bytes": 373790,
+      "sha256": "e380acaa1f0dc5312121b514992b2ce51c92911a74f36fe40841d92c8c91e94e"
+    },
+    "WemuanoneBed/WemuanoneBed/NativeOwnershipRemoval.swift": {
+      "bytes": 8077,
+      "sha256": "46d744cbcac8bb3a42b581c1fe14e7a98fec4c9444c47ad9606a391008628828"
+    },
+    "WemuanoneBed/WemuanoneBed/NativeStore.swift": {
+      "bytes": 31153,
+      "sha256": "17840086d2a50faf7555f10ed42defb4799caca82cdf5d3e3daf1166769e7230"
+    },
+    "WemuanoneBed/WemuanoneBed/NativeMediaFiles.swift": {
+      "bytes": 13282,
+      "sha256": "7c24f97b2609cef9d8ae2dec8eba62ae2b9005a657312c5d74e8f5f92c812375"
+    },
+    "WemuanoneBed/WemuanoneBed/NativeCaptureJournal.swift": {
+      "bytes": 5327,
+      "sha256": "9a9be425409c82b00db293596b58062adbbc45e9b6571c3f3a970e342e29ca07"
+    },
+    "WemuanoneBed/WemuanoneBed/NativeCaptureCoordinator.swift": {
+      "bytes": 20983,
+      "sha256": "a6072c26f2151dbf42f5d5ce8e2df780b4a4d47592f5bbe5bb236ee3db13fb82"
+    },
+    "WemuanoneBed/WemuanoneBed/H5ContainerController.swift": {
+      "bytes": 17431,
+      "sha256": "f51f7516b716e3bfabd62b9cd1d453e8ee1d9d4bca91b1cea574f6f9d9b66c59"
+    },
+    "WemuanoneBed/WemuaStoreTests/WemuaStoreTests.swift": {
+      "bytes": 94520,
+      "sha256": "91ea81e52be0f075590a2a5d51fb41134400838f2f4b697defbeb408fe73ab63"
+    },
+    "WemuanoneBed/WemuaAuthUITests/WemuaH5UITests.swift": {
+      "bytes": 88778,
+      "sha256": "dfc07121ab1624109371642fd5d243d4336817ccd34dc94587b4e84903056205"
+    },
+    "docs/h5-migration/contracts.json": {
+      "bytes": 17449,
+      "sha256": "2637f47bc0a7d213d60f3d1d69cc0187cd9329f9e185fc8e94b6eb6eb2fe78d5"
+    },
+    "docs/lanhu-design-inventory.json": {
+      "bytes": 165330,
+      "sha256": "bf8e47d6f5d82b6a2f67351ef712113bfa0ce65b8c9fcdfb6dfc6523687ddb89"
+    },
+    "docs/WEMUA_APP_FLOW.md": {
+      "bytes": 83652,
+      "sha256": "67fd951af0a6602282cfb32163bd25b3ac49e49122f62893f1aa81b87c3112e1"
+    },
+    "docs/WEMUA_H5_MIGRATION_PLAN.md": {
+      "bytes": 30520,
+      "sha256": "91f9a60ad21e433bd4967a4c64966ef28f0432deefe39cdf24b43215207108ba"
+    },
+    "docs/verification/account-removal/platform/README.md": {
+      "bytes": 11435,
+      "sha256": "1cb959456d1ffd8d1632207b96813f6065f4c195182415efa8edd59d82209a31"
+    },
+    "docs/verification/account-removal/platform/SCREENSHOTS.md": {
+      "bytes": 1306,
+      "sha256": "5bd0e6bf75d3a6ac11369a5bca7c38453e2458fa9cd03e7b95592120335adf84"
+    },
+    "docs/verification/account-removal/platform/screenshots.json": {
+      "bytes": 2076,
+      "sha256": "28a11608681d51e36ccd03b6424902df28bfd6232c7ae355b0c50ca0d947b691"
+    },
+    "docs/verification/account-removal/platform/design-annotations.txt": {
+      "bytes": 4179,
+      "sha256": "2ba85e8a5ea1a03bed9e05844975247c1710820c2e7e51d1d06f4f8a481de887"
+    },
+    "docs/verification/account-removal/platform/design-slices.json": {
+      "bytes": 5221,
+      "sha256": "0b86212ecfdaf02bb08203b501518266b3504eeef57def5b39448b617de2cd5f"
+    },
+    "docs/verification/account-removal/platform/bundle-check.json": {
+      "bytes": 1053,
+      "sha256": "0fdfd83bdbe80df395735a028cd8605d0772cad47c0d9aafe6a84f30b88e6031"
+    },
+    "docs/verification/account-removal/platform/data-check.json": {
+      "bytes": 1389,
+      "sha256": "264637f35b536159171bda95d8332951c71dbfa7cd2b7f6b81addaaa6190774d"
+    },
+    "docs/verification/account-removal/platform/isolation-web.json": {
+      "bytes": 82940,
+      "sha256": "9b9bac5aa1d87cf44d282a54eb755b4a7d0a6134ef63af67e3a4fdc7ef37ebca"
+    },
+    "docs/verification/account-removal/platform/isolation-native-se-summary.json": {
+      "bytes": 1190,
+      "sha256": "3e5fdc0367d83389e0a725e5015b292e60464b8826e0866824ef5134e2d4ba2e"
+    },
+    "docs/verification/account-removal/platform/isolation-native-max-summary.json": {
+      "bytes": 1182,
+      "sha256": "d48d9dd969a4fe2223a6849afd587cb26d3adf64e54f5363955a5225207dc20b"
+    },
+    "docs/verification/account-removal/platform/final-ui-se-summary.json": {
+      "bytes": 996,
+      "sha256": "36f69306a4d814ae7b79df965d166a951c152ab247f3766c5b6a54c38ec973f1"
+    },
+    "docs/verification/account-removal/platform/final-ui-max-summary.json": {
+      "bytes": 988,
+      "sha256": "63f649be3b93e95af5bd583f1f21bee4be3ef3e885e3b75a9cfd60f4c4db4457"
+    }
+  }
+}

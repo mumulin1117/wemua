@@ -1,0 +1,12 @@
+{
+  "scope": [
+    "accounts",
+    "moodRecords",
+    "community",
+    "roomDirectory"
+  ],
+  "beforeSHA256": "6a79c335da35b0df257b01de74ddfaa8afd44dd079879d908ea97cd856ea80e9",
+  "afterSHA256": "6a79c335da35b0df257b01de74ddfaa8afd44dd079879d908ea97cd856ea80e9",
+  "equal": true,
+  "note": "UI search retry/missing route and logout may change navigation/session only; no membership/follow/message/vote/weather/profile mutation"
+}

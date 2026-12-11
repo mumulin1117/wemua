@@ -1,0 +1,28 @@
+{
+  "name": "wemua-h5",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "typecheck": "vue-tsc --noEmit",
+    "build": "npm run resources && npm run typecheck && vite build && node scripts/verify-dist.mjs",
+    "resources": "python3 scripts/prepare-resources.py",
+    "sync:ios": "node scripts/sync-ios.mjs",
+    "test": "playwright test",
+    "test:input-preflight": "node scripts/probe-webkit-input.mjs",
+    "preview": "vite preview --host 127.0.0.1",
+    "format": "prettier --write src tests *.ts *.json scripts/*.mjs"
+  },
+  "dependencies": {
+    "vue": "3.5.45"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.58.0",
+    "@vitejs/plugin-vue": "6.0.10",
+    "prettier": "3.9.10",
+    "typescript": "~5.9.3",
+    "vite": "8.3.7",
+    "vue-tsc": "^3.1.0"
+  }
+}

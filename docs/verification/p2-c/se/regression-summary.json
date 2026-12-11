@@ -1,0 +1,80 @@
+{
+  "devicesAndConfigurations": [
+    {
+      "device": {
+        "architecture": "arm64",
+        "deviceId": "97431E12-0FF9-4ED5-8B31-C61085BBEC38",
+        "deviceName": "Wemua P1 QA SE",
+        "modelName": "iPhone SE (3rd generation)",
+        "osBuildNumber": "21F79",
+        "osVersion": "17.5",
+        "platform": "iOS Simulator"
+      },
+      "expectedFailures": 0,
+      "failedTests": 4,
+      "passedTests": 47,
+      "skippedTests": 0,
+      "testPlanConfiguration": {
+        "configurationId": "1",
+        "configurationName": "Test Scheme Action"
+      }
+    }
+  ],
+  "environmentDescription": "WemuaAuthQA · Built with macOS 26.5.1",
+  "expectedFailures": 0,
+  "failedTests": 4,
+  "finishTime": 1793700927.535,
+  "passedTests": 47,
+  "result": "Failed",
+  "skippedTests": 0,
+  "startTime": 1793699818.061,
+  "statistics": [],
+  "testFailures": [
+    {
+      "failureText": "XCTAssertTrue failed - mind.test.conversation_style",
+      "targetName": "WemuaAuthUITests",
+      "testIdentifier": 47,
+      "testIdentifierString": "WemuaSkyMindUITests/test20QuestionsResumeAndDeterministicResults()",
+      "testIdentifierURL": "test://com.apple.xcode/WemuanoneBed/WemuaAuthUITests/WemuaSkyMindUITests/test20QuestionsResumeAndDeterministicResults",
+      "testName": "test20QuestionsResumeAndDeterministicResults()"
+    },
+    {
+      "failureText": "Failed to get matching snapshot: No matches found for Elements matching predicate '\"mind.test.conversation_style\" IN identifiers' from input {(\n    Button, identifier: 'tab.home', label: 'Home', value: 1, Selected,\n    Button, identifier: 'tab.plaza', label: 'Plaza', value: 0,\n    Button, identifier: 'tab.messages', label: 'Messages', value: 0,\n    Button, identifier: 'tab.me', label: 'Me', value: 0,\n    Button, identifier: 'main.compose', label: 'Create a moment',\n    Button, identifier: 'home.weather', label: 'How are you, Little Cloud?, Rainy today · Change mood', value: rainy,\n    Button, identifier: 'home.forYou', label: 'For You', value: 1, Selected,\n    Button, identifier: 'home.following', label: 'Following', value: 0,\n    Button, identifier: 'home.search', label: 'Search',\n    Button, identifier: 'home.room', label: 'Room', value: 1, Selected,\n    Button, identifier: 'home.group', label: 'Group', value: 0,\n    Button, identifier: 'room.card.D2B00000-0000-4000-8000-000000000001', label: 'A Little Bit of Sunshine, Room, 2 members, Share a bright moment from your day.', value: D2B00000-0000-4000...,\n    Button, identifier: 'room.card.D2B00000-0000-4000-8000-000000000002', label: 'When the Sky Feels Blue, Room, 2 members, A gentle space for cloudy thoughts.', value: D2B00000-0000-4000...,\n    Button, identifier: 'room.card.D2B00000-0000-4000-8000-000000000003', label: 'A Sky Full of Little Dreams, Room, 2 members, A quiet moment for hopes and dreams.', value: D2B00000-0000-4000...,\n    Button, identifier: 'room.card.D2B00000-0000-4000-8000-000000000004', label: 'A Place to Share Your Clouds, Room, 3 members, Find a little understanding together.', value: D2B00000-0000-4000...,\n    Button, identifier: 'home.avatar', label: 'Me',\n    Button, identifier: 'home.notifications', label: 'Notifications',\n    Button, identifier: 'home.find', label: 'Find people →',\n    Button, identifier: 'home.moment.D2000000-0000-4000-8000-000000000010', label: 'Some days, getting through the day is enough. Anyone else feeling this?',\n    Button, identifier: 'home.moment.D2000000-0000-4000-8000-000000000011', label: 'A little sky worth keeping. A weather illustration for a quiet moment.',\n    Button, identifier: 'home.moment.D2000000-0000-4000-8000-000000000012', label: 'A little time for myself.',\n    Button, identifier: 'home.moment.D2000000-0000-4000-8000-000000000013', label: 'Thank you for sharing your thoughts.'\n)}",
+      "targetName": "WemuaAuthUITests",
+      "testIdentifier": 48,
+      "testIdentifierString": "WemuaSkyMindUITests/test21FailureRetryPreviousResultAndRestartCancellation()",
+      "testIdentifierURL": "test://com.apple.xcode/WemuanoneBed/WemuaAuthUITests/WemuaSkyMindUITests/test21FailureRetryPreviousResultAndRestartCancellation",
+      "testName": "test21FailureRetryPreviousResultAndRestartCancellation()"
+    },
+    {
+      "failureText": "XCTAssertEqual failed: (\"Optional(\"Q\")\") is not equal to (\"Optional(\"L\")\")",
+      "targetName": "WemuaAuthUITests",
+      "testIdentifier": 49,
+      "testIdentifierString": "WemuaSkyMindUITests/test22ThaiAnswersAndAccountIsolation()",
+      "testIdentifierURL": "test://com.apple.xcode/WemuanoneBed/WemuaAuthUITests/WemuaSkyMindUITests/test22ThaiAnswersAndAccountIsolation",
+      "testName": "test22ThaiAnswersAndAccountIsolation()"
+    },
+    {
+      "failureText": "XCTAssertEqual failed: (\"Optional(\"Q\")\") is not equal to (\"Optional(\"L\")\")",
+      "targetName": "WemuaAuthUITests",
+      "testIdentifier": 50,
+      "testIdentifierString": "WemuaSkyMindUITests/test23RecommendationsEmptyFailureRetryAndInvalidRoutes()",
+      "testIdentifierURL": "test://com.apple.xcode/WemuanoneBed/WemuaAuthUITests/WemuaSkyMindUITests/test23RecommendationsEmptyFailureRetryAndInvalidRoutes",
+      "testName": "test23RecommendationsEmptyFailureRetryAndInvalidRoutes()"
+    }
+  ],
+  "title": "Test - WemuaAuthQA",
+  "topInsights": [
+    {
+      "category": "Common Failures",
+      "impact": "50% of failures",
+      "text": "2 runs of 2 tests failed with XCTAssertEqual failed: (\"Optional(\"Q\")\") is not equal to (\"Optional(\"L\")\")"
+    },
+    {
+      "category": "Longest Test Runs",
+      "impact": "8% of duration",
+      "text": "1 longest test run with outlier durations exceeding 0.16s (three standard deviations)"
+    }
+  ],
+  "totalTestCount": 51
+}

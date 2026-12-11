@@ -1,0 +1,121 @@
+{
+  "date": "2026-11-13",
+  "scope": "P4-B Vue photo UI/candidate/recovery/send/viewer/inbox; local only",
+  "productUIConnected": true,
+  "fullWeb": {
+    "startTime": "2026-11-12T17:27:06.250Z",
+    "duration": 275019.166,
+    "expected": 573,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "newPhotoUITests": 18,
+  "nativePhases": {
+    "private": {
+      "se": {
+        "result": "Passed",
+        "totalTestCount": 1,
+        "passedTests": 1,
+        "failedTests": 0,
+        "skippedTests": 0
+      },
+      "max": {
+        "result": "Passed",
+        "totalTestCount": 1,
+        "passedTests": 1,
+        "failedTests": 0,
+        "skippedTests": 0
+      }
+    },
+    "send": {
+      "se": {
+        "result": "Failed",
+        "totalTestCount": 1,
+        "passedTests": 0,
+        "failedTests": 1,
+        "skippedTests": 0
+      },
+      "max": {
+        "result": "Passed",
+        "totalTestCount": 1,
+        "passedTests": 1,
+        "failedTests": 0,
+        "skippedTests": 0
+      }
+    },
+    "continuation": {
+      "se": {
+        "result": "Passed",
+        "totalTestCount": 2,
+        "passedTests": 2,
+        "failedTests": 0,
+        "skippedTests": 0
+      },
+      "max": {
+        "result": "Passed",
+        "totalTestCount": 1,
+        "passedTests": 1,
+        "failedTests": 0,
+        "skippedTests": 0
+      }
+    },
+    "final": {
+      "se": {
+        "result": "Passed",
+        "totalTestCount": 1,
+        "passedTests": 1,
+        "failedTests": 0,
+        "skippedTests": 0
+      },
+      "max": {
+        "result": "Passed",
+        "totalTestCount": 1,
+        "passedTests": 1,
+        "failedTests": 0,
+        "skippedTests": 0
+      }
+    },
+    "availability": {
+      "se": {
+        "result": "Passed",
+        "totalTestCount": 1,
+        "passedTests": 1,
+        "failedTests": 0,
+        "skippedTests": 0
+      },
+      "max": {
+        "result": "Passed",
+        "totalTestCount": 1,
+        "passedTests": 1,
+        "failedTests": 0,
+        "skippedTests": 0
+      }
+    }
+  },
+  "nativePhaseScopes": {
+    "private": "Actual picker cancel/select, camera unavailable, same-candidate cold restart and B-private isolation; pre-feedback layout package",
+    "send": "Thai explicit send, unchanged text, own viewer/inbox/cold restart and B-public view; Max whole batch passed; SE failed at B touch after successful saved flow",
+    "continuation": "SE actually ran test23 focus + test26 read-only view (2); Max actually ran only test23 focus (1). Later test26 separately passed on both; requested filters do not prove execution.",
+    "final": "Thumbnail recovery build: read-only actual viewer",
+    "availability": "Final build including directory recovery eligibility guard: read-only actual viewer"
+  },
+  "productionSwiftUnchangedAgainstFoundation": [
+    "WemuanoneBed/WemuanoneBed/NativeMediaFiles.swift",
+    "WemuanoneBed/WemuanoneBed/NativeStore.swift",
+    "WemuanoneBed/WemuanoneBed/PhotoPickerCoordinator.swift",
+    "WemuanoneBed/WemuanoneBed/H5ContainerController.swift"
+  ],
+  "bridgeMethods": 14,
+  "package": "147 files dist/synced/Release/both installed match; native executables match too",
+  "actualData": "4/6 accounts unchanged, each15->16 messages, one confirmed QA photo each;12->14 and8->10 media including sidecar; files same from candidate to publish, no reset",
+  "keyboard": {
+    "se": "English key matrix visible in both app languages in continuation shots",
+    "max": "Toolbar only; full matrix gate stays open",
+    "thaiIMEActuallyTested": false
+  },
+  "visual": "Logical375 photo x188/right304/116x150 verified; local assets and responsive EN/TH screens inspected; full schema/font/gradient/radius remain missing",
+  "physicalCameraAndPermissionDenialVerified": false,
+  "fullStageAccepted": false,
+  "next": "L52/L75 expression grid, actual local resources, send/replay; preserve independent existing gaps"
+}

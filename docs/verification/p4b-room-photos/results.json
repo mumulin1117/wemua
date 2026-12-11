@@ -1,0 +1,64 @@
+{
+  "date": "2026-11-13",
+  "scope": "P4-B Vue room-photo services and native protected-resource prerequisites; photo product UI not connected",
+  "fullWeb": {
+    "startTime": "2026-11-12T16:27:03.636Z",
+    "duration": 263717.577,
+    "expected": 555,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "nativePlatform": {
+    "se": {
+      "totalTestCount": 80,
+      "passedTests": 80,
+      "failedTests": 0,
+      "skippedTests": 0,
+      "result": "Passed"
+    },
+    "max": {
+      "totalTestCount": 80,
+      "passedTests": 80,
+      "failedTests": 0,
+      "skippedTests": 0,
+      "result": "Passed"
+    }
+  },
+  "finalReleaseUIRegression": {
+    "se": {
+      "totalTestCount": 1,
+      "passedTests": 1,
+      "failedTests": 0,
+      "skippedTests": 0,
+      "result": "Passed"
+    },
+    "max": {
+      "totalTestCount": 1,
+      "passedTests": 1,
+      "failedTests": 0,
+      "skippedTests": 0,
+      "result": "Passed"
+    }
+  },
+  "uiScope": "Existing text room EN/TH focus/dismiss/refocus, safe return/tray/logout only; not photo or full keyboard acceptance",
+  "package": "147 H5 files match dist/sync/Release/installed on both; actual native executable matches Release",
+  "dataImpact": "Schema1 optional fields supported; existing actual QA state structurally unchanged, accounts4/6, messages15/15, media12/8; no photo demo seeds",
+  "keyboardVisual": {
+    "se": "visible English key matrix in both app languages; not actual Thai IME input",
+    "max": "toolbar only, full matrix gate remains open",
+    "priorL7GateClosed": false
+  },
+  "design": {
+    "reviewed": [
+      72,
+      73
+    ],
+    "originalPNGAndFallbackAttributes": true,
+    "independentSlicesReviewed": true,
+    "fullSchema": false,
+    "photoUIVisualAccepted": false
+  },
+  "fullStageAccepted": false,
+  "next": "Vue Photos/Camera entry, durable operation/picker/recovery/confirmation UI, photo bubbles/viewer and actual-system validation"
+}

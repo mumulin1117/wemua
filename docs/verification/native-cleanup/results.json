@@ -1,0 +1,312 @@
+{
+  "date": "2026-11-11",
+  "userExplicitlyAuthorizedDefaultH5AndRemoval": true,
+  "defaultRenderer": "H5",
+  "requiresH5FeatureFlag": false,
+  "productionSwiftFiles": 10,
+  "removedFiles": 30,
+  "removedOriginalLines": 3613,
+  "retiredNativeUITestScenarios": 25,
+  "retainedH5UITestScenarios": 2,
+  "businessSchema": 1,
+  "wemuaStoreSourceUnchanged": true,
+  "businessUserDataReset": false,
+  "originalSimulatorDataModified": false,
+  "backup": "/tmp/wemua-native-cleanup-20261111/before-cleanup.tar.gz",
+  "compile": {
+    "debugBuildForTesting": "passed",
+    "releaseSimulator": "passed",
+    "embedded101H5FilesMatchPreviousAcceptedBundle": true,
+    "legacyMainStoryboardInApp": false,
+    "launchStoryboardRetained": true,
+    "projectSyntax": "passed",
+    "mainActorDeinitWarnings": "resolved",
+    "remainingBuildWarning": "AppIntents metadata extraction skipped; app does not depend on AppIntents"
+  },
+  "native": {
+    "se": {
+      "status": "Passed",
+      "passed": 47,
+      "failed": 0,
+      "unitTests": 45,
+      "uiScenarios": 2,
+      "device": {
+        "architecture": "arm64",
+        "deviceId": "7FFCBDD9-1E75-4A91-AE0A-DEACAEA72D6F",
+        "deviceName": "Wemua H5 Cleanup QA SE",
+        "modelName": "iPhone SE (3rd generation)",
+        "osBuildNumber": "21F79",
+        "osVersion": "17.5",
+        "platform": "iOS Simulator"
+      },
+      "xcresult": "/tmp/wemua-cleanup-se-final.xcresult",
+      "launchUsesFeatureFlag": false
+    },
+    "max": {
+      "status": "Passed",
+      "passed": 47,
+      "failed": 0,
+      "unitTests": 45,
+      "uiScenarios": 2,
+      "device": {
+        "architecture": "arm64",
+        "deviceId": "6238E15B-1AA1-4A31-8981-C743DD1F2791",
+        "deviceName": "Wemua H5 Cleanup QA Max",
+        "modelName": "iPhone 17 Pro Max",
+        "osBuildNumber": "23F77",
+        "osVersion": "26.5",
+        "platform": "iOS Simulator"
+      },
+      "xcresult": "/tmp/wemua-cleanup-max-final.xcresult",
+      "launchUsesFeatureFlag": false
+    }
+  },
+  "webkit": {
+    "status": "passed",
+    "stats": {
+      "startTime": "2026-11-11T01:32:40.725Z",
+      "duration": 210092.454,
+      "expected": 205,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "widths": [
+      320,
+      375,
+      390,
+      430
+    ],
+    "languages": [
+      "en",
+      "th"
+    ],
+    "fixturesAreTestOnly": true
+  },
+  "visual": {
+    "status": "same H5 bundle; runtime screenshots checked; existing fidelity gaps remain",
+    "newPageDesignChanges": false,
+    "wholeMigrationAccepted": false
+  },
+  "screenshots": [
+    {
+      "device": "se",
+      "name": "H01-cancel-welcome",
+      "path": "docs/verification/native-cleanup/se/H01-cancel-welcome-01.png"
+    },
+    {
+      "device": "se",
+      "name": "H02-login-source",
+      "path": "docs/verification/native-cleanup/se/H02-login-source-01.png"
+    },
+    {
+      "device": "se",
+      "name": "H-keyboard-auth-email",
+      "path": "docs/verification/native-cleanup/se/H-keyboard-auth-email-01.png"
+    },
+    {
+      "device": "se",
+      "name": "H-keyboard-auth-password",
+      "path": "docs/verification/native-cleanup/se/H-keyboard-auth-password-01.png"
+    },
+    {
+      "device": "se",
+      "name": "H03-missing-account",
+      "path": "docs/verification/native-cleanup/se/H03-missing-account-01.png"
+    },
+    {
+      "device": "se",
+      "name": "H-keyboard-auth-email",
+      "path": "docs/verification/native-cleanup/se/H-keyboard-auth-email-02.png"
+    },
+    {
+      "device": "se",
+      "name": "H-keyboard-auth-password",
+      "path": "docs/verification/native-cleanup/se/H-keyboard-auth-password-02.png"
+    },
+    {
+      "device": "se",
+      "name": "H04-real-account-home",
+      "path": "docs/verification/native-cleanup/se/H04-real-account-home-01.png"
+    },
+    {
+      "device": "se",
+      "name": "H05-saved-result",
+      "path": "docs/verification/native-cleanup/se/H05-saved-result-01.png"
+    },
+    {
+      "device": "se",
+      "name": "H06-recommendation",
+      "path": "docs/verification/native-cleanup/se/H06-recommendation-01.png"
+    },
+    {
+      "device": "se",
+      "name": "H07-shared-room",
+      "path": "docs/verification/native-cleanup/se/H07-shared-room-01.png"
+    },
+    {
+      "device": "se",
+      "name": "H08-thai-settings",
+      "path": "docs/verification/native-cleanup/se/H08-thai-settings-01.png"
+    },
+    {
+      "device": "se",
+      "name": "H-keyboard-auth-email",
+      "path": "docs/verification/native-cleanup/se/H-keyboard-auth-email-03.png"
+    },
+    {
+      "device": "se",
+      "name": "H-keyboard-auth-password",
+      "path": "docs/verification/native-cleanup/se/H-keyboard-auth-password-03.png"
+    },
+    {
+      "device": "se",
+      "name": "H09-register-keyboard",
+      "path": "docs/verification/native-cleanup/se/H09-register-keyboard-01.png"
+    },
+    {
+      "device": "se",
+      "name": "H-keyboard-otp",
+      "path": "docs/verification/native-cleanup/se/H-keyboard-otp-01.png"
+    },
+    {
+      "device": "se",
+      "name": "H10-code-error",
+      "path": "docs/verification/native-cleanup/se/H10-code-error-01.png"
+    },
+    {
+      "device": "se",
+      "name": "H-keyboard-nickname",
+      "path": "docs/verification/native-cleanup/se/H-keyboard-nickname-01.png"
+    },
+    {
+      "device": "se",
+      "name": "H11-age-required",
+      "path": "docs/verification/native-cleanup/se/H11-age-required-01.png"
+    },
+    {
+      "device": "se",
+      "name": "H12-new-account-collection",
+      "path": "docs/verification/native-cleanup/se/H12-new-account-collection-01.png"
+    },
+    {
+      "device": "max",
+      "name": "H01-cancel-welcome",
+      "path": "docs/verification/native-cleanup/max/H01-cancel-welcome-01.png"
+    },
+    {
+      "device": "max",
+      "name": "H02-login-source",
+      "path": "docs/verification/native-cleanup/max/H02-login-source-01.png"
+    },
+    {
+      "device": "max",
+      "name": "H-keyboard-auth-email",
+      "path": "docs/verification/native-cleanup/max/H-keyboard-auth-email-01.png"
+    },
+    {
+      "device": "max",
+      "name": "H-keyboard-auth-password",
+      "path": "docs/verification/native-cleanup/max/H-keyboard-auth-password-01.png"
+    },
+    {
+      "device": "max",
+      "name": "H03-missing-account",
+      "path": "docs/verification/native-cleanup/max/H03-missing-account-01.png"
+    },
+    {
+      "device": "max",
+      "name": "H-keyboard-auth-email",
+      "path": "docs/verification/native-cleanup/max/H-keyboard-auth-email-02.png"
+    },
+    {
+      "device": "max",
+      "name": "H-keyboard-auth-password",
+      "path": "docs/verification/native-cleanup/max/H-keyboard-auth-password-02.png"
+    },
+    {
+      "device": "max",
+      "name": "H04-real-account-home",
+      "path": "docs/verification/native-cleanup/max/H04-real-account-home-01.png"
+    },
+    {
+      "device": "max",
+      "name": "H05-saved-result",
+      "path": "docs/verification/native-cleanup/max/H05-saved-result-01.png"
+    },
+    {
+      "device": "max",
+      "name": "H06-recommendation",
+      "path": "docs/verification/native-cleanup/max/H06-recommendation-01.png"
+    },
+    {
+      "device": "max",
+      "name": "H07-shared-room",
+      "path": "docs/verification/native-cleanup/max/H07-shared-room-01.png"
+    },
+    {
+      "device": "max",
+      "name": "H08-thai-settings",
+      "path": "docs/verification/native-cleanup/max/H08-thai-settings-01.png"
+    },
+    {
+      "device": "max",
+      "name": "H-keyboard-auth-email",
+      "path": "docs/verification/native-cleanup/max/H-keyboard-auth-email-03.png"
+    },
+    {
+      "device": "max",
+      "name": "H-keyboard-auth-password",
+      "path": "docs/verification/native-cleanup/max/H-keyboard-auth-password-03.png"
+    },
+    {
+      "device": "max",
+      "name": "H09-register-keyboard",
+      "path": "docs/verification/native-cleanup/max/H09-register-keyboard-01.png"
+    },
+    {
+      "device": "max",
+      "name": "H-keyboard-otp",
+      "path": "docs/verification/native-cleanup/max/H-keyboard-otp-01.png"
+    },
+    {
+      "device": "max",
+      "name": "H10-code-error",
+      "path": "docs/verification/native-cleanup/max/H10-code-error-01.png"
+    },
+    {
+      "device": "max",
+      "name": "H-keyboard-nickname",
+      "path": "docs/verification/native-cleanup/max/H-keyboard-nickname-01.png"
+    },
+    {
+      "device": "max",
+      "name": "H11-age-required",
+      "path": "docs/verification/native-cleanup/max/H11-age-required-01.png"
+    },
+    {
+      "device": "max",
+      "name": "H12-new-account-collection",
+      "path": "docs/verification/native-cleanup/max/H12-new-account-collection-01.png"
+    }
+  ],
+  "logs": {
+    "production": "/tmp/wemua-cleanup-web-build.log",
+    "webkit": "/tmp/wemua-cleanup-web-tests.log",
+    "debugBuild": "/tmp/wemua-native-cleanup-final-build3.log",
+    "releaseBuild": "/tmp/wemua-native-cleanup-final-release.log",
+    "nativeSE": "/tmp/wemua-cleanup-se-final.log",
+    "nativeMax": "/tmp/wemua-cleanup-max-final.log"
+  },
+  "unverified": [
+    "full H5 cross-account and failure UI matrix",
+    "all unfinished registration edge-state H5 UI scenarios",
+    "all post/reply/poll H5 flows",
+    "system Reduce Motion full flow",
+    "iOS 17.0",
+    "physical iPhone and hardware permissions",
+    "social safety and StoreKit/Sandbox",
+    "complete software-keycap and clipboard UI coverage; some fresh-device captures show QuickPath introduction or keyboard accessory area",
+    "Release app separately installed and run"
+  ]
+}

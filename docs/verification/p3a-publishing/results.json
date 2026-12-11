@@ -1,0 +1,97 @@
+{
+  "date": "2026-11-11",
+  "scope": "P3-A text/topic/two-option poll publishing and main draft closure",
+  "designs": [
+    57,
+    58,
+    60,
+    61,
+    76,
+    81
+  ],
+  "architecture": "Vue business; existing single Bridge; NativeStore private-map scope only",
+  "build": {
+    "vueProduction": true,
+    "resourceAudit": true,
+    "syncIOS": true,
+    "debugSimulator": true,
+    "releaseSimulatorCompile": true,
+    "releaseUI": false,
+    "bundleFiles": 114,
+    "manifestSHA256": "8ccc1e8989a7f964e2bc87885a970e676bd65805bee7342b4d98a7f9cfc2b32a"
+  },
+  "web": {
+    "finalFullCases": 339,
+    "unexpected": 0,
+    "path": "web-final/results.json",
+    "widths": [
+      320,
+      375,
+      390,
+      430
+    ],
+    "languages": [
+      "en",
+      "th"
+    ],
+    "additionalFinalScopedCases": 43,
+    "scopedPath": "web-visual-final/results.json",
+    "scopedOverlapsFullSuite": true,
+    "legacyScoringPatterns": 768
+  },
+  "native": {
+    "se": {
+      "result": "Passed",
+      "passed": 11,
+      "failed": 0,
+      "xcresult": "/tmp/wemua-p3a-se-visual-final.xcresult",
+      "summary": "se-visual-final-summary.json",
+      "actualWKWebView": true,
+      "UIIncludesEnglishThaiColdDraftAndReceipt": true,
+      "UIIncludesABDraftSaveRecoverDiscard": true
+    },
+    "max": {
+      "result": "Passed",
+      "passed": 2,
+      "failed": 0,
+      "xcresult": "/tmp/wemua-p3a-max-visual-final.xcresult",
+      "summary": "max-visual-final-summary.json",
+      "actualWKWebView": true,
+      "UIIncludesEnglishThaiColdDraftAndReceipt": true,
+      "UIIncludesABDraftSaveRecoverDiscard": true
+    }
+  },
+  "nativePlatformDistinctTests": 9,
+  "nativeUIDistinctTestsPerDevice": 2,
+  "screenshots": 36,
+  "sourceHashes": "source-hashes.json",
+  "dataIntegrity": "data-integrity.json",
+  "failedRunsRetained": [
+    "web-regression-initial.log",
+    "se-first.log",
+    "se-second.log",
+    "se-third.log",
+    "se-fourth.log",
+    "se-final.log",
+    "max-first.log",
+    "max-second.log",
+    "max-final.log"
+  ],
+  "intermediateSuccessfulRunsNotSummed": [
+    "se-verified.log",
+    "max-verified.log",
+    "web-regression-final.log"
+  ],
+  "remaining": [
+    "complete DDS Schema and precise gradients/font version",
+    "physical iPhone",
+    "iOS17.0 boundary",
+    "Release runtime",
+    "real App publishing write failure injection",
+    "P3-B photo acquisition",
+    "P3-C recording"
+  ],
+  "wholeH2Complete": false,
+  "wholeP3Complete": false,
+  "projectComplete": false
+}

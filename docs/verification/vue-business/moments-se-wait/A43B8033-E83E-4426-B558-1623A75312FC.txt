@@ -1,0 +1,49 @@
+Attributes: Button, 0x102284380, {{9.0, -60.0}, {44.0, 44.0}}, label: 'Back', Focused
+Element subtree:
+ →Button, 0x102284380, {{9.0, -60.0}, {44.0, 44.0}}, label: 'Back', Focused
+Path to element:
+ →Application, 0x10234f850, pid: 77132, label: 'Wemua'
+  ↳Window, 0x102344560, {{0.0, 0.0}, {375.0, 667.0}}
+   ↳Other, 0x10233fd60, {{0.0, 0.0}, {375.0, 667.0}}
+    ↳Other, 0x102344c40, {{0.0, 0.0}, {375.0, 667.0}}
+     ↳Other, 0x10234f4e0, {{0.0, 0.0}, {375.0, 667.0}}, identifier: 'h5.container'
+      ↳WebView, 0x1023471b0, {{0.0, 0.0}, {375.0, 667.0}}
+       ↳WebView, 0x10234ff20, {{0.0, 0.0}, {375.0, 667.0}}
+        ↳WebView, 0x10234b040, {{0.0, 0.0}, {375.0, 667.0}}
+         ↳Other, 0x102283b40, {{0.0, 0.0}, {375.0, 667.0}}
+          ↳Other, 0x102297af0, {{0.0, 0.0}, {375.0, 667.0}}
+           ↳Other, 0x102298750, {{0.0, 0.0}, {375.0, 667.0}}
+            ↳Other, 0x102295090, {{0.0, 0.0}, {375.0, 667.0}}, label: 'Wemua', Focused
+             ↳Other, 0x102288df0, {{0.0, 0.0}, {375.0, 667.0}}, label: 'main', Focused
+              ↳Button, 0x102284380, {{9.0, -60.0}, {44.0, 44.0}}, label: 'Back', Focused
+Query chain:
+ →Find: Target Application 'com.lisBuatoia.WemuanoneBed'
+  Output: {
+    Application, 0x1021bae60, pid: 77132, label: 'Wemua'
+  }
+  ↪︎Find: Descendants matching type WebView
+    Output: {
+      WebView, 0x10a80de30, {{0.0, 0.0}, {375.0, 667.0}}
+      WebView, 0x10a80e1f0, {{0.0, 0.0}, {375.0, 667.0}}
+      WebView, 0x10a80e310, {{0.0, 0.0}, {375.0, 667.0}}
+    }
+    ↪︎Find: First Match
+      Output: {
+        WebView, 0x1021b9a80, {{0.0, 0.0}, {375.0, 667.0}}
+      }
+      ↪︎Find: Descendants matching type Button
+        Output: {
+          Button, 0x1024b1ce0, {{9.0, -60.0}, {44.0, 44.0}}, label: 'Back', Focused
+          Button, 0x1024b3a20, {{15.0, 602.0}, {30.0, 44.0}}, label: 'Voice reply', Focused
+          Button, 0x1024b3ea0, {{316.0, 602.0}, {44.0, 44.0}}, label: 'Send reply', Focused, Disabled
+          Button, 0x1024b2160, {{30.0, 5.0}, {315.0, 53.0}}, label: 'Soft Cloud', Focused
+          Button, 0x1024b2820, {{313.0, 159.0}, {32.0, 44.0}}, label: 'More options', Focused
+        }
+        ↪︎Find: Elements matching predicate '"Back" IN identifiers'
+          Output: {
+            Button, 0x10a80d1f0, {{9.0, -60.0}, {44.0, 44.0}}, label: 'Back', Focused
+          }
+          ↪︎Find: First Match
+            Output: {
+              Button, 0x102354370, {{9.0, -60.0}, {44.0, 44.0}}, label: 'Back', Focused
+            }

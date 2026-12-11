@@ -1,0 +1,560 @@
+{
+  "config": {
+    "argv": [
+      "/usr/local/bin/node",
+      "/Users/linqian/Documents/wemua/h5/node_modules/.bin/playwright",
+      "test",
+      "tests/voice-ui.spec.ts",
+      "--workers=1",
+      "--reporter=json"
+    ],
+    "configFile": "/Users/linqian/Documents/wemua/h5/playwright.config.ts",
+    "rootDir": "/Users/linqian/Documents/wemua/h5/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/Users/linqian/Documents/wemua/h5/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "/Users/linqian/Documents/wemua/h5/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/Users/linqian/Documents/wemua/h5/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "",
+        "testDir": "/Users/linqian/Documents/wemua/h5/tests",
+        "snapshotDir": "/Users/linqian/Documents/wemua/h5/tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "browserName": "webkit",
+          "baseURL": "http://127.0.0.1:4173",
+          "trace": "retain-on-failure"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.0",
+    "workers": 1,
+    "webServer": {
+      "command": "npm run preview",
+      "url": "http://127.0.0.1:4173",
+      "reuseExistingServer": false
+    }
+  },
+  "suites": [
+    {
+      "title": "voice-ui.spec.ts",
+      "file": "voice-ui.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "320 en real-slice recorder states and selected voice publishing",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2697,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-12T07:57:41.456Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "869ca9dd7bdac2c6dac1-4f9997d56e3aa69c3863",
+          "file": "voice-ui.spec.ts",
+          "line": 6,
+          "column": 72
+        },
+        {
+          "title": "320 th real-slice recorder states and selected voice publishing",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1501,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-12T07:57:45.715Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "869ca9dd7bdac2c6dac1-1ba662e6e98de8543cc3",
+          "file": "voice-ui.spec.ts",
+          "line": 6,
+          "column": 72
+        },
+        {
+          "title": "375 en real-slice recorder states and selected voice publishing",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1307,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-12T07:57:47.226Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "869ca9dd7bdac2c6dac1-6e96e73f8f44dbd04d0f",
+          "file": "voice-ui.spec.ts",
+          "line": 6,
+          "column": 72
+        },
+        {
+          "title": "375 th real-slice recorder states and selected voice publishing",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1573,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-12T07:57:48.550Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "869ca9dd7bdac2c6dac1-28c5c2e944f25b1055f1",
+          "file": "voice-ui.spec.ts",
+          "line": 6,
+          "column": 72
+        },
+        {
+          "title": "390 en real-slice recorder states and selected voice publishing",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1279,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-12T07:57:50.128Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "869ca9dd7bdac2c6dac1-cfaeef3deebeb6716ba4",
+          "file": "voice-ui.spec.ts",
+          "line": 6,
+          "column": 72
+        },
+        {
+          "title": "390 th real-slice recorder states and selected voice publishing",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1391,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-12T07:57:51.414Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "869ca9dd7bdac2c6dac1-f447763283a384f0b35c",
+          "file": "voice-ui.spec.ts",
+          "line": 6,
+          "column": 72
+        },
+        {
+          "title": "430 en real-slice recorder states and selected voice publishing",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1384,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-12T07:57:52.813Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "869ca9dd7bdac2c6dac1-209ed8e1c4430a6ba7c9",
+          "file": "voice-ui.spec.ts",
+          "line": 6,
+          "column": 72
+        },
+        {
+          "title": "430 th real-slice recorder states and selected voice publishing",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1390,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-12T07:57:54.206Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "869ca9dd7bdac2c6dac1-fd1294a1d3cf61c33a49",
+          "file": "voice-ui.spec.ts",
+          "line": 6,
+          "column": 72
+        },
+        {
+          "title": "ready-file write failure retains completion for retry and acknowledges only after saving",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 697,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-12T07:57:55.606Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "869ca9dd7bdac2c6dac1-4155d3e9159ef88da92b",
+          "file": "voice-ui.spec.ts",
+          "line": 18,
+          "column": 1
+        },
+        {
+          "title": "permission refusal is actionable and returns without losing the original moment",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 685,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-12T07:57:56.316Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "869ca9dd7bdac2c6dac1-5cee7bbeb4951df6abfe",
+          "file": "voice-ui.spec.ts",
+          "line": 22,
+          "column": 1
+        },
+        {
+          "title": "375×812 original-design anchors use genuine cuts with expanded touch targets",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 646,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-12T07:57:57.014Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "measured-original-anchors",
+                      "contentType": "application/json",
+                      "body": "WwogIHsKICAgICJzZWxlY3RvciI6ICIudm9pY2Utc2Nyb2xsPmgyIiwKICAgICJ4IjogMjAsCiAgICAieSI6IDExMCwKICAgICJ3aWR0aCI6IDMzNSwKICAgICJoZWlnaHQiOiAzNgogIH0sCiAgewogICAgInNlbGVjdG9yIjogIi52b2ljZS1tYWluIiwKICAgICJ4IjogMTEzLjUsCiAgICAieSI6IDIyMywKICAgICJ3aWR0aCI6IDE0OCwKICAgICJoZWlnaHQiOiAxNDgKICB9LAogIHsKICAgICJzZWxlY3RvciI6ICIudm9pY2Utc2V0dGluZ3MiLAogICAgIngiOiAyMCwKICAgICJ5IjogNTYxLAogICAgIndpZHRoIjogMzM1LAogICAgImhlaWdodCI6IDc2CiAgfSwKICB7CiAgICAic2VsZWN0b3IiOiAiLnZvaWNlLWZvb3Rlcj4ucHJpbWFyeSIsCiAgICAieCI6IDIyLAogICAgInkiOiA3MTMsCiAgICAid2lkdGgiOiAzMzEsCiAgICAiaGVpZ2h0IjogNTQKICB9Cl0="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "869ca9dd7bdac2c6dac1-e33ea3c77879bf57ead5",
+          "file": "voice-ui.spec.ts",
+          "line": 25,
+          "column": 1
+        },
+        {
+          "title": "failed attachment selection shows feedback in recorder and retains the saved private clip",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 5859,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('Could not save. Your changes are kept. Try again.', { exact: true })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByText('Could not save. Your changes are kept. Try again.', { exact: true }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('Could not save. Your changes are kept. Try again.', { exact: true })\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('Could not save. Your changes are kept. Try again.', { exact: true })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByText('Could not save. Your changes are kept. Try again.', { exact: true }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('Could not save. Your changes are kept. Try again.', { exact: true })\u001b[22m\n\n    at /Users/linqian/Documents/wemua/h5/tests/voice-ui.spec.ts:35:454",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/voice-ui.spec.ts",
+                      "column": 454,
+                      "line": 35
+                    },
+                    "snippet": " \u001b[90m 33 |\u001b[39m\n \u001b[90m 34 |\u001b[39m test(\u001b[32m'failed attachment selection shows feedback in recorder and retains the saved private clip'\u001b[39m\u001b[33m,\u001b[39m\u001b[36masync\u001b[39m({page})\u001b[33m=>\u001b[39m{\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 35 |\u001b[39m  \u001b[36mawait\u001b[39m voiceFixture(page)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m open(page)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'voice.start'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'voice.stop'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'voice.use'\u001b[39m))\u001b[33m.\u001b[39mtoBeEnabled()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39m(window \u001b[36mas\u001b[39m any)\u001b[33m.\u001b[39mphotoWriteFail\u001b[33m=\u001b[39m\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'voice.use'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'voice.screen'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByText(\u001b[32m'Could not save. Your changes are kept. Try again.'\u001b[39m\u001b[33m,\u001b[39m{exact\u001b[33m:\u001b[39m\u001b[36mtrue\u001b[39m}))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                                                                                                                                                                                                                                                                                                                                                                                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 36 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39m(window \u001b[36mas\u001b[39m any)\u001b[33m.\u001b[39mphotoWriteFail\u001b[33m=\u001b[39m\u001b[36mfalse\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'voice.use'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'.compose-writing .voice-note'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39mexpect(\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39m(window \u001b[36mas\u001b[39m any)\u001b[33m.\u001b[39mvoiceStarts))\u001b[33m.\u001b[39mtoBe(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 37 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 38 |\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/voice-ui.spec.ts",
+                        "column": 454,
+                        "line": 35
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('Could not save. Your changes are kept. Try again.', { exact: true })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByText('Could not save. Your changes are kept. Try again.', { exact: true }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('Could not save. Your changes are kept. Try again.', { exact: true })\u001b[22m\n\n\n  33 |\n  34 | test('failed attachment selection shows feedback in recorder and retains the saved private clip',async({page})=>{\n> 35 |  await voiceFixture(page);await open(page);await page.getByTestId('voice.start').click();await page.getByTestId('voice.stop').click();await expect(page.getByTestId('voice.use')).toBeEnabled();await page.evaluate(()=>(window as any).photoWriteFail=true);await page.getByTestId('voice.use').click();await expect(page.getByTestId('voice.screen')).toBeVisible();await expect(page.getByText('Could not save. Your changes are kept. Try again.',{exact:true})).toBeVisible();\n     |                                                                                                                                                                                                                                                                                                                                                                                                                                                                      ^\n  36 |  await page.evaluate(()=>(window as any).photoWriteFail=false);await page.getByTestId('voice.use').click();await expect(page.locator('.compose-writing .voice-note')).toBeVisible();expect(await page.evaluate(()=>(window as any).voiceStarts)).toBe(1);\n  37 | });\n  38 |\n    at /Users/linqian/Documents/wemua/h5/tests/voice-ui.spec.ts:35:454"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-12T07:57:57.675Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/voice-ui-failed-attachment-a1ba4-ains-the-saved-private-clip/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/voice-ui-failed-attachment-a1ba4-ains-the-saved-private-clip/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/voice-ui.spec.ts",
+                    "column": 454,
+                    "line": 35
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "869ca9dd7bdac2c6dac1-347c3929f696cdb49a22",
+          "file": "voice-ui.spec.ts",
+          "line": 34,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-11-12T07:57:40.272Z",
+    "duration": 23454.519999999997,
+    "expected": 11,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}

@@ -1,0 +1,252 @@
+{
+  "date": "2026-11-11",
+  "scope": "H2 L44-L46 search touch bounds only; whole H2 still open",
+  "productionFilesChanged": [
+    "h5/src/styles/rooms.css"
+  ],
+  "swiftProductionCodeChanged": false,
+  "dataMigration": false,
+  "vueAndIOSCompile": "passed; Debug run, Release build only",
+  "web": {
+    "rooms": {
+      "startTime": "2026-11-11T05:54:06.176Z",
+      "duration": 17501.126,
+      "expected": 67,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "layout": {
+      "startTime": "2026-11-11T05:55:00.213Z",
+      "duration": 173153.448,
+      "expected": 205,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    }
+  },
+  "native": {
+    "se": {
+      "devicesAndConfigurations": [
+        {
+          "device": {
+            "architecture": "arm64",
+            "deviceId": "7FFCBDD9-1E75-4A91-AE0A-DEACAEA72D6F",
+            "deviceName": "Wemua H5 Cleanup QA SE",
+            "modelName": "iPhone SE (3rd generation)",
+            "osBuildNumber": "21F79",
+            "osVersion": "17.5",
+            "platform": "iOS Simulator"
+          },
+          "expectedFailures": 0,
+          "failedTests": 0,
+          "passedTests": 2,
+          "skippedTests": 0,
+          "testPlanConfiguration": {
+            "configurationId": "1",
+            "configurationName": "Test Scheme Action"
+          }
+        }
+      ],
+      "environmentDescription": "WemuaAuthQA \u00b7 Built with macOS 26.5.1",
+      "expectedFailures": 0,
+      "failedTests": 0,
+      "finishTime": 1794376754.018,
+      "passedTests": 2,
+      "result": "Passed",
+      "skippedTests": 0,
+      "startTime": 1794376543.067,
+      "statistics": [],
+      "testFailures": [],
+      "title": "Test - WemuaAuthQA",
+      "topInsights": [],
+      "totalTestCount": 2
+    },
+    "max": {
+      "devicesAndConfigurations": [
+        {
+          "device": {
+            "architecture": "arm64",
+            "deviceId": "6238E15B-1AA1-4A31-8981-C743DD1F2791",
+            "deviceName": "Wemua H5 Cleanup QA Max",
+            "modelName": "iPhone 17 Pro Max",
+            "osBuildNumber": "23F77",
+            "osVersion": "26.5",
+            "platform": "iOS Simulator"
+          },
+          "expectedFailures": 0,
+          "failedTests": 0,
+          "passedTests": 2,
+          "skippedTests": 0,
+          "testPlanConfiguration": {
+            "configurationId": "1",
+            "configurationName": "Test Scheme Action"
+          }
+        }
+      ],
+      "environmentDescription": "WemuaAuthQA \u00b7 Built with macOS 26.5.1",
+      "expectedFailures": 0,
+      "failedTests": 0,
+      "finishTime": 1794376843.119,
+      "passedTests": 2,
+      "result": "Passed",
+      "skippedTests": 0,
+      "startTime": 1794376624.61,
+      "statistics": [],
+      "testFailures": [],
+      "title": "Test - WemuaAuthQA",
+      "topInsights": [],
+      "totalTestCount": 2
+    },
+    "seFinalExactQuery": {
+      "devicesAndConfigurations": [
+        {
+          "device": {
+            "architecture": "arm64",
+            "deviceId": "7FFCBDD9-1E75-4A91-AE0A-DEACAEA72D6F",
+            "deviceName": "Wemua H5 Cleanup QA SE",
+            "modelName": "iPhone SE (3rd generation)",
+            "osBuildNumber": "21F79",
+            "osVersion": "17.5",
+            "platform": "iOS Simulator"
+          },
+          "expectedFailures": 0,
+          "failedTests": 0,
+          "passedTests": 1,
+          "skippedTests": 0,
+          "testPlanConfiguration": {
+            "configurationId": "1",
+            "configurationName": "Test Scheme Action"
+          }
+        }
+      ],
+      "environmentDescription": "WemuaAuthQA \u00b7 Built with macOS 26.5.1",
+      "expectedFailures": 0,
+      "failedTests": 0,
+      "finishTime": 1794377094.143,
+      "passedTests": 1,
+      "result": "Passed",
+      "skippedTests": 0,
+      "startTime": 1794377009.177,
+      "statistics": [],
+      "testFailures": [],
+      "title": "Test - WemuaAuthQA",
+      "topInsights": [],
+      "totalTestCount": 1
+    },
+    "maxFinalExactQuery": {
+      "devicesAndConfigurations": [
+        {
+          "device": {
+            "architecture": "arm64",
+            "deviceId": "6238E15B-1AA1-4A31-8981-C743DD1F2791",
+            "deviceName": "Wemua H5 Cleanup QA Max",
+            "modelName": "iPhone 17 Pro Max",
+            "osBuildNumber": "23F77",
+            "osVersion": "26.5",
+            "platform": "iOS Simulator"
+          },
+          "expectedFailures": 0,
+          "failedTests": 0,
+          "passedTests": 1,
+          "skippedTests": 0,
+          "testPlanConfiguration": {
+            "configurationId": "1",
+            "configurationName": "Test Scheme Action"
+          }
+        }
+      ],
+      "environmentDescription": "WemuaAuthQA \u00b7 Built with macOS 26.5.1",
+      "expectedFailures": 0,
+      "failedTests": 0,
+      "finishTime": 1794377054.715,
+      "passedTests": 1,
+      "result": "Passed",
+      "skippedTests": 0,
+      "startTime": 1794376969.255,
+      "statistics": [],
+      "testFailures": [],
+      "title": "Test - WemuaAuthQA",
+      "topInsights": [],
+      "totalTestCount": 1
+    }
+  },
+  "data": {
+    "se": {
+      "changedTopLevelKeys": [],
+      "entireBusinessJSONUnchanged": true,
+      "verifiedAfterExactQueryRerun": true
+    },
+    "max": {
+      "changedTopLevelKeys": [],
+      "entireBusinessJSONUnchanged": true,
+      "verifiedAfterExactQueryRerun": true
+    }
+  },
+  "bundles": {
+    "payloadFilesExcludingManifest": 104,
+    "totalFilesIncludingManifest": 105,
+    "mismatches": {
+      "synced": [],
+      "Debug": [],
+      "Release": [],
+      "installedSE": [],
+      "installedMax": []
+    },
+    "verification": "after completed UI flows, exact dedicated device filesystem, unique matching bundle ID"
+  },
+  "visual": [
+    {
+      "screenshot": "docs/verification/h2-rooms-touch/web/rooms-390-th-H2-focus-real-33266-s-and-empty-keyboard-action/L45-results.png",
+      "identicalDecodedBitmap": true
+    },
+    {
+      "screenshot": "docs/verification/h2-rooms-touch/web/rooms-430-en-H2-focus-real-ac1f2-s-and-empty-keyboard-action/L45-results.png",
+      "identicalDecodedBitmap": true
+    },
+    {
+      "screenshot": "docs/verification/h2-rooms-touch/web/rooms-320-en-H2-focus-real-3b4a4-s-and-empty-keyboard-action/L45-results.png",
+      "identicalDecodedBitmap": true
+    },
+    {
+      "screenshot": "docs/verification/h2-rooms-touch/web/rooms-320-th-H2-focus-real-8a701-s-and-empty-keyboard-action/L45-results.png",
+      "identicalDecodedBitmap": true
+    },
+    {
+      "screenshot": "docs/verification/h2-rooms-touch/web/rooms-375-en-H2-focus-real-dc969-s-and-empty-keyboard-action/L45-results.png",
+      "identicalDecodedBitmap": true
+    },
+    {
+      "screenshot": "docs/verification/h2-rooms-touch/web/rooms-430-th-H2-focus-real-0f883-s-and-empty-keyboard-action/L45-results.png",
+      "identicalDecodedBitmap": true
+    },
+    {
+      "screenshot": "docs/verification/h2-rooms-touch/web/rooms-375-th-H2-focus-real-6c431-s-and-empty-keyboard-action/L45-results.png",
+      "identicalDecodedBitmap": true
+    },
+    {
+      "screenshot": "docs/verification/h2-rooms-touch/web/rooms-390-en-H2-focus-real-48d10-s-and-empty-keyboard-action/L45-results.png",
+      "identicalDecodedBitmap": true
+    }
+  ],
+  "reduceMotion": {
+    "se": {
+      "com.apple.Accessibility.plist": {
+        "ReduceMotionEnabled": 1
+      }
+    },
+    "max": {
+      "com.apple.Accessibility.plist": {
+        "ReduceMotionEnabled": 1
+      }
+    }
+  },
+  "unverified": [
+    "physical iPhone",
+    "iOS17.0 boundary",
+    "whole H2 matrix",
+    "fresh EULA and registration full native rerun in this continuation",
+    "exact missing gradient, source chevron and design-side font version"
+  ],
+  "nativeBatchNote": "Initial two flows per device; final exact-query bilingual rerun1/1 per device. Repeated cases not counted as new. Initial Max image concatenated old query and is retained in raw max folder; compare F/T images replaced from strict rerun."
+}

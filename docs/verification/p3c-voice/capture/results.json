@@ -1,0 +1,79 @@
+{
+  "date": "2026-11-12",
+  "scope": "P3-C capture platform and protected completion receipts; product recorder UI/DSP/publishing pending",
+  "nativeTestDriver": "fixture recorder, not system microphone",
+  "uniqueNativeTestsPerDevice": 35,
+  "native": {
+    "se": {
+      "result": "Passed",
+      "passedTests": 35,
+      "failedTests": 0,
+      "skippedTests": 0,
+      "summary": "current-se-summary.json"
+    },
+    "max": {
+      "result": "Passed",
+      "passedTests": 35,
+      "failedTests": 0,
+      "skippedTests": 0,
+      "summary": "current-max-summary.json"
+    }
+  },
+  "actualReleaseUI": {
+    "se": {
+      "result": "Passed",
+      "passedTests": 1,
+      "failedTests": 0,
+      "skippedTests": 0,
+      "summary": "actual-release-ui-se-summary.json"
+    },
+    "max": {
+      "result": "Passed",
+      "passedTests": 1,
+      "failedTests": 0,
+      "skippedTests": 0,
+      "summary": "actual-release-ui-max-summary.json"
+    }
+  },
+  "web": {
+    "startTime": "2026-11-12T06:02:42.936Z",
+    "duration": 1815.319,
+    "expected": 28,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "bundle": "bundle-check.json",
+  "data": "data-check.json",
+  "sourceHashes": "source-hashes.json",
+  "physicalDevicesUsed": false,
+  "lanhuLoginDeferredByUser": true,
+  "wholeP3CComplete": false,
+  "wholeH3Complete": false,
+  "wholeH2Complete": false,
+  "retainedFailedBatches": [
+    {
+      "log": "bridge-test-build.log",
+      "reason": "Test-only async autoclosure compile; fixed without removing assertions"
+    },
+    {
+      "log": "release-ui-se.log",
+      "reason": "Moved xctestrun TESTROOT unresolved; no test executed"
+    },
+    {
+      "log": "release-ui-max.log",
+      "reason": "Debug dependency overwrote Release; Settings tap did not enter language screen, root cause unconfirmed. Correct final Release passed; not counted as Release evidence."
+    }
+  ],
+  "mislabelledBatch": {
+    "log": "release-ui-fixed-se.log",
+    "actualConfiguration": "Debug due dependency installation; passed but not final Release evidence"
+  },
+  "unverified": [
+    "actual system microphone permission/capture and acoustic quality",
+    "real interruptions and recorder-to-HTMLAudio playback",
+    "Vue recorder UI, disguise DSP and voice draft/publishing",
+    "physical devices and iOS17.0",
+    "full design Schema, exact font version and missing gradients/slices"
+  ]
+}

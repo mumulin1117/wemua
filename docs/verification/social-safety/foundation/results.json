@@ -1,0 +1,59 @@
+{
+  "date": "2026-11-12",
+  "scope": "Vue social safety prerequisite + Settings logout correction",
+  "web": {
+    "report": "focus-corrected-web.json",
+    "passed": 72,
+    "business": 61,
+    "modalUI": 11
+  },
+  "native": {
+    "se": {
+      "report": "scoped-platform-se-summary.json",
+      "passed": 51
+    },
+    "max": {
+      "report": "scoped-platform-max-summary.json",
+      "passed": 51
+    },
+    "finalVueIntegrationReports": [
+      "h5-final-product-se-summary.json",
+      "h5-final-product-max-summary.json"
+    ],
+    "retestsNotAdditionalUniqueTests": true
+  },
+  "releaseUI": {
+    "detailRegression": [
+      "accessible-ui-se-summary.json",
+      "accessible-ui-max-summary.json"
+    ],
+    "finalLogout": [
+      "focus-ui-se-summary.json",
+      "dismissed-ui-max-summary.json"
+    ]
+  },
+  "compiled": [
+    "focus-production-build.log",
+    "focus-sync-ios.log",
+    "focus-test-build.log",
+    "focus-release-build.log",
+    "dismissed-setup-test-build.log"
+  ],
+  "dataAudit": "data-check.json",
+  "bundleAudit": "bundle-check.json",
+  "sourceHashes": "source-hashes.json",
+  "screenshots": "SCREENSHOTS.md",
+  "productSafetyUIComplete": false,
+  "deletionComplete": false,
+  "fullVisualMatch": false,
+  "physicalDeviceUsed": false,
+  "remaining": [
+    "L48/L85/L47/L22/L6 product flow and root Tab modal isolation",
+    "L7 deletion",
+    "keyboard-open login touch stability",
+    "full Schema/font/gradient parameters",
+    "real mic capture on an audio-input host",
+    "iOS17.0 boundary",
+    "full H2/H3/P4/P6"
+  ]
+}

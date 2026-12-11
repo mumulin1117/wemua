@@ -1,0 +1,10 @@
+import fs from 'node:fs';
+import {fileURLToPath} from 'node:url';
+import {build} from 'vite';
+const here=new URL('./',import.meta.url),path=new URL('platform.json',here),fixture=JSON.parse(fs.readFileSync(path,'utf8'));
+const data=JSON.parse(fs.readFileSync(new URL('direct-photos.json',here),'utf8')),messages=JSON.parse(fs.readFileSync(new URL('direct-messages.json',here),'utf8'));
+const built=await build({configFile:false,root:fileURLToPath(new URL('../../',here)),publicDir:false,logLevel:'silent',build:{write:false,minify:true,target:'es2022',lib:{entry:fileURLToPath(new URL('direct-photo-runtime-probe.ts',here)),name:'WemuaDirectPhotoQA',formats:['iife']}}});
+const chunk=(Array.isArray(built)?built[0]:built).output.find(x=>x.type==='chunk');if(!chunk)throw Error('Missing direct-photo runtime');
+const moodOrderDocument=structuredClone(fixture.directPlatform.document);moodOrderDocument.moodRecords=[fixture.accountA,fixture.accountB].map((userID,i)=>({id:data.moodRecordIDs[i],userID,dayKey:'2026-11-13',mood:'quiet',timeZoneID:'Asia/Bangkok',createdAt:820000100,updatedAt:820000100}));
+fixture.directPhotoPlatform={...data,moodOrderDocument,messageTemplate:{id:data.operationID,conversationID:messages.conversationAB,authorID:fixture.accountA,kind:'photo',photoMediaIDs:[],createdAt:820000101},runtimeJavascript:chunk.code};
+fs.writeFileSync(path,JSON.stringify(fixture,null,2)+'\n');console.log('Generated H5-owned direct photo fixture/current runtime probe: '+chunk.code.length+' chars');

@@ -1,0 +1,564 @@
+{
+  "date": "2026-11-10",
+  "languages": [
+    "en",
+    "th"
+  ],
+  "scope": "H0 recorded; H1 core flow verified; H2 first port partial; H3/H4/H5 not complete",
+  "defaultRenderer": "UIKit",
+  "h5Scheme": "WemuaH5",
+  "launchArgument": "-wemua-h5",
+  "compile": {
+    "vueTypecheckProduction": "passed",
+    "iosDebugBuildForTesting": "passed",
+    "iosReleaseSimulator": "passed",
+    "syncSHA256": "passed",
+    "auditedProductionFiles": 101,
+    "localImageGroups": 78,
+    "fontAndLicenseFiles": 13,
+    "embeddedDebugAndReleaseSHA256": "passed"
+  },
+  "webkit": {
+    "widths": [
+      320,
+      375,
+      390,
+      430
+    ],
+    "languages": [
+      "en",
+      "th"
+    ],
+    "status": "passed",
+    "stats": {
+      "startTime": "2026-11-10T11:03:56.401Z",
+      "duration": 158150.01200000002,
+      "expected": 205,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "screenshots": 200,
+    "fixturesAreTestOnly": true,
+    "realNativeBusinessProof": false
+  },
+  "native": {
+    "se": {
+      "status": "Passed",
+      "passed": 47,
+      "failed": 0,
+      "unitTests": 45,
+      "uiScenarios": 2,
+      "device": {
+        "architecture": "arm64",
+        "deviceId": "87CBF26C-BD3B-41DD-B4B1-64AD08991C70",
+        "deviceName": "Wemua H5 QA SE",
+        "modelName": "iPhone SE (3rd generation)",
+        "osBuildNumber": "21F79",
+        "osVersion": "17.5",
+        "platform": "iOS Simulator"
+      },
+      "xcresult": "/tmp/wemua-h5-se-final.xcresult"
+    },
+    "max": {
+      "status": "Passed",
+      "passed": 47,
+      "failed": 0,
+      "unitTests": 45,
+      "uiScenarios": 2,
+      "device": {
+        "architecture": "arm64",
+        "deviceId": "00119EE4-D55D-4B60-AEFE-255C5F604403",
+        "deviceName": "Wemua H5 QA Max",
+        "modelName": "iPhone 17 Pro Max",
+        "osBuildNumber": "23F77",
+        "osVersion": "26.5",
+        "platform": "iOS Simulator"
+      },
+      "xcresult": "/tmp/wemua-h5-max-final.xcresult"
+    }
+  },
+  "visual": {
+    "status": "reviewed with explicit gaps; not exact-complete",
+    "reviewedOriginalsThisMigration": 27,
+    "originalCount": 86,
+    "fullSchemaAvailable": false,
+    "designVersion": "版本2",
+    "gaps": [
+      "L54 gold art/leaves",
+      "L55 exact gradients/cloud masks",
+      "exact font versions",
+      "H2 home card masks, publish action dimensions and detailed spacing"
+    ]
+  },
+  "nativeScreenshots": [
+    {
+      "device": "se",
+      "name": "H01-cancel-welcome",
+      "path": "docs/verification/h5-migration/se/H01-cancel-welcome-01.png",
+      "timestamp": 1794308674.939
+    },
+    {
+      "device": "se",
+      "name": "H02-login-source",
+      "path": "docs/verification/h5-migration/se/H02-login-source-01.png",
+      "timestamp": 1794308680.359
+    },
+    {
+      "device": "se",
+      "name": "H-keyboard-auth-email",
+      "path": "docs/verification/h5-migration/se/H-keyboard-auth-email-01.png",
+      "timestamp": 1794308683.49
+    },
+    {
+      "device": "se",
+      "name": "H-keyboard-auth-password",
+      "path": "docs/verification/h5-migration/se/H-keyboard-auth-password-01.png",
+      "timestamp": 1794308687.099
+    },
+    {
+      "device": "se",
+      "name": "H03-missing-account",
+      "path": "docs/verification/h5-migration/se/H03-missing-account-01.png",
+      "timestamp": 1794308690.506
+    },
+    {
+      "device": "se",
+      "name": "H-keyboard-auth-email",
+      "path": "docs/verification/h5-migration/se/H-keyboard-auth-email-02.png",
+      "timestamp": 1794308698.094
+    },
+    {
+      "device": "se",
+      "name": "H-keyboard-auth-password",
+      "path": "docs/verification/h5-migration/se/H-keyboard-auth-password-02.png",
+      "timestamp": 1794308701.61
+    },
+    {
+      "device": "se",
+      "name": "H04-real-account-home",
+      "path": "docs/verification/h5-migration/se/H04-real-account-home-01.png",
+      "timestamp": 1794308710.739
+    },
+    {
+      "device": "se",
+      "name": "H05-saved-result",
+      "path": "docs/verification/h5-migration/se/H05-saved-result-01.png",
+      "timestamp": 1794308737.175
+    },
+    {
+      "device": "se",
+      "name": "H06-recommendation",
+      "path": "docs/verification/h5-migration/se/H06-recommendation-01.png",
+      "timestamp": 1794308739.691
+    },
+    {
+      "device": "se",
+      "name": "H07-shared-room",
+      "path": "docs/verification/h5-migration/se/H07-shared-room-01.png",
+      "timestamp": 1794308740.041
+    },
+    {
+      "device": "se",
+      "name": "H08-thai-settings",
+      "path": "docs/verification/h5-migration/se/H08-thai-settings-01.png",
+      "timestamp": 1794308748.926
+    },
+    {
+      "device": "se",
+      "name": "H-keyboard-auth-email",
+      "path": "docs/verification/h5-migration/se/H-keyboard-auth-email-03.png",
+      "timestamp": 1794308770.198
+    },
+    {
+      "device": "se",
+      "name": "H-keyboard-auth-password",
+      "path": "docs/verification/h5-migration/se/H-keyboard-auth-password-03.png",
+      "timestamp": 1794308773.745
+    },
+    {
+      "device": "se",
+      "name": "H09-register-keyboard",
+      "path": "docs/verification/h5-migration/se/H09-register-keyboard-01.png",
+      "timestamp": 1794308774.163
+    },
+    {
+      "device": "se",
+      "name": "H-keyboard-otp",
+      "path": "docs/verification/h5-migration/se/H-keyboard-otp-01.png",
+      "timestamp": 1794308779.388
+    },
+    {
+      "device": "se",
+      "name": "H10-code-error",
+      "path": "docs/verification/h5-migration/se/H10-code-error-01.png",
+      "timestamp": 1794308782.668
+    },
+    {
+      "device": "se",
+      "name": "H-keyboard-nickname",
+      "path": "docs/verification/h5-migration/se/H-keyboard-nickname-01.png",
+      "timestamp": 1794308789.111
+    },
+    {
+      "device": "se",
+      "name": "H11-age-required",
+      "path": "docs/verification/h5-migration/se/H11-age-required-01.png",
+      "timestamp": 1794308792.368
+    },
+    {
+      "device": "se",
+      "name": "H12-new-account-collection",
+      "path": "docs/verification/h5-migration/se/H12-new-account-collection-01.png",
+      "timestamp": 1794308801.529
+    },
+    {
+      "device": "max",
+      "name": "H01-cancel-welcome",
+      "path": "docs/verification/h5-migration/max/H01-cancel-welcome-01.png",
+      "timestamp": 1794308677.375
+    },
+    {
+      "device": "max",
+      "name": "H02-login-source",
+      "path": "docs/verification/h5-migration/max/H02-login-source-01.png",
+      "timestamp": 1794308681.471
+    },
+    {
+      "device": "max",
+      "name": "H-keyboard-auth-email",
+      "path": "docs/verification/h5-migration/max/H-keyboard-auth-email-01.png",
+      "timestamp": 1794308684.887
+    },
+    {
+      "device": "max",
+      "name": "H-keyboard-auth-password",
+      "path": "docs/verification/h5-migration/max/H-keyboard-auth-password-01.png",
+      "timestamp": 1794308688.939
+    },
+    {
+      "device": "max",
+      "name": "H03-missing-account",
+      "path": "docs/verification/h5-migration/max/H03-missing-account-01.png",
+      "timestamp": 1794308692.333
+    },
+    {
+      "device": "max",
+      "name": "H-keyboard-auth-email",
+      "path": "docs/verification/h5-migration/max/H-keyboard-auth-email-02.png",
+      "timestamp": 1794308698.699
+    },
+    {
+      "device": "max",
+      "name": "H-keyboard-auth-password",
+      "path": "docs/verification/h5-migration/max/H-keyboard-auth-password-02.png",
+      "timestamp": 1794308702.721
+    },
+    {
+      "device": "max",
+      "name": "H04-real-account-home",
+      "path": "docs/verification/h5-migration/max/H04-real-account-home-01.png",
+      "timestamp": 1794308710.59
+    },
+    {
+      "device": "max",
+      "name": "H05-saved-result",
+      "path": "docs/verification/h5-migration/max/H05-saved-result-01.png",
+      "timestamp": 1794308736.663
+    },
+    {
+      "device": "max",
+      "name": "H06-recommendation",
+      "path": "docs/verification/h5-migration/max/H06-recommendation-01.png",
+      "timestamp": 1794308739.288
+    },
+    {
+      "device": "max",
+      "name": "H07-shared-room",
+      "path": "docs/verification/h5-migration/max/H07-shared-room-01.png",
+      "timestamp": 1794308739.74
+    },
+    {
+      "device": "max",
+      "name": "H08-thai-settings",
+      "path": "docs/verification/h5-migration/max/H08-thai-settings-01.png",
+      "timestamp": 1794308748.71
+    },
+    {
+      "device": "max",
+      "name": "H-keyboard-auth-email",
+      "path": "docs/verification/h5-migration/max/H-keyboard-auth-email-03.png",
+      "timestamp": 1794308770.255
+    },
+    {
+      "device": "max",
+      "name": "H-keyboard-auth-password",
+      "path": "docs/verification/h5-migration/max/H-keyboard-auth-password-03.png",
+      "timestamp": 1794308774.304
+    },
+    {
+      "device": "max",
+      "name": "H09-register-keyboard",
+      "path": "docs/verification/h5-migration/max/H09-register-keyboard-01.png",
+      "timestamp": 1794308774.865
+    },
+    {
+      "device": "max",
+      "name": "H-keyboard-otp",
+      "path": "docs/verification/h5-migration/max/H-keyboard-otp-01.png",
+      "timestamp": 1794308779.961
+    },
+    {
+      "device": "max",
+      "name": "H10-code-error",
+      "path": "docs/verification/h5-migration/max/H10-code-error-01.png",
+      "timestamp": 1794308783.375
+    },
+    {
+      "device": "max",
+      "name": "H-keyboard-nickname",
+      "path": "docs/verification/h5-migration/max/H-keyboard-nickname-01.png",
+      "timestamp": 1794308789.82
+    },
+    {
+      "device": "max",
+      "name": "H11-age-required",
+      "path": "docs/verification/h5-migration/max/H11-age-required-01.png",
+      "timestamp": 1794308793.177
+    },
+    {
+      "device": "max",
+      "name": "H12-new-account-collection",
+      "path": "docs/verification/h5-migration/max/H12-new-account-collection-01.png",
+      "timestamp": 1794308799.525
+    }
+  ],
+  "webScreenshots": [
+    "docs/verification/h5-migration/web/layout-320-en-code-local-layout-and-reachable-controls/code.png",
+    "docs/verification/h5-migration/web/layout-320-en-eula-local-layout-and-reachable-controls/eula.png",
+    "docs/verification/h5-migration/web/layout-320-en-form-local-layout-and-reachable-controls/form.png",
+    "docs/verification/h5-migration/web/layout-320-en-home-local-layout-and-reachable-controls/home.png",
+    "docs/verification/h5-migration/web/layout-320-en-login-local-layout-and-reachable-controls/login.png",
+    "docs/verification/h5-migration/web/layout-320-en-me-local-layout-and-reachable-controls/me.png",
+    "docs/verification/h5-migration/web/layout-320-en-messages-local-layout-and-reachable-controls/messages.png",
+    "docs/verification/h5-migration/web/layout-320-en-mindQuestion-318c7-yout-and-reachable-controls/mindQuestions.png",
+    "docs/verification/h5-migration/web/layout-320-en-mindResult-local-layout-and-reachable-controls/mindResult.png",
+    "docs/verification/h5-migration/web/layout-320-en-mindRooms-local-layout-and-reachable-controls/mindRooms.png",
+    "docs/verification/h5-migration/web/layout-320-en-mindTests-local-layout-and-reachable-controls/mindTests.png",
+    "docs/verification/h5-migration/web/layout-320-en-moment-local-layout-and-reachable-controls/moment.png",
+    "docs/verification/h5-migration/web/layout-320-en-momentPoll-local-layout-and-reachable-controls/momentPoll.png",
+    "docs/verification/h5-migration/web/layout-320-en-plaza-local-layout-and-reachable-controls/plaza.png",
+    "docs/verification/h5-migration/web/layout-320-en-privacy-local-layout-and-reachable-controls/privacy.png",
+    "docs/verification/h5-migration/web/layout-320-en-profile-local-layout-and-reachable-controls/profile.png",
+    "docs/verification/h5-migration/web/layout-320-en-room-local-layout-and-reachable-controls/room.png",
+    "docs/verification/h5-migration/web/layout-320-en-search-local-layout-and-reachable-controls/search.png",
+    "docs/verification/h5-migration/web/layout-320-en-searchEmpty--ecb96-yout-and-reachable-controls/searchEmpty.png",
+    "docs/verification/h5-migration/web/layout-320-en-searchResult-38e49-yout-and-reachable-controls/searchResults.png",
+    "docs/verification/h5-migration/web/layout-320-en-settings-local-layout-and-reachable-controls/settings.png",
+    "docs/verification/h5-migration/web/layout-320-en-terms-local-layout-and-reachable-controls/terms.png",
+    "docs/verification/h5-migration/web/layout-320-en-verified-local-layout-and-reachable-controls/verified.png",
+    "docs/verification/h5-migration/web/layout-320-en-weather-local-layout-and-reachable-controls/weather.png",
+    "docs/verification/h5-migration/web/layout-320-en-welcome-local-layout-and-reachable-controls/welcome.png",
+    "docs/verification/h5-migration/web/layout-320-th-code-local-layout-and-reachable-controls/code.png",
+    "docs/verification/h5-migration/web/layout-320-th-eula-local-layout-and-reachable-controls/eula.png",
+    "docs/verification/h5-migration/web/layout-320-th-form-local-layout-and-reachable-controls/form.png",
+    "docs/verification/h5-migration/web/layout-320-th-home-local-layout-and-reachable-controls/home.png",
+    "docs/verification/h5-migration/web/layout-320-th-login-local-layout-and-reachable-controls/login.png",
+    "docs/verification/h5-migration/web/layout-320-th-me-local-layout-and-reachable-controls/me.png",
+    "docs/verification/h5-migration/web/layout-320-th-messages-local-layout-and-reachable-controls/messages.png",
+    "docs/verification/h5-migration/web/layout-320-th-mindQuestion-e5481-yout-and-reachable-controls/mindQuestions.png",
+    "docs/verification/h5-migration/web/layout-320-th-mindResult-local-layout-and-reachable-controls/mindResult.png",
+    "docs/verification/h5-migration/web/layout-320-th-mindRooms-local-layout-and-reachable-controls/mindRooms.png",
+    "docs/verification/h5-migration/web/layout-320-th-mindTests-local-layout-and-reachable-controls/mindTests.png",
+    "docs/verification/h5-migration/web/layout-320-th-moment-local-layout-and-reachable-controls/moment.png",
+    "docs/verification/h5-migration/web/layout-320-th-momentPoll-local-layout-and-reachable-controls/momentPoll.png",
+    "docs/verification/h5-migration/web/layout-320-th-plaza-local-layout-and-reachable-controls/plaza.png",
+    "docs/verification/h5-migration/web/layout-320-th-privacy-local-layout-and-reachable-controls/privacy.png",
+    "docs/verification/h5-migration/web/layout-320-th-profile-local-layout-and-reachable-controls/profile.png",
+    "docs/verification/h5-migration/web/layout-320-th-room-local-layout-and-reachable-controls/room.png",
+    "docs/verification/h5-migration/web/layout-320-th-search-local-layout-and-reachable-controls/search.png",
+    "docs/verification/h5-migration/web/layout-320-th-searchEmpty--9febf-yout-and-reachable-controls/searchEmpty.png",
+    "docs/verification/h5-migration/web/layout-320-th-searchResult-4dc99-yout-and-reachable-controls/searchResults.png",
+    "docs/verification/h5-migration/web/layout-320-th-settings-local-layout-and-reachable-controls/settings.png",
+    "docs/verification/h5-migration/web/layout-320-th-terms-local-layout-and-reachable-controls/terms.png",
+    "docs/verification/h5-migration/web/layout-320-th-verified-local-layout-and-reachable-controls/verified.png",
+    "docs/verification/h5-migration/web/layout-320-th-weather-local-layout-and-reachable-controls/weather.png",
+    "docs/verification/h5-migration/web/layout-320-th-welcome-local-layout-and-reachable-controls/welcome.png",
+    "docs/verification/h5-migration/web/layout-375-en-code-local-layout-and-reachable-controls/code.png",
+    "docs/verification/h5-migration/web/layout-375-en-eula-local-layout-and-reachable-controls/eula.png",
+    "docs/verification/h5-migration/web/layout-375-en-form-local-layout-and-reachable-controls/form.png",
+    "docs/verification/h5-migration/web/layout-375-en-home-local-layout-and-reachable-controls/home.png",
+    "docs/verification/h5-migration/web/layout-375-en-login-local-layout-and-reachable-controls/login.png",
+    "docs/verification/h5-migration/web/layout-375-en-me-local-layout-and-reachable-controls/me.png",
+    "docs/verification/h5-migration/web/layout-375-en-messages-local-layout-and-reachable-controls/messages.png",
+    "docs/verification/h5-migration/web/layout-375-en-mindQuestion-41632-yout-and-reachable-controls/mindQuestions.png",
+    "docs/verification/h5-migration/web/layout-375-en-mindResult-local-layout-and-reachable-controls/mindResult.png",
+    "docs/verification/h5-migration/web/layout-375-en-mindRooms-local-layout-and-reachable-controls/mindRooms.png",
+    "docs/verification/h5-migration/web/layout-375-en-mindTests-local-layout-and-reachable-controls/mindTests.png",
+    "docs/verification/h5-migration/web/layout-375-en-moment-local-layout-and-reachable-controls/moment.png",
+    "docs/verification/h5-migration/web/layout-375-en-momentPoll-local-layout-and-reachable-controls/momentPoll.png",
+    "docs/verification/h5-migration/web/layout-375-en-plaza-local-layout-and-reachable-controls/plaza.png",
+    "docs/verification/h5-migration/web/layout-375-en-privacy-local-layout-and-reachable-controls/privacy.png",
+    "docs/verification/h5-migration/web/layout-375-en-profile-local-layout-and-reachable-controls/profile.png",
+    "docs/verification/h5-migration/web/layout-375-en-room-local-layout-and-reachable-controls/room.png",
+    "docs/verification/h5-migration/web/layout-375-en-search-local-layout-and-reachable-controls/search.png",
+    "docs/verification/h5-migration/web/layout-375-en-searchEmpty--7c921-yout-and-reachable-controls/searchEmpty.png",
+    "docs/verification/h5-migration/web/layout-375-en-searchResult-1300b-yout-and-reachable-controls/searchResults.png",
+    "docs/verification/h5-migration/web/layout-375-en-settings-local-layout-and-reachable-controls/settings.png",
+    "docs/verification/h5-migration/web/layout-375-en-terms-local-layout-and-reachable-controls/terms.png",
+    "docs/verification/h5-migration/web/layout-375-en-verified-local-layout-and-reachable-controls/verified.png",
+    "docs/verification/h5-migration/web/layout-375-en-weather-local-layout-and-reachable-controls/weather.png",
+    "docs/verification/h5-migration/web/layout-375-en-welcome-local-layout-and-reachable-controls/welcome.png",
+    "docs/verification/h5-migration/web/layout-375-th-code-local-layout-and-reachable-controls/code.png",
+    "docs/verification/h5-migration/web/layout-375-th-eula-local-layout-and-reachable-controls/eula.png",
+    "docs/verification/h5-migration/web/layout-375-th-form-local-layout-and-reachable-controls/form.png",
+    "docs/verification/h5-migration/web/layout-375-th-home-local-layout-and-reachable-controls/home.png",
+    "docs/verification/h5-migration/web/layout-375-th-login-local-layout-and-reachable-controls/login.png",
+    "docs/verification/h5-migration/web/layout-375-th-me-local-layout-and-reachable-controls/me.png",
+    "docs/verification/h5-migration/web/layout-375-th-messages-local-layout-and-reachable-controls/messages.png",
+    "docs/verification/h5-migration/web/layout-375-th-mindQuestion-e0f09-yout-and-reachable-controls/mindQuestions.png",
+    "docs/verification/h5-migration/web/layout-375-th-mindResult-local-layout-and-reachable-controls/mindResult.png",
+    "docs/verification/h5-migration/web/layout-375-th-mindRooms-local-layout-and-reachable-controls/mindRooms.png",
+    "docs/verification/h5-migration/web/layout-375-th-mindTests-local-layout-and-reachable-controls/mindTests.png",
+    "docs/verification/h5-migration/web/layout-375-th-moment-local-layout-and-reachable-controls/moment.png",
+    "docs/verification/h5-migration/web/layout-375-th-momentPoll-local-layout-and-reachable-controls/momentPoll.png",
+    "docs/verification/h5-migration/web/layout-375-th-plaza-local-layout-and-reachable-controls/plaza.png",
+    "docs/verification/h5-migration/web/layout-375-th-privacy-local-layout-and-reachable-controls/privacy.png",
+    "docs/verification/h5-migration/web/layout-375-th-profile-local-layout-and-reachable-controls/profile.png",
+    "docs/verification/h5-migration/web/layout-375-th-room-local-layout-and-reachable-controls/room.png",
+    "docs/verification/h5-migration/web/layout-375-th-search-local-layout-and-reachable-controls/search.png",
+    "docs/verification/h5-migration/web/layout-375-th-searchEmpty--e2102-yout-and-reachable-controls/searchEmpty.png",
+    "docs/verification/h5-migration/web/layout-375-th-searchResult-7853f-yout-and-reachable-controls/searchResults.png",
+    "docs/verification/h5-migration/web/layout-375-th-settings-local-layout-and-reachable-controls/settings.png",
+    "docs/verification/h5-migration/web/layout-375-th-terms-local-layout-and-reachable-controls/terms.png",
+    "docs/verification/h5-migration/web/layout-375-th-verified-local-layout-and-reachable-controls/verified.png",
+    "docs/verification/h5-migration/web/layout-375-th-weather-local-layout-and-reachable-controls/weather.png",
+    "docs/verification/h5-migration/web/layout-375-th-welcome-local-layout-and-reachable-controls/welcome.png",
+    "docs/verification/h5-migration/web/layout-390-en-code-local-layout-and-reachable-controls/code.png",
+    "docs/verification/h5-migration/web/layout-390-en-eula-local-layout-and-reachable-controls/eula.png",
+    "docs/verification/h5-migration/web/layout-390-en-form-local-layout-and-reachable-controls/form.png",
+    "docs/verification/h5-migration/web/layout-390-en-home-local-layout-and-reachable-controls/home.png",
+    "docs/verification/h5-migration/web/layout-390-en-login-local-layout-and-reachable-controls/login.png",
+    "docs/verification/h5-migration/web/layout-390-en-me-local-layout-and-reachable-controls/me.png",
+    "docs/verification/h5-migration/web/layout-390-en-messages-local-layout-and-reachable-controls/messages.png",
+    "docs/verification/h5-migration/web/layout-390-en-mindQuestion-787da-yout-and-reachable-controls/mindQuestions.png",
+    "docs/verification/h5-migration/web/layout-390-en-mindResult-local-layout-and-reachable-controls/mindResult.png",
+    "docs/verification/h5-migration/web/layout-390-en-mindRooms-local-layout-and-reachable-controls/mindRooms.png",
+    "docs/verification/h5-migration/web/layout-390-en-mindTests-local-layout-and-reachable-controls/mindTests.png",
+    "docs/verification/h5-migration/web/layout-390-en-moment-local-layout-and-reachable-controls/moment.png",
+    "docs/verification/h5-migration/web/layout-390-en-momentPoll-local-layout-and-reachable-controls/momentPoll.png",
+    "docs/verification/h5-migration/web/layout-390-en-plaza-local-layout-and-reachable-controls/plaza.png",
+    "docs/verification/h5-migration/web/layout-390-en-privacy-local-layout-and-reachable-controls/privacy.png",
+    "docs/verification/h5-migration/web/layout-390-en-profile-local-layout-and-reachable-controls/profile.png",
+    "docs/verification/h5-migration/web/layout-390-en-room-local-layout-and-reachable-controls/room.png",
+    "docs/verification/h5-migration/web/layout-390-en-search-local-layout-and-reachable-controls/search.png",
+    "docs/verification/h5-migration/web/layout-390-en-searchEmpty--53f09-yout-and-reachable-controls/searchEmpty.png",
+    "docs/verification/h5-migration/web/layout-390-en-searchResult-8240d-yout-and-reachable-controls/searchResults.png",
+    "docs/verification/h5-migration/web/layout-390-en-settings-local-layout-and-reachable-controls/settings.png",
+    "docs/verification/h5-migration/web/layout-390-en-terms-local-layout-and-reachable-controls/terms.png",
+    "docs/verification/h5-migration/web/layout-390-en-verified-local-layout-and-reachable-controls/verified.png",
+    "docs/verification/h5-migration/web/layout-390-en-weather-local-layout-and-reachable-controls/weather.png",
+    "docs/verification/h5-migration/web/layout-390-en-welcome-local-layout-and-reachable-controls/welcome.png",
+    "docs/verification/h5-migration/web/layout-390-th-code-local-layout-and-reachable-controls/code.png",
+    "docs/verification/h5-migration/web/layout-390-th-eula-local-layout-and-reachable-controls/eula.png",
+    "docs/verification/h5-migration/web/layout-390-th-form-local-layout-and-reachable-controls/form.png",
+    "docs/verification/h5-migration/web/layout-390-th-home-local-layout-and-reachable-controls/home.png",
+    "docs/verification/h5-migration/web/layout-390-th-login-local-layout-and-reachable-controls/login.png",
+    "docs/verification/h5-migration/web/layout-390-th-me-local-layout-and-reachable-controls/me.png",
+    "docs/verification/h5-migration/web/layout-390-th-messages-local-layout-and-reachable-controls/messages.png",
+    "docs/verification/h5-migration/web/layout-390-th-mindQuestion-720c3-yout-and-reachable-controls/mindQuestions.png",
+    "docs/verification/h5-migration/web/layout-390-th-mindResult-local-layout-and-reachable-controls/mindResult.png",
+    "docs/verification/h5-migration/web/layout-390-th-mindRooms-local-layout-and-reachable-controls/mindRooms.png",
+    "docs/verification/h5-migration/web/layout-390-th-mindTests-local-layout-and-reachable-controls/mindTests.png",
+    "docs/verification/h5-migration/web/layout-390-th-moment-local-layout-and-reachable-controls/moment.png",
+    "docs/verification/h5-migration/web/layout-390-th-momentPoll-local-layout-and-reachable-controls/momentPoll.png",
+    "docs/verification/h5-migration/web/layout-390-th-plaza-local-layout-and-reachable-controls/plaza.png",
+    "docs/verification/h5-migration/web/layout-390-th-privacy-local-layout-and-reachable-controls/privacy.png",
+    "docs/verification/h5-migration/web/layout-390-th-profile-local-layout-and-reachable-controls/profile.png",
+    "docs/verification/h5-migration/web/layout-390-th-room-local-layout-and-reachable-controls/room.png",
+    "docs/verification/h5-migration/web/layout-390-th-search-local-layout-and-reachable-controls/search.png",
+    "docs/verification/h5-migration/web/layout-390-th-searchEmpty--b8ac6-yout-and-reachable-controls/searchEmpty.png",
+    "docs/verification/h5-migration/web/layout-390-th-searchResult-78297-yout-and-reachable-controls/searchResults.png",
+    "docs/verification/h5-migration/web/layout-390-th-settings-local-layout-and-reachable-controls/settings.png",
+    "docs/verification/h5-migration/web/layout-390-th-terms-local-layout-and-reachable-controls/terms.png",
+    "docs/verification/h5-migration/web/layout-390-th-verified-local-layout-and-reachable-controls/verified.png",
+    "docs/verification/h5-migration/web/layout-390-th-weather-local-layout-and-reachable-controls/weather.png",
+    "docs/verification/h5-migration/web/layout-390-th-welcome-local-layout-and-reachable-controls/welcome.png",
+    "docs/verification/h5-migration/web/layout-430-en-code-local-layout-and-reachable-controls/code.png",
+    "docs/verification/h5-migration/web/layout-430-en-eula-local-layout-and-reachable-controls/eula.png",
+    "docs/verification/h5-migration/web/layout-430-en-form-local-layout-and-reachable-controls/form.png",
+    "docs/verification/h5-migration/web/layout-430-en-home-local-layout-and-reachable-controls/home.png",
+    "docs/verification/h5-migration/web/layout-430-en-login-local-layout-and-reachable-controls/login.png",
+    "docs/verification/h5-migration/web/layout-430-en-me-local-layout-and-reachable-controls/me.png",
+    "docs/verification/h5-migration/web/layout-430-en-messages-local-layout-and-reachable-controls/messages.png",
+    "docs/verification/h5-migration/web/layout-430-en-mindQuestion-d8538-yout-and-reachable-controls/mindQuestions.png",
+    "docs/verification/h5-migration/web/layout-430-en-mindResult-local-layout-and-reachable-controls/mindResult.png",
+    "docs/verification/h5-migration/web/layout-430-en-mindRooms-local-layout-and-reachable-controls/mindRooms.png",
+    "docs/verification/h5-migration/web/layout-430-en-mindTests-local-layout-and-reachable-controls/mindTests.png",
+    "docs/verification/h5-migration/web/layout-430-en-moment-local-layout-and-reachable-controls/moment.png",
+    "docs/verification/h5-migration/web/layout-430-en-momentPoll-local-layout-and-reachable-controls/momentPoll.png",
+    "docs/verification/h5-migration/web/layout-430-en-plaza-local-layout-and-reachable-controls/plaza.png",
+    "docs/verification/h5-migration/web/layout-430-en-privacy-local-layout-and-reachable-controls/privacy.png",
+    "docs/verification/h5-migration/web/layout-430-en-profile-local-layout-and-reachable-controls/profile.png",
+    "docs/verification/h5-migration/web/layout-430-en-room-local-layout-and-reachable-controls/room.png",
+    "docs/verification/h5-migration/web/layout-430-en-search-local-layout-and-reachable-controls/search.png",
+    "docs/verification/h5-migration/web/layout-430-en-searchEmpty--792c2-yout-and-reachable-controls/searchEmpty.png",
+    "docs/verification/h5-migration/web/layout-430-en-searchResult-e570f-yout-and-reachable-controls/searchResults.png",
+    "docs/verification/h5-migration/web/layout-430-en-settings-local-layout-and-reachable-controls/settings.png",
+    "docs/verification/h5-migration/web/layout-430-en-terms-local-layout-and-reachable-controls/terms.png",
+    "docs/verification/h5-migration/web/layout-430-en-verified-local-layout-and-reachable-controls/verified.png",
+    "docs/verification/h5-migration/web/layout-430-en-weather-local-layout-and-reachable-controls/weather.png",
+    "docs/verification/h5-migration/web/layout-430-en-welcome-local-layout-and-reachable-controls/welcome.png",
+    "docs/verification/h5-migration/web/layout-430-th-code-local-layout-and-reachable-controls/code.png",
+    "docs/verification/h5-migration/web/layout-430-th-eula-local-layout-and-reachable-controls/eula.png",
+    "docs/verification/h5-migration/web/layout-430-th-form-local-layout-and-reachable-controls/form.png",
+    "docs/verification/h5-migration/web/layout-430-th-home-local-layout-and-reachable-controls/home.png",
+    "docs/verification/h5-migration/web/layout-430-th-login-local-layout-and-reachable-controls/login.png",
+    "docs/verification/h5-migration/web/layout-430-th-me-local-layout-and-reachable-controls/me.png",
+    "docs/verification/h5-migration/web/layout-430-th-messages-local-layout-and-reachable-controls/messages.png",
+    "docs/verification/h5-migration/web/layout-430-th-mindQuestion-205a6-yout-and-reachable-controls/mindQuestions.png",
+    "docs/verification/h5-migration/web/layout-430-th-mindResult-local-layout-and-reachable-controls/mindResult.png",
+    "docs/verification/h5-migration/web/layout-430-th-mindRooms-local-layout-and-reachable-controls/mindRooms.png",
+    "docs/verification/h5-migration/web/layout-430-th-mindTests-local-layout-and-reachable-controls/mindTests.png",
+    "docs/verification/h5-migration/web/layout-430-th-moment-local-layout-and-reachable-controls/moment.png",
+    "docs/verification/h5-migration/web/layout-430-th-momentPoll-local-layout-and-reachable-controls/momentPoll.png",
+    "docs/verification/h5-migration/web/layout-430-th-plaza-local-layout-and-reachable-controls/plaza.png",
+    "docs/verification/h5-migration/web/layout-430-th-privacy-local-layout-and-reachable-controls/privacy.png",
+    "docs/verification/h5-migration/web/layout-430-th-profile-local-layout-and-reachable-controls/profile.png",
+    "docs/verification/h5-migration/web/layout-430-th-room-local-layout-and-reachable-controls/room.png",
+    "docs/verification/h5-migration/web/layout-430-th-search-local-layout-and-reachable-controls/search.png",
+    "docs/verification/h5-migration/web/layout-430-th-searchEmpty--3f662-yout-and-reachable-controls/searchEmpty.png",
+    "docs/verification/h5-migration/web/layout-430-th-searchResult-2a0f3-yout-and-reachable-controls/searchResults.png",
+    "docs/verification/h5-migration/web/layout-430-th-settings-local-layout-and-reachable-controls/settings.png",
+    "docs/verification/h5-migration/web/layout-430-th-terms-local-layout-and-reachable-controls/terms.png",
+    "docs/verification/h5-migration/web/layout-430-th-verified-local-layout-and-reachable-controls/verified.png",
+    "docs/verification/h5-migration/web/layout-430-th-weather-local-layout-and-reachable-controls/weather.png",
+    "docs/verification/h5-migration/web/layout-430-th-welcome-local-layout-and-reachable-controls/welcome.png"
+  ],
+  "originalUserSimulatorsModified": false,
+  "businessSchema": 1,
+  "businessDatabaseMovedToWeb": false,
+  "unverified": [
+    "full H5 account-isolation and failure UI matrix",
+    "full auth edge-state H5 UI matrix",
+    "all H5 post/reply/poll interactions",
+    "system Reduce Motion full H5 flow",
+    "iOS 17.0",
+    "physical iPhone",
+    "native clipboard/long press/VoiceOver",
+    "permissions and social safety",
+    "StoreKit/Sandbox"
+  ],
+  "commands": {
+    "web": "cd h5 && npm ci && npm run build && npm run sync:ios && npm test",
+    "native": "WEMUA_H5_QA_FRESH=1 scripts/verify-wemua-h5.sh <dedicatedUUID> <newAbsoluteResultsDirectory>"
+  },
+  "logs": {
+    "webBuild": "/tmp/wemua-h5-final-production.log",
+    "webTests": "/tmp/wemua-h5-final-web-tests.log",
+    "debugBuild": "/tmp/wemua-h5-final-test-build.log",
+    "releaseBuild": "/tmp/wemua-h5-final-release.log",
+    "nativeSE": "/tmp/wemua-h5-se-final.log",
+    "nativeMax": "/tmp/wemua-h5-max-final.log"
+  }
+}

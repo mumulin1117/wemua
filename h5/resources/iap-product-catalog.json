@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-11",
+  "source": "用户配置的商品 ID、金币数量和展示价格",
+  "scope": "钱包使用配置的金币数量和展示价格，付款金额由 App Store 确认。",
+  "currencyID": "coins",
+  "inputUnit": "diamonds",
+  "creditUnitMultiplier": 1,
+  "extraDrawCostCoins": 10,
+  "intendedProductType": "consumable",
+  "pricing": {
+    "displaySource": "providedPrice",
+    "finalPriceSource": "App Store"
+  },
+  "products": [
+    {
+      "productID": "zww_7",
+      "coins": 52000,
+      "providedPrice": "$99.99"
+    },
+    {
+      "productID": "zww_6",
+      "coins": 25000,
+      "providedPrice": "$49.99"
+    },
+    {
+      "productID": "zww_5",
+      "coins": 11000,
+      "providedPrice": "$19.99"
+    },
+    {
+      "productID": "zww_4",
+      "coins": 5300,
+      "providedPrice": "$9.99"
+    },
+    {
+      "productID": "zww_3",
+      "coins": 2600,
+      "providedPrice": "$4.99"
+    },
+    {
+      "productID": "zww_2",
+      "coins": 900,
+      "providedPrice": "$1.99"
+    },
+    {
+      "productID": "zww_1",
+      "coins": 500,
+      "providedPrice": "$0.99"
+    }
+  ]
+}

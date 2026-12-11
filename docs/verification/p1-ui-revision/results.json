@@ -1,0 +1,44 @@
+{
+  "date": "2026-11-02",
+  "change": "Welcome legal links -30pt, pink; no auth footer; language only in user Settings",
+  "build": "Debug test builds passed",
+  "interaction": "passed",
+  "visual": "screenshots inspected; full P6 settings visual not in scope",
+  "casesPassed": 16,
+  "devices": [
+    {
+      "device": "se",
+      "os": "17.5",
+      "cases": [
+        "WemuaStoreTests.WemuaStoreTests testAccountIsolationAndStaleSession",
+        "WemuaStoreTests.WemuaStoreTests testBundledFontsAreActuallySelected",
+        "WemuaStoreTests.WemuaStoreTests testConsentSessionAndLanguageSurviveReopen",
+        "WemuaStoreTests.WemuaStoreTests testCredentialErrorsDoNotModifySession",
+        "WemuaStoreTests.WemuaStoreTests testSeedIsNotRecreatedAndCorruptionIsNotOverwritten",
+        "WemuaStoreTests.WemuaStoreTests testWriteFailureNeverPublishesSuccess",
+        "WemuaAuthUITests.WemuaAuthUITests test01CompleteAuthFlow",
+        "WemuaAuthUITests.WemuaAuthUITests test02NativeKeyboardCapture"
+      ],
+      "xcresult": "/tmp/wemua-p1-ui-revision-se-v2/Tests.xcresult"
+    },
+    {
+      "device": "reference",
+      "os": "17.5",
+      "cases": [
+        "WemuaStoreTests.WemuaStoreTests testAccountIsolationAndStaleSession",
+        "WemuaStoreTests.WemuaStoreTests testBundledFontsAreActuallySelected",
+        "WemuaStoreTests.WemuaStoreTests testConsentSessionAndLanguageSurviveReopen",
+        "WemuaStoreTests.WemuaStoreTests testCredentialErrorsDoNotModifySession",
+        "WemuaStoreTests.WemuaStoreTests testSeedIsNotRecreatedAndCorruptionIsNotOverwritten",
+        "WemuaStoreTests.WemuaStoreTests testWriteFailureNeverPublishesSuccess",
+        "WemuaAuthUITests.WemuaAuthUITests test01CompleteAuthFlow",
+        "WemuaAuthUITests.WemuaAuthUITests test02NativeKeyboardCapture"
+      ],
+      "xcresult": "/tmp/wemua-p1-ui-revision-reference/Tests.xcresult"
+    }
+  ],
+  "sourceSHA256": {
+    "WemuanoneBed/WemuanoneBed/AuthControllers.swift": "37cc5f32aa0e90f2beb3ec5ebc4089d8edf7474112d5c5d3ff853dad23e2db0b",
+    "WemuanoneBed/WemuanoneBed/AuthUI.swift": "4b175679e1ebe7f3e34824dcfeb0b3f6040942dd716e1220f027cea85dc81593"
+  }
+}

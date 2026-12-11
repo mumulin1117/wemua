@@ -1,0 +1,44 @@
+[
+  {
+    "batch": "se-initial",
+    "archive": "/tmp/wemua-p2b-exploration-20261103/se-initial",
+    "note": "Detected genuine root viewport clamp when TabBar returns; business other than interrupted navigation ran, not accepted as full pass",
+    "countedAsAccepted": false
+  },
+  {
+    "batch": "max-initial",
+    "archive": "/tmp/wemua-p2b-exploration-20261103/max-initial",
+    "note": "Same root viewport clamp; superseded after fix",
+    "countedAsAccepted": false
+  },
+  {
+    "batch": "se-verified",
+    "archive": "/tmp/wemua-p2b-exploration-20261103/se-verified",
+    "note": "Native automation tapped a keyboard-covered keyword; next fixture rejected unexpected account as designed; superseded after keyboard visibility helper and keyword row-height correction",
+    "countedAsAccepted": false
+  },
+  {
+    "batch": "se-delivery",
+    "archive": "/tmp/wemua-p2b-exploration-20261103/se-delivery",
+    "note": "Native SE tap on Room selector selected Group; test used explicit in-bounds coordinates and verified selected state in successful se-comparable; successful test13 here superseded",
+    "countedAsAccepted": false
+  },
+  {
+    "batch": "max-delivery",
+    "archive": "/tmp/wemua-p2b-exploration-20261103/max-delivery",
+    "note": "Passing intermediate UI batch; superseded by final keyword row/viewport/62pt visual evidence",
+    "countedAsAccepted": false
+  },
+  {
+    "batch": "se-visual-final-compile",
+    "archive": "/tmp/wemua-p2b-exploration-20261103/se-visual-final-compile",
+    "note": "Compile-only attempt caught duplicate local name in empty-state button wrapper; corrected before running UI; not counted as pass",
+    "countedAsAccepted": false
+  },
+  {
+    "batch": "max-visual-final-compile",
+    "archive": "/tmp/wemua-p2b-exploration-20261103/max-visual-final-compile",
+    "note": "Compile-only attempt caught duplicate local name in empty-state button wrapper; corrected before running UI; not counted as pass",
+    "countedAsAccepted": false
+  }
+]

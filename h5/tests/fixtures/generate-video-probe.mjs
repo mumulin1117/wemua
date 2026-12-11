@@ -1,0 +1,11 @@
+import fs from 'node:fs';
+import {fileURLToPath} from 'node:url';
+import {build} from 'vite';
+import {createHash} from 'node:crypto';
+const here=new URL('./',import.meta.url),file=new URL('platform.json',here),data=JSON.parse(fs.readFileSync(file,'utf8'));
+const f=JSON.parse(fs.readFileSync(new URL('video-preview.json',here),'utf8'));
+const built=await build({configFile:false,root:fileURLToPath(new URL('../../',here)),publicDir:false,logLevel:'silent',build:{write:false,minify:true,target:'es2022',lib:{entry:fileURLToPath(new URL('video-runtime-probe.ts',here)),name:'WemuaPreviewPlatformQA',formats:['iife']}}});
+const chunk=(Array.isArray(built)?built[0]:built).output.find(x=>x.type==='chunk');if(!chunk)throw Error('Missing preview probe');
+const sourceSHA256={};for(const source of ['../../src/services/video.ts','../../src/services/bridge.ts','video-runtime-probe.ts'])sourceSHA256[source]=createHash('sha256').update(fs.readFileSync(new URL(source,here))).digest('hex');
+data.videoPreviewFoundation={...f,sourceSHA256,runtimeHTML:`<meta name=viewport content="width=device-width,initial-scale=1.0,viewport-fit=cover"><style>html,body{margin:0;background:transparent}.cover{position:fixed;left:0;top:0;width:40px;height:40px;background:#00ff00}.overlap{left:${f.rect.x+5}px;top:${f.rect.y+5}px;width:20px;height:20px}</style><div class=cover></div><div class='cover overlap'></div><script src=./probe.js></script>`,runtimeJavascript:chunk.code,expectedFlags:['currentVueSession','uniqueBridge','fixtureSurfaceOnly','scopedContext','currentPlatformState','existingMediaMutualExclusion','foreignOwnerDenied','noConnectedCallClaim']};
+fs.writeFileSync(file,JSON.stringify(data,null,2)+'\n');console.log('Generated H5-owned preview fixtures and current client probe');

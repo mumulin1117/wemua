@@ -1,0 +1,4570 @@
+{
+  "expectedUniqueIDs": 401,
+  "selectedIDs": 401,
+  "missingIDs": [],
+  "extraIDs": [],
+  "duplicateIDs": [],
+  "byStatus": {
+    "expected": 266,
+    "unexpected": 4,
+    "skipped": 131
+  },
+  "attemptStatuses": {
+    "passed": 266,
+    "failed": 2,
+    "timedOut": 2
+  },
+  "overallPassed": false,
+  "tests": [
+    {
+      "id": "66346504f81fcdf6f5e9-fb15e79998adfca56700",
+      "projectId": "",
+      "file": "business.spec.ts",
+      "title": "Vue scoring equals every original Swift answer pattern",
+      "shard": 1,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "66346504f81fcdf6f5e9-d3ff9afec0ee97c2d070",
+      "projectId": "",
+      "file": "business.spec.ts",
+      "title": "auth input whitespace matches Foundation without trimming passwords",
+      "shard": 1,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "66346504f81fcdf6f5e9-13c5d2155babcfc4cc5c",
+      "projectId": "",
+      "file": "business.spec.ts",
+      "title": "an existing malformed document is never treated as a fresh install",
+      "shard": 1,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "66346504f81fcdf6f5e9-18095178b03a090f41ec",
+      "projectId": "",
+      "file": "business.spec.ts",
+      "title": "a cancelled dispatched write requires explicit reconciliation before another business intent",
+      "shard": 1,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "66346504f81fcdf6f5e9-61705510ec1ea371ec2f",
+      "projectId": "",
+      "file": "business.spec.ts",
+      "title": "real Vue service bootstraps a legacy business document",
+      "shard": 1,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "66346504f81fcdf6f5e9-184d954d91b508b5abcc",
+      "projectId": "",
+      "file": "business.spec.ts",
+      "title": "layout native fixture supplies a real service document",
+      "shard": 1,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "66346504f81fcdf6f5e9-45db062a4afc818b1645",
+      "projectId": "",
+      "file": "business.spec.ts",
+      "title": "initial language, EULA binding, seed exactly once, removed seed never resurrects",
+      "shard": 1,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "66346504f81fcdf6f5e9-5e701c41b9c30a20c0a3",
+      "projectId": "",
+      "file": "business.spec.ts",
+      "title": "login errors distinguish absent, incorrect, required, and do not trim passwords",
+      "shard": 1,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "66346504f81fcdf6f5e9-3b21218c633d6c153c82",
+      "projectId": "",
+      "file": "business.spec.ts",
+      "title": "register validation, fixed-code errors and persisted cooldown/expiry never reset",
+      "shard": 1,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "66346504f81fcdf6f5e9-8391ba3577e6221de7da",
+      "projectId": "",
+      "file": "business.spec.ts",
+      "title": "profile, age, weather completion, starter rights and zero collection are separate",
+      "shard": 1,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "66346504f81fcdf6f5e9-b4c2b48e35f4680e0535",
+      "projectId": "",
+      "file": "business.spec.ts",
+      "title": "registration cold recovery and incomplete login resume do not enter main navigation",
+      "shard": 1,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "66346504f81fcdf6f5e9-43fe1260961f37d9eeba",
+      "projectId": "",
+      "file": "business.spec.ts",
+      "title": "writes fail without success and can retry without resetting persisted data",
+      "shard": 1,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "66346504f81fcdf6f5e9-9d047abda3bfc2595351",
+      "projectId": "",
+      "file": "business.spec.ts",
+      "title": "daily weather preserves original mood, fixed zone, midnight and DST",
+      "shard": 1,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "66346504f81fcdf6f5e9-5dad6dbc84f404f014b9",
+      "projectId": "",
+      "file": "business.spec.ts",
+      "title": "legacy first mood migrates at original timestamp once",
+      "shard": 1,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "66346504f81fcdf6f5e9-7014420b63e41155e166",
+      "projectId": "",
+      "file": "business.spec.ts",
+      "title": "likes, replies, draft failure and idempotent retry persist across cold start",
+      "shard": 1,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "66346504f81fcdf6f5e9-edbd7b1a51f0bdcec2c1",
+      "projectId": "",
+      "file": "business.spec.ts",
+      "title": "poll zero, one vote per account, expired, rounding and service-side validation",
+      "shard": 1,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "66346504f81fcdf6f5e9-89e887f24acea2203827",
+      "projectId": "",
+      "file": "business.spec.ts",
+      "title": "A/B private drafts, tests and navigation isolate; public posts stay shared",
+      "shard": 1,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "66346504f81fcdf6f5e9-f57e5b029aede80eae8a",
+      "projectId": "",
+      "file": "business.spec.ts",
+      "title": "conversation_style: progress, restart, failed completion and exactly-once result",
+      "shard": 1,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "66346504f81fcdf6f5e9-80fd25b30825272b605f",
+      "projectId": "",
+      "file": "business.spec.ts",
+      "title": "conversation_rhythm: progress, restart, failed completion and exactly-once result",
+      "shard": 1,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "66346504f81fcdf6f5e9-52c7e0fe3508b54b9362",
+      "projectId": "",
+      "file": "business.spec.ts",
+      "title": "everyday_connection: progress, restart, failed completion and exactly-once result",
+      "shard": 1,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "66346504f81fcdf6f5e9-36ad2cc0d6fbd66de904",
+      "projectId": "",
+      "file": "business.spec.ts",
+      "title": "directory invalid/read errors are explicit without reseeding and stable real counts",
+      "shard": 1,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "66346504f81fcdf6f5e9-2004388dbb529a959772",
+      "projectId": "",
+      "file": "business.spec.ts",
+      "title": "invalid navigation, stale account and pre-dispatch abort cannot write",
+      "shard": 1,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "66346504f81fcdf6f5e9-ec3a70ceb9558979b62e",
+      "projectId": "",
+      "file": "business.spec.ts",
+      "title": "queued intents and returned snapshots cannot mutate authoritative state",
+      "shard": 1,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-855f3cda52db12bed5bb",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "320 en welcome: local layout and reachable controls",
+      "shard": 1,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-908e51849f0639b2df59",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "320 en eula: local layout and reachable controls",
+      "shard": 1,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-c83b68880fef173d334b",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "320 en login: local layout and reachable controls",
+      "shard": 1,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-15e993aec25e75b876a4",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "320 en form: local layout and reachable controls",
+      "shard": 1,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-b56486b285f0bfb0cdbc",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "320 en code: local layout and reachable controls",
+      "shard": 1,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-f29e5a3a55abdbeb1a3a",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "320 en verified: local layout and reachable controls",
+      "shard": 1,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-1700e2311e9301beb384",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "320 en profile: local layout and reachable controls",
+      "shard": 1,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-d47918f5943f4a9c44b4",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "320 en weather: local layout and reachable controls",
+      "shard": 1,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-e52f61f617a2ba7e4509",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "320 en home: local layout and reachable controls",
+      "shard": 1,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-d1920cdca7783e46d6d9",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "320 en plaza: local layout and reachable controls",
+      "shard": 1,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-a6507f872306f77e6ac5",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "320 en messages: local layout and reachable controls",
+      "shard": 1,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-0e7bcb61ad94e455c3e2",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "320 en me: local layout and reachable controls",
+      "shard": 1,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-24317d420d453194f22e",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "320 en settings: local layout and reachable controls",
+      "shard": 1,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-06a7f4e826b62e17cefe",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "320 en terms: local layout and reachable controls",
+      "shard": 1,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-e28d59902a779124eadd",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "320 en privacy: local layout and reachable controls",
+      "shard": 1,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-c73aa364a8b8715143e2",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "320 en moment: local layout and reachable controls",
+      "shard": 1,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-968c9f1c0efb8bcbb4b8",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "320 en momentPoll: local layout and reachable controls",
+      "shard": 1,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-45c62fd3261796afaa8c",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "320 en room: local layout and reachable controls",
+      "shard": 1,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-0f20689100d6129d7ded",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "320 en search: local layout and reachable controls",
+      "shard": 1,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-be4fd8ef9fe511c15733",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "320 en searchResults: local layout and reachable controls",
+      "shard": 1,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-c51d7228b865089db89b",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "320 en searchEmpty: local layout and reachable controls",
+      "shard": 1,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-426804f4320acdd3912f",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "320 en mindTests: local layout and reachable controls",
+      "shard": 1,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-825ac95b330449a42da1",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "320 en mindQuestions: local layout and reachable controls",
+      "shard": 1,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-6681295f8406f3e80f0e",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "320 en mindResult: local layout and reachable controls",
+      "shard": 1,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-cbd30d569d0e182fa095",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "320 en mindRooms: local layout and reachable controls",
+      "shard": 1,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-b190aae11c3f4a5f7cef",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "320 th welcome: local layout and reachable controls",
+      "shard": 1,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-da2e60d4abca25a096d6",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "320 th eula: local layout and reachable controls",
+      "shard": 1,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-68aa08f717c6013419cc",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "320 th login: local layout and reachable controls",
+      "shard": 1,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-d542b0769f74e9858984",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "320 th form: local layout and reachable controls",
+      "shard": 2,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-bc6d87c956b23acc41e9",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "320 th code: local layout and reachable controls",
+      "shard": 2,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-b45a65d8c4b0e345f912",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "320 th verified: local layout and reachable controls",
+      "shard": 2,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-ac85f4730bf826d6ee42",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "320 th profile: local layout and reachable controls",
+      "shard": 2,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-501b0a712d4d2109bfe1",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "320 th weather: local layout and reachable controls",
+      "shard": 2,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-71f55716abeb9bb54d89",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "320 th home: local layout and reachable controls",
+      "shard": 2,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-c7842b8115723281ec0a",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "320 th plaza: local layout and reachable controls",
+      "shard": 2,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-e220e974c478beb8f0e4",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "320 th messages: local layout and reachable controls",
+      "shard": 2,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-790d1f86087cf1b1d71a",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "320 th me: local layout and reachable controls",
+      "shard": 2,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-56e01a4b08e9ae8414db",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "320 th settings: local layout and reachable controls",
+      "shard": 2,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-3602ec011d5fc869e8f8",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "320 th terms: local layout and reachable controls",
+      "shard": 2,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-cc3ed493ca7c304a9e08",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "320 th privacy: local layout and reachable controls",
+      "shard": 2,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-ec04c7334c9449520484",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "320 th moment: local layout and reachable controls",
+      "shard": 2,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-28fed00bc54372f8dd1b",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "320 th momentPoll: local layout and reachable controls",
+      "shard": 2,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-d6e1d576f41628464a52",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "320 th room: local layout and reachable controls",
+      "shard": 2,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-597edff8e7736b0bb1c5",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "320 th search: local layout and reachable controls",
+      "shard": 2,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-16b28a4937f0808c6b28",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "320 th searchResults: local layout and reachable controls",
+      "shard": 2,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-725db4e7bc160efb1793",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "320 th searchEmpty: local layout and reachable controls",
+      "shard": 2,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-b2e760700eef5b2408ec",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "320 th mindTests: local layout and reachable controls",
+      "shard": 2,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-1d386110e58fd75bf231",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "320 th mindQuestions: local layout and reachable controls",
+      "shard": 2,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-74ad66384aeb47e33e24",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "320 th mindResult: local layout and reachable controls",
+      "shard": 2,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-a29f36304cc848034ac4",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "320 th mindRooms: local layout and reachable controls",
+      "shard": 2,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-41dde021060353c763c5",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "375 en welcome: local layout and reachable controls",
+      "shard": 2,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-3460efef7c1747e7b577",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "375 en eula: local layout and reachable controls",
+      "shard": 2,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-716200f4d26d68485110",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "375 en login: local layout and reachable controls",
+      "shard": 2,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-94099a92872b1d98ef3b",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "375 en form: local layout and reachable controls",
+      "shard": 2,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-b9eb451667ccbfd87ed2",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "375 en code: local layout and reachable controls",
+      "shard": 2,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-03e5250e4e75dd4f78c6",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "375 en verified: local layout and reachable controls",
+      "shard": 2,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-18907f01d646e5e10549",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "375 en profile: local layout and reachable controls",
+      "shard": 2,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-945daabe4bebf4ca02e7",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "375 en weather: local layout and reachable controls",
+      "shard": 2,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-5e22c6ee543ad879be7f",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "375 en home: local layout and reachable controls",
+      "shard": 2,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-43cf1ffe9f7c9f140c49",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "375 en plaza: local layout and reachable controls",
+      "shard": 2,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-1dc145692406685a5baa",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "375 en messages: local layout and reachable controls",
+      "shard": 2,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-45fcaeeb90da7ad20560",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "375 en me: local layout and reachable controls",
+      "shard": 2,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-a3940f01a11745935c61",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "375 en settings: local layout and reachable controls",
+      "shard": 2,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-3ee33bab46ee1fcdfa7a",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "375 en terms: local layout and reachable controls",
+      "shard": 2,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-d1ace0cb4a22147de0ca",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "375 en privacy: local layout and reachable controls",
+      "shard": 2,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-c94785d3851a5ae69928",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "375 en moment: local layout and reachable controls",
+      "shard": 2,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-a3bcde389d2f10e6b2e1",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "375 en momentPoll: local layout and reachable controls",
+      "shard": 2,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-71467fc23770b32e6af6",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "375 en room: local layout and reachable controls",
+      "shard": 2,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-82f5e79ddd1aee910683",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "375 en search: local layout and reachable controls",
+      "shard": 2,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-e3c169621ff0aa17fb34",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "375 en searchResults: local layout and reachable controls",
+      "shard": 2,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-e19f1c95aab62cb65cf8",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "375 en searchEmpty: local layout and reachable controls",
+      "shard": 2,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-1dad4ec3dd48142e2ddc",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "375 en mindTests: local layout and reachable controls",
+      "shard": 2,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-b700c76c67416a67d9c3",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "375 en mindQuestions: local layout and reachable controls",
+      "shard": 2,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-9afbda954b4a688100f3",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "375 en mindResult: local layout and reachable controls",
+      "shard": 2,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-daca075582ae1e5f36bb",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "375 en mindRooms: local layout and reachable controls",
+      "shard": 2,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-150724b5729ff188e29c",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "375 th welcome: local layout and reachable controls",
+      "shard": 2,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-740bae3828e5a6be6bfc",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "375 th eula: local layout and reachable controls",
+      "shard": 2,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-4e09a2515afc256e119f",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "375 th login: local layout and reachable controls",
+      "shard": 2,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-6515604cf6c7d1085005",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "375 th form: local layout and reachable controls",
+      "shard": 3,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-82b6facf9468727a2c03",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "375 th code: local layout and reachable controls",
+      "shard": 3,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-24bfe5f8cfcb88f3652a",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "375 th verified: local layout and reachable controls",
+      "shard": 3,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-864de4d04bb52f9ea26e",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "375 th profile: local layout and reachable controls",
+      "shard": 3,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-d393f3a7b5d4e00d6fb4",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "375 th weather: local layout and reachable controls",
+      "shard": 3,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-279322630b1b35f6b1c7",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "375 th home: local layout and reachable controls",
+      "shard": 3,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-9b4d9fa1654178155588",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "375 th plaza: local layout and reachable controls",
+      "shard": 3,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-fadc784ec00ad636883a",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "375 th messages: local layout and reachable controls",
+      "shard": 3,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-aba3a2b4a7b432e726c3",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "375 th me: local layout and reachable controls",
+      "shard": 3,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-82dda3d801b8cd890e77",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "375 th settings: local layout and reachable controls",
+      "shard": 3,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-3517d78f08715d25b3a6",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "375 th terms: local layout and reachable controls",
+      "shard": 3,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-85ae2d8e24cddb0b3175",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "375 th privacy: local layout and reachable controls",
+      "shard": 3,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-a32ef683abf911cc7d49",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "375 th moment: local layout and reachable controls",
+      "shard": 3,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-7db5da408a644be2e46d",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "375 th momentPoll: local layout and reachable controls",
+      "shard": 3,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-01e3ac8068bb657e29de",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "375 th room: local layout and reachable controls",
+      "shard": 3,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-63361b8d421c2c9053ec",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "375 th search: local layout and reachable controls",
+      "shard": 3,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-68e34359eea8d42c3fe3",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "375 th searchResults: local layout and reachable controls",
+      "shard": 3,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-ba9fa54b409dc2c8d3ce",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "375 th searchEmpty: local layout and reachable controls",
+      "shard": 3,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-ab0b62753dab29fef532",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "375 th mindTests: local layout and reachable controls",
+      "shard": 3,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-e50900a90e4d03fe7c56",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "375 th mindQuestions: local layout and reachable controls",
+      "shard": 3,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-5ebd0655b1f2a26239ee",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "375 th mindResult: local layout and reachable controls",
+      "shard": 3,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-e9a235a0e878cbafffcf",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "375 th mindRooms: local layout and reachable controls",
+      "shard": 3,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-a60a32ac038a0b150439",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "390 en welcome: local layout and reachable controls",
+      "shard": 3,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-89ef8f8337a0f84e2122",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "390 en eula: local layout and reachable controls",
+      "shard": 3,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-00a61537c1f93024b00e",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "390 en login: local layout and reachable controls",
+      "shard": 3,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-c20c82bb3e903c478799",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "390 en form: local layout and reachable controls",
+      "shard": 3,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-e3bd2f558f2e98a22647",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "390 en code: local layout and reachable controls",
+      "shard": 3,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-e5cf4c8884d1f2854584",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "390 en verified: local layout and reachable controls",
+      "shard": 3,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-28b4c821fa1a5622fdd1",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "390 en profile: local layout and reachable controls",
+      "shard": 3,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-755b20e4f97bc112483a",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "390 en weather: local layout and reachable controls",
+      "shard": 3,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-5565ce01fe15c2e3f34a",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "390 en home: local layout and reachable controls",
+      "shard": 3,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-938ce6e2bea4989bed5d",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "390 en plaza: local layout and reachable controls",
+      "shard": 3,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-c2702e38abddff4b3842",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "390 en messages: local layout and reachable controls",
+      "shard": 3,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-7683244a83456d4cd68a",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "390 en me: local layout and reachable controls",
+      "shard": 3,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-169e5646dd99ba79b0e2",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "390 en settings: local layout and reachable controls",
+      "shard": 3,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-4a4174706648246dfdb6",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "390 en terms: local layout and reachable controls",
+      "shard": 3,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-1326c904fb4b3d08cd31",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "390 en privacy: local layout and reachable controls",
+      "shard": 3,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-a8aa29e9ea17b93d9973",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "390 en moment: local layout and reachable controls",
+      "shard": 3,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-ff69cadbc884adb769e5",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "390 en momentPoll: local layout and reachable controls",
+      "shard": 3,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-f5db050c2679c8a6b72f",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "390 en room: local layout and reachable controls",
+      "shard": 3,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-1ad1d93d175a7e905373",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "390 en search: local layout and reachable controls",
+      "shard": 3,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-fa165a679a537b77d650",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "390 en searchResults: local layout and reachable controls",
+      "shard": 3,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-f27430f0cedaf76661d1",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "390 en searchEmpty: local layout and reachable controls",
+      "shard": 3,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-ddd8351c24c60de5f55a",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "390 en mindTests: local layout and reachable controls",
+      "shard": 3,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-50ba321f2803eeabe1a0",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "390 en mindQuestions: local layout and reachable controls",
+      "shard": 3,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-36270ada9384ed87e8c0",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "390 en mindResult: local layout and reachable controls",
+      "shard": 3,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-603ab7c207220c2d9775",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "390 en mindRooms: local layout and reachable controls",
+      "shard": 3,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-30a29fd50c137cd43b4c",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "390 th welcome: local layout and reachable controls",
+      "shard": 3,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-a8b8e6a14bee70d6e7a7",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "390 th eula: local layout and reachable controls",
+      "shard": 3,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-421d80bef97c00fe0de5",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "390 th login: local layout and reachable controls",
+      "shard": 3,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-60cfa2334b50a7783110",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "390 th form: local layout and reachable controls",
+      "shard": 4,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-668dc24a6ae139277b9d",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "390 th code: local layout and reachable controls",
+      "shard": 4,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-0bd57dc51148cf4ecbf9",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "390 th verified: local layout and reachable controls",
+      "shard": 4,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-51bd94992c0d2e9b654e",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "390 th profile: local layout and reachable controls",
+      "shard": 4,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-b752be1e046471c68a41",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "390 th weather: local layout and reachable controls",
+      "shard": 4,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-0dddc24f947cc9039e8a",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "390 th home: local layout and reachable controls",
+      "shard": 4,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-50667fb8da62b5ba94df",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "390 th plaza: local layout and reachable controls",
+      "shard": 4,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-b488313cac077cb205e3",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "390 th messages: local layout and reachable controls",
+      "shard": 4,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-cb6b0679656aed22bad0",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "390 th me: local layout and reachable controls",
+      "shard": 4,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-24160f6382b28004aab7",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "390 th settings: local layout and reachable controls",
+      "shard": 4,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-558cd93bc10fe0bf6837",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "390 th terms: local layout and reachable controls",
+      "shard": 4,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-a314a01063814e1b7fec",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "390 th privacy: local layout and reachable controls",
+      "shard": 4,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-926fcfef51c4a8c953fb",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "390 th moment: local layout and reachable controls",
+      "shard": 4,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-b3dfb4858b650f48cec3",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "390 th momentPoll: local layout and reachable controls",
+      "shard": 4,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-4fd2ee6d4df9503720ae",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "390 th room: local layout and reachable controls",
+      "shard": 4,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-a8e271bbc6397604dd95",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "390 th search: local layout and reachable controls",
+      "shard": 4,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-e523f1a84c7bfd5b7f5b",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "390 th searchResults: local layout and reachable controls",
+      "shard": 4,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-308ced7b03d84685cd5d",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "390 th searchEmpty: local layout and reachable controls",
+      "shard": 4,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-3af627b0fd13ca15273e",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "390 th mindTests: local layout and reachable controls",
+      "shard": 4,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-6b0f362ad3551566ee70",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "390 th mindQuestions: local layout and reachable controls",
+      "shard": 4,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-00a839186058c10afbf4",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "390 th mindResult: local layout and reachable controls",
+      "shard": 4,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-00f5c4d4618d26ad77fb",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "390 th mindRooms: local layout and reachable controls",
+      "shard": 4,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-8c9778c70102115e4a88",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "430 en welcome: local layout and reachable controls",
+      "shard": 4,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-87b01d21311fe3dfd629",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "430 en eula: local layout and reachable controls",
+      "shard": 4,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-7a3e8323c1f557cbdf8c",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "430 en login: local layout and reachable controls",
+      "shard": 4,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-7e2e1539dabf652c73c8",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "430 en form: local layout and reachable controls",
+      "shard": 4,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-d0ebdb923f76f52fced1",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "430 en code: local layout and reachable controls",
+      "shard": 4,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-1e111450823f11a2d905",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "430 en verified: local layout and reachable controls",
+      "shard": 4,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-9777cd222bcee2b04246",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "430 en profile: local layout and reachable controls",
+      "shard": 4,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-8c035bf7e344a031bb00",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "430 en weather: local layout and reachable controls",
+      "shard": 4,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-655b5592effb352a8323",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "430 en home: local layout and reachable controls",
+      "shard": 4,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-d2abc56edd7cb57973e4",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "430 en plaza: local layout and reachable controls",
+      "shard": 4,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-4f02d4eceb84945cbba4",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "430 en messages: local layout and reachable controls",
+      "shard": 4,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-dc9350dad6d193b40f41",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "430 en me: local layout and reachable controls",
+      "shard": 4,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-3e37538a506bf5b47cea",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "430 en settings: local layout and reachable controls",
+      "shard": 4,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-7786d8c3797826144e71",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "430 en terms: local layout and reachable controls",
+      "shard": 4,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-8c806f9108e6b87a31df",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "430 en privacy: local layout and reachable controls",
+      "shard": 4,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-46a2a8eb8b987bee9d2b",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "430 en moment: local layout and reachable controls",
+      "shard": 4,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-d2790f2da6e410bc03be",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "430 en momentPoll: local layout and reachable controls",
+      "shard": 4,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-d5e80d886917ad53a6eb",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "430 en room: local layout and reachable controls",
+      "shard": 4,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-e49d74bafe20faae470e",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "430 en search: local layout and reachable controls",
+      "shard": 4,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-780d4dbc9211b72bf86c",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "430 en searchResults: local layout and reachable controls",
+      "shard": 4,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-5ddef2a6037ca7733446",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "430 en searchEmpty: local layout and reachable controls",
+      "shard": 4,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-febc203694666348e7cc",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "430 en mindTests: local layout and reachable controls",
+      "shard": 4,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-f8dc7c5c983a0fbd30b7",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "430 en mindQuestions: local layout and reachable controls",
+      "shard": 4,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-e9c7cace16d57d88db3c",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "430 en mindResult: local layout and reachable controls",
+      "shard": 4,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-8a878654b40988636339",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "430 en mindRooms: local layout and reachable controls",
+      "shard": 4,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-4d0cc0a4cf68826fd38f",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "430 th welcome: local layout and reachable controls",
+      "shard": 4,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-0f8c0cabf43ea4976cac",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "430 th eula: local layout and reachable controls",
+      "shard": 4,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-d53a498686476b1e750c",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "430 th login: local layout and reachable controls",
+      "shard": 4,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-829aafd390c694bc057e",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "430 th form: local layout and reachable controls",
+      "shard": 5,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-d9a03952f8dfac48c5d0",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "430 th code: local layout and reachable controls",
+      "shard": 5,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-5b83d17680b53df17c92",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "430 th verified: local layout and reachable controls",
+      "shard": 5,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-816f0683c4f8d135db61",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "430 th profile: local layout and reachable controls",
+      "shard": 5,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-098d85f8ae9dc76d0331",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "430 th weather: local layout and reachable controls",
+      "shard": 5,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-57d46f620cd3dedfc119",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "430 th home: local layout and reachable controls",
+      "shard": 5,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-0d92af1efa89ed5eda52",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "430 th plaza: local layout and reachable controls",
+      "shard": 5,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-886c4fb98a077b1bce33",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "430 th messages: local layout and reachable controls",
+      "shard": 5,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-6aea6bd86e941bcc68a3",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "430 th me: local layout and reachable controls",
+      "shard": 5,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-d568e1bd6218ae8ee823",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "430 th settings: local layout and reachable controls",
+      "shard": 5,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-cbe76dc11d999fc559b5",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "430 th terms: local layout and reachable controls",
+      "shard": 5,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-e1891d77145301589f27",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "430 th privacy: local layout and reachable controls",
+      "shard": 5,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-82a72b4bd6189cef917a",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "430 th moment: local layout and reachable controls",
+      "shard": 5,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-55196e0c088d6ebb03d5",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "430 th momentPoll: local layout and reachable controls",
+      "shard": 5,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-e1be5aeffd9d29713b2d",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "430 th room: local layout and reachable controls",
+      "shard": 5,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-9e727e7336f8e0e23f0e",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "430 th search: local layout and reachable controls",
+      "shard": 5,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-6e1f1fcf2f5fb21f94b3",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "430 th searchResults: local layout and reachable controls",
+      "shard": 5,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-4524df12b251530428c4",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "430 th searchEmpty: local layout and reachable controls",
+      "shard": 5,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-e140aed9e44cec171808",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "430 th mindTests: local layout and reachable controls",
+      "shard": 5,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-c98b7ce232b6a831f2b5",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "430 th mindQuestions: local layout and reachable controls",
+      "shard": 5,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-5b304e3f9f1d9664fd21",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "430 th mindResult: local layout and reachable controls",
+      "shard": 5,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-3047109fd84828786d58",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "430 th mindRooms: local layout and reachable controls",
+      "shard": 5,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-f169dca717ca15d2f841",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "native bridge missing fails visibly without creating an account",
+      "shard": 5,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-eaa1d073a4dc4fceaacf",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "pointer move, cancel and lost capture never activate; a real tap activates once",
+      "shard": 5,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-75a3155664cbc9a16a3f",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "inputs retain selection and editing; images and ordinary text selection disabled",
+      "shard": 5,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-b357c71c3b36ab5b8e88",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "reactive answer DTO crosses native-style marshalling and advances",
+      "shard": 5,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-cc232d34867c05cc1bfd",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "adult checkbox and policy links have separate touch targets",
+      "shard": 5,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "9f98fd8c8d1538f5ebbb-c5d1cce14b5a61182204",
+      "projectId": "",
+      "file": "layout.spec.ts",
+      "title": "a button preserves editable focus through pointerdown and submits on pointerup",
+      "shard": 5,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "a0ab2a895e3b282d42b4-bd7c29d0f6a55dd7abef",
+      "projectId": "",
+      "file": "moment-keyboard.spec.ts",
+      "title": "320 en text: safe detail chrome, keyboard, scroll and editing",
+      "shard": 5,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "a0ab2a895e3b282d42b4-005027926a4c5d8ef1bf",
+      "projectId": "",
+      "file": "moment-keyboard.spec.ts",
+      "title": "320 en photo: safe detail chrome, keyboard, scroll and editing",
+      "shard": 5,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "a0ab2a895e3b282d42b4-019a9c24a026d49697e7",
+      "projectId": "",
+      "file": "moment-keyboard.spec.ts",
+      "title": "320 en poll: safe detail chrome, keyboard, scroll and editing",
+      "shard": 5,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "a0ab2a895e3b282d42b4-5857179350bd8f2229db",
+      "projectId": "",
+      "file": "moment-keyboard.spec.ts",
+      "title": "320 th text: safe detail chrome, keyboard, scroll and editing",
+      "shard": 5,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "a0ab2a895e3b282d42b4-3c698094d0309e7a7931",
+      "projectId": "",
+      "file": "moment-keyboard.spec.ts",
+      "title": "320 th photo: safe detail chrome, keyboard, scroll and editing",
+      "shard": 5,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "a0ab2a895e3b282d42b4-b57c091fbbf3b2c7b215",
+      "projectId": "",
+      "file": "moment-keyboard.spec.ts",
+      "title": "320 th poll: safe detail chrome, keyboard, scroll and editing",
+      "shard": 5,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "a0ab2a895e3b282d42b4-ef7693c1e0ba0410c380",
+      "projectId": "",
+      "file": "moment-keyboard.spec.ts",
+      "title": "375 en text: safe detail chrome, keyboard, scroll and editing",
+      "shard": 5,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "a0ab2a895e3b282d42b4-1a2cba14878b9cc820c6",
+      "projectId": "",
+      "file": "moment-keyboard.spec.ts",
+      "title": "375 en photo: safe detail chrome, keyboard, scroll and editing",
+      "shard": 5,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "a0ab2a895e3b282d42b4-9e1f85cd891b4fd422f0",
+      "projectId": "",
+      "file": "moment-keyboard.spec.ts",
+      "title": "375 en poll: safe detail chrome, keyboard, scroll and editing",
+      "shard": 5,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "a0ab2a895e3b282d42b4-a160b3be58d8b3ce46df",
+      "projectId": "",
+      "file": "moment-keyboard.spec.ts",
+      "title": "375 th text: safe detail chrome, keyboard, scroll and editing",
+      "shard": 5,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "a0ab2a895e3b282d42b4-46488229142017804846",
+      "projectId": "",
+      "file": "moment-keyboard.spec.ts",
+      "title": "375 th photo: safe detail chrome, keyboard, scroll and editing",
+      "shard": 5,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "a0ab2a895e3b282d42b4-0f7c117cc7d2d66ed16e",
+      "projectId": "",
+      "file": "moment-keyboard.spec.ts",
+      "title": "375 th poll: safe detail chrome, keyboard, scroll and editing",
+      "shard": 5,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "a0ab2a895e3b282d42b4-46605548f9d1a75cb304",
+      "projectId": "",
+      "file": "moment-keyboard.spec.ts",
+      "title": "390 en text: safe detail chrome, keyboard, scroll and editing",
+      "shard": 5,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "a0ab2a895e3b282d42b4-eab36e3a7f3a5a7efac2",
+      "projectId": "",
+      "file": "moment-keyboard.spec.ts",
+      "title": "390 en photo: safe detail chrome, keyboard, scroll and editing",
+      "shard": 5,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "a0ab2a895e3b282d42b4-310a0ac3dcc1e029502f",
+      "projectId": "",
+      "file": "moment-keyboard.spec.ts",
+      "title": "390 en poll: safe detail chrome, keyboard, scroll and editing",
+      "shard": 5,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "a0ab2a895e3b282d42b4-e48a6b3f7e0dd2fa595e",
+      "projectId": "",
+      "file": "moment-keyboard.spec.ts",
+      "title": "390 th text: safe detail chrome, keyboard, scroll and editing",
+      "shard": 5,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "a0ab2a895e3b282d42b4-51fbd126e36d4560c31a",
+      "projectId": "",
+      "file": "moment-keyboard.spec.ts",
+      "title": "390 th photo: safe detail chrome, keyboard, scroll and editing",
+      "shard": 5,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "a0ab2a895e3b282d42b4-126a875e59075c0e19f8",
+      "projectId": "",
+      "file": "moment-keyboard.spec.ts",
+      "title": "390 th poll: safe detail chrome, keyboard, scroll and editing",
+      "shard": 5,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "a0ab2a895e3b282d42b4-2f6beede8bfa6376fba1",
+      "projectId": "",
+      "file": "moment-keyboard.spec.ts",
+      "title": "430 en text: safe detail chrome, keyboard, scroll and editing",
+      "shard": 5,
+      "status": "unexpected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "failed"
+      ]
+    },
+    {
+      "id": "a0ab2a895e3b282d42b4-70085ce6cba953f59366",
+      "projectId": "",
+      "file": "moment-keyboard.spec.ts",
+      "title": "430 en photo: safe detail chrome, keyboard, scroll and editing",
+      "shard": 5,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "a0ab2a895e3b282d42b4-56e2019db70a03a756a4",
+      "projectId": "",
+      "file": "moment-keyboard.spec.ts",
+      "title": "430 en poll: safe detail chrome, keyboard, scroll and editing",
+      "shard": 5,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "a0ab2a895e3b282d42b4-990f3bd147d0161a99a3",
+      "projectId": "",
+      "file": "moment-keyboard.spec.ts",
+      "title": "430 th text: safe detail chrome, keyboard, scroll and editing",
+      "shard": 5,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "a0ab2a895e3b282d42b4-988deaa4702455453ab1",
+      "projectId": "",
+      "file": "moment-keyboard.spec.ts",
+      "title": "430 th photo: safe detail chrome, keyboard, scroll and editing",
+      "shard": 6,
+      "status": "unexpected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "failed"
+      ]
+    },
+    {
+      "id": "a0ab2a895e3b282d42b4-fd582043a4afd4c3f99e",
+      "projectId": "",
+      "file": "moment-keyboard.spec.ts",
+      "title": "430 th poll: safe detail chrome, keyboard, scroll and editing",
+      "shard": 6,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "a0ab2a895e3b282d42b4-01e3195e4a5aa5bbada0",
+      "projectId": "",
+      "file": "moment-keyboard.spec.ts",
+      "title": "en: send after a pending draft failure saves once and clears stale failure feedback",
+      "shard": 6,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "a0ab2a895e3b282d42b4-cda89977b739746b586f",
+      "projectId": "",
+      "file": "moment-keyboard.spec.ts",
+      "title": "en: uncertain draft exposes reconciliation without replaying a possibly saved write",
+      "shard": 6,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "a0ab2a895e3b282d42b4-66a12c1b77b099cf1402",
+      "projectId": "",
+      "file": "moment-keyboard.spec.ts",
+      "title": "en: navigation cancel feedback keeps editor and retry reachable",
+      "shard": 6,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "a0ab2a895e3b282d42b4-b682321e325f857c5049",
+      "projectId": "",
+      "file": "moment-keyboard.spec.ts",
+      "title": "en: failed draft blocks leaving, retains input and retries before returning",
+      "shard": 6,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "a0ab2a895e3b282d42b4-29d306c5f07e1da0d8b7",
+      "projectId": "",
+      "file": "moment-keyboard.spec.ts",
+      "title": "en: latest reply draft survives leaving while an earlier write is pending",
+      "shard": 6,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "a0ab2a895e3b282d42b4-f79a91f8dbf1a6a070e0",
+      "projectId": "",
+      "file": "moment-keyboard.spec.ts",
+      "title": "en: leaving a detail cleans up a pending blank gesture before another input opens",
+      "shard": 6,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "a0ab2a895e3b282d42b4-b2a6a6d86e09c9dde86b",
+      "projectId": "",
+      "file": "moment-keyboard.spec.ts",
+      "title": "th: send after a pending draft failure saves once and clears stale failure feedback",
+      "shard": 6,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "a0ab2a895e3b282d42b4-4ac314d983eb3b5ae60b",
+      "projectId": "",
+      "file": "moment-keyboard.spec.ts",
+      "title": "th: uncertain draft exposes reconciliation without replaying a possibly saved write",
+      "shard": 6,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "a0ab2a895e3b282d42b4-722d1b910c2acc868dc2",
+      "projectId": "",
+      "file": "moment-keyboard.spec.ts",
+      "title": "th: navigation cancel feedback keeps editor and retry reachable",
+      "shard": 6,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "a0ab2a895e3b282d42b4-c1c7f25d6f84b94899d2",
+      "projectId": "",
+      "file": "moment-keyboard.spec.ts",
+      "title": "th: failed draft blocks leaving, retains input and retries before returning",
+      "shard": 6,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "a0ab2a895e3b282d42b4-7d9e945c5d8c01db25cf",
+      "projectId": "",
+      "file": "moment-keyboard.spec.ts",
+      "title": "th: latest reply draft survives leaving while an earlier write is pending",
+      "shard": 6,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "a0ab2a895e3b282d42b4-adb901a76b7832d516b1",
+      "projectId": "",
+      "file": "moment-keyboard.spec.ts",
+      "title": "th: leaving a detail cleans up a pending blank gesture before another input opens",
+      "shard": 6,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "a0ab2a895e3b282d42b4-f5817ad8c74d77e8e013",
+      "projectId": "",
+      "file": "moment-keyboard.spec.ts",
+      "title": "en: failed reply keeps input and error controls within the safe viewport; retry saves once",
+      "shard": 6,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "a0ab2a895e3b282d42b4-f6e3366b0f402ca386a5",
+      "projectId": "",
+      "file": "moment-keyboard.spec.ts",
+      "title": "th: failed reply keeps input and error controls within the safe viewport; retry saves once",
+      "shard": 6,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "083c7a658a9760177827-f05f217cf3641c291d3b",
+      "projectId": "",
+      "file": "moment-layout.spec.ts",
+      "title": "en text: reply design baseline at 375 by 812",
+      "shard": 6,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "083c7a658a9760177827-120937b6b22433491e09",
+      "projectId": "",
+      "file": "moment-layout.spec.ts",
+      "title": "en photo: reply design baseline at 375 by 812",
+      "shard": 6,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "083c7a658a9760177827-10ab7de6949bf9da078d",
+      "projectId": "",
+      "file": "moment-layout.spec.ts",
+      "title": "en poll: reply design baseline at 375 by 812",
+      "shard": 6,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "083c7a658a9760177827-ef146eba76ba079328ac",
+      "projectId": "",
+      "file": "moment-layout.spec.ts",
+      "title": "th text: reply design baseline at 375 by 812",
+      "shard": 6,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "083c7a658a9760177827-59d073030fc3a3ea9340",
+      "projectId": "",
+      "file": "moment-layout.spec.ts",
+      "title": "th photo: reply design baseline at 375 by 812",
+      "shard": 6,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "083c7a658a9760177827-5aee91aad1078718a52a",
+      "projectId": "",
+      "file": "moment-layout.spec.ts",
+      "title": "th poll: reply design baseline at 375 by 812",
+      "shard": 6,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "083c7a658a9760177827-b12d25ea106eb2a841d0",
+      "projectId": "",
+      "file": "moment-layout.spec.ts",
+      "title": "320 en text: reply design metrics and contained viewport",
+      "shard": 6,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "083c7a658a9760177827-ca9ac017124c899b4f3c",
+      "projectId": "",
+      "file": "moment-layout.spec.ts",
+      "title": "320 en photo: reply design metrics and contained viewport",
+      "shard": 6,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "083c7a658a9760177827-66bc369ce0014819d6e5",
+      "projectId": "",
+      "file": "moment-layout.spec.ts",
+      "title": "320 en poll: reply design metrics and contained viewport",
+      "shard": 6,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "083c7a658a9760177827-ea216366ae18f1091e18",
+      "projectId": "",
+      "file": "moment-layout.spec.ts",
+      "title": "320 th text: reply design metrics and contained viewport",
+      "shard": 6,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "083c7a658a9760177827-5936a80ba8b52ec4c2cf",
+      "projectId": "",
+      "file": "moment-layout.spec.ts",
+      "title": "320 th photo: reply design metrics and contained viewport",
+      "shard": 6,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "083c7a658a9760177827-c0216058c51124ea24b9",
+      "projectId": "",
+      "file": "moment-layout.spec.ts",
+      "title": "320 th poll: reply design metrics and contained viewport",
+      "shard": 6,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "083c7a658a9760177827-25fa31494bb8b05c6b1a",
+      "projectId": "",
+      "file": "moment-layout.spec.ts",
+      "title": "375 en text: reply design metrics and contained viewport",
+      "shard": 6,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "083c7a658a9760177827-348441123480c64ada5f",
+      "projectId": "",
+      "file": "moment-layout.spec.ts",
+      "title": "375 en photo: reply design metrics and contained viewport",
+      "shard": 6,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "083c7a658a9760177827-71035b242c82b515a692",
+      "projectId": "",
+      "file": "moment-layout.spec.ts",
+      "title": "375 en poll: reply design metrics and contained viewport",
+      "shard": 6,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "083c7a658a9760177827-9f37e412e647e7721820",
+      "projectId": "",
+      "file": "moment-layout.spec.ts",
+      "title": "375 th text: reply design metrics and contained viewport",
+      "shard": 6,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "083c7a658a9760177827-bffe9ea3d1db84f9645c",
+      "projectId": "",
+      "file": "moment-layout.spec.ts",
+      "title": "375 th photo: reply design metrics and contained viewport",
+      "shard": 6,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "083c7a658a9760177827-dd797d74b7b2c4954c41",
+      "projectId": "",
+      "file": "moment-layout.spec.ts",
+      "title": "375 th poll: reply design metrics and contained viewport",
+      "shard": 6,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "083c7a658a9760177827-633d107be802ac22f20a",
+      "projectId": "",
+      "file": "moment-layout.spec.ts",
+      "title": "390 en text: reply design metrics and contained viewport",
+      "shard": 6,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "083c7a658a9760177827-82d39b22c455c30fe279",
+      "projectId": "",
+      "file": "moment-layout.spec.ts",
+      "title": "390 en photo: reply design metrics and contained viewport",
+      "shard": 6,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "083c7a658a9760177827-e5a44fc244edfd766843",
+      "projectId": "",
+      "file": "moment-layout.spec.ts",
+      "title": "390 en poll: reply design metrics and contained viewport",
+      "shard": 6,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "083c7a658a9760177827-390a59899f979b6882db",
+      "projectId": "",
+      "file": "moment-layout.spec.ts",
+      "title": "390 th text: reply design metrics and contained viewport",
+      "shard": 6,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "083c7a658a9760177827-234542bef58b20022f9f",
+      "projectId": "",
+      "file": "moment-layout.spec.ts",
+      "title": "390 th photo: reply design metrics and contained viewport",
+      "shard": 6,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "083c7a658a9760177827-693836d15df93f562072",
+      "projectId": "",
+      "file": "moment-layout.spec.ts",
+      "title": "390 th poll: reply design metrics and contained viewport",
+      "shard": 6,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "083c7a658a9760177827-beda67e8b17afc70e4ad",
+      "projectId": "",
+      "file": "moment-layout.spec.ts",
+      "title": "430 en text: reply design metrics and contained viewport",
+      "shard": 6,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "083c7a658a9760177827-c3440f3d3a2150cca8c3",
+      "projectId": "",
+      "file": "moment-layout.spec.ts",
+      "title": "430 en photo: reply design metrics and contained viewport",
+      "shard": 6,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "083c7a658a9760177827-6deb7ebf5a13baad58df",
+      "projectId": "",
+      "file": "moment-layout.spec.ts",
+      "title": "430 en poll: reply design metrics and contained viewport",
+      "shard": 6,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "083c7a658a9760177827-6210620233e0ab6bff60",
+      "projectId": "",
+      "file": "moment-layout.spec.ts",
+      "title": "430 th text: reply design metrics and contained viewport",
+      "shard": 6,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "083c7a658a9760177827-5c7b8241ddaba2bb82b9",
+      "projectId": "",
+      "file": "moment-layout.spec.ts",
+      "title": "430 th photo: reply design metrics and contained viewport",
+      "shard": 6,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "083c7a658a9760177827-344399e52a8b801ab435",
+      "projectId": "",
+      "file": "moment-layout.spec.ts",
+      "title": "430 th poll: reply design metrics and contained viewport",
+      "shard": 6,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "8bc1e6b812cd28d032a6-141a99d1c695bd9b76d6",
+      "projectId": "",
+      "file": "photos-business.spec.ts",
+      "title": "photo-only publication keeps stable order, draft recovery, original input and one receipt",
+      "shard": 6,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "8bc1e6b812cd28d032a6-84371f63d459b08b9c05",
+      "projectId": "",
+      "file": "photos-business.spec.ts",
+      "title": "missing, foreign, oversized and malformed imports never replace a valid poll",
+      "shard": 6,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "8bc1e6b812cd28d032a6-8320d8536301fd63b8c1",
+      "projectId": "",
+      "file": "photos-business.spec.ts",
+      "title": "failed replacement and failed publication preserve the previous attachment transaction",
+      "shard": 6,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "8bc1e6b812cd28d032a6-fab86091755276d36adf",
+      "projectId": "",
+      "file": "photos-business.spec.ts",
+      "title": "a missing persisted file blocks publication but can be removed without losing other input",
+      "shard": 6,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "8bc1e6b812cd28d032a6-10c0f59ac250010b8d1a",
+      "projectId": "",
+      "file": "photos-business.spec.ts",
+      "title": "removing the last photo keeps body/topic and requires valid remaining content",
+      "shard": 7,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "60cde83205b914ba32dc-f36f15a493b9eb00fdb4",
+      "projectId": "",
+      "file": "photos-ui.spec.ts",
+      "title": "320 en photos select, order, preview, remove and publish",
+      "shard": 7,
+      "status": "unexpected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "timedOut"
+      ]
+    },
+    {
+      "id": "60cde83205b914ba32dc-57e50e91a4743618c036",
+      "projectId": "",
+      "file": "photos-ui.spec.ts",
+      "title": "320 th photos select, order, preview, remove and publish",
+      "shard": 7,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "60cde83205b914ba32dc-f4a635e5347d7862031d",
+      "projectId": "",
+      "file": "photos-ui.spec.ts",
+      "title": "375 en photos select, order, preview, remove and publish",
+      "shard": 7,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "60cde83205b914ba32dc-2c135530133f79544581",
+      "projectId": "",
+      "file": "photos-ui.spec.ts",
+      "title": "375 th photos select, order, preview, remove and publish",
+      "shard": 7,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "60cde83205b914ba32dc-3929c3fc981de9d77949",
+      "projectId": "",
+      "file": "photos-ui.spec.ts",
+      "title": "390 en photos select, order, preview, remove and publish",
+      "shard": 7,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "60cde83205b914ba32dc-1b793fec83445a66a274",
+      "projectId": "",
+      "file": "photos-ui.spec.ts",
+      "title": "390 th photos select, order, preview, remove and publish",
+      "shard": 7,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "60cde83205b914ba32dc-b782084a84e2627ac89f",
+      "projectId": "",
+      "file": "photos-ui.spec.ts",
+      "title": "430 en photos select, order, preview, remove and publish",
+      "shard": 7,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "60cde83205b914ba32dc-cd8d48d897ba879aa81c",
+      "projectId": "",
+      "file": "photos-ui.spec.ts",
+      "title": "430 th photos select, order, preview, remove and publish",
+      "shard": 7,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "60cde83205b914ba32dc-5081d9761cf9fa41cb1d",
+      "projectId": "",
+      "file": "photos-ui.spec.ts",
+      "title": "photo candidate cancel, failed replacement, retry and missing persisted file",
+      "shard": 7,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "60cde83205b914ba32dc-440df8e542366a56aeba",
+      "projectId": "",
+      "file": "photos-ui.spec.ts",
+      "title": "cancelled committed attachment save reconciles actual photos without restoring old poll",
+      "shard": 7,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "60cde83205b914ba32dc-dd00bafe96536d681726",
+      "projectId": "",
+      "file": "photos-ui.spec.ts",
+      "title": "cancelling native picker cleans up and leaves the original moment intact",
+      "shard": 7,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "60cde83205b914ba32dc-baa694084ca2f2cf716b",
+      "projectId": "",
+      "file": "photos-ui.spec.ts",
+      "title": "320 Thai six photos stay inside the strip and can be replaced only after confirmation",
+      "shard": 7,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "60cde83205b914ba32dc-ccba5689748f05ec739f",
+      "projectId": "",
+      "file": "photos-ui.spec.ts",
+      "title": "photo-only list retains a usable detail entry and cover preview",
+      "shard": 7,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "60cde83205b914ba32dc-f4cdd49159933983d105",
+      "projectId": "",
+      "file": "photos-ui.spec.ts",
+      "title": "en image read failure retries the actual thumbnail and keeps the draft",
+      "shard": 7,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "60cde83205b914ba32dc-09442b537a283c4101af",
+      "projectId": "",
+      "file": "photos-ui.spec.ts",
+      "title": "th image read failure retries the actual thumbnail and keeps the draft",
+      "shard": 7,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "ca0817c0ee3c69e00cc1-0668a9fe88579f418a82",
+      "projectId": "",
+      "file": "publishing-business.spec.ts",
+      "title": "publishing draft persists working selections separately, uses today only and preserves old schema",
+      "shard": 7,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "ca0817c0ee3c69e00cc1-97aaac460e8118a00f49",
+      "projectId": "",
+      "file": "publishing-business.spec.ts",
+      "title": "publishing rejects missing mood, blank topic-only body and over 500 graphemes",
+      "shard": 7,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "ca0817c0ee3c69e00cc1-d3bee83a90dd5342600f",
+      "projectId": "",
+      "file": "publishing-business.spec.ts",
+      "title": "poll rules and failed publication are atomic; end time is commit plus 24 hours",
+      "shard": 7,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "ca0817c0ee3c69e00cc1-c2d7209822d8bb4f0f50",
+      "projectId": "",
+      "file": "publishing-business.spec.ts",
+      "title": "parallel and cold submission creates one post; source/filter/offset and mine routes survive",
+      "shard": 7,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "ca0817c0ee3c69e00cc1-046e824b0aeffc92437f",
+      "projectId": "",
+      "file": "publishing-business.spec.ts",
+      "title": "failed saves retain inputs, failed finish retains receipt; stale submission cannot delete newer draft",
+      "shard": 7,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "ca0817c0ee3c69e00cc1-43e844205657958bbc52",
+      "projectId": "",
+      "file": "publishing-business.spec.ts",
+      "title": "account A/B independent drafts, explicit discard and language do not reset unrelated data",
+      "shard": 7,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "ca0817c0ee3c69e00cc1-0512ce35921f51e99ef0",
+      "projectId": "",
+      "file": "publishing-business.spec.ts",
+      "title": "feed chronology is independent of native account-merge row order",
+      "shard": 7,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "c1b028b94bfb79fa0ce1-850456c352be8596773b",
+      "projectId": "",
+      "file": "publishing-ui.spec.ts",
+      "title": "320 en publishing topic/poll/draft/keyboard closure",
+      "shard": 7,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "c1b028b94bfb79fa0ce1-5ef8f4133950ff7ffee7",
+      "projectId": "",
+      "file": "publishing-ui.spec.ts",
+      "title": "320 th publishing topic/poll/draft/keyboard closure",
+      "shard": 7,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "c1b028b94bfb79fa0ce1-a3b990d2c62c772b2064",
+      "projectId": "",
+      "file": "publishing-ui.spec.ts",
+      "title": "375 en publishing topic/poll/draft/keyboard closure",
+      "shard": 7,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "c1b028b94bfb79fa0ce1-f8e5ce1bb857ec082d33",
+      "projectId": "",
+      "file": "publishing-ui.spec.ts",
+      "title": "375 th publishing topic/poll/draft/keyboard closure",
+      "shard": 7,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "c1b028b94bfb79fa0ce1-caa6b5c11a59ea0fc130",
+      "projectId": "",
+      "file": "publishing-ui.spec.ts",
+      "title": "390 en publishing topic/poll/draft/keyboard closure",
+      "shard": 7,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "c1b028b94bfb79fa0ce1-f73992880210982992b7",
+      "projectId": "",
+      "file": "publishing-ui.spec.ts",
+      "title": "390 th publishing topic/poll/draft/keyboard closure",
+      "shard": 7,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "c1b028b94bfb79fa0ce1-1cd9791b848c82a9a5be",
+      "projectId": "",
+      "file": "publishing-ui.spec.ts",
+      "title": "430 en publishing topic/poll/draft/keyboard closure",
+      "shard": 7,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "c1b028b94bfb79fa0ce1-5f9394656563b1f07911",
+      "projectId": "",
+      "file": "publishing-ui.spec.ts",
+      "title": "430 th publishing topic/poll/draft/keyboard closure",
+      "shard": 7,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "c1b028b94bfb79fa0ce1-d53a43165fd215a6472e",
+      "projectId": "",
+      "file": "publishing-ui.spec.ts",
+      "title": "publishing write failure keeps input and retries once without false success",
+      "shard": 7,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "c1b028b94bfb79fa0ce1-027f29be7d17ca632bb5",
+      "projectId": "",
+      "file": "publishing-ui.spec.ts",
+      "title": "375x812 English Lanhu comparable publishing states",
+      "shard": 7,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "c60be36dadaf24e75fb7-5bcb6337e465c00db3f6",
+      "projectId": "",
+      "file": "rooms.spec.ts",
+      "title": "retired Bridge query limit still counts user-visible characters",
+      "shard": 7,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "c60be36dadaf24e75fb7-6c880b7cb1c7f724f7a2",
+      "projectId": "",
+      "file": "rooms.spec.ts",
+      "title": "Swift parity search \"  SMALL   STEPS CLUB \\n\"",
+      "shard": 7,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "c60be36dadaf24e75fb7-354415cb427127f4e194",
+      "projectId": "",
+      "file": "rooms.spec.ts",
+      "title": "Swift parity search \"ก้าวเล็ก\"",
+      "shard": 7,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "c60be36dadaf24e75fb7-9783cca87fc6a5966c2b",
+      "projectId": "",
+      "file": "rooms.spec.ts",
+      "title": "Swift parity search \"Quiet moments\"",
+      "shard": 7,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "c60be36dadaf24e75fb7-81e50d36b91709dbf478",
+      "projectId": "",
+      "file": "rooms.spec.ts",
+      "title": "Swift parity search \"ช่วงเวลาเงียบสงบ\"",
+      "shard": 7,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "c60be36dadaf24e75fb7-da7760d7d79931809b56",
+      "projectId": "",
+      "file": "rooms.spec.ts",
+      "title": "Swift parity search \"kind gesture\"",
+      "shard": 7,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "c60be36dadaf24e75fb7-cf0bc6bba06d82218f7c",
+      "projectId": "",
+      "file": "rooms.spec.ts",
+      "title": "Swift parity search \" \\n \"",
+      "shard": 7,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "c60be36dadaf24e75fb7-7c6ff404bdf21f56a543",
+      "projectId": "",
+      "file": "rooms.spec.ts",
+      "title": "Swift parity search \"wemua@gmail.com\"",
+      "shard": 7,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "c60be36dadaf24e75fb7-8e7ce9ff88e727851d51",
+      "projectId": "",
+      "file": "rooms.spec.ts",
+      "title": "Swift parity search \"Soft Cloud\"",
+      "shard": 7,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "c60be36dadaf24e75fb7-4cb4b6039d03dbabe31f",
+      "projectId": "",
+      "file": "rooms.spec.ts",
+      "title": "Swift parity search \"ไม่ตรงกับห้องใด\"",
+      "shard": 7,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "c60be36dadaf24e75fb7-acacce9748c86fbeea48",
+      "projectId": "",
+      "file": "rooms.spec.ts",
+      "title": "Swift parity search \"This week felt like\"",
+      "shard": 7,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "c60be36dadaf24e75fb7-3c9132afa2f87b733c06",
+      "projectId": "",
+      "file": "rooms.spec.ts",
+      "title": "Swift parity search \"thoughtful_talk\"",
+      "shard": 7,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "c60be36dadaf24e75fb7-b7e342676dfeafc56364",
+      "projectId": "",
+      "file": "rooms.spec.ts",
+      "title": "Swift parity search \"at_your_pace\"",
+      "shard": 7,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "c60be36dadaf24e75fb7-061764a76fcc9924398b",
+      "projectId": "",
+      "file": "rooms.spec.ts",
+      "title": "Swift parity search \"SUNSHINE\"",
+      "shard": 7,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "c60be36dadaf24e75fb7-c1d8ea6784251c08a94f",
+      "projectId": "",
+      "file": "rooms.spec.ts",
+      "title": "Swift parity search \"small steps\"",
+      "shard": 7,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "c60be36dadaf24e75fb7-774b2488c5f756284385",
+      "projectId": "",
+      "file": "rooms.spec.ts",
+      "title": "Swift parity search \"quietmoments\"",
+      "shard": 7,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "c60be36dadaf24e75fb7-80f1947de8701ab24fec",
+      "projectId": "",
+      "file": "rooms.spec.ts",
+      "title": "Swift parity search \"﻿small steps\"",
+      "shard": 7,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "c60be36dadaf24e75fb7-30eecfc227784a8d2da5",
+      "projectId": "",
+      "file": "rooms.spec.ts",
+      "title": "Swift parity search \"A Sky Full of Little Dreams\"",
+      "shard": 8,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "c60be36dadaf24e75fb7-c89150127cefb0d4a71d",
+      "projectId": "",
+      "file": "rooms.spec.ts",
+      "title": "Swift parity recommendation L []",
+      "shard": 8,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "c60be36dadaf24e75fb7-b2c866863e533a313cd1",
+      "projectId": "",
+      "file": "rooms.spec.ts",
+      "title": "Swift parity recommendation L [\"quiet_moments\"]",
+      "shard": 8,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "c60be36dadaf24e75fb7-02e15fb3d1090e975411",
+      "projectId": "",
+      "file": "rooms.spec.ts",
+      "title": "Swift parity recommendation L [\"small_wins\",\"small_steps\"]",
+      "shard": 8,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "c60be36dadaf24e75fb7-b14e62eee86b861a5d86",
+      "projectId": "",
+      "file": "rooms.spec.ts",
+      "title": "Swift parity recommendation L [\"quiet_moments\",\"quiet_moments\"]",
+      "shard": 8,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "c60be36dadaf24e75fb7-0c14981e5b41232468c4",
+      "projectId": "",
+      "file": "rooms.spec.ts",
+      "title": "Swift parity recommendation Q []",
+      "shard": 8,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "c60be36dadaf24e75fb7-fec2bef387db067d8e3b",
+      "projectId": "",
+      "file": "rooms.spec.ts",
+      "title": "Swift parity recommendation Q [\"quiet_moments\"]",
+      "shard": 8,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "c60be36dadaf24e75fb7-e5151e9ff9adcf1abe6b",
+      "projectId": "",
+      "file": "rooms.spec.ts",
+      "title": "Swift parity recommendation Q [\"small_wins\",\"small_steps\"]",
+      "shard": 8,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "c60be36dadaf24e75fb7-1c61a5058ce346c772f7",
+      "projectId": "",
+      "file": "rooms.spec.ts",
+      "title": "Swift parity recommendation Q [\"quiet_moments\",\"quiet_moments\"]",
+      "shard": 8,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "c60be36dadaf24e75fb7-b558f23453e790a9afbb",
+      "projectId": "",
+      "file": "rooms.spec.ts",
+      "title": "Swift parity recommendation S []",
+      "shard": 8,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "c60be36dadaf24e75fb7-1878f666a19905532fa8",
+      "projectId": "",
+      "file": "rooms.spec.ts",
+      "title": "Swift parity recommendation S [\"quiet_moments\"]",
+      "shard": 8,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "c60be36dadaf24e75fb7-cb786143adcd62556aee",
+      "projectId": "",
+      "file": "rooms.spec.ts",
+      "title": "Swift parity recommendation S [\"small_wins\",\"small_steps\"]",
+      "shard": 8,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "c60be36dadaf24e75fb7-8d6e762446d243671808",
+      "projectId": "",
+      "file": "rooms.spec.ts",
+      "title": "Swift parity recommendation S [\"quiet_moments\",\"quiet_moments\"]",
+      "shard": 8,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "c60be36dadaf24e75fb7-3337562af052dc2db652",
+      "projectId": "",
+      "file": "rooms.spec.ts",
+      "title": "Swift parity recommendation P []",
+      "shard": 8,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "c60be36dadaf24e75fb7-a7aed615c1986251c269",
+      "projectId": "",
+      "file": "rooms.spec.ts",
+      "title": "Swift parity recommendation P [\"quiet_moments\"]",
+      "shard": 8,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "c60be36dadaf24e75fb7-5d28c548be91752db96e",
+      "projectId": "",
+      "file": "rooms.spec.ts",
+      "title": "Swift parity recommendation P [\"small_wins\",\"small_steps\"]",
+      "shard": 8,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "c60be36dadaf24e75fb7-bd6437d4b96c9753f7ef",
+      "projectId": "",
+      "file": "rooms.spec.ts",
+      "title": "Swift parity recommendation P [\"quiet_moments\",\"quiet_moments\"]",
+      "shard": 8,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "c60be36dadaf24e75fb7-fd8a23bfda2945255e9f",
+      "projectId": "",
+      "file": "rooms.spec.ts",
+      "title": "empty metadata, browse-all, invalid metadata/result/test and account isolation",
+      "shard": 8,
+      "status": "expected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "passed"
+      ]
+    },
+    {
+      "id": "c60be36dadaf24e75fb7-860cfdde954f052dda9a",
+      "projectId": "",
+      "file": "rooms.spec.ts",
+      "title": "320 en: Vue search, clear, no match, shared room and return",
+      "shard": 8,
+      "status": "unexpected",
+      "expectedStatus": "passed",
+      "attempts": [
+        "timedOut"
+      ]
+    },
+    {
+      "id": "c60be36dadaf24e75fb7-a278329c54434dce4fff",
+      "projectId": "",
+      "file": "rooms.spec.ts",
+      "title": "320 th: Vue search, clear, no match, shared room and return",
+      "shard": 8,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "c60be36dadaf24e75fb7-ab2e8802f56f09ef55f8",
+      "projectId": "",
+      "file": "rooms.spec.ts",
+      "title": "375 en: Vue search, clear, no match, shared room and return",
+      "shard": 8,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "c60be36dadaf24e75fb7-d88b6ae67fe32548c33d",
+      "projectId": "",
+      "file": "rooms.spec.ts",
+      "title": "375 th: Vue search, clear, no match, shared room and return",
+      "shard": 8,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "c60be36dadaf24e75fb7-cd1a2a37073f81fe7f20",
+      "projectId": "",
+      "file": "rooms.spec.ts",
+      "title": "390 en: Vue search, clear, no match, shared room and return",
+      "shard": 8,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "c60be36dadaf24e75fb7-0e6e4e94d98a5a7f6b98",
+      "projectId": "",
+      "file": "rooms.spec.ts",
+      "title": "390 th: Vue search, clear, no match, shared room and return",
+      "shard": 8,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "c60be36dadaf24e75fb7-1e8db095b90efcc98187",
+      "projectId": "",
+      "file": "rooms.spec.ts",
+      "title": "430 en: Vue search, clear, no match, shared room and return",
+      "shard": 8,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "c60be36dadaf24e75fb7-fcfe715b742ce1efc448",
+      "projectId": "",
+      "file": "rooms.spec.ts",
+      "title": "430 th: Vue search, clear, no match, shared room and return",
+      "shard": 8,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "c60be36dadaf24e75fb7-9da773e58a6ee65d5d1c",
+      "projectId": "",
+      "file": "rooms.spec.ts",
+      "title": "Vue L recommendation uses native metadata and stable room IDs",
+      "shard": 8,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "c60be36dadaf24e75fb7-0a21633d292e0b563cc5",
+      "projectId": "",
+      "file": "rooms.spec.ts",
+      "title": "Vue Q recommendation uses native metadata and stable room IDs",
+      "shard": 8,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "c60be36dadaf24e75fb7-6e71028bea3dffeb8b74",
+      "projectId": "",
+      "file": "rooms.spec.ts",
+      "title": "Vue S recommendation uses native metadata and stable room IDs",
+      "shard": 8,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "c60be36dadaf24e75fb7-c7fe0fec6937f377c760",
+      "projectId": "",
+      "file": "rooms.spec.ts",
+      "title": "Vue P recommendation uses native metadata and stable room IDs",
+      "shard": 8,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "c60be36dadaf24e75fb7-d18b36593ee864365d9e",
+      "projectId": "",
+      "file": "rooms.spec.ts",
+      "title": "failed directory read keeps query and retry recovers without native search",
+      "shard": 8,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "c60be36dadaf24e75fb7-6a89ccfbe2d4d8554976",
+      "projectId": "",
+      "file": "rooms.spec.ts",
+      "title": "cancelled read does not mark data uncertain; a late completion cannot alter the next page",
+      "shard": 8,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "c60be36dadaf24e75fb7-6430e8919038dfad9f62",
+      "projectId": "",
+      "file": "rooms.spec.ts",
+      "title": "320 en: H2 focus, real topic chips and empty keyboard action",
+      "shard": 8,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "c60be36dadaf24e75fb7-a2a313ff1d2dd3a09363",
+      "projectId": "",
+      "file": "rooms.spec.ts",
+      "title": "320 th: H2 focus, real topic chips and empty keyboard action",
+      "shard": 8,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "c60be36dadaf24e75fb7-163caee9c76aff9e3709",
+      "projectId": "",
+      "file": "rooms.spec.ts",
+      "title": "375 en: H2 focus, real topic chips and empty keyboard action",
+      "shard": 8,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "c60be36dadaf24e75fb7-01cebf28afb23caea43b",
+      "projectId": "",
+      "file": "rooms.spec.ts",
+      "title": "375 th: H2 focus, real topic chips and empty keyboard action",
+      "shard": 8,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "c60be36dadaf24e75fb7-fe3d8d6a9d1398263d69",
+      "projectId": "",
+      "file": "rooms.spec.ts",
+      "title": "390 en: H2 focus, real topic chips and empty keyboard action",
+      "shard": 8,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "c60be36dadaf24e75fb7-d5724e8f8cde30041737",
+      "projectId": "",
+      "file": "rooms.spec.ts",
+      "title": "390 th: H2 focus, real topic chips and empty keyboard action",
+      "shard": 8,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "c60be36dadaf24e75fb7-d8fe8d51ebde4286848f",
+      "projectId": "",
+      "file": "rooms.spec.ts",
+      "title": "430 en: H2 focus, real topic chips and empty keyboard action",
+      "shard": 8,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "c60be36dadaf24e75fb7-23634fdb91b29b2ad336",
+      "projectId": "",
+      "file": "rooms.spec.ts",
+      "title": "430 th: H2 focus, real topic chips and empty keyboard action",
+      "shard": 8,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "c60be36dadaf24e75fb7-ba039e7eb76d5cb2db3b",
+      "projectId": "",
+      "file": "rooms.spec.ts",
+      "title": "H2 directory scroller restores the source offset after opening a room",
+      "shard": 8,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "c60be36dadaf24e75fb7-dcd0e65c203078d88143",
+      "projectId": "",
+      "file": "rooms.spec.ts",
+      "title": "H2 375px annotation anchors preserve L44/L45 geometry",
+      "shard": 8,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "c60be36dadaf24e75fb7-aa4377845f07e1e1aa74",
+      "projectId": "",
+      "file": "rooms.spec.ts",
+      "title": "320 en: search controls accept edge taps without moving their artwork",
+      "shard": 8,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "c60be36dadaf24e75fb7-0ad2da8f2696f055206a",
+      "projectId": "",
+      "file": "rooms.spec.ts",
+      "title": "320 th: search controls accept edge taps without moving their artwork",
+      "shard": 8,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "c60be36dadaf24e75fb7-acdde8c20cdda3c2127e",
+      "projectId": "",
+      "file": "rooms.spec.ts",
+      "title": "375 en: search controls accept edge taps without moving their artwork",
+      "shard": 8,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "c60be36dadaf24e75fb7-f0dab6f7bdeb18b61213",
+      "projectId": "",
+      "file": "rooms.spec.ts",
+      "title": "375 th: search controls accept edge taps without moving their artwork",
+      "shard": 8,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "c60be36dadaf24e75fb7-5aaf8959ecaea606f3f7",
+      "projectId": "",
+      "file": "rooms.spec.ts",
+      "title": "390 en: search controls accept edge taps without moving their artwork",
+      "shard": 8,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "c60be36dadaf24e75fb7-0955fbf50f47bb22040e",
+      "projectId": "",
+      "file": "rooms.spec.ts",
+      "title": "390 th: search controls accept edge taps without moving their artwork",
+      "shard": 8,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "c60be36dadaf24e75fb7-fcb90d5e7a7b6149131d",
+      "projectId": "",
+      "file": "rooms.spec.ts",
+      "title": "430 en: search controls accept edge taps without moving their artwork",
+      "shard": 8,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    },
+    {
+      "id": "c60be36dadaf24e75fb7-7d228e6641322296e382",
+      "projectId": "",
+      "file": "rooms.spec.ts",
+      "title": "430 th: search controls accept edge taps without moving their artwork",
+      "shard": 8,
+      "status": "skipped",
+      "expectedStatus": "passed",
+      "attempts": []
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+[
+  {
+    "id": "SkySunnyArt",
+    "source": "docs/verification/p4f-connections/ui/design/slices/hero-source-0.svg",
+    "method": "extract sole original embedded PNG bytes; no raster modification",
+    "sha256": "c6313c8979b1082cb1453fe2d7465e53fccf969576ea33a7204dddb1f589a8e9",
+    "matchesP5PoseExactly": false
+  },
+  {
+    "id": "SkyRainArt",
+    "source": "docs/verification/p4f-connections/ui/design/slices/hero-source-1.svg",
+    "method": "extract sole original embedded PNG bytes; no raster modification",
+    "sha256": "5d65e4b8f124fbc9b6912b9716b361a03b2ee818351600f602b2876e76381b7a",
+    "matchesP5PoseExactly": false
+  },
+  {
+    "id": "SkyMoonArt",
+    "source": "docs/verification/p4f-connections/ui/design/slices/hero-source-2.svg",
+    "method": "extract sole original embedded PNG bytes; no raster modification",
+    "sha256": "b5afc5b565242c9ceb0fc7ccd0a451b3a0a0014fbfc8d19567f33b86ebc67c0e",
+    "matchesP5PoseExactly": false
+  },
+  {
+    "id": "SkyCloudArt",
+    "source": "docs/verification/p4f-connections/ui/design/slices/hero-source-3.svg",
+    "method": "extract sole original embedded PNG bytes; no raster modification",
+    "sha256": "8db3174403825ff89af6d8e38571f8554b3c757087dd552afa031e19da1f784c",
+    "matchesP5PoseExactly": false
+  },
+  {
+    "id": "SkyCardBase",
+    "source": "docs/verification/p5a-sky-secrets/foundation/design/slices/L67-3.svg",
+    "sourceSHA256": "291b4b29d54c78e0f816b1cc8a864ddc44c4d0f152bb02ce0573d013c8ad2285",
+    "sha256": "0df5352b77bcafff880ffc4cd6285a5ea02054db6861a2ad0191ed1957539e15",
+    "removedOutlinedTextOnly": [
+      "A little wonder awaits"
+    ],
+    "replacement": "EN/TH HTML caption at original relative position; all original card vectors, brand outlines and gradient remain"
+  },
+  {
+    "id": "SkyDeckBase",
+    "source": "docs/verification/p5a-sky-secrets/foundation/design/slices/L67-2.svg",
+    "sourceSHA256": "64b91972963fe0aeb736e1c6bff554dec280373325a1312cc0cd347199a1e858",
+    "sha256": "f28bc855fc3519b0af93e42349b54c6b09e422ad27bcb399cfb2c37b5039bb1c",
+    "removedOutlinedTextOnly": [
+      "A little wonder awaits",
+      "A little wonder awaits_2"
+    ],
+    "replacement": "Original complete vector deck/rotation preserved; front caption is localized HTML, occluded rear caption does not show through front card",
+    "declaredSVGSize": [
+      241,
+      297
+    ],
+    "observedWKNaturalWidth": 240,
+    "declaredAndCSSRatioChecked": true,
+    "note": "Do not replace declared source size with WK naturalWidth; original vectors/gradient retained"
+  },
+  {
+    "id": "SkyAuroraArt",
+    "source": "docs/verification/p5a-sky-secrets/foundation/design/slices/L67-4-embedded-0.png",
+    "sha256": "1619f8d28871a7e817d3e3886c4905f4bd21e46eb07eed94d60269323215480a",
+    "logicalSize": [
+      240,
+      360
+    ],
+    "method": "Copy original exported PNG bytes; no raster editing"
+  },
+  {
+    "id": "SkyEclipseArt",
+    "source": "docs/verification/p5a-sky-secrets/foundation/design/slices/L67-4-embedded-1.png",
+    "sha256": "8651b7eb4ad48044abf69e4cca2edca88959387327cf3db5da56a3fb3b28140a",
+    "logicalSize": [
+      240,
+      360
+    ],
+    "method": "Copy original exported PNG bytes; no raster editing"
+  },
+  {
+    "id": "SkyFrostArt",
+    "source": "docs/verification/p5a-sky-secrets/foundation/design/slices/L67-4-embedded-2.png",
+    "sha256": "ebb3fe09c093afb3b5e95fb718174e2b3524736197c8590b65ae2dc246d8c516",
+    "logicalSize": [
+      240,
+      360
+    ],
+    "method": "Copy original exported PNG bytes; no raster editing"
+  },
+  {
+    "id": "SkyCoin",
+    "source": "docs/verification/p5a-sky-secrets/foundation/design/slices/L67-1.png",
+    "sha256": "ab12be713c0cb5747f1d93917b7d43aa6f817a02faff573fadbca52db5364f57",
+    "logicalSize": [
+      17,
+      17
+    ],
+    "method": "Copy original exported PNG bytes; no raster editing"
+  },
+  {
+    "id": "SkyBack",
+    "source": "docs/verification/p5a-sky-secrets/foundation/design/slices/L67-0.png",
+    "sha256": "9e71c318180995fd09ad5d3d0c2ffd4dbca5b4430262292e15beda4356fe41a1",
+    "logicalSize": [
+      28,
+      28
+    ],
+    "method": "Copy original exported PNG bytes; no raster editing"
+  },
+  {
+    "id": "SkyHiddenPreview",
+    "source": "docs/verification/p5a-sky-secrets/foundation/design/slices/L67-4.png",
+    "sha256": "a014df7316ed84024b755cb7e92749b326a545e23a83099f7edb4b5304311a6f",
+    "logicalSize": [
+      234,
+      72
+    ],
+    "method": "Copy original exported PNG bytes; no raster editing"
+  }
+]

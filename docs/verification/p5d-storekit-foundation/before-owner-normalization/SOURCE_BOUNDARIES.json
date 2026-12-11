@@ -1,0 +1,43 @@
+{
+  "date": "2026-11-17",
+  "sourceSHA256": {
+    "WemuanoneBed/WemuanoneBed/NativeStoreKitFoundation.swift": "d450381b81cfe7aa151f704b6d81ef29636739660887bed8fd8b790a2c517db5",
+    "WemuanoneBed/WemuanoneBed/NativeStore.swift": "4e6e217ba330e415cc55b43f98156a6e3518b66b1a409cfbf46737a3a6d74973",
+    "WemuanoneBed/WemuaStoreTests/WemuaStoreTests.swift": "ffe377b0dfa7474b140fa3d4a06c229d5b7d7131bd967abdd210c69943f533e6",
+    "WemuanoneBed/WemuanoneBed.xcodeproj/project.pbxproj": "36ced9beaf0e19aa39ee7066cd9b0944ace92ad92cf811895e9aa9e20110466e",
+    "WemuanoneBed/WemuanoneBed.xcodeproj/xcshareddata/xcschemes/WemuaStoreKitQA.xcscheme": "af4f9902d6ece5f8091abf2c7a46004bb979b39147b3469f68241a6ce2d5d6d3",
+    "h5/scripts/prepare-resources.py": "b012b4a27975e0e3dab15f5254b2c6f701874764d00405d9e59e5d8c33127c8b",
+    "h5/tests/fixtures/generate-iap-foundation.mjs": "dc06d0df0464865e0d157810c49762d30ef7f462c1be96e693896b3cea89764c",
+    "h5/tests/fixtures/WemuaIAP.storekit": "7be44ba5508d0715ffa051d5844ebf60b5bea23edacb0c743856129dccbcfd1a",
+    "h5/tests/fixtures/platform.json": "0651e7c64c117117b8de6d36f0df65e1fbd263dcd778ecd31a1a07ed6b00a29c",
+    "docs/h5-migration/iap-product-catalog.json": "8e2984c40570df5b98904cbdb1cbc85be1dce787a6ca97993e28502a82d8d6c4",
+    "h5/public/iap-products.json": "734bdc2c4e6396d1a977cc328b00af9c86cccf7b6191aa0e5ee392dac1a91c47"
+  },
+  "finalCoreSE": {
+    "passed": 181,
+    "excluded": [
+      "testLocationActualSimulatorOneShotWithExplicitSetup",
+      "testLocationSystemMapSearchReverseUseActualProviderAndLeaveBusinessUntouched"
+    ]
+  },
+  "finalCoreMax17": {
+    "passed": 181,
+    "newDedicatedDevice": "7FFAAE90-E053-4A88-A6F1-BA6D8556BD40",
+    "doesNotReplace26_5Gate": true,
+    "sameExclusionsAsSE": true
+  },
+  "finalCoreMax26": {
+    "passed": 178,
+    "excluded": [
+      "testLocationActualSimulatorOneShotWithExplicitSetup",
+      "testLocationSystemMapSearchReverseUseActualProviderAndLeaveBusinessUntouched",
+      "testStoreKitLocalSevenProductsVerifiedAtomicCreditsRecoveryAndDeletedOwnerReplay",
+      "testStoreKitSDKLoadFailureCancellationPendingApprovalAndDeclinePreserveAtomicWallet",
+      "testStoreKitSDKVerificationFailureQuantityTwoWrongBundleAndRevokedBeforeGrant"
+    ]
+  },
+  "SDKFourTestsAreSubsetOf181": true,
+  "productionBridgeMethodCount": 20,
+  "schemaVersion": 1,
+  "productionPurchaseEntryEnabled": false
+}

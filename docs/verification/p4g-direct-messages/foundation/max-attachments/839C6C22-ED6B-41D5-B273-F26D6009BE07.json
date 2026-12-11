@@ -1,0 +1,100 @@
+{
+  "driver" : "actual BusinessRuntime + production wemua Bridge + temporary protected NativeStore",
+  "fixture" : "synthetic QA places, not system GPS\/geocoder or product UI",
+  "otherOwnerLocationsPreserved" : true,
+  "phases" : [
+    {
+      "candidate" : {
+        "location" : {
+          "address" : "QA fixture only; not an actual provider address",
+          "latitude" : 37.334899999999998,
+          "longitude" : -122.009,
+          "title" : "QA selected place"
+        },
+        "submissionID" : "D4D11111-0000-4000-8000-000000000001"
+      },
+      "count" : 3,
+      "draft" : {
+        "submissionID" : "D4A22222-0000-4000-8000-000000000004",
+        "text" : "QA independent text draft"
+      },
+      "joined" : false,
+      "phase" : "select"
+    },
+    {
+      "candidate" : {
+        "location" : {
+          "address" : "ข้อมูลทดสอบ QA ไม่ใช่ที่อยู่จากบริการจริง",
+          "latitude" : 13.7563,
+          "longitude" : 100.5018,
+          "title" : "ท้องฟ้า QA"
+        },
+        "submissionID" : "D4D11111-0000-4000-8000-000000000002"
+      },
+      "draft" : {
+        "submissionID" : "D4A22222-0000-4000-8000-000000000004",
+        "text" : "QA independent text draft"
+      },
+      "joined" : true,
+      "message" : {
+        "authorID" : "4C35A53B-6D21-49B6-ACAF-659F58327D88",
+        "avatar" : "AvatarCloud",
+        "createdAt" : 1794574497118,
+        "hidden" : false,
+        "id" : "D4D11111-0000-4000-8000-000000000001",
+        "kind" : "location",
+        "location" : {
+          "address" : "QA fixture only; not an actual provider address",
+          "latitude" : 37.334899999999998,
+          "longitude" : -122.009,
+          "title" : "QA selected place"
+        },
+        "name" : "Little Cloud",
+        "own" : true,
+        "roomID" : "D2B00000-0000-4000-8000-000000000007"
+      },
+      "phase" : "send",
+      "refusal" : "chat.joinRequired"
+    },
+    {
+      "hidden" : {
+        "authorID" : "4C35A53B-6D21-49B6-ACAF-659F58327D88",
+        "createdAt" : 1794574497118,
+        "hidden" : true,
+        "id" : "D4D11111-0000-4000-8000-000000000001",
+        "kind" : "location",
+        "own" : false,
+        "roomID" : "D2B00000-0000-4000-8000-000000000007"
+      },
+      "ownerID" : "AAAAAAAA-0000-4000-8000-000000000002",
+      "ownMessageID" : "D4D11111-0000-4000-8000-000000000003",
+      "phase" : "other",
+      "privateCandidate" : {
+        "location" : {
+          "address" : "QA fixture only; not an actual provider address",
+          "latitude" : 37.334899999999998,
+          "longitude" : -122.009,
+          "title" : "QA selected place"
+        },
+        "submissionID" : "D4D11111-0000-4000-8000-000000000008"
+      }
+    },
+    {
+      "loggedInOwnerID" : "AAAAAAAA-0000-4000-8000-000000000002",
+      "phase" : "remove",
+      "privateCandidate" : {
+        "location" : {
+          "address" : "QA fixture only; not an actual provider address",
+          "latitude" : 37.334899999999998,
+          "longitude" : -122.009,
+          "title" : "QA selected place"
+        },
+        "submissionID" : "D4D11111-0000-4000-8000-000000000008"
+      },
+      "remainingLocationIDs" : [
+        "D4D11111-0000-4000-8000-000000000003"
+      ]
+    }
+  ],
+  "primaryAndBackupOwnedLocationsRemoved" : true
+}

@@ -1,0 +1,66 @@
+{
+  "date": "2026-11-16",
+  "finalDeliverySourceSHA256": {
+    "WemuanoneBed/WemuanoneBed/NativeVideoPreviewCoordinator.swift": "93b62b46ba01642c2b2817eacb72d01077e2372ab7eb04261237545833e38f76",
+    "WemuanoneBed/WemuanoneBed/H5ContainerController.swift": "d6e72c4757cb1f9b43b150e4d95fae819b1c65e700c57c3b10e97c7727f0a5c9",
+    "WemuanoneBed/WemuanoneBed/NativeStore.swift": "055519a0020699a4a9222a9d81ed48f13763600e9440854172188de4a76d598f",
+    "WemuanoneBed/WemuanoneBed/Info.plist": "2ad125f9b157ea2aebbcadabca5b883e10345d9985618471971a236e89545534",
+    "WemuanoneBed/WemuanoneBed/en.lproj/InfoPlist.strings": "98ceb6a7610feea4b75135407a93213dc950c866e09a4f606d7a96c3d896e00c",
+    "WemuanoneBed/WemuanoneBed/th.lproj/InfoPlist.strings": "844cd84569359d8668fdba0751f2f07d64d4fd9d34ea77cc92ed6544d9aeb399",
+    "h5/src/services/video.ts": "d30e0b7150fd6bcf290d17721e89a4c3a09ed2ee4bee11d20d862c297ec0b020",
+    "h5/src/services/bridge.ts": "fcaadfcd2a4f02673f6cdef8b4737b593c24323c031092df6db37bc0d7a028bb",
+    "h5/src/locales/en.json": "e32c9e612299677c66227fcebe554a74ee24c692cd04df260d5498bd80498812",
+    "h5/src/locales/th.json": "7b2a73c91c76a478d50a775537aa419a0bfa6456a87f70520011248181f15f4c",
+    "h5/tests/video-client.spec.ts": "5aed2eec39221e75df816c0cb517d2a8a556c944b3f8880b1f8233c724de7a41",
+    "h5/tests/fixtures/video-preview.json": "cf57415b9dd80dcef7c0ad535034c49267fc25fbae2edecb4089d2cabc43f12a",
+    "h5/tests/fixtures/video-runtime-probe.ts": "24fb3d5ebf1ba9943fae88c7bceace73b4bf96569c5f26dff48f1eec53dbbcd2",
+    "h5/tests/fixtures/generate-video-probe.mjs": "e2dc049da6f564dbf3ccc6e44892bf8478b46aba397d21918aa17839e6c213f7",
+    "h5/tests/fixtures/platform.json": "fcf82332a2dd3f7844a95612510918e5f2e8722f61116c34ed147a6656575c3c",
+    "h5/scripts/verify-video-foundation.py": "78d5c94b6a975af9eb6c8667608089e2f907fece85bd64a5a50f2ffdcca4331e",
+    "WemuanoneBed/WemuaStoreTests/WemuaStoreTests.swift": "d61b447f1b03930f1c055ecd34c277e0fd841eb6d2c982679dc3fd126aa66b4c"
+  },
+  "fullWeb": {
+    "passed": 861,
+    "failed": 0,
+    "sourceBoundary": "Final Web production source; no Web changes after full run"
+  },
+  "selectedNativeCore": {
+    "se": 165,
+    "max": 165,
+    "failed": 0,
+    "sourceBoundary": "Before final native cleanup ack and SDK input construction changes",
+    "excludedExistingLocationGates": [
+      "testLocationSystemMapSearchReverseUseActualProviderAndLeaveBusinessUntouched",
+      "testLocationActualSimulatorOneShotWithExplicitSetup"
+    ]
+  },
+  "finalNativeSubset": {
+    "se": 13,
+    "max": 13,
+    "failed": 0,
+    "sourceBoundary": "Final delivery binary; same QA build as installed ordinary Release source"
+  },
+  "rawResultPaths": {
+    "se": {
+      "first": "/tmp/wemua-local-video-se-first.xcresult",
+      "current": "/tmp/wemua-local-video-se-current.xcresult",
+      "final": "/tmp/wemua-local-video-se-final.xcresult",
+      "delivery": "/tmp/wemua-local-video-se-delivery.xcresult"
+    },
+    "max": {
+      "first": "/tmp/wemua-local-video-max-first.xcresult",
+      "current": "/tmp/wemua-local-video-max-current.xcresult",
+      "final": "/tmp/wemua-local-video-max-final.xcresult",
+      "delivery": "/tmp/wemua-local-video-max-delivery.xcresult"
+    }
+  },
+  "actualSDK": {
+    "cameraAvailable": false,
+    "realCameraPositiveVerified": false
+  },
+  "compositorFixtureOnly": true,
+  "productUIReady": false,
+  "allProtectedFilesExactBaseline": true,
+  "originalDataBaselinePrivatePath": "/tmp/wemua-local-video-before",
+  "productionFileCount": 212
+}

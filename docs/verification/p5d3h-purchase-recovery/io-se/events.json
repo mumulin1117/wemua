@@ -1,0 +1,63 @@
+[
+  {
+    "stage": "baseline",
+    "at": "2026-11-17T13:08:44.482165+00:00",
+    "device": "7FFCBDD9-1E75-4A91-AE0A-DEACAEA72D6F",
+    "bundleID": "com.lisBuatoia.WemuaPurchaseQAHarness",
+    "originalModes": {
+      "directory": 493,
+      "file": 420
+    },
+    "balance": 1000,
+    "stateSHA256": "15ef26d741921564dcc1217de55828f43041a48bf2296e6dd2a7fd2f9844766d"
+  },
+  {
+    "stage": "live-container-resolved",
+    "at": "2026-11-17T13:09:29.813167+00:00",
+    "containerMoved": true,
+    "originalModes": {
+      "directory": 493,
+      "file": 420
+    }
+  },
+  {
+    "stage": "actual-write-denied",
+    "at": "2026-11-17T13:09:29.816476+00:00",
+    "errno": 13,
+    "fileMode": "0o400",
+    "directoryMode": "0o500",
+    "stateSHA256": "286c5321766a4afd1264b81d0294261e649f2e1ef95cec7ba4f7fe2faafd48ef"
+  },
+  {
+    "stage": "paid-not-granted",
+    "at": "2026-11-17T13:09:39.884628+00:00",
+    "stateSHA256": "286c5321766a4afd1264b81d0294261e649f2e1ef95cec7ba4f7fe2faafd48ef",
+    "SDKPurchasedIDs": [
+      140
+    ],
+    "balanceUnchanged": 1000
+  },
+  {
+    "stage": "actual-host-stopped-before-restore",
+    "at": "2026-11-17T13:09:41.167551+00:00"
+  },
+  {
+    "stage": "permissions-restored",
+    "at": "2026-11-17T13:09:41.167852+00:00",
+    "originalModes": {
+      "directory": 493,
+      "file": 420
+    }
+  },
+  {
+    "stage": "verified-cold-recovery-once",
+    "at": "2026-11-17T13:09:54.974729+00:00",
+    "initialBalance": 1000,
+    "finalBalance": 1500,
+    "oldFinancialRowsPreserved": true,
+    "oneSDKPurchase": true,
+    "oneNewCreditAndReceipt": true,
+    "noDraws": true,
+    "stateSHA256": "e447ec743f851d9425a46cb56a8b5f9af8411f45106a84e8a60148ab0e32a2e4"
+  }
+]

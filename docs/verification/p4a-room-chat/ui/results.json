@@ -1,0 +1,66 @@
+{
+  "date": "2026-11-12",
+  "scope": "P4-A Vue local room text, inbox, draft, membership confirmation, safe input and author safety entry",
+  "fullWeb": {
+    "startTime": "2026-11-12T15:11:42.631Z",
+    "duration": 261206.663,
+    "expected": 541,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "nativeBatches": {
+    "native-max-complete": {
+      "executed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "scope": "complete local text chain"
+    },
+    "native-se-delivery": {
+      "executed": 2,
+      "failed": 0,
+      "skipped": 0,
+      "scope": "continuation/visual/focus only; see README"
+    },
+    "native-max-delivery": {
+      "executed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "scope": "continuation/visual/focus only; see README"
+    },
+    "native-se-focus": {
+      "executed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "scope": "continuation/visual/focus only; see README"
+    },
+    "native-max-focus": {
+      "executed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "scope": "continuation/visual/focus only; see README"
+    }
+  },
+  "SEEnglishSend": "se-scroll C01-C05 actual steps; that whole batch failed later due missing test label, retained as failed",
+  "package": "147 dist/synced/Release/installed files match; same app executable",
+  "data": "accounts 4/6 and media files 12/8 preserved; exactly one explicit QA send and membership addition per device",
+  "keyboardVisual": {
+    "SE": "Room full matrix visible in current screenshots; glyph taps and old L7 not revalidated",
+    "Max": "toolbar only; full matrix not accepted"
+  },
+  "physicalDevicesUsed": false,
+  "reduceMotion": {
+    "SE": 1,
+    "Max": 1
+  },
+  "fullStageComplete": false,
+  "rawResults": [
+    "/tmp/wemua-p4a-room-ui-scroll-se.xcresult",
+    "/tmp/wemua-p4a-room-ui-complete-max.xcresult",
+    "/tmp/wemua-p4a-room-ui-delivery-se.xcresult",
+    "/tmp/wemua-p4a-room-ui-delivery-max.xcresult",
+    "/tmp/wemua-p4a-room-ui-focus-se.xcresult",
+    "/tmp/wemua-p4a-room-ui-focus-max.xcresult"
+  ],
+  "next": "P4 room media prerequisites and Vue attachment implementation; exact visual/keyboard gaps remain"
+}

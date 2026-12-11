@@ -1,0 +1,41 @@
+{
+  "date": "2026-11-12",
+  "scope": "P4-A service and protected storage prerequisites; no new chat product UI",
+  "fullWeb": {
+    "startTime": "2026-11-12T14:12:27.023Z",
+    "duration": 250576.969,
+    "expected": 522,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "finalTargetedWeb": {
+    "startTime": "2026-11-12T14:19:04.034Z",
+    "duration": 1138.364,
+    "expected": 74,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "nativePlatform": {
+    "se": {
+      "executed": 70,
+      "failed": 0,
+      "skipped": 0
+    },
+    "max": {
+      "executed": 70,
+      "failed": 0,
+      "skipped": 0
+    }
+  },
+  "productionBuild": true,
+  "syncIOS": true,
+  "releaseBuild": true,
+  "chatProductInteraction": "not connected / not verified",
+  "chatVisual": "not implemented / not accepted",
+  "sourceStatus": "L53/L74 original PNG + fallback attributes + 13 distinct slices; full schema unavailable",
+  "oldKeyboardFailurePreserved": true,
+  "physicalDevicesUsed": false,
+  "next": "Shared Vue room text container and actual send/cancel/retry/inbox flows"
+}

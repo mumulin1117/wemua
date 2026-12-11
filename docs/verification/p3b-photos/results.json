@@ -1,0 +1,72 @@
+{
+  "date": "2026-11-11",
+  "scope": "P3-B photo attachment and system selection",
+  "productionBuild": true,
+  "syncIOS": true,
+  "webPassed": 359,
+  "webLog": "body-final-web-tests.log",
+  "photoUI": 15,
+  "platformTests": 14,
+  "batches": [
+    {
+      "name": "platform-order-proof",
+      "result": "Passed",
+      "passed": 14,
+      "failed": 0,
+      "summary": "platform-order-proof-summary.json"
+    },
+    {
+      "name": "body-se",
+      "result": "Passed",
+      "passed": 1,
+      "failed": 0,
+      "summary": "body-se-summary.json"
+    },
+    {
+      "name": "body-max",
+      "result": "Passed",
+      "passed": 1,
+      "failed": 0,
+      "summary": "body-max-summary.json"
+    },
+    {
+      "name": "release-se",
+      "result": "Passed",
+      "passed": 2,
+      "failed": 0,
+      "summary": "release-se-summary.json"
+    },
+    {
+      "name": "release-max",
+      "result": "Passed",
+      "passed": 2,
+      "failed": 0,
+      "summary": "release-max-summary.json"
+    },
+    {
+      "name": "visual-se",
+      "result": "Passed",
+      "passed": 2,
+      "failed": 0,
+      "summary": "visual-se-summary.json"
+    },
+    {
+      "name": "visual-max",
+      "result": "Passed",
+      "passed": 2,
+      "failed": 0,
+      "summary": "visual-max-summary.json"
+    }
+  ],
+  "batchesNotAddedAsUniqueTests": true,
+  "bundle": "final-bundle-consistency.json",
+  "data": "release-data-and-media-integrity.json",
+  "pending": [
+    "physical camera allow/deny/restricted/capture and permission localization",
+    "Pro Max full software keyboard; see H2",
+    "iOS17.0 boundary",
+    "exact font version/gradient/full schema/design portrait assets"
+  ],
+  "wholeP3Complete": false,
+  "wholeH3Complete": false
+}

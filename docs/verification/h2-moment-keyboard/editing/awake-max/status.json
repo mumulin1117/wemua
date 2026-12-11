@@ -1,0 +1,21 @@
+{
+  "exitCode": 0,
+  "command": [
+    "xcodebuild",
+    "test-without-building",
+    "-xctestrun",
+    "/tmp/wemua-h2-editing-ui.xctestrun",
+    "-destination",
+    "platform=iOS Simulator,id=6238E15B-1AA1-4A31-8981-C743DD1F2791",
+    "-parallel-testing-enabled",
+    "NO",
+    "-resultBundlePath",
+    "/tmp/wemua-h2-awake-max.xcresult",
+    "-only-testing:WemuaAuthUITests/WemuaH5UITests/test05MomentKeyboardSafeAreaEnglishThaiTextAndPoll",
+    "CODE_SIGNING_ALLOWED=NO"
+  ],
+  "xcresult": "/tmp/wemua-h2-awake-max.xcresult",
+  "completedUTC": "2026-11-11T17:35:25.793184+00:00",
+  "powerProcessExitCode": -15,
+  "powerCleanupVerified": true
+}

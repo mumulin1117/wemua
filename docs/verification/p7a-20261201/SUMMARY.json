@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-01",
+  "fullPhaseComplete": false,
+  "web": {
+    "startTime": "2026-12-01T08:47:53.007Z",
+    "duration": 460773.905,
+    "expected": 1200,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "native": "six functional scenario families per device, separately evidenced; plus canonical visual test11 each1/1",
+  "nativeLegacyNegativeSuiteRerun": false,
+  "approvedScreenshots": 104,
+  "productionSourceChanges": [
+    "h5/src/components/AccountRemovalPage.vue",
+    "h5/src/components/FeedbackSheet.vue",
+    "h5/src/services/photos.ts"
+  ],
+  "productionSwiftChanges": [],
+  "schema": 1,
+  "bridgeMethods": 26,
+  "formalPaymentsEnabled": false,
+  "originalProtectedFiles": 25,
+  "allOriginalProtectedUnchanged": true,
+  "installedQaBundlesAllMatch": true,
+  "canonicalVisualEachPassed": true
+}

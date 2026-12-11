@@ -1,0 +1,72 @@
+{
+  "date": "2026-11-12",
+  "scope": "L7 ownership removal transaction prerequisites",
+  "status": "platform-verified-product-flow-pending",
+  "businessRuntimeConnected": false,
+  "deleteUIOpen": false,
+  "fullAccountRemovalAccepted": false,
+  "schemaVersion": 1,
+  "nativeMethodCount": 14,
+  "web": {
+    "passed": 74,
+    "failed": 0,
+    "scope": "targeted account graph plus existing business/safety/voice regression",
+    "evidence": "isolation-web.json"
+  },
+  "native": {
+    "se": {
+      "passed": 63,
+      "failed": 0,
+      "temporaryDirectoriesOnly": true,
+      "evidence": "isolation-native-se-summary.json"
+    },
+    "max": {
+      "passed": 63,
+      "failed": 0,
+      "temporaryDirectoriesOnly": true,
+      "evidence": "isolation-native-max-summary.json"
+    }
+  },
+  "existingReleaseUI": {
+    "se": {
+      "passed": 1,
+      "failed": 0,
+      "scope": "existing English/Thai login/settings/logout test17, not deletion UI",
+      "evidence": "final-ui-se-summary.json"
+    },
+    "max": {
+      "passed": 1,
+      "failed": 0,
+      "scope": "existing English/Thai login/settings/logout test17, not deletion UI",
+      "evidence": "final-ui-max-summary.json"
+    }
+  },
+  "build": {
+    "h5Production": true,
+    "iosTestBuild": true,
+    "iosRelease": true,
+    "syncIOS": true,
+    "bundleAudit": "bundle-check.json",
+    "payloadFiles": 133,
+    "filesIncludingManifest": 134
+  },
+  "data": {
+    "actualQAAccountsDeleted": 0,
+    "qaAppFileBytesUnchanged": false,
+    "crossAccountMoodArrayOrderOnly": true,
+    "valuesByStableIDAndMediaPreserved": true,
+    "evidence": "data-check.json"
+  },
+  "screenshots": "SCREENSHOTS.md",
+  "sources": "source-hashes.json",
+  "pending": [
+    "BusinessRuntime/Snapshot/bootstrap transaction recovery",
+    "L7 current password, final confirmation, progress and completion UI",
+    "Actual dedicated QA account deletion, same-email reregistration and other-account login",
+    "EN/TH 320/375/390/430 layout and L7 keyboard/device interaction",
+    "Full Lanhu schema/font/gradient fidelity",
+    "Real microphone and physical devices deferred by existing constraints",
+    "Future messaging/wallet/draw model ownership policy extensions",
+    "Full H2/H3/P4/P6 and project acceptance"
+  ]
+}

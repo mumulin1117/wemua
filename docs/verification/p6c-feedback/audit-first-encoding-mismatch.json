@@ -1,0 +1,18 @@
+{
+  "firstAuditPassed": false,
+  "mutationPerformed": false,
+  "firstCanonicalEnsureAscii": false,
+  "baselineCanonicalEnsureAscii": true,
+  "spuriousChangedDomains": [
+    "community",
+    "roomDirectory",
+    "roomChats"
+  ],
+  "actualChangedDomainsUsingBaselineEncoding": [
+    "accounts",
+    "session",
+    "h5NavigationByAccount"
+  ],
+  "otherFieldsNotReachedByFirstAudit": "first version expected session.accountID; read-only inspection confirmed existing schema uses session.userID; corrected verifier only",
+  "evidence": "isolated-data-audit.json"
+}

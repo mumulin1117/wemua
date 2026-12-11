@@ -1,0 +1,269 @@
+/* L44–46: 375 CSS px annotation canvas. Safe-area replaces the drawn status bar.
+   Scope all overrides so authentication and the home/detail cards keep their layout. */
+.page.main-page.rooms-page {
+  overflow: hidden;
+  padding-bottom: max(12px, var(--safe-bottom));
+}
+.rooms-layout {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 0;
+}
+.rooms-layout > .page-header {
+  flex: 0 0 auto;
+  min-height: 44px;
+  margin: 0;
+  padding: 8px 0 10px;
+}
+.rooms-layout > .page-header h1 {
+  padding-inline: 44px;
+}
+.rooms-layout > .page-header .back {
+  left: -8px;
+  top: 1px;
+}
+.rooms-layout .search-form {
+  flex: 0 0 auto;
+  margin-top: 20px;
+  gap: 14px;
+}
+.rooms-layout .search-field {
+  padding: 0 12px 0 15px;
+  gap: 10.5px;
+}
+.rooms-layout .search-field > img {
+  width: 13px;
+  height: 13px;
+  flex-basis: 13px;
+}
+.rooms-layout .search-field input {
+  height: 46px;
+  border-radius: 0;
+  padding: 0;
+  font-size: 12px;
+  line-height: 18px;
+  caret-color: var(--purple);
+  /* The enclosing field supplies the visible focus ring, including keyboard focus. */
+  outline: none;
+  -webkit-appearance: none;
+}
+.rooms-layout .search-field input::placeholder {
+  color: var(--secondary);
+}
+.rooms-layout .search-field:focus-within {
+  outline: 1.5px solid var(--purple);
+  outline-offset: 0;
+}
+.rooms-layout button:focus-visible {
+  outline: 2px solid var(--purple);
+  outline-offset: 2px;
+}
+.rooms-layout .search-field button {
+  /* Use real button bounds: TouchButton validates pointerup against its rect.
+     A pseudo-element alone receives pointerdown but cannot extend that rect. */
+  flex: 0 0 44px;
+  width: 44px;
+  margin-inline: -15px;
+  padding: 0;
+  position: relative;
+}
+.rooms-layout .search-field button img {
+  width: 14px;
+  height: 30px;
+}
+.rooms-layout .search-form > button {
+  min-width: 51px;
+  padding-inline-end: 8px;
+  font-weight: 500;
+  line-height: 18px;
+}
+.rooms-scroll {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  overscroll-behavior: contain;
+  padding-bottom: 8px;
+}
+.rooms-layout .search-title {
+  font-weight: 700;
+  margin: 30px 0 16px;
+}
+.rooms-layout .muted {
+  margin: 0 0 16px;
+  line-height: 17px;
+  overflow-wrap: anywhere;
+}
+.rooms-layout .result-count {
+  font-size: 12px;
+  line-height: 18px;
+}
+.rooms-layout .search-topics button {
+  gap: 12px;
+  padding: 0 16px;
+}
+.rooms-layout .search-topics strong {
+  font-size: 13px;
+  line-height: 20px;
+  font-weight: 600;
+  padding-block: 12px;
+  overflow-wrap: anywhere;
+}
+.rooms-layout .topic-hash {
+  width: 19px;
+  height: 32px;
+  flex: 0 0 19px;
+}
+.rooms-layout .topic-plus {
+  width: 14px;
+  height: 30px;
+  flex: 0 0 14px;
+}
+.room-directory-card {
+  padding: 18px 15px 11px;
+}
+.room-directory-card .room-weather {
+  left: 15px;
+  top: 10px;
+}
+.room-directory-card .room-info {
+  padding-inline-start: 72px;
+  padding-inline-end: 56px;
+  min-height: 51px;
+}
+.room-directory-card .room-info strong {
+  overflow-wrap: anywhere;
+}
+.room-directory-card .members {
+  margin-top: 6px;
+  padding-left: 2px;
+}
+.room-directory-card .room-kind {
+  font-weight: 500;
+  font-size: 11px;
+  line-height: 17px;
+  padding: 2px 6px;
+  background: rgba(0, 0, 0, 0.4);
+  max-width: 72px;
+  overflow-wrap: anywhere;
+}
+.room-directory-card .room-summary {
+  margin-top: 10px;
+  padding-right: 42px;
+  color: #292929;
+  overflow-wrap: anywhere;
+}
+/* Fallback vector from L45's 5.2 × 10.5 black stroke annotation; standalone slice unavailable. */
+.directory-chevron {
+  position: absolute;
+  right: 15px;
+  bottom: 23px;
+  width: 7.4px;
+  height: 7.4px;
+  border: solid #000;
+  border-width: 1px 1px 0 0;
+  transform: rotate(45deg);
+}
+.another-feeling {
+  margin-top: 16px;
+}
+.another-feeling h2 {
+  font-size: 14px;
+  line-height: 21px;
+  font-weight: 700;
+}
+.feeling-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 16px;
+}
+.feeling-chips button {
+  position: relative;
+  isolation: isolate;
+  min-height: 44px;
+  margin-block: -5px;
+  padding: 13px 14px;
+  background: transparent;
+  border-radius: 18px;
+  font-size: 12px;
+  line-height: 18px;
+  font-weight: 500;
+}
+.feeling-chips button::before {
+  content: "";
+  position: absolute;
+  inset: 5px 0;
+  z-index: -1;
+  border-radius: inherit;
+  background: var(--field);
+}
+.rooms-layout .room-empty {
+  padding: 86px 7px 0;
+  gap: 16px;
+}
+.room-empty-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: calc(100% + 4px);
+  gap: 16px;
+}
+.room-empty-copy > img {
+  width: 120px;
+  height: 120px;
+  flex: 0 0 120px;
+}
+.rooms-layout .room-empty h2 {
+  font-size: 20px;
+  line-height: 30px;
+  font-weight: 700;
+}
+.rooms-layout .room-empty p {
+  font-size: 12px;
+  line-height: 20px;
+  min-height: 40px;
+  overflow-wrap: anywhere;
+  width: 100%;
+}
+.rooms-layout .room-empty > button {
+  flex: 0 0 auto;
+  color: #fff;
+}
+/* WKWebView already shrinks once in native. Keep the form fixed and scroll
+   empty-state artwork/copy above the action; do not add a keyboard inset. */
+.rooms-layout .recommend-explanation {
+  line-height: 18px;
+}
+.thai .rooms-layout .search-title,
+.thai .room-directory-card .room-info strong {
+  line-height: 1.65;
+}
+.thai .rooms-layout .page-header h1 {
+  line-height: 26px;
+}
+
+:root[data-keyboard="true"] .rooms-scroll:has(.room-empty) {
+  display: flex;
+  flex-direction: column;
+}
+:root[data-keyboard="true"] .rooms-layout .room-empty {
+  flex: 1;
+  min-height: 0;
+  padding-top: 0;
+}
+:root[data-keyboard="true"] .room-empty-copy {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding-top: 24px;
+  padding-bottom: 8px;
+}
+:root[data-keyboard="true"] .room-empty-copy > * {
+  flex-shrink: 0;
+}
+:root[data-keyboard="true"] .rooms-layout .room-empty > button {
+  position: static;
+}

@@ -1,0 +1,163 @@
+{
+  "date": "2026-11-11",
+  "data": {
+    "se": {
+      "unchanged": {
+        "accounts": true,
+        "moodRecords": true,
+        "mindTests": true,
+        "roomDirectory": true,
+        "schemaVersion": true,
+        "publishingByAccount": true
+      },
+      "allOriginalPostsPreserved": true,
+      "allOriginalRepliesPreserved": true,
+      "newQAPhotoPosts": 1,
+      "originalLegacyMediaBytesPreserved": true,
+      "note": "Native audio tests use disposable test directories. System photo QA intentionally adds one post per device; reply drafts/navigation/session/language may reflect actual UI."
+    },
+    "max": {
+      "unchanged": {
+        "accounts": true,
+        "moodRecords": true,
+        "mindTests": true,
+        "roomDirectory": true,
+        "schemaVersion": true,
+        "publishingByAccount": true
+      },
+      "allOriginalPostsPreserved": true,
+      "allOriginalRepliesPreserved": true,
+      "newQAPhotoPosts": 1,
+      "originalLegacyMediaBytesPreserved": true,
+      "note": "Native audio tests use disposable test directories. System photo QA intentionally adds one post per device; reply drafts/navigation/session/language may reflect actual UI."
+    }
+  },
+  "native": {
+    "se": {
+      "passed": 19,
+      "failed": 0,
+      "summary": "media-final-se-summary.json",
+      "device": {
+        "architecture": "arm64",
+        "deviceId": "7FFCBDD9-1E75-4A91-AE0A-DEACAEA72D6F",
+        "deviceName": "Wemua H5 Cleanup QA SE",
+        "modelName": "iPhone SE (3rd generation)",
+        "osBuildNumber": "21F79",
+        "osVersion": "17.5",
+        "platform": "iOS Simulator"
+      }
+    },
+    "max": {
+      "passed": 19,
+      "failed": 0,
+      "summary": "media-final-max-summary.json",
+      "device": {
+        "architecture": "arm64",
+        "deviceId": "6238E15B-1AA1-4A31-8981-C743DD1F2791",
+        "deviceName": "Wemua H5 Cleanup QA Max",
+        "modelName": "iPhone 17 Pro Max",
+        "osBuildNumber": "23F77",
+        "osVersion": "26.5",
+        "platform": "iOS Simulator"
+      }
+    }
+  },
+  "runtime": {
+    "se": {
+      "batches": {
+        "media-photo": {
+          "passed": 1,
+          "failed": 0,
+          "summary": "media-photo-se-summary.json"
+        },
+        "media-release-photo": {
+          "passed": 1,
+          "failed": 0,
+          "summary": "media-release-photo-se-summary.json"
+        }
+      },
+      "installedExecutableMatchesRelease": true
+    },
+    "max": {
+      "batches": {
+        "media-photo": {
+          "passed": 1,
+          "failed": 0,
+          "summary": "media-photo-max-summary.json"
+        },
+        "media-release-photo": {
+          "passed": 1,
+          "failed": 0,
+          "summary": "media-release-photo-max-summary.json"
+        }
+      },
+      "installedExecutableMatchesRelease": true
+    }
+  },
+  "protectedPlayback": {
+    "se": [
+      {
+        "cleaned": true,
+        "duration": 1.5,
+        "ended": true,
+        "fetchedBytes": 9747,
+        "mime": "audio/mp4",
+        "mode": "direct",
+        "paused": true,
+        "progress": 0.10384029129115063,
+        "seeked": true,
+        "success": true
+      }
+    ],
+    "max": [
+      {
+        "cleaned": true,
+        "duration": 1.5,
+        "ended": true,
+        "fetchedBytes": 9747,
+        "mime": "audio/mp4",
+        "mode": "direct",
+        "paused": true,
+        "progress": 0.1058059996662246,
+        "seeked": true,
+        "success": true
+      }
+    ]
+  },
+  "web": {
+    "passed": 20,
+    "failed": 0,
+    "results": "media-photo-web/results.json"
+  },
+  "bundle": {
+    "filesIncludingManifest": 115,
+    "rootsEqual": {
+      "dist": true,
+      "sync": true,
+      "debug": true,
+      "release": true,
+      "installed-se": true,
+      "installed-max": true
+    },
+    "releaseContainsPlatformFixture": false
+  },
+  "sourceSHA256": {
+    "WemuanoneBed/WemuanoneBed/NativeMediaFiles.swift": "12f24650ce14eefc0c7f8d66747e8db698fa7b92395f4df66dc3c8f64c277237",
+    "WemuanoneBed/WemuanoneBed/NativeStore.swift": "66e4dc1c2df020d22fdeb204d7685a2aa8d5445145078f51ceb551e0180642e8",
+    "WemuanoneBed/WemuanoneBed/H5ContainerController.swift": "ae1b7dc6944617817aa445edf2e0d52ed4eea205b215fbee5065c9592b18a7bb",
+    "WemuanoneBed/WemuaStoreTests/WemuaStoreTests.swift": "b425c1d4789722f8b65fc68ab8d399c8a42b8a0e19c03f6cdc955377fcb1ca98",
+    "h5/tests/fixtures/platform.json": "1b0c4e0860e81a68163523cdd056195012bcf79685272a8af7201981cd375e28",
+    "h5/tests/fixtures/audio-probe.html": "c51cbdaea09422c09d1f057f03b55314fc951fca5e03b47282d52ae76852741e",
+    "h5/tests/fixtures/audio-probe.js": "4fb033fed1424079109052b6efb9124e2f7c7106de47dceb17a82a47edffb68a",
+    "h5/tests/fixtures/generate-audio-probe.py": "16dc4db94e8a255732798ae8a99837820f30b29ac145c804f9e26cd122fac73b"
+  },
+  "wholeP3CComplete": false,
+  "captureImplemented": false,
+  "pending": [
+    "microphone capture/permission/interruption/recovery receipts",
+    "actual disguise processing",
+    "Vue product recorder/preview/draft/publish and real touch playback",
+    "physical device/iOS17.0",
+    "H2 Pro Max full software keyboard"
+  ]
+}

@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "deny-atomic-write",
+    "directory": "/Users/linqian/Library/Developer/CoreSimulator/Devices/97431E12-0FF9-4ED5-8B31-C61085BBEC38/data/Containers/Data/Application/4E42D5B8-1D48-4EC1-B989-68B17027FE30/Library/Application Support/Wemua",
+    "note": "Only disposable QA application directory permissions; production has no failure toggle"
+  },
+  {
+    "kind": "restore-atomic-write",
+    "directory": "/Users/linqian/Library/Developer/CoreSimulator/Devices/97431E12-0FF9-4ED5-8B31-C61085BBEC38/data/Containers/Data/Application/4E42D5B8-1D48-4EC1-B989-68B17027FE30/Library/Application Support/Wemua",
+    "note": "Only disposable QA application directory permissions; production has no failure toggle"
+  },
+  {
+    "kind": "invalid-directory-schema",
+    "note": "Disposable QA simulator only; changes one catalogue version or one route ID; no production failure toggle or system time change"
+  },
+  {
+    "kind": "restore-directory-schema",
+    "note": "Disposable QA simulator only; changes one catalogue version or one route ID; no production failure toggle or system time change"
+  },
+  {
+    "kind": "missing-room-route",
+    "note": "Disposable QA simulator only; changes one catalogue version or one route ID; no production failure toggle or system time change"
+  }
+]

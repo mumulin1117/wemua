@@ -1,0 +1,72 @@
+{
+  "assets": [
+    {
+      "name": "MindClouds",
+      "source": "docs/verification/p2-c/references/L70-203-44005.png",
+      "bundled": "WemuanoneBed/WemuanoneBed/Assets.xcassets/MindClouds.imageset/MindClouds.png",
+      "sha256": "91e3b7cd002ad7e6948c9d31f4f9dac65e47caec1ff30dca3f94f41b57b7e742",
+      "derivation": "Unmodified original 4x PNG, dimensions constrained in points"
+    },
+    {
+      "name": "MindNotebook",
+      "source": "docs/verification/p2-c/references/L70-161-4133.svg",
+      "bundled": "WemuanoneBed/WemuanoneBed/Assets.xcassets/MindNotebook.imageset/MindNotebook.png",
+      "sha256": "5a524eeb2a303ec3aadbcc3ae214929264d21fabd065dbf466f414cb299ab17b",
+      "derivation": "Remove only outlined Text path; render SVG at 4x; native localized tag"
+    },
+    {
+      "name": "MindInfo",
+      "source": "docs/verification/p2-c/references/L70-162-4136.svg",
+      "bundled": "WemuanoneBed/WemuanoneBed/Assets.xcassets/MindInfo.imageset/MindInfo.png",
+      "sha256": "ea609c9f0f0e9547741197f461b15d2656f7ffee120ee741f88900ed3635f505",
+      "derivation": "Lossless extraction of embedded original 480x480 PNG from source SVG; avoids enlarging the 96px export on result sheet"
+    },
+    {
+      "name": "MindArrow",
+      "source": "docs/verification/p2-c/references/L70-162-4162.png",
+      "bundled": "WemuanoneBed/WemuanoneBed/Assets.xcassets/MindArrow.imageset/MindArrow.png",
+      "sha256": "b476e2e7ea8e5a12e2ff3efe94cd856b90b1a7c5fe6feae5566cc71aeb14e005",
+      "derivation": "Unmodified original 4x PNG, dimensions constrained in points"
+    },
+    {
+      "name": "MindSelected",
+      "source": "docs/verification/p2-c/references/L55-162-4334.png",
+      "bundled": "WemuanoneBed/WemuanoneBed/Assets.xcassets/MindSelected.imageset/MindSelected.png",
+      "sha256": "93e526374065be45e384aae9add8e5dfc0b47585b1dfefa415a9334a34d784a2",
+      "derivation": "Unmodified original 4x PNG, dimensions constrained in points"
+    },
+    {
+      "name": "MindUnselected",
+      "source": "docs/verification/p2-c/references/L55-162-4316.png",
+      "bundled": "WemuanoneBed/WemuanoneBed/Assets.xcassets/MindUnselected.imageset/MindUnselected.png",
+      "sha256": "fb7cd4672f01439f74749f325ebc5f287e29b85f287db4fb992d02e09ecbe24d",
+      "derivation": "Unmodified original 4x PNG, dimensions constrained in points"
+    },
+    {
+      "name": "MindRestart",
+      "source": "docs/verification/p2-c/references/L55-162-4343.png",
+      "bundled": "WemuanoneBed/WemuanoneBed/Assets.xcassets/MindRestart.imageset/MindRestart.png",
+      "sha256": "52c0fb54fb1cdb7d9bc9a015bfbe1b9bd07a3848a77dff22d6d9528593248b01",
+      "derivation": "Unmodified original 4x PNG, dimensions constrained in points"
+    },
+    {
+      "name": "MindOptionBadge",
+      "source": "docs/verification/p2-c/references/L55-162-4295.svg",
+      "bundled": "WemuanoneBed/WemuanoneBed/Assets.xcassets/MindOptionBadge.imageset/MindOptionBadge.png",
+      "sha256": "edbf8b8cb3bdd1fbd222d4f98f705b10d996c5b05860b691fc131a4c492e7385",
+      "derivation": "Remove only outlined A path; render SVG at 4x; native A/B/C/D letters"
+    }
+  ],
+  "missing": [
+    "L54 image 1535 gold result illustration 178x154 not included among its 3 independent slices; L16 and L64 checked, no matching resource",
+    "L54 small leaf illustration standalone missing",
+    "L55 background gradient stops and cloud gradient masks unavailable in fallback layer data",
+    "Full Lanhu Schema unavailable; fallback annotation does not expose all gradient parameters",
+    "Exact original Poppins/Noto Sans Thai font versions unknown"
+  ],
+  "fallbacks": [
+    "Common genuine L70 question icon used on result until gold illustration supplied; explicitly different",
+    "L55 native approximate gradient and genuine L70 cloud slice; original per-cloud gradient masks unavailable",
+    "CTA retains existing approximate gradient from P1"
+  ]
+}

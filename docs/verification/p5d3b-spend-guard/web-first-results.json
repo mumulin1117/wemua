@@ -1,0 +1,2081 @@
+{
+  "config": {
+    "argv": [
+      "/usr/local/bin/node",
+      "/Users/linqian/Documents/wemua/h5/node_modules/.bin/playwright",
+      "test",
+      "sky-recharge.spec.ts",
+      "sky-secrets-business.spec.ts",
+      "sky-secrets-ui.spec.ts",
+      "--workers=2"
+    ],
+    "configFile": "/Users/linqian/Documents/wemua/h5/playwright.config.ts",
+    "rootDir": "/Users/linqian/Documents/wemua/h5/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 2
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/Users/linqian/Documents/wemua/h5/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 2
+        },
+        "id": "",
+        "name": "",
+        "testDir": "/Users/linqian/Documents/wemua/h5/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/Users/linqian/Documents/wemua/h5/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 2
+        },
+        "name": "",
+        "testDir": "/Users/linqian/Documents/wemua/h5/tests",
+        "snapshotDir": "/Users/linqian/Documents/wemua/h5/tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "browserName": "webkit",
+          "baseURL": "http://127.0.0.1:4173",
+          "trace": "retain-on-failure"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "test-results/results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.0",
+    "workers": 2,
+    "webServer": {
+      "command": "npm run preview",
+      "url": "http://127.0.0.1:4173",
+      "reuseExistingServer": false
+    }
+  },
+  "suites": [
+    {
+      "title": "sky-recharge.spec.ts",
+      "file": "sky-recharge.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "insufficient Coins 320 en: modal, cancel, recharge and return never spend",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 7013,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('sky.start')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('sky.start') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('sky.start')\u001b[22m\n\u001b[2m    14 × locator resolved to <button type=\"button\" id=\"sky.start\" aria-busy=\"false\" data-testid=\"sky.start\" class=\"touch-button plain sky-primary\">Draw a card · 10 coins</button>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('sky.start')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('sky.start') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('sky.start')\u001b[22m\n\u001b[2m    14 × locator resolved to <button type=\"button\" id=\"sky.start\" aria-busy=\"false\" data-testid=\"sky.start\" class=\"touch-button plain sky-primary\">Draw a card · 10 coins</button>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n\n    at /Users/linqian/Documents/wemua/h5/tests/sky-recharge.spec.ts:41:129",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/sky-recharge.spec.ts",
+                      "column": 129,
+                      "line": 41
+                    },
+                    "snippet": " \u001b[90m 39 |\u001b[39m  \u001b[36mfor\u001b[39m(\u001b[36mconst\u001b[39m button \u001b[36mof\u001b[39m \u001b[36mawait\u001b[39m dialog\u001b[33m.\u001b[39mlocator(\u001b[32m'button'\u001b[39m)\u001b[33m.\u001b[39mall()){\u001b[36mconst\u001b[39m box\u001b[33m=\u001b[39m(\u001b[36mawait\u001b[39m button\u001b[33m.\u001b[39mboundingBox())\u001b[33m!\u001b[39m\u001b[33m;\u001b[39mexpect(box\u001b[33m.\u001b[39mheight)\u001b[33m.\u001b[39mtoBeGreaterThanOrEqual(\u001b[35m44\u001b[39m)\u001b[33m;\u001b[39mexpect(box\u001b[33m.\u001b[39my)\u001b[33m.\u001b[39mtoBeGreaterThanOrEqual(width\u001b[33m===\u001b[39m\u001b[35m320\u001b[39m\u001b[33m?\u001b[39m\u001b[35m20\u001b[39m\u001b[33m:\u001b[39m\u001b[35m44\u001b[39m)\u001b[33m;\u001b[39mexpect(box\u001b[33m.\u001b[39my\u001b[33m+\u001b[39mbox\u001b[33m.\u001b[39mheight)\u001b[33m.\u001b[39mtoBeLessThanOrEqual((\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mviewportSize())\u001b[33m!\u001b[39m\u001b[33m.\u001b[39mheight\u001b[33m-\u001b[39m(width\u001b[33m===\u001b[39m\u001b[35m320\u001b[39m\u001b[33m?\u001b[39m\u001b[35m0\u001b[39m\u001b[33m:\u001b[39m\u001b[35m34\u001b[39m))\u001b[33m;\u001b[39m}\n \u001b[90m 40 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mscreenshot({path\u001b[33m:\u001b[39m\u001b[32m`${evidence}/${width}-${language}-prompt.png`\u001b[39m})\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 41 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'coins.cancel'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(dialog)\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.start'\u001b[39m))\u001b[33m.\u001b[39mtoBeFocused()\u001b[33m;\u001b[39mexpect(finance(\u001b[36mawait\u001b[39m raw(page)))\u001b[33m.\u001b[39mtoEqual(before)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                                                 \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 42 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.start'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'coins.recharge'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'wallet.page'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'wallet.error'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'wallet.balance'\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(\u001b[32m'6'\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'wallet.continue'\u001b[39m))\u001b[33m.\u001b[39mtoBeDisabled()\u001b[33m;\u001b[39m\n \u001b[90m 43 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'navigation.back'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.page'\u001b[39m))\u001b[33m.\u001b[39mtoHaveAttribute(\u001b[32m'data-screen'\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'home'\u001b[39m)\u001b[33m;\u001b[39mexpect(finance(\u001b[36mawait\u001b[39m raw(page)))\u001b[33m.\u001b[39mtoEqual(before)\u001b[33m;\u001b[39mexpect(\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39m(window \u001b[36mas\u001b[39m any)\u001b[33m.\u001b[39mpurchaseCalls))\u001b[33m.\u001b[39mtoEqual([\u001b[32m'iap.products'\u001b[39m])\u001b[33m;\u001b[39m\n \u001b[90m 44 |\u001b[39m })\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/sky-recharge.spec.ts",
+                        "column": 129,
+                        "line": 41
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('sky.start')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('sky.start') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('sky.start')\u001b[22m\n\u001b[2m    14 × locator resolved to <button type=\"button\" id=\"sky.start\" aria-busy=\"false\" data-testid=\"sky.start\" class=\"touch-button plain sky-primary\">Draw a card · 10 coins</button>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n\n\n  39 |  for(const button of await dialog.locator('button').all()){const box=(await button.boundingBox())!;expect(box.height).toBeGreaterThanOrEqual(44);expect(box.y).toBeGreaterThanOrEqual(width===320?20:44);expect(box.y+box.height).toBeLessThanOrEqual((await page.viewportSize())!.height-(width===320?0:34));}\n  40 |  await page.screenshot({path:`${evidence}/${width}-${language}-prompt.png`});\n> 41 |  await page.getByTestId('coins.cancel').click();await expect(dialog).toHaveCount(0);await expect(page.getByTestId('sky.start')).toBeFocused();expect(finance(await raw(page))).toEqual(before);\n     |                                                                                                                                 ^\n  42 |  await page.getByTestId('sky.start').click();await page.getByTestId('coins.recharge').click();await expect(page.getByTestId('wallet.page')).toBeVisible();await expect(page.getByTestId('wallet.error')).toBeVisible();await expect(page.getByTestId('wallet.balance')).toHaveText('6');await expect(page.getByTestId('wallet.continue')).toBeDisabled();\n  43 |  await page.getByTestId('navigation.back').click();await expect(page.getByTestId('sky.page')).toHaveAttribute('data-screen','home');expect(finance(await raw(page))).toEqual(before);expect(await page.evaluate(()=>(window as any).purchaseCalls)).toEqual(['iap.products']);\n  44 | });\n    at /Users/linqian/Documents/wemua/h5/tests/sky-recharge.spec.ts:41:129"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-17T06:59:17.872Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/sky-recharge-insufficient--9982b-arge-and-return-never-spend/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/sky-recharge-insufficient--9982b-arge-and-return-never-spend/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/sky-recharge.spec.ts",
+                    "column": 129,
+                    "line": 41
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "222721b06f5597618806-d6376a9cfd3cbc8d29dc",
+          "file": "sky-recharge.spec.ts",
+          "line": 33,
+          "column": 72
+        },
+        {
+          "title": "insufficient Coins 320 th: modal, cancel, recharge and return never spend",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 5570,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('sky.start')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('sky.start') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('sky.start')\u001b[22m\n\u001b[2m    14 × locator resolved to <button type=\"button\" id=\"sky.start\" aria-busy=\"false\" data-testid=\"sky.start\" class=\"touch-button plain sky-primary\">จับการ์ด · 10 Coins</button>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('sky.start')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('sky.start') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('sky.start')\u001b[22m\n\u001b[2m    14 × locator resolved to <button type=\"button\" id=\"sky.start\" aria-busy=\"false\" data-testid=\"sky.start\" class=\"touch-button plain sky-primary\">จับการ์ด · 10 Coins</button>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n\n    at /Users/linqian/Documents/wemua/h5/tests/sky-recharge.spec.ts:41:129",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/sky-recharge.spec.ts",
+                      "column": 129,
+                      "line": 41
+                    },
+                    "snippet": " \u001b[90m 39 |\u001b[39m  \u001b[36mfor\u001b[39m(\u001b[36mconst\u001b[39m button \u001b[36mof\u001b[39m \u001b[36mawait\u001b[39m dialog\u001b[33m.\u001b[39mlocator(\u001b[32m'button'\u001b[39m)\u001b[33m.\u001b[39mall()){\u001b[36mconst\u001b[39m box\u001b[33m=\u001b[39m(\u001b[36mawait\u001b[39m button\u001b[33m.\u001b[39mboundingBox())\u001b[33m!\u001b[39m\u001b[33m;\u001b[39mexpect(box\u001b[33m.\u001b[39mheight)\u001b[33m.\u001b[39mtoBeGreaterThanOrEqual(\u001b[35m44\u001b[39m)\u001b[33m;\u001b[39mexpect(box\u001b[33m.\u001b[39my)\u001b[33m.\u001b[39mtoBeGreaterThanOrEqual(width\u001b[33m===\u001b[39m\u001b[35m320\u001b[39m\u001b[33m?\u001b[39m\u001b[35m20\u001b[39m\u001b[33m:\u001b[39m\u001b[35m44\u001b[39m)\u001b[33m;\u001b[39mexpect(box\u001b[33m.\u001b[39my\u001b[33m+\u001b[39mbox\u001b[33m.\u001b[39mheight)\u001b[33m.\u001b[39mtoBeLessThanOrEqual((\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mviewportSize())\u001b[33m!\u001b[39m\u001b[33m.\u001b[39mheight\u001b[33m-\u001b[39m(width\u001b[33m===\u001b[39m\u001b[35m320\u001b[39m\u001b[33m?\u001b[39m\u001b[35m0\u001b[39m\u001b[33m:\u001b[39m\u001b[35m34\u001b[39m))\u001b[33m;\u001b[39m}\n \u001b[90m 40 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mscreenshot({path\u001b[33m:\u001b[39m\u001b[32m`${evidence}/${width}-${language}-prompt.png`\u001b[39m})\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 41 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'coins.cancel'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(dialog)\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.start'\u001b[39m))\u001b[33m.\u001b[39mtoBeFocused()\u001b[33m;\u001b[39mexpect(finance(\u001b[36mawait\u001b[39m raw(page)))\u001b[33m.\u001b[39mtoEqual(before)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                                                 \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 42 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.start'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'coins.recharge'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'wallet.page'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'wallet.error'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'wallet.balance'\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(\u001b[32m'6'\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'wallet.continue'\u001b[39m))\u001b[33m.\u001b[39mtoBeDisabled()\u001b[33m;\u001b[39m\n \u001b[90m 43 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'navigation.back'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.page'\u001b[39m))\u001b[33m.\u001b[39mtoHaveAttribute(\u001b[32m'data-screen'\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'home'\u001b[39m)\u001b[33m;\u001b[39mexpect(finance(\u001b[36mawait\u001b[39m raw(page)))\u001b[33m.\u001b[39mtoEqual(before)\u001b[33m;\u001b[39mexpect(\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39m(window \u001b[36mas\u001b[39m any)\u001b[33m.\u001b[39mpurchaseCalls))\u001b[33m.\u001b[39mtoEqual([\u001b[32m'iap.products'\u001b[39m])\u001b[33m;\u001b[39m\n \u001b[90m 44 |\u001b[39m })\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/sky-recharge.spec.ts",
+                        "column": 129,
+                        "line": 41
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('sky.start')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('sky.start') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('sky.start')\u001b[22m\n\u001b[2m    14 × locator resolved to <button type=\"button\" id=\"sky.start\" aria-busy=\"false\" data-testid=\"sky.start\" class=\"touch-button plain sky-primary\">จับการ์ด · 10 Coins</button>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n\n\n  39 |  for(const button of await dialog.locator('button').all()){const box=(await button.boundingBox())!;expect(box.height).toBeGreaterThanOrEqual(44);expect(box.y).toBeGreaterThanOrEqual(width===320?20:44);expect(box.y+box.height).toBeLessThanOrEqual((await page.viewportSize())!.height-(width===320?0:34));}\n  40 |  await page.screenshot({path:`${evidence}/${width}-${language}-prompt.png`});\n> 41 |  await page.getByTestId('coins.cancel').click();await expect(dialog).toHaveCount(0);await expect(page.getByTestId('sky.start')).toBeFocused();expect(finance(await raw(page))).toEqual(before);\n     |                                                                                                                                 ^\n  42 |  await page.getByTestId('sky.start').click();await page.getByTestId('coins.recharge').click();await expect(page.getByTestId('wallet.page')).toBeVisible();await expect(page.getByTestId('wallet.error')).toBeVisible();await expect(page.getByTestId('wallet.balance')).toHaveText('6');await expect(page.getByTestId('wallet.continue')).toBeDisabled();\n  43 |  await page.getByTestId('navigation.back').click();await expect(page.getByTestId('sky.page')).toHaveAttribute('data-screen','home');expect(finance(await raw(page))).toEqual(before);expect(await page.evaluate(()=>(window as any).purchaseCalls)).toEqual(['iap.products']);\n  44 | });\n    at /Users/linqian/Documents/wemua/h5/tests/sky-recharge.spec.ts:41:129"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-17T06:59:25.953Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/sky-recharge-insufficient--a74be-arge-and-return-never-spend/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/sky-recharge-insufficient--a74be-arge-and-return-never-spend/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/sky-recharge.spec.ts",
+                    "column": 129,
+                    "line": 41
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "222721b06f5597618806-2b36f0390e3644e7a62f",
+          "file": "sky-recharge.spec.ts",
+          "line": 33,
+          "column": 72
+        },
+        {
+          "title": "insufficient Coins 375 en: modal, cancel, recharge and return never spend",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 5617,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('sky.start')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('sky.start') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('sky.start')\u001b[22m\n\u001b[2m    14 × locator resolved to <button type=\"button\" id=\"sky.start\" aria-busy=\"false\" data-testid=\"sky.start\" class=\"touch-button plain sky-primary\">Draw a card · 10 coins</button>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('sky.start')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('sky.start') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('sky.start')\u001b[22m\n\u001b[2m    14 × locator resolved to <button type=\"button\" id=\"sky.start\" aria-busy=\"false\" data-testid=\"sky.start\" class=\"touch-button plain sky-primary\">Draw a card · 10 coins</button>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n\n    at /Users/linqian/Documents/wemua/h5/tests/sky-recharge.spec.ts:41:129",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/sky-recharge.spec.ts",
+                      "column": 129,
+                      "line": 41
+                    },
+                    "snippet": " \u001b[90m 39 |\u001b[39m  \u001b[36mfor\u001b[39m(\u001b[36mconst\u001b[39m button \u001b[36mof\u001b[39m \u001b[36mawait\u001b[39m dialog\u001b[33m.\u001b[39mlocator(\u001b[32m'button'\u001b[39m)\u001b[33m.\u001b[39mall()){\u001b[36mconst\u001b[39m box\u001b[33m=\u001b[39m(\u001b[36mawait\u001b[39m button\u001b[33m.\u001b[39mboundingBox())\u001b[33m!\u001b[39m\u001b[33m;\u001b[39mexpect(box\u001b[33m.\u001b[39mheight)\u001b[33m.\u001b[39mtoBeGreaterThanOrEqual(\u001b[35m44\u001b[39m)\u001b[33m;\u001b[39mexpect(box\u001b[33m.\u001b[39my)\u001b[33m.\u001b[39mtoBeGreaterThanOrEqual(width\u001b[33m===\u001b[39m\u001b[35m320\u001b[39m\u001b[33m?\u001b[39m\u001b[35m20\u001b[39m\u001b[33m:\u001b[39m\u001b[35m44\u001b[39m)\u001b[33m;\u001b[39mexpect(box\u001b[33m.\u001b[39my\u001b[33m+\u001b[39mbox\u001b[33m.\u001b[39mheight)\u001b[33m.\u001b[39mtoBeLessThanOrEqual((\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mviewportSize())\u001b[33m!\u001b[39m\u001b[33m.\u001b[39mheight\u001b[33m-\u001b[39m(width\u001b[33m===\u001b[39m\u001b[35m320\u001b[39m\u001b[33m?\u001b[39m\u001b[35m0\u001b[39m\u001b[33m:\u001b[39m\u001b[35m34\u001b[39m))\u001b[33m;\u001b[39m}\n \u001b[90m 40 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mscreenshot({path\u001b[33m:\u001b[39m\u001b[32m`${evidence}/${width}-${language}-prompt.png`\u001b[39m})\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 41 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'coins.cancel'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(dialog)\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.start'\u001b[39m))\u001b[33m.\u001b[39mtoBeFocused()\u001b[33m;\u001b[39mexpect(finance(\u001b[36mawait\u001b[39m raw(page)))\u001b[33m.\u001b[39mtoEqual(before)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                                                 \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 42 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.start'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'coins.recharge'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'wallet.page'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'wallet.error'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'wallet.balance'\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(\u001b[32m'6'\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'wallet.continue'\u001b[39m))\u001b[33m.\u001b[39mtoBeDisabled()\u001b[33m;\u001b[39m\n \u001b[90m 43 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'navigation.back'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.page'\u001b[39m))\u001b[33m.\u001b[39mtoHaveAttribute(\u001b[32m'data-screen'\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'home'\u001b[39m)\u001b[33m;\u001b[39mexpect(finance(\u001b[36mawait\u001b[39m raw(page)))\u001b[33m.\u001b[39mtoEqual(before)\u001b[33m;\u001b[39mexpect(\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39m(window \u001b[36mas\u001b[39m any)\u001b[33m.\u001b[39mpurchaseCalls))\u001b[33m.\u001b[39mtoEqual([\u001b[32m'iap.products'\u001b[39m])\u001b[33m;\u001b[39m\n \u001b[90m 44 |\u001b[39m })\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/sky-recharge.spec.ts",
+                        "column": 129,
+                        "line": 41
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('sky.start')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('sky.start') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('sky.start')\u001b[22m\n\u001b[2m    14 × locator resolved to <button type=\"button\" id=\"sky.start\" aria-busy=\"false\" data-testid=\"sky.start\" class=\"touch-button plain sky-primary\">Draw a card · 10 coins</button>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n\n\n  39 |  for(const button of await dialog.locator('button').all()){const box=(await button.boundingBox())!;expect(box.height).toBeGreaterThanOrEqual(44);expect(box.y).toBeGreaterThanOrEqual(width===320?20:44);expect(box.y+box.height).toBeLessThanOrEqual((await page.viewportSize())!.height-(width===320?0:34));}\n  40 |  await page.screenshot({path:`${evidence}/${width}-${language}-prompt.png`});\n> 41 |  await page.getByTestId('coins.cancel').click();await expect(dialog).toHaveCount(0);await expect(page.getByTestId('sky.start')).toBeFocused();expect(finance(await raw(page))).toEqual(before);\n     |                                                                                                                                 ^\n  42 |  await page.getByTestId('sky.start').click();await page.getByTestId('coins.recharge').click();await expect(page.getByTestId('wallet.page')).toBeVisible();await expect(page.getByTestId('wallet.error')).toBeVisible();await expect(page.getByTestId('wallet.balance')).toHaveText('6');await expect(page.getByTestId('wallet.continue')).toBeDisabled();\n  43 |  await page.getByTestId('navigation.back').click();await expect(page.getByTestId('sky.page')).toHaveAttribute('data-screen','home');expect(finance(await raw(page))).toEqual(before);expect(await page.evaluate(()=>(window as any).purchaseCalls)).toEqual(['iap.products']);\n  44 | });\n    at /Users/linqian/Documents/wemua/h5/tests/sky-recharge.spec.ts:41:129"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-17T06:59:31.966Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/sky-recharge-insufficient--545a5-arge-and-return-never-spend/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/sky-recharge-insufficient--545a5-arge-and-return-never-spend/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/sky-recharge.spec.ts",
+                    "column": 129,
+                    "line": 41
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "222721b06f5597618806-7fdc380d0abfc670b94b",
+          "file": "sky-recharge.spec.ts",
+          "line": 33,
+          "column": 72
+        },
+        {
+          "title": "insufficient Coins 375 th: modal, cancel, recharge and return never spend",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 5551,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('sky.start')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('sky.start') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('sky.start')\u001b[22m\n\u001b[2m    14 × locator resolved to <button type=\"button\" id=\"sky.start\" aria-busy=\"false\" data-testid=\"sky.start\" class=\"touch-button plain sky-primary\">จับการ์ด · 10 Coins</button>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('sky.start')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('sky.start') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('sky.start')\u001b[22m\n\u001b[2m    14 × locator resolved to <button type=\"button\" id=\"sky.start\" aria-busy=\"false\" data-testid=\"sky.start\" class=\"touch-button plain sky-primary\">จับการ์ด · 10 Coins</button>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n\n    at /Users/linqian/Documents/wemua/h5/tests/sky-recharge.spec.ts:41:129",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/sky-recharge.spec.ts",
+                      "column": 129,
+                      "line": 41
+                    },
+                    "snippet": " \u001b[90m 39 |\u001b[39m  \u001b[36mfor\u001b[39m(\u001b[36mconst\u001b[39m button \u001b[36mof\u001b[39m \u001b[36mawait\u001b[39m dialog\u001b[33m.\u001b[39mlocator(\u001b[32m'button'\u001b[39m)\u001b[33m.\u001b[39mall()){\u001b[36mconst\u001b[39m box\u001b[33m=\u001b[39m(\u001b[36mawait\u001b[39m button\u001b[33m.\u001b[39mboundingBox())\u001b[33m!\u001b[39m\u001b[33m;\u001b[39mexpect(box\u001b[33m.\u001b[39mheight)\u001b[33m.\u001b[39mtoBeGreaterThanOrEqual(\u001b[35m44\u001b[39m)\u001b[33m;\u001b[39mexpect(box\u001b[33m.\u001b[39my)\u001b[33m.\u001b[39mtoBeGreaterThanOrEqual(width\u001b[33m===\u001b[39m\u001b[35m320\u001b[39m\u001b[33m?\u001b[39m\u001b[35m20\u001b[39m\u001b[33m:\u001b[39m\u001b[35m44\u001b[39m)\u001b[33m;\u001b[39mexpect(box\u001b[33m.\u001b[39my\u001b[33m+\u001b[39mbox\u001b[33m.\u001b[39mheight)\u001b[33m.\u001b[39mtoBeLessThanOrEqual((\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mviewportSize())\u001b[33m!\u001b[39m\u001b[33m.\u001b[39mheight\u001b[33m-\u001b[39m(width\u001b[33m===\u001b[39m\u001b[35m320\u001b[39m\u001b[33m?\u001b[39m\u001b[35m0\u001b[39m\u001b[33m:\u001b[39m\u001b[35m34\u001b[39m))\u001b[33m;\u001b[39m}\n \u001b[90m 40 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mscreenshot({path\u001b[33m:\u001b[39m\u001b[32m`${evidence}/${width}-${language}-prompt.png`\u001b[39m})\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 41 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'coins.cancel'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(dialog)\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.start'\u001b[39m))\u001b[33m.\u001b[39mtoBeFocused()\u001b[33m;\u001b[39mexpect(finance(\u001b[36mawait\u001b[39m raw(page)))\u001b[33m.\u001b[39mtoEqual(before)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                                                 \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 42 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.start'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'coins.recharge'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'wallet.page'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'wallet.error'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'wallet.balance'\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(\u001b[32m'6'\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'wallet.continue'\u001b[39m))\u001b[33m.\u001b[39mtoBeDisabled()\u001b[33m;\u001b[39m\n \u001b[90m 43 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'navigation.back'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.page'\u001b[39m))\u001b[33m.\u001b[39mtoHaveAttribute(\u001b[32m'data-screen'\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'home'\u001b[39m)\u001b[33m;\u001b[39mexpect(finance(\u001b[36mawait\u001b[39m raw(page)))\u001b[33m.\u001b[39mtoEqual(before)\u001b[33m;\u001b[39mexpect(\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39m(window \u001b[36mas\u001b[39m any)\u001b[33m.\u001b[39mpurchaseCalls))\u001b[33m.\u001b[39mtoEqual([\u001b[32m'iap.products'\u001b[39m])\u001b[33m;\u001b[39m\n \u001b[90m 44 |\u001b[39m })\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/sky-recharge.spec.ts",
+                        "column": 129,
+                        "line": 41
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('sky.start')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('sky.start') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('sky.start')\u001b[22m\n\u001b[2m    14 × locator resolved to <button type=\"button\" id=\"sky.start\" aria-busy=\"false\" data-testid=\"sky.start\" class=\"touch-button plain sky-primary\">จับการ์ด · 10 Coins</button>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n\n\n  39 |  for(const button of await dialog.locator('button').all()){const box=(await button.boundingBox())!;expect(box.height).toBeGreaterThanOrEqual(44);expect(box.y).toBeGreaterThanOrEqual(width===320?20:44);expect(box.y+box.height).toBeLessThanOrEqual((await page.viewportSize())!.height-(width===320?0:34));}\n  40 |  await page.screenshot({path:`${evidence}/${width}-${language}-prompt.png`});\n> 41 |  await page.getByTestId('coins.cancel').click();await expect(dialog).toHaveCount(0);await expect(page.getByTestId('sky.start')).toBeFocused();expect(finance(await raw(page))).toEqual(before);\n     |                                                                                                                                 ^\n  42 |  await page.getByTestId('sky.start').click();await page.getByTestId('coins.recharge').click();await expect(page.getByTestId('wallet.page')).toBeVisible();await expect(page.getByTestId('wallet.error')).toBeVisible();await expect(page.getByTestId('wallet.balance')).toHaveText('6');await expect(page.getByTestId('wallet.continue')).toBeDisabled();\n  43 |  await page.getByTestId('navigation.back').click();await expect(page.getByTestId('sky.page')).toHaveAttribute('data-screen','home');expect(finance(await raw(page))).toEqual(before);expect(await page.evaluate(()=>(window as any).purchaseCalls)).toEqual(['iap.products']);\n  44 | });\n    at /Users/linqian/Documents/wemua/h5/tests/sky-recharge.spec.ts:41:129"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-17T06:59:37.971Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/sky-recharge-insufficient--425eb-arge-and-return-never-spend/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/sky-recharge-insufficient--425eb-arge-and-return-never-spend/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/sky-recharge.spec.ts",
+                    "column": 129,
+                    "line": 41
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "222721b06f5597618806-936c958d0f9c9a244f6d",
+          "file": "sky-recharge.spec.ts",
+          "line": 33,
+          "column": 72
+        },
+        {
+          "title": "insufficient Coins 390 en: modal, cancel, recharge and return never spend",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 5532,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('sky.start')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('sky.start') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('sky.start')\u001b[22m\n\u001b[2m    14 × locator resolved to <button type=\"button\" id=\"sky.start\" aria-busy=\"false\" data-testid=\"sky.start\" class=\"touch-button plain sky-primary\">Draw a card · 10 coins</button>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('sky.start')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('sky.start') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('sky.start')\u001b[22m\n\u001b[2m    14 × locator resolved to <button type=\"button\" id=\"sky.start\" aria-busy=\"false\" data-testid=\"sky.start\" class=\"touch-button plain sky-primary\">Draw a card · 10 coins</button>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n\n    at /Users/linqian/Documents/wemua/h5/tests/sky-recharge.spec.ts:41:129",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/sky-recharge.spec.ts",
+                      "column": 129,
+                      "line": 41
+                    },
+                    "snippet": " \u001b[90m 39 |\u001b[39m  \u001b[36mfor\u001b[39m(\u001b[36mconst\u001b[39m button \u001b[36mof\u001b[39m \u001b[36mawait\u001b[39m dialog\u001b[33m.\u001b[39mlocator(\u001b[32m'button'\u001b[39m)\u001b[33m.\u001b[39mall()){\u001b[36mconst\u001b[39m box\u001b[33m=\u001b[39m(\u001b[36mawait\u001b[39m button\u001b[33m.\u001b[39mboundingBox())\u001b[33m!\u001b[39m\u001b[33m;\u001b[39mexpect(box\u001b[33m.\u001b[39mheight)\u001b[33m.\u001b[39mtoBeGreaterThanOrEqual(\u001b[35m44\u001b[39m)\u001b[33m;\u001b[39mexpect(box\u001b[33m.\u001b[39my)\u001b[33m.\u001b[39mtoBeGreaterThanOrEqual(width\u001b[33m===\u001b[39m\u001b[35m320\u001b[39m\u001b[33m?\u001b[39m\u001b[35m20\u001b[39m\u001b[33m:\u001b[39m\u001b[35m44\u001b[39m)\u001b[33m;\u001b[39mexpect(box\u001b[33m.\u001b[39my\u001b[33m+\u001b[39mbox\u001b[33m.\u001b[39mheight)\u001b[33m.\u001b[39mtoBeLessThanOrEqual((\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mviewportSize())\u001b[33m!\u001b[39m\u001b[33m.\u001b[39mheight\u001b[33m-\u001b[39m(width\u001b[33m===\u001b[39m\u001b[35m320\u001b[39m\u001b[33m?\u001b[39m\u001b[35m0\u001b[39m\u001b[33m:\u001b[39m\u001b[35m34\u001b[39m))\u001b[33m;\u001b[39m}\n \u001b[90m 40 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mscreenshot({path\u001b[33m:\u001b[39m\u001b[32m`${evidence}/${width}-${language}-prompt.png`\u001b[39m})\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 41 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'coins.cancel'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(dialog)\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.start'\u001b[39m))\u001b[33m.\u001b[39mtoBeFocused()\u001b[33m;\u001b[39mexpect(finance(\u001b[36mawait\u001b[39m raw(page)))\u001b[33m.\u001b[39mtoEqual(before)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                                                 \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 42 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.start'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'coins.recharge'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'wallet.page'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'wallet.error'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'wallet.balance'\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(\u001b[32m'6'\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'wallet.continue'\u001b[39m))\u001b[33m.\u001b[39mtoBeDisabled()\u001b[33m;\u001b[39m\n \u001b[90m 43 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'navigation.back'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.page'\u001b[39m))\u001b[33m.\u001b[39mtoHaveAttribute(\u001b[32m'data-screen'\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'home'\u001b[39m)\u001b[33m;\u001b[39mexpect(finance(\u001b[36mawait\u001b[39m raw(page)))\u001b[33m.\u001b[39mtoEqual(before)\u001b[33m;\u001b[39mexpect(\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39m(window \u001b[36mas\u001b[39m any)\u001b[33m.\u001b[39mpurchaseCalls))\u001b[33m.\u001b[39mtoEqual([\u001b[32m'iap.products'\u001b[39m])\u001b[33m;\u001b[39m\n \u001b[90m 44 |\u001b[39m })\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/sky-recharge.spec.ts",
+                        "column": 129,
+                        "line": 41
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('sky.start')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('sky.start') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('sky.start')\u001b[22m\n\u001b[2m    14 × locator resolved to <button type=\"button\" id=\"sky.start\" aria-busy=\"false\" data-testid=\"sky.start\" class=\"touch-button plain sky-primary\">Draw a card · 10 coins</button>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n\n\n  39 |  for(const button of await dialog.locator('button').all()){const box=(await button.boundingBox())!;expect(box.height).toBeGreaterThanOrEqual(44);expect(box.y).toBeGreaterThanOrEqual(width===320?20:44);expect(box.y+box.height).toBeLessThanOrEqual((await page.viewportSize())!.height-(width===320?0:34));}\n  40 |  await page.screenshot({path:`${evidence}/${width}-${language}-prompt.png`});\n> 41 |  await page.getByTestId('coins.cancel').click();await expect(dialog).toHaveCount(0);await expect(page.getByTestId('sky.start')).toBeFocused();expect(finance(await raw(page))).toEqual(before);\n     |                                                                                                                                 ^\n  42 |  await page.getByTestId('sky.start').click();await page.getByTestId('coins.recharge').click();await expect(page.getByTestId('wallet.page')).toBeVisible();await expect(page.getByTestId('wallet.error')).toBeVisible();await expect(page.getByTestId('wallet.balance')).toHaveText('6');await expect(page.getByTestId('wallet.continue')).toBeDisabled();\n  43 |  await page.getByTestId('navigation.back').click();await expect(page.getByTestId('sky.page')).toHaveAttribute('data-screen','home');expect(finance(await raw(page))).toEqual(before);expect(await page.evaluate(()=>(window as any).purchaseCalls)).toEqual(['iap.products']);\n  44 | });\n    at /Users/linqian/Documents/wemua/h5/tests/sky-recharge.spec.ts:41:129"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-17T06:59:43.932Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/sky-recharge-insufficient--972bf-arge-and-return-never-spend/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/sky-recharge-insufficient--972bf-arge-and-return-never-spend/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/sky-recharge.spec.ts",
+                    "column": 129,
+                    "line": 41
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "222721b06f5597618806-f73bcfac119597a05b1c",
+          "file": "sky-recharge.spec.ts",
+          "line": 33,
+          "column": 72
+        },
+        {
+          "title": "insufficient Coins 390 th: modal, cancel, recharge and return never spend",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 6,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 5548,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('sky.start')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('sky.start') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('sky.start')\u001b[22m\n\u001b[2m    14 × locator resolved to <button type=\"button\" id=\"sky.start\" aria-busy=\"false\" data-testid=\"sky.start\" class=\"touch-button plain sky-primary\">จับการ์ด · 10 Coins</button>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('sky.start')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('sky.start') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('sky.start')\u001b[22m\n\u001b[2m    14 × locator resolved to <button type=\"button\" id=\"sky.start\" aria-busy=\"false\" data-testid=\"sky.start\" class=\"touch-button plain sky-primary\">จับการ์ด · 10 Coins</button>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n\n    at /Users/linqian/Documents/wemua/h5/tests/sky-recharge.spec.ts:41:129",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/sky-recharge.spec.ts",
+                      "column": 129,
+                      "line": 41
+                    },
+                    "snippet": " \u001b[90m 39 |\u001b[39m  \u001b[36mfor\u001b[39m(\u001b[36mconst\u001b[39m button \u001b[36mof\u001b[39m \u001b[36mawait\u001b[39m dialog\u001b[33m.\u001b[39mlocator(\u001b[32m'button'\u001b[39m)\u001b[33m.\u001b[39mall()){\u001b[36mconst\u001b[39m box\u001b[33m=\u001b[39m(\u001b[36mawait\u001b[39m button\u001b[33m.\u001b[39mboundingBox())\u001b[33m!\u001b[39m\u001b[33m;\u001b[39mexpect(box\u001b[33m.\u001b[39mheight)\u001b[33m.\u001b[39mtoBeGreaterThanOrEqual(\u001b[35m44\u001b[39m)\u001b[33m;\u001b[39mexpect(box\u001b[33m.\u001b[39my)\u001b[33m.\u001b[39mtoBeGreaterThanOrEqual(width\u001b[33m===\u001b[39m\u001b[35m320\u001b[39m\u001b[33m?\u001b[39m\u001b[35m20\u001b[39m\u001b[33m:\u001b[39m\u001b[35m44\u001b[39m)\u001b[33m;\u001b[39mexpect(box\u001b[33m.\u001b[39my\u001b[33m+\u001b[39mbox\u001b[33m.\u001b[39mheight)\u001b[33m.\u001b[39mtoBeLessThanOrEqual((\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mviewportSize())\u001b[33m!\u001b[39m\u001b[33m.\u001b[39mheight\u001b[33m-\u001b[39m(width\u001b[33m===\u001b[39m\u001b[35m320\u001b[39m\u001b[33m?\u001b[39m\u001b[35m0\u001b[39m\u001b[33m:\u001b[39m\u001b[35m34\u001b[39m))\u001b[33m;\u001b[39m}\n \u001b[90m 40 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mscreenshot({path\u001b[33m:\u001b[39m\u001b[32m`${evidence}/${width}-${language}-prompt.png`\u001b[39m})\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 41 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'coins.cancel'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(dialog)\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.start'\u001b[39m))\u001b[33m.\u001b[39mtoBeFocused()\u001b[33m;\u001b[39mexpect(finance(\u001b[36mawait\u001b[39m raw(page)))\u001b[33m.\u001b[39mtoEqual(before)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                                                 \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 42 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.start'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'coins.recharge'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'wallet.page'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'wallet.error'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'wallet.balance'\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(\u001b[32m'6'\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'wallet.continue'\u001b[39m))\u001b[33m.\u001b[39mtoBeDisabled()\u001b[33m;\u001b[39m\n \u001b[90m 43 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'navigation.back'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.page'\u001b[39m))\u001b[33m.\u001b[39mtoHaveAttribute(\u001b[32m'data-screen'\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'home'\u001b[39m)\u001b[33m;\u001b[39mexpect(finance(\u001b[36mawait\u001b[39m raw(page)))\u001b[33m.\u001b[39mtoEqual(before)\u001b[33m;\u001b[39mexpect(\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39m(window \u001b[36mas\u001b[39m any)\u001b[33m.\u001b[39mpurchaseCalls))\u001b[33m.\u001b[39mtoEqual([\u001b[32m'iap.products'\u001b[39m])\u001b[33m;\u001b[39m\n \u001b[90m 44 |\u001b[39m })\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/sky-recharge.spec.ts",
+                        "column": 129,
+                        "line": 41
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('sky.start')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('sky.start') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('sky.start')\u001b[22m\n\u001b[2m    14 × locator resolved to <button type=\"button\" id=\"sky.start\" aria-busy=\"false\" data-testid=\"sky.start\" class=\"touch-button plain sky-primary\">จับการ์ด · 10 Coins</button>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n\n\n  39 |  for(const button of await dialog.locator('button').all()){const box=(await button.boundingBox())!;expect(box.height).toBeGreaterThanOrEqual(44);expect(box.y).toBeGreaterThanOrEqual(width===320?20:44);expect(box.y+box.height).toBeLessThanOrEqual((await page.viewportSize())!.height-(width===320?0:34));}\n  40 |  await page.screenshot({path:`${evidence}/${width}-${language}-prompt.png`});\n> 41 |  await page.getByTestId('coins.cancel').click();await expect(dialog).toHaveCount(0);await expect(page.getByTestId('sky.start')).toBeFocused();expect(finance(await raw(page))).toEqual(before);\n     |                                                                                                                                 ^\n  42 |  await page.getByTestId('sky.start').click();await page.getByTestId('coins.recharge').click();await expect(page.getByTestId('wallet.page')).toBeVisible();await expect(page.getByTestId('wallet.error')).toBeVisible();await expect(page.getByTestId('wallet.balance')).toHaveText('6');await expect(page.getByTestId('wallet.continue')).toBeDisabled();\n  43 |  await page.getByTestId('navigation.back').click();await expect(page.getByTestId('sky.page')).toHaveAttribute('data-screen','home');expect(finance(await raw(page))).toEqual(before);expect(await page.evaluate(()=>(window as any).purchaseCalls)).toEqual(['iap.products']);\n  44 | });\n    at /Users/linqian/Documents/wemua/h5/tests/sky-recharge.spec.ts:41:129"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-17T06:59:49.794Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/sky-recharge-insufficient--c5a29-arge-and-return-never-spend/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/sky-recharge-insufficient--c5a29-arge-and-return-never-spend/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/sky-recharge.spec.ts",
+                    "column": 129,
+                    "line": 41
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "222721b06f5597618806-147a5830270da7578219",
+          "file": "sky-recharge.spec.ts",
+          "line": 33,
+          "column": 72
+        },
+        {
+          "title": "insufficient Coins 430 en: modal, cancel, recharge and return never spend",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 7,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 5546,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('sky.start')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('sky.start') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('sky.start')\u001b[22m\n\u001b[2m    14 × locator resolved to <button type=\"button\" id=\"sky.start\" aria-busy=\"false\" data-testid=\"sky.start\" class=\"touch-button plain sky-primary\">Draw a card · 10 coins</button>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('sky.start')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('sky.start') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('sky.start')\u001b[22m\n\u001b[2m    14 × locator resolved to <button type=\"button\" id=\"sky.start\" aria-busy=\"false\" data-testid=\"sky.start\" class=\"touch-button plain sky-primary\">Draw a card · 10 coins</button>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n\n    at /Users/linqian/Documents/wemua/h5/tests/sky-recharge.spec.ts:41:129",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/sky-recharge.spec.ts",
+                      "column": 129,
+                      "line": 41
+                    },
+                    "snippet": " \u001b[90m 39 |\u001b[39m  \u001b[36mfor\u001b[39m(\u001b[36mconst\u001b[39m button \u001b[36mof\u001b[39m \u001b[36mawait\u001b[39m dialog\u001b[33m.\u001b[39mlocator(\u001b[32m'button'\u001b[39m)\u001b[33m.\u001b[39mall()){\u001b[36mconst\u001b[39m box\u001b[33m=\u001b[39m(\u001b[36mawait\u001b[39m button\u001b[33m.\u001b[39mboundingBox())\u001b[33m!\u001b[39m\u001b[33m;\u001b[39mexpect(box\u001b[33m.\u001b[39mheight)\u001b[33m.\u001b[39mtoBeGreaterThanOrEqual(\u001b[35m44\u001b[39m)\u001b[33m;\u001b[39mexpect(box\u001b[33m.\u001b[39my)\u001b[33m.\u001b[39mtoBeGreaterThanOrEqual(width\u001b[33m===\u001b[39m\u001b[35m320\u001b[39m\u001b[33m?\u001b[39m\u001b[35m20\u001b[39m\u001b[33m:\u001b[39m\u001b[35m44\u001b[39m)\u001b[33m;\u001b[39mexpect(box\u001b[33m.\u001b[39my\u001b[33m+\u001b[39mbox\u001b[33m.\u001b[39mheight)\u001b[33m.\u001b[39mtoBeLessThanOrEqual((\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mviewportSize())\u001b[33m!\u001b[39m\u001b[33m.\u001b[39mheight\u001b[33m-\u001b[39m(width\u001b[33m===\u001b[39m\u001b[35m320\u001b[39m\u001b[33m?\u001b[39m\u001b[35m0\u001b[39m\u001b[33m:\u001b[39m\u001b[35m34\u001b[39m))\u001b[33m;\u001b[39m}\n \u001b[90m 40 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mscreenshot({path\u001b[33m:\u001b[39m\u001b[32m`${evidence}/${width}-${language}-prompt.png`\u001b[39m})\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 41 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'coins.cancel'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(dialog)\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.start'\u001b[39m))\u001b[33m.\u001b[39mtoBeFocused()\u001b[33m;\u001b[39mexpect(finance(\u001b[36mawait\u001b[39m raw(page)))\u001b[33m.\u001b[39mtoEqual(before)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                                                 \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 42 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.start'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'coins.recharge'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'wallet.page'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'wallet.error'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'wallet.balance'\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(\u001b[32m'6'\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'wallet.continue'\u001b[39m))\u001b[33m.\u001b[39mtoBeDisabled()\u001b[33m;\u001b[39m\n \u001b[90m 43 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'navigation.back'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.page'\u001b[39m))\u001b[33m.\u001b[39mtoHaveAttribute(\u001b[32m'data-screen'\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'home'\u001b[39m)\u001b[33m;\u001b[39mexpect(finance(\u001b[36mawait\u001b[39m raw(page)))\u001b[33m.\u001b[39mtoEqual(before)\u001b[33m;\u001b[39mexpect(\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39m(window \u001b[36mas\u001b[39m any)\u001b[33m.\u001b[39mpurchaseCalls))\u001b[33m.\u001b[39mtoEqual([\u001b[32m'iap.products'\u001b[39m])\u001b[33m;\u001b[39m\n \u001b[90m 44 |\u001b[39m })\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/sky-recharge.spec.ts",
+                        "column": 129,
+                        "line": 41
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('sky.start')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('sky.start') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('sky.start')\u001b[22m\n\u001b[2m    14 × locator resolved to <button type=\"button\" id=\"sky.start\" aria-busy=\"false\" data-testid=\"sky.start\" class=\"touch-button plain sky-primary\">Draw a card · 10 coins</button>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n\n\n  39 |  for(const button of await dialog.locator('button').all()){const box=(await button.boundingBox())!;expect(box.height).toBeGreaterThanOrEqual(44);expect(box.y).toBeGreaterThanOrEqual(width===320?20:44);expect(box.y+box.height).toBeLessThanOrEqual((await page.viewportSize())!.height-(width===320?0:34));}\n  40 |  await page.screenshot({path:`${evidence}/${width}-${language}-prompt.png`});\n> 41 |  await page.getByTestId('coins.cancel').click();await expect(dialog).toHaveCount(0);await expect(page.getByTestId('sky.start')).toBeFocused();expect(finance(await raw(page))).toEqual(before);\n     |                                                                                                                                 ^\n  42 |  await page.getByTestId('sky.start').click();await page.getByTestId('coins.recharge').click();await expect(page.getByTestId('wallet.page')).toBeVisible();await expect(page.getByTestId('wallet.error')).toBeVisible();await expect(page.getByTestId('wallet.balance')).toHaveText('6');await expect(page.getByTestId('wallet.continue')).toBeDisabled();\n  43 |  await page.getByTestId('navigation.back').click();await expect(page.getByTestId('sky.page')).toHaveAttribute('data-screen','home');expect(finance(await raw(page))).toEqual(before);expect(await page.evaluate(()=>(window as any).purchaseCalls)).toEqual(['iap.products']);\n  44 | });\n    at /Users/linqian/Documents/wemua/h5/tests/sky-recharge.spec.ts:41:129"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-17T06:59:55.693Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/sky-recharge-insufficient--35623-arge-and-return-never-spend/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/sky-recharge-insufficient--35623-arge-and-return-never-spend/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/sky-recharge.spec.ts",
+                    "column": 129,
+                    "line": 41
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "222721b06f5597618806-027d76bb636fbfcda865",
+          "file": "sky-recharge.spec.ts",
+          "line": 33,
+          "column": 72
+        },
+        {
+          "title": "insufficient Coins 430 th: modal, cancel, recharge and return never spend",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 8,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 5551,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('sky.start')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('sky.start') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('sky.start')\u001b[22m\n\u001b[2m    14 × locator resolved to <button type=\"button\" id=\"sky.start\" aria-busy=\"false\" data-testid=\"sky.start\" class=\"touch-button plain sky-primary\">จับการ์ด · 10 Coins</button>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('sky.start')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('sky.start') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('sky.start')\u001b[22m\n\u001b[2m    14 × locator resolved to <button type=\"button\" id=\"sky.start\" aria-busy=\"false\" data-testid=\"sky.start\" class=\"touch-button plain sky-primary\">จับการ์ด · 10 Coins</button>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n\n    at /Users/linqian/Documents/wemua/h5/tests/sky-recharge.spec.ts:41:129",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/sky-recharge.spec.ts",
+                      "column": 129,
+                      "line": 41
+                    },
+                    "snippet": " \u001b[90m 39 |\u001b[39m  \u001b[36mfor\u001b[39m(\u001b[36mconst\u001b[39m button \u001b[36mof\u001b[39m \u001b[36mawait\u001b[39m dialog\u001b[33m.\u001b[39mlocator(\u001b[32m'button'\u001b[39m)\u001b[33m.\u001b[39mall()){\u001b[36mconst\u001b[39m box\u001b[33m=\u001b[39m(\u001b[36mawait\u001b[39m button\u001b[33m.\u001b[39mboundingBox())\u001b[33m!\u001b[39m\u001b[33m;\u001b[39mexpect(box\u001b[33m.\u001b[39mheight)\u001b[33m.\u001b[39mtoBeGreaterThanOrEqual(\u001b[35m44\u001b[39m)\u001b[33m;\u001b[39mexpect(box\u001b[33m.\u001b[39my)\u001b[33m.\u001b[39mtoBeGreaterThanOrEqual(width\u001b[33m===\u001b[39m\u001b[35m320\u001b[39m\u001b[33m?\u001b[39m\u001b[35m20\u001b[39m\u001b[33m:\u001b[39m\u001b[35m44\u001b[39m)\u001b[33m;\u001b[39mexpect(box\u001b[33m.\u001b[39my\u001b[33m+\u001b[39mbox\u001b[33m.\u001b[39mheight)\u001b[33m.\u001b[39mtoBeLessThanOrEqual((\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mviewportSize())\u001b[33m!\u001b[39m\u001b[33m.\u001b[39mheight\u001b[33m-\u001b[39m(width\u001b[33m===\u001b[39m\u001b[35m320\u001b[39m\u001b[33m?\u001b[39m\u001b[35m0\u001b[39m\u001b[33m:\u001b[39m\u001b[35m34\u001b[39m))\u001b[33m;\u001b[39m}\n \u001b[90m 40 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mscreenshot({path\u001b[33m:\u001b[39m\u001b[32m`${evidence}/${width}-${language}-prompt.png`\u001b[39m})\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 41 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'coins.cancel'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(dialog)\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.start'\u001b[39m))\u001b[33m.\u001b[39mtoBeFocused()\u001b[33m;\u001b[39mexpect(finance(\u001b[36mawait\u001b[39m raw(page)))\u001b[33m.\u001b[39mtoEqual(before)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                                                 \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 42 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.start'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'coins.recharge'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'wallet.page'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'wallet.error'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'wallet.balance'\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(\u001b[32m'6'\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'wallet.continue'\u001b[39m))\u001b[33m.\u001b[39mtoBeDisabled()\u001b[33m;\u001b[39m\n \u001b[90m 43 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'navigation.back'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.page'\u001b[39m))\u001b[33m.\u001b[39mtoHaveAttribute(\u001b[32m'data-screen'\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'home'\u001b[39m)\u001b[33m;\u001b[39mexpect(finance(\u001b[36mawait\u001b[39m raw(page)))\u001b[33m.\u001b[39mtoEqual(before)\u001b[33m;\u001b[39mexpect(\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39m(window \u001b[36mas\u001b[39m any)\u001b[33m.\u001b[39mpurchaseCalls))\u001b[33m.\u001b[39mtoEqual([\u001b[32m'iap.products'\u001b[39m])\u001b[33m;\u001b[39m\n \u001b[90m 44 |\u001b[39m })\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/sky-recharge.spec.ts",
+                        "column": 129,
+                        "line": 41
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('sky.start')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('sky.start') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('sky.start')\u001b[22m\n\u001b[2m    14 × locator resolved to <button type=\"button\" id=\"sky.start\" aria-busy=\"false\" data-testid=\"sky.start\" class=\"touch-button plain sky-primary\">จับการ์ด · 10 Coins</button>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n\n\n  39 |  for(const button of await dialog.locator('button').all()){const box=(await button.boundingBox())!;expect(box.height).toBeGreaterThanOrEqual(44);expect(box.y).toBeGreaterThanOrEqual(width===320?20:44);expect(box.y+box.height).toBeLessThanOrEqual((await page.viewportSize())!.height-(width===320?0:34));}\n  40 |  await page.screenshot({path:`${evidence}/${width}-${language}-prompt.png`});\n> 41 |  await page.getByTestId('coins.cancel').click();await expect(dialog).toHaveCount(0);await expect(page.getByTestId('sky.start')).toBeFocused();expect(finance(await raw(page))).toEqual(before);\n     |                                                                                                                                 ^\n  42 |  await page.getByTestId('sky.start').click();await page.getByTestId('coins.recharge').click();await expect(page.getByTestId('wallet.page')).toBeVisible();await expect(page.getByTestId('wallet.error')).toBeVisible();await expect(page.getByTestId('wallet.balance')).toHaveText('6');await expect(page.getByTestId('wallet.continue')).toBeDisabled();\n  43 |  await page.getByTestId('navigation.back').click();await expect(page.getByTestId('sky.page')).toHaveAttribute('data-screen','home');expect(finance(await raw(page))).toEqual(before);expect(await page.evaluate(()=>(window as any).purchaseCalls)).toEqual(['iap.products']);\n  44 | });\n    at /Users/linqian/Documents/wemua/h5/tests/sky-recharge.spec.ts:41:129"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-17T07:00:01.595Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/sky-recharge-insufficient--0badc-arge-and-return-never-spend/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/sky-recharge-insufficient--0badc-arge-and-return-never-spend/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/sky-recharge.spec.ts",
+                    "column": 129,
+                    "line": 41
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "222721b06f5597618806-145f008453ef5f1f4d4d",
+          "file": "sky-recharge.spec.ts",
+          "line": 33,
+          "column": 72
+        },
+        {
+          "title": "restored paid selection en: final service guard preserves exact choice through cancel, wallet and cold reload",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 9,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 875,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-17T07:00:07.515Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "222721b06f5597618806-d1d6c5ac6dec3bd6d9f2",
+          "file": "sky-recharge.spec.ts",
+          "line": 45,
+          "column": 35
+        },
+        {
+          "title": "restored paid selection th: final service guard preserves exact choice through cancel, wallet and cold reload",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 9,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 727,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-17T07:00:08.546Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "222721b06f5597618806-87829576cd1c42dc39d7",
+          "file": "sky-recharge.spec.ts",
+          "line": 45,
+          "column": 35
+        },
+        {
+          "title": "stale extra preview and restored low-balance selection do not begin a paid draw",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 9,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 276,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-17T07:00:09.278Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "222721b06f5597618806-de47790eba234298d8fa",
+          "file": "sky-recharge.spec.ts",
+          "line": 51,
+          "column": 1
+        },
+        {
+          "title": "prompt cancellation gestures, keyboard focus and failed wallet navigation stay retryable",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 9,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 444,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-17T07:00:09.561Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "222721b06f5597618806-d1747b726859a9821445",
+          "file": "sky-recharge.spec.ts",
+          "line": 54,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "sky-secrets-business.spec.ts",
+      "file": "sky-secrets-business.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "explicit observation initializes only missing private finance, with four starter rights and 0/5 collection",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 41,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-17T06:59:17.882Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2b4ee78222f91006ffd7-21eefea99da9fe7d7d47",
+          "file": "sky-secrets-business.spec.ts",
+          "line": 21,
+          "column": 1
+        },
+        {
+          "title": "all 60 deterministic tickets encode exact 27/27/2/2/2 weights; card slots never affect the result",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 24,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-17T06:59:17.938Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2b4ee78222f91006ffd7-ed51b1c59f697fd7f44e",
+          "file": "sky-secrets-business.spec.ts",
+          "line": 24,
+          "column": 1
+        },
+        {
+          "title": "secure random uses rejection sampling rather than a biased modulo or Math.random",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 0,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-17T06:59:17.966Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2b4ee78222f91006ffd7-b1bc75817df4048b01a7",
+          "file": "sky-secrets-business.spec.ts",
+          "line": 29,
+          "column": 1
+        },
+        {
+          "title": "insufficient balance refuses a new paid selection without initializing finance or replacing a free selection",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 8,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-17T06:59:17.972Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2b4ee78222f91006ffd7-e307817b66e335431c48",
+          "file": "sky-secrets-business.spec.ts",
+          "line": 34,
+          "column": 1
+        },
+        {
+          "title": "begin/select/cancel never consume and a legacy low-balance quote is checked again before any draw",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 6,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-17T06:59:17.984Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2b4ee78222f91006ffd7-b33952b464f03e86f549",
+          "file": "sky-secrets-business.spec.ts",
+          "line": 38,
+          "column": 1
+        },
+        {
+          "title": "confirm atomically stores one result/count/free use; retries and reveal never re-roll or grant twice",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 5,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-17T06:59:17.994Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2b4ee78222f91006ffd7-b7c0b719de53b77ae28f",
+          "file": "sky-secrets-business.spec.ts",
+          "line": 44,
+          "column": 1
+        },
+        {
+          "title": "paid draws deduct exactly 10 from native credits, free and paid share odds, duplicate counts and NEW are independent",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 8,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-17T06:59:18.003Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2b4ee78222f91006ffd7-3865b31055989cba5db6",
+          "file": "sky-secrets-business.spec.ts",
+          "line": 47,
+          "column": 1
+        },
+        {
+          "title": "known write failure retains exact selection and grants nothing, retry and cold restore retain the saved result",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 6,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-17T06:59:18.019Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2b4ee78222f91006ffd7-df983b7ca393a2565513",
+          "file": "sky-secrets-business.spec.ts",
+          "line": 52,
+          "column": 1
+        },
+        {
+          "title": "unrevealed draw must resume first across midnight; old confirm cannot clear the next selection",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 6,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-17T06:59:18.028Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2b4ee78222f91006ffd7-2fc783001f13c4c05fb9",
+          "file": "sky-secrets-business.spec.ts",
+          "line": 56,
+          "column": 1
+        },
+        {
+          "title": "midnight expires an old quote without silently charging; explicit requote preserves the slot and mode",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 3,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-17T06:59:18.038Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2b4ee78222f91006ffd7-c1cf2d29e5889e1667d0",
+          "file": "sky-secrets-business.spec.ts",
+          "line": 59,
+          "column": 1
+        },
+        {
+          "title": "DST day boundaries use the account calendar, including 23h, 25h and skipped local dates",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 1,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-17T06:59:18.045Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2b4ee78222f91006ffd7-1b77d794168e3e6fc92f",
+          "file": "sky-secrets-business.spec.ts",
+          "line": 62,
+          "column": 1
+        },
+        {
+          "title": "wall clock rollback uses saved observations and running monotonic elapsed time; language/device zone do not reset",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 5,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-17T06:59:18.052Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2b4ee78222f91006ffd7-14056ac1cbbe58662bf1",
+          "file": "sky-secrets-business.spec.ts",
+          "line": 65,
+          "column": 1
+        },
+        {
+          "title": "selection replacements are explicit and conflicting IDs or extra amount/price/result inputs are refused",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 4,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-17T06:59:18.060Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2b4ee78222f91006ffd7-f9bb26762de9117e3d73",
+          "file": "sky-secrets-business.spec.ts",
+          "line": 70,
+          "column": 1
+        },
+        {
+          "title": "invalid randomness cannot grant or consume, and corrupt history fails locally without reseeding on unrelated actions",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 4,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-17T06:59:18.068Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2b4ee78222f91006ffd7-13e02fda2f25ffd67b9b",
+          "file": "sky-secrets-business.spec.ts",
+          "line": 73,
+          "column": 1
+        },
+        {
+          "title": "account removal shares the single ownership manifest and preserves another account finance in primary/backup",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 3,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-17T06:59:18.075Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2b4ee78222f91006ffd7-f68c7bdbb465db1e8a43",
+          "file": "sky-secrets-business.spec.ts",
+          "line": 76,
+          "column": 1
+        },
+        {
+          "title": "an unknown acknowledgement after an actual commit is reconciled before any retry can produce another result",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 4,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-17T06:59:18.086Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2b4ee78222f91006ffd7-b68dd46737ba58db63ab",
+          "file": "sky-secrets-business.spec.ts",
+          "line": 79,
+          "column": 1
+        },
+        {
+          "title": "two runtimes competing for one confirmation store only one result, one debit and one award",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 4,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-17T06:59:18.093Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2b4ee78222f91006ffd7-6fbe188bff7760c82a2c",
+          "file": "sky-secrets-business.spec.ts",
+          "line": 85,
+          "column": 1
+        },
+        {
+          "title": "A/B private selections, free dates, balances and collection remain independent through logout/login",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 8,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-17T06:59:18.100Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2b4ee78222f91006ffd7-e13eda4e7cf000b301f2",
+          "file": "sky-secrets-business.spec.ts",
+          "line": 88,
+          "column": 1
+        },
+        {
+          "title": "legacy collected quantities are preserved once as the baseline rather than regranted or reset",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 4,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-17T06:59:18.111Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2b4ee78222f91006ffd7-2086784348801e6480fd",
+          "file": "sky-secrets-business.spec.ts",
+          "line": 93,
+          "column": 1
+        },
+        {
+          "title": "explicit avatar use checks starter-or-drawn eligibility and synchronizes all author DTOs without altering grants or weather",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 7,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-17T06:59:18.123Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2b4ee78222f91006ffd7-580f825992e6533a030a",
+          "file": "sky-secrets-business.spec.ts",
+          "line": 96,
+          "column": 1
+        },
+        {
+          "title": "first discovery on a saved result is immutable even after NEW is viewed and duplicates are drawn",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 5,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-17T06:59:18.133Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2b4ee78222f91006ffd7-43443762a84b84119e02",
+          "file": "sky-secrets-business.spec.ts",
+          "line": 105,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "sky-secrets-ui.spec.ts",
+      "file": "sky-secrets-ui.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "Sky Secrets 320 en: free, real artwork, collection, use and insufficient balance",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 2935,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-17T06:59:18.149Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ac8ec781fd07d09ec5b7-687df17de10433080fc1",
+          "file": "sky-secrets-ui.spec.ts",
+          "line": 17,
+          "column": 72
+        },
+        {
+          "title": "Sky Secrets 320 th: free, real artwork, collection, use and insufficient balance",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 1458,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-17T06:59:21.607Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ac8ec781fd07d09ec5b7-5ba88fc4a6da630a90a0",
+          "file": "sky-secrets-ui.spec.ts",
+          "line": 17,
+          "column": 72
+        },
+        {
+          "title": "Sky Secrets 375 en: free, real artwork, collection, use and insufficient balance",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 1269,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-17T06:59:23.069Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ac8ec781fd07d09ec5b7-21c0d5b25be78c552a1c",
+          "file": "sky-secrets-ui.spec.ts",
+          "line": 17,
+          "column": 72
+        },
+        {
+          "title": "Sky Secrets 375 th: free, real artwork, collection, use and insufficient balance",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 1362,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-17T06:59:24.343Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ac8ec781fd07d09ec5b7-4f19b4f579f92cd14dd3",
+          "file": "sky-secrets-ui.spec.ts",
+          "line": 17,
+          "column": 72
+        },
+        {
+          "title": "Sky Secrets 390 en: free, real artwork, collection, use and insufficient balance",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 1596,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-17T06:59:25.709Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ac8ec781fd07d09ec5b7-3d02c41e2094c72e4376",
+          "file": "sky-secrets-ui.spec.ts",
+          "line": 17,
+          "column": 72
+        },
+        {
+          "title": "Sky Secrets 390 th: free, real artwork, collection, use and insufficient balance",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 1460,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-17T06:59:27.311Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ac8ec781fd07d09ec5b7-a137d3fdaa562d2c2812",
+          "file": "sky-secrets-ui.spec.ts",
+          "line": 17,
+          "column": 72
+        },
+        {
+          "title": "Sky Secrets 430 en: free, real artwork, collection, use and insufficient balance",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 1494,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-17T06:59:28.775Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ac8ec781fd07d09ec5b7-125ecfb151c8ab0feb68",
+          "file": "sky-secrets-ui.spec.ts",
+          "line": 17,
+          "column": 72
+        },
+        {
+          "title": "Sky Secrets 430 th: free, real artwork, collection, use and insufficient balance",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 1502,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-17T06:59:30.274Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ac8ec781fd07d09ec5b7-18cff7935d65f6de7b3a",
+          "file": "sky-secrets-ui.spec.ts",
+          "line": 17,
+          "column": 72
+        },
+        {
+          "title": "failed final save retains selection and retry grants once; cold result never re-rolls",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 815,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-17T06:59:31.780Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ac8ec781fd07d09ec5b7-ea0d8d994623b9b87d29",
+          "file": "sky-secrets-ui.spec.ts",
+          "line": 26,
+          "column": 1
+        },
+        {
+          "title": "dragging off a card and losing pointer capture never selects or consumes; back cancels only the pending selection",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 374,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-17T06:59:32.602Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ac8ec781fd07d09ec5b7-321be6bae1e6eb421403",
+          "file": "sky-secrets-ui.spec.ts",
+          "line": 29,
+          "column": 1
+        },
+        {
+          "title": "cancelled final commit stays uncertain until a read reconciles one saved result, then explicit reveal resumes without charge",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 466,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-17T06:59:32.983Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ac8ec781fd07d09ec5b7-9e19df5ec65a766944ce",
+          "file": "sky-secrets-ui.spec.ts",
+          "line": 32,
+          "column": 1
+        },
+        {
+          "title": "paid preview and card selection spend nothing; final confirmation alone spends exactly 10 from explicit native test credits",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 453,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-17T06:59:33.454Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ac8ec781fd07d09ec5b7-2e22aed96f79a9432d04",
+          "file": "sky-secrets-ui.spec.ts",
+          "line": 36,
+          "column": 1
+        },
+        {
+          "title": "locked hidden previews, included common use, and unavailable stable IDs remain truthful and returnable",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 915,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-17T06:59:33.913Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ac8ec781fd07d09ec5b7-272a67b56b21f313ca4c",
+          "file": "sky-secrets-ui.spec.ts",
+          "line": 41,
+          "column": 1
+        },
+        {
+          "title": "a restored quote from yesterday requires an explicit refresh and never silently charges Coins",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 260,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-17T06:59:34.837Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ac8ec781fd07d09ec5b7-89c2f8509a6045b8ffe9",
+          "file": "sky-secrets-ui.spec.ts",
+          "line": 45,
+          "column": 1
+        },
+        {
+          "title": "a restored extra-draw preview returns to the free home when a new daily allowance is available",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 234,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-17T06:59:35.103Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ac8ec781fd07d09ec5b7-c3101ec601755746a99d",
+          "file": "sky-secrets-ui.spec.ts",
+          "line": 49,
+          "column": 1
+        },
+        {
+          "title": "a failed detail navigation does not clear NEW before the detail actually opens",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 553,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-17T06:59:35.341Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ac8ec781fd07d09ec5b7-0fdcba8ef25f687b7fb7",
+          "file": "sky-secrets-ui.spec.ts",
+          "line": 52,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-11-17T06:59:17.110Z",
+    "duration": 52929.516,
+    "expected": 41,
+    "skipped": 0,
+    "unexpected": 8,
+    "flaky": 0
+  }
+}

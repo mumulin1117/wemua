@@ -1,0 +1,24 @@
+{
+  "timeUTC": "2026-11-11T17:16:01.541982+00:00",
+  "precedingGoalTurnClassification": "progress: Vue fixes, builds, device and web evidence",
+  "thisGoalTurnClassification": "progress: 42 scoped cases passed; full serial regression disproves completion; expanded independent probe captures failure",
+  "productSourceChanged": false,
+  "diagnosticScriptChanged": "h5/scripts/probe-webkit-input.mjs",
+  "changedHashesSincePrecedingTurn": [
+    "h5/scripts/probe-webkit-input.mjs"
+  ],
+  "deviceData": {
+    "se": {
+      "unchangedSincePrecedingDeviceBatch": true
+    },
+    "max": {
+      "unchangedSincePrecedingDeviceBatch": true
+    }
+  },
+  "nativeUIState": "Mac locked; cua automatic unlock failed; no access to Simulator keyboard menus",
+  "liveWork": "none; native/device sessions and web regression terminal",
+  "consecutiveGoalTurnsWithSameEnvironmentBlockerAtLeast": 2,
+  "scopeBoundary": "Current user instruction restricts to H2 L10/L17/L18; do not expand publishing/chat/draw/IAP",
+  "nextAction": "After Mac manual unlock, inspect dedicated Max ordinary/cold software keyboard; rerun pointer preflight and affected full regression; retain failed batches",
+  "wholeH2Complete": false
+}

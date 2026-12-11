@@ -1,0 +1,19 @@
+{
+  "device": "max",
+  "coordinateSource": "Explicit simulated coordinate via simctl; real CLLocationManager and real OS consent, not physical GPS",
+  "events": [
+    {
+      "marker": "WEMUA_CURRENT_FIX_INITIAL",
+      "at": "2026-11-13T08:40:12.851606+00:00",
+      "action": "explicit simctl coordinate set; not a fabricated native callback"
+    },
+    {
+      "marker": "WEMUA_CURRENT_FIX_REFRESH",
+      "at": "2026-11-13T08:40:43.989829+00:00",
+      "action": "explicit simctl coordinate set; not a fabricated native callback"
+    }
+  ],
+  "simulatedLocationCleared": true,
+  "specificAppLocationResetCommandsSucceeded": true,
+  "exitCode": 0
+}

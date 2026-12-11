@@ -1,0 +1,98 @@
+[
+  {
+    "device": "se",
+    "phase": "A",
+    "test": "test34AExpressionUnjoinedKeepColdResumeAndCancel",
+    "bundle": "/tmp/wemua-p4c-recovery-resume-se-A.xcresult",
+    "log": "/tmp/wemua-p4c-recovery-resume-se-A.log",
+    "status": "passed",
+    "started": 1794543089.9878662,
+    "exitCode": 0,
+    "finished": 1794543199.075444,
+    "audit": "passed"
+  },
+  {
+    "device": "se",
+    "phase": "B",
+    "test": "test34BExpressionCandidatePrivacyThaiCancelAndDiscard",
+    "bundle": "/tmp/wemua-p4c-recovery-resume-se-B.xcresult",
+    "log": "/tmp/wemua-p4c-recovery-resume-se-B.log",
+    "status": "passed",
+    "started": 1794543199.62747,
+    "exitCode": 0,
+    "finished": 1794543348.959358,
+    "audit": "passed"
+  },
+  {
+    "device": "se",
+    "phase": "C",
+    "test": "test34CExpressionKeepFinalCandidateBeforeFirstJoin",
+    "bundle": "/tmp/wemua-p4c-recovery-resume-se-C.xcresult",
+    "log": "/tmp/wemua-p4c-recovery-resume-se-C.log",
+    "status": "passed",
+    "started": 1794543349.438719,
+    "exitCode": 0,
+    "finished": 1794543424.998375,
+    "audit": "passed"
+  },
+  {
+    "device": "se",
+    "phase": "D",
+    "test": "test34DExpressionFirstExplicitJoinSendColdAndPublicRead",
+    "bundle": "/tmp/wemua-p4c-recovery-resume-se-D.xcresult",
+    "log": "/tmp/wemua-p4c-recovery-resume-se-D.log",
+    "status": "passed",
+    "started": 1794543425.3081112,
+    "exitCode": 0,
+    "finished": 1794543572.194483,
+    "audit": "passed"
+  },
+  {
+    "device": "max",
+    "phase": "A",
+    "test": "test34AExpressionUnjoinedKeepColdResumeAndCancel",
+    "bundle": "/tmp/wemua-p4c-recovery-resume-max-A.xcresult",
+    "log": "/tmp/wemua-p4c-recovery-resume-max-A.log",
+    "status": "passed",
+    "started": 1794543572.552484,
+    "exitCode": 0,
+    "finished": 1794543670.3933592,
+    "audit": "passed"
+  },
+  {
+    "device": "max",
+    "phase": "B",
+    "test": "test34BExpressionCandidatePrivacyThaiCancelAndDiscard",
+    "bundle": "/tmp/wemua-p4c-recovery-resume-max-B.xcresult",
+    "log": "/tmp/wemua-p4c-recovery-resume-max-B.log",
+    "status": "passed",
+    "started": 1794543670.8771572,
+    "exitCode": 0,
+    "finished": 1794543804.452648,
+    "audit": "passed"
+  },
+  {
+    "device": "max",
+    "phase": "C",
+    "test": "test34CExpressionKeepFinalCandidateBeforeFirstJoin",
+    "bundle": "/tmp/wemua-p4c-recovery-resume-max-C.xcresult",
+    "log": "/tmp/wemua-p4c-recovery-resume-max-C.log",
+    "status": "passed",
+    "started": 1794543804.975509,
+    "exitCode": 0,
+    "finished": 1794543875.027159,
+    "audit": "passed"
+  },
+  {
+    "device": "max",
+    "phase": "D",
+    "test": "test34DExpressionFirstExplicitJoinSendColdAndPublicRead",
+    "bundle": "/tmp/wemua-p4c-recovery-resume-max-D.xcresult",
+    "log": "/tmp/wemua-p4c-recovery-resume-max-D.log",
+    "status": "passed",
+    "started": 1794543875.389666,
+    "exitCode": 0,
+    "finished": 1794544011.002881,
+    "audit": "passed"
+  }
+]

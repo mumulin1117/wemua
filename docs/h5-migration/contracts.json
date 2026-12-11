@@ -1,0 +1,2193 @@
+{
+  "date": "2026-11-17",
+  "languages": [
+    "en",
+    "th"
+  ],
+  "businessSourceOfTruth": "Application Support/Wemua/wemua-state-v1.json; NativeStore owns protected bytes; BusinessRuntime owns all existing product rules",
+  "transport": {
+    "handler": "wemua",
+    "version": 1,
+    "trustedOrigin": "wemua-app://bundle",
+    "mainFrameOnly": true,
+    "request": [
+      "version",
+      "id",
+      "method",
+      "params",
+      "accountID"
+    ],
+    "response": [
+      "id",
+      "ok",
+      "data or error"
+    ],
+    "methods": [
+      "storage.read",
+      "storage.commit",
+      "vault.prepare",
+      "vault.verify",
+      "vault.exists",
+      "media.pick",
+      "media.cancel",
+      "media.inspect",
+      "media.release",
+      "audio.capture",
+      "audio.status",
+      "audio.cancel",
+      "audio.receipt",
+      "audio.process",
+      "location.status",
+      "location.request",
+      "location.cancel",
+      "video.status",
+      "video.request",
+      "video.cancel",
+      "iap.products",
+      "iap.cancel",
+      "iap.status",
+      "iap.recover",
+      "iap.abandon",
+      "iap.purchase"
+    ],
+    "unimplemented": [
+      "share"
+    ],
+    "retiredMethods": [
+      "rooms.search",
+      "mind.recommend",
+      "bootstrap",
+      "consent",
+      "language",
+      "login",
+      "logout",
+      "registration.open",
+      "registration.email",
+      "registration.begin",
+      "registration.codeDraft",
+      "registration.verify",
+      "registration.resend",
+      "registration.suspend",
+      "registration.stage",
+      "registration.profileDraft",
+      "registration.profile",
+      "registration.mood",
+      "registration.finish",
+      "weather.save",
+      "moment.like",
+      "moment.draft",
+      "moment.reply",
+      "moment.vote",
+      "rooms.reload",
+      "mind.begin",
+      "mind.progress",
+      "mind.complete",
+      "navigation.save"
+    ],
+    "storage.read": {
+      "returns": [
+        "exists",
+        "document (credentials masked; other account private rows excluded)",
+        "revision",
+        "scopeID",
+        "environment",
+        "ownershipRemoval? {operationID,phase:cleanup|complete}; no identity/private task manifest"
+      ],
+      "registrationEmail": "optional registration-draft scope; verified private drafts still require account access"
+    },
+    "storage.commit": {
+      "params": [
+        "revision",
+        "scopeID",
+        "document"
+      ],
+      "semantics": "CAS, protected atomic file replacement, account ownership merge; credential references resolved native only; protected backup before first Vue write; newly introduced own-post/draft photoMediaIDs must be native files owned by the scoped account New room-photo references must also be scoped-account JPEG files; initial demo-table photo rows cannot authorize foreign private bytes.",
+      "ownershipRemoval": {
+        "params": [
+          "revision",
+          "scopeID",
+          "ownershipRemoval {action:begin|continue|ack, operationID:canonical UUID, schemaVersion:1}"
+        ],
+        "excludes": [
+          "document",
+          "nominated owner ID",
+          "file paths",
+          "caller-supplied policy"
+        ],
+        "beginAuthorization": "Current authenticated account password through vault.verify purpose removeOwnership; native-only 300-second proof bound to operation, revision and session epoch",
+        "recovery": "Durable protected schema1 task. No ordinary business writes until cleanup, completion receipt, and ack. Same task may resume after cold process.",
+        "policy": "One immutable H5-owned ownership-schema-v1.json; generic native private-file executor, no other-account private DTO export",
+        "status": "Implemented in BusinessRuntime and L7 product UI; acceptance and full-keyboard/device limitations remain separately tracked"
+      }
+    },
+    "media.pick": {
+      "params": [
+        "operationID (UUID)",
+        "source (library|camera)",
+        "limit",
+        "maxDimension",
+        "maxBytes"
+      ],
+      "returns": [
+        "status (selected|cancelled)",
+        "items [{id,width,height,bytes,mime:image/jpeg}]"
+      ],
+      "semantics": "Authenticated account only; one active system picker; ordered selection; native static JPEG encoding using Vue limits, stripped source metadata; protected owner-scoped files prepared before business references commit. Camera requires an available device and system authorization.",
+      "productLimitsSource": "h5/src/business/photoPolicy.ts",
+      "verification": "P3-B implementation and platform tests exist; real picker/device and physical camera acceptance are separate gates.",
+      "lateReplyPolicy": "Validate authenticated owner and native session epoch before storing bytes and before replying after dismissal; reject stale replies and do not cache them in a new session.",
+      "resourceProvenance": "Optional native JPEG sidecar operationID, canonical UUID; old JPEG metadata remains readable without rewrite. Vue owns persisted import intent and adoption."
+    },
+    "media.cancel": {
+      "params": [
+        "operationID (UUID)"
+      ],
+      "semantics": "Cancel matching pending system selection/encoding, dismiss picker, and reclaim prepared unreferenced files. No business draft mutation."
+    },
+    "media.inspect": {
+      "params": [
+        "Exactly one of ids [UUID] (native safety cap 100) or operationID (UUID)"
+      ],
+      "returns": [
+        "items: owned readable descriptors; absent/foreign IDs omitted",
+        "photo descriptor {id,width,height,bytes,mime:image/jpeg} (legacy shape unchanged)",
+        "audio descriptor {id,duration:seconds,sampleRate,channels,bytes,mime:audio/mp4}",
+        "operationID selector only: owner-scoped items, missingIDs [owned UUID with unreadable bytes], status (picking|idle); no operationID/owner fields inside file DTO"
+      ],
+      "semantics": "Read only; native ownership/session/readable bytes checked. Vue owns product duration, dimensions, bytes and attachment rules. Audio acquisition is not implemented by this method. Operation lookup recovers JPEG files prepared by the same account/picker operation; it does not adopt, publish or join. Durable private mediaOperationID claims retain only that owner’s matching files through GC; cancellation must clear the claim before releasing files."
+    },
+    "media.release": {
+      "params": [
+        "ids [UUID] (native safety cap 100)"
+      ],
+      "semantics": "Remove only current-account unreferenced media; referenced or foreign files rejected. Business reference removal must commit first. Cleanup retry is idempotent."
+    },
+    "vault.verify": {
+      "default": "Existing login verification unchanged",
+      "removeOwnership": {
+        "params": [
+          "key (current email)",
+          "password (unchanged bytes)",
+          "purpose:removeOwnership",
+          "operationID:canonical UUID"
+        ],
+        "returns": [
+          "status",
+          "userID"
+        ],
+        "proofExported": false
+      }
+    },
+    "iap.products": {
+      "params": [
+        "operationID (canonical UUID)"
+      ],
+      "returns": [
+        "operationID",
+        "products [{productID, coins, displayPrice}]",
+        "missingProductIDs"
+      ],
+      "semantics": "Read-only authenticated SDK catalog; trusted local mapping, exact owner+epoch, native 12s deadline and explicit cancellation; no purchase or credit."
+    },
+    "iap.cancel": {
+      "params": [
+        "operationID (canonical UUID)"
+      ],
+      "returns": [
+        "cancelled"
+      ],
+      "semantics": "Cancel only the current account exact read operation; ignore late SDK results."
+    },
+    "iap.status": {
+      "params": [],
+      "returns": [
+        "version:1",
+        "results [{intentID,productID,state}]",
+        "purchaseAllowed boolean from trusted build/system verification",
+        "systemBusy boolean; no other account identity"
+      ],
+      "semantics": "Read only confirmed-request results for authenticated owner; never reveal native digests or tokens."
+    },
+    "iap.recover": {
+      "params": [
+        "optional intentID (canonical UUID, for the signed-in account)"
+      ],
+      "returns": [
+        "version:1",
+        "results [{intentID,productID,state}]"
+      ],
+      "semantics": "Deliver unfinished transactions. An explicit request check can release the hold on a claimed or unknown purchase when no related delivery failed and no purchase is running. Keep the original claim for late delivery. A check never submits a purchase or cancels a pending approval."
+    },
+    "iap.abandon": {
+      "params": [
+        "intentID (canonical UUID)"
+      ],
+      "returns": [
+        "version:1",
+        "results [{intentID,productID,state}]"
+      ],
+      "semantics": "Explicitly mark notDispatched only if a permit was never issued; existing issued/terminal state returned without changing it."
+    },
+    "iap.purchase": {
+      "params": [
+        "intentID canonical UUID; confirmed in existing Vue ledger"
+      ],
+      "returns": [
+        "version:1",
+        "results: owner-only native outcomes"
+      ],
+      "semantics": "App-owned deduplicated system purchase; durable claim before SDK; aborting JS wait never cancels Apple; production false requires verified Xcode AppTransaction"
+    }
+  },
+  "persistence": {
+    "native": [
+      "protected schema1 JSON bytes",
+      "native-only password verifiers and session token",
+      "account access scope and atomic commit",
+      "protected per-media JPEG bytes and native ownership/encoding metadata; business references remain in schema1 JSON"
+    ],
+    "webMemory": [
+      "safe DTO",
+      "password input until leave/success",
+      "pointer state",
+      "viewport",
+      "busy/error"
+    ],
+    "webPersistentBusinessStorage": false,
+    "legacyNavigationPreserved": true,
+    "vueBusinessService": "h5/src/business/runtime.ts",
+    "privateMaps": [
+      "navigationByAccount",
+      "h5NavigationByAccount",
+      "publishingByAccount",
+      "skySecretsByAccount",
+      "coinCreditsByAccount"
+    ]
+  },
+  "protectedBehaviors": [
+    "no duplicate seed or grants",
+    "stable business IDs",
+    "no password trim",
+    "4 starter rights versus 0/5 collection",
+    "fixed IANA day",
+    "private results per account",
+    "no background auto-join/follow/send",
+    "atomic write before success",
+    "legacy persisted data compatibility retained"
+  ],
+  "defaultRenderer": "H5",
+  "nativePageRendererRemovedAt": "2026-11-11",
+  "legacyNavigationCompatibilityRetained": true,
+  "computationOwnership": {
+    "vue": [
+      "authentication/registration validation and transitions, EULA and language preference",
+      "weather day keys/history and stable per-account navigation",
+      "posts, publishing text/topic/poll/photo/voice drafts, selected attachments, replies/likes/votes and idempotency",
+      "room catalogue/search/recommendation and Mind Test question bank, deterministic scoring/progress/results",
+      "room/direct messages, candidates, actual relationships/profiles and local-preview eligibility",
+      "social-safety report/block/unblock and the single ownership-removal plan",
+      "Sky Secrets qualification/choice/quote/confirmation/result/collection/avatar selection and wallet purchase intents/presentation",
+      "Me/public-profile editing, private notification preferences and local feedback drafts/receipts",
+      "all demo/business test fixtures and EN/TH display dictionaries"
+    ],
+    "native": [
+      "WKWebView lifecycle, trusted same-origin local resource loading and one wemua Bridge",
+      "protected atomic schema1 file IO/CAS, current account isolation and credentials",
+      "system Photos/Camera/Audio/DSP/MapKit/local video SDK and actual producer stop/cancel/permissions",
+      "protected media ownership, selected public references, private participant access and deletion integrity",
+      "StoreKit product reads/system purchase/trusted verification/atomic credits/claim replay and finish boundaries"
+    ]
+  },
+  "vueBusinessMethods": [
+    "bootstrap",
+    "consent",
+    "language",
+    "login",
+    "logout",
+    "registration.open",
+    "registration.email",
+    "registration.begin",
+    "registration.codeDraft",
+    "registration.verify",
+    "registration.resend",
+    "registration.suspend",
+    "registration.stage",
+    "registration.profileDraft",
+    "registration.profile",
+    "registration.mood",
+    "registration.finish",
+    "weather.save",
+    "moment.like",
+    "moment.draft",
+    "moment.reply",
+    "moment.vote",
+    "rooms.reload",
+    "mind.begin",
+    "mind.progress",
+    "mind.complete",
+    "navigation.save",
+    "publishing.open",
+    "publishing.save",
+    "publishing.restart",
+    "publishing.leave",
+    "publishing.submit",
+    "publishing.finish",
+    "safety.report",
+    "safety.block",
+    "safety.unblock",
+    "deletion.begin",
+    "deletion.continue",
+    "deletion.ack",
+    "chat.draft",
+    "chat.send",
+    "chat.read",
+    "chat.dismissPrompt",
+    "chat.photo.begin",
+    "chat.photo.resolve",
+    "chat.photo.cancel",
+    "chat.photo.send",
+    "chat.expression.select",
+    "chat.expression.send",
+    "chat.expression.discard",
+    "chat.location.select",
+    "chat.location.send",
+    "chat.location.discard",
+    "chat.voice.select",
+    "chat.voice.send",
+    "chat.voice.discard",
+    "chat.voice.openEditor",
+    "chat.voice.saveEditor",
+    "chat.voice.useEditor",
+    "chat.voice.sendEditor",
+    "chat.voice.discardEditor",
+    "connections.follow",
+    "connections.video",
+    "direct.open",
+    "direct.profileOpen",
+    "direct.draft",
+    "direct.send",
+    "direct.read",
+    "direct.dismissPrompt",
+    "direct.voice.openEditor",
+    "direct.voice.saveEditor",
+    "direct.voice.useEditor",
+    "direct.voice.sendEditor",
+    "direct.voice.discardEditor",
+    "direct.voice.select",
+    "direct.voice.send",
+    "direct.voice.discard",
+    "secrets.observe",
+    "secrets.begin",
+    "secrets.select",
+    "secrets.cancel",
+    "secrets.requote",
+    "secrets.confirm",
+    "secrets.reveal",
+    "secrets.characterViewed",
+    "characters.use",
+    "profile.save",
+    "notifications.set",
+    "feedback.draft",
+    "feedback.submit",
+    "feedback.ack",
+    "registration.leave"
+  ],
+  "allExistingBusinessMigratedAt": "2026-11-11",
+  "unimplementedBusinessCapabilities": [
+    "moment voice replies: private editor/candidate, selected AAC reply row, ownership and deletion, Vue UI and actual-device acceptance",
+    "actual discovery sharing: L66 Share to my moment versus old system-share destination unresolved",
+    "home Find people / interaction bell / daily-question destinations lack confirmed independent flow",
+    "formal StoreKit/Sandbox configuration and platform revocation acceptance remain open; local wallet/SDK purchase flow already implemented",
+    "cross-module P7 and documented source/visual/platform/device acceptance gates remain open"
+  ],
+  "mediaResource": {
+    "origin": "wemua-app://bundle/media/<UUID>.<jpg|m4a>",
+    "mime": [
+      "image/jpeg",
+      "audio/mp4"
+    ],
+    "cache": "no-store",
+    "privateAccess": "Authenticated owner only",
+    "publicAccess": "Authenticated users may read explicit published JPEG photoMediaIDs on posts or photo-kind room messages, and explicitly selected AAC voice.mediaID on posts or voice-kind room messages. Private candidates, raw/unselected processed audio and recording editor references are not exported to other accounts. New room publications require actual owned media of the matching kind, including first-time demo initialization.",
+    "pathsExported": false,
+    "businessStorageSchemaChanged": false,
+    "extensionBinding": "Requested extension must match protected metadata kind; legacy sidecars without kind remain JPEG",
+    "audioValidation": "Finalized native-owned AAC container is decoded to verify actual duration/frames/format; 120s/20MiB/stereo are native safety caps, not product 1–60s rules.",
+    "productionPlaybackPolicy": "Same-origin direct audio; existing production CSP is retained. Blob support is a transport preflight only."
+  },
+  "capabilityAcceptance": {
+    "photos": "Implemented and verified in scoped P3-B: 359 WebKit, 14 native platform, SE/Max Release2/2 each. See docs/WEMUA_P3B_PHOTOS_VERIFICATION.md; physical camera/full H3 remain open.",
+    "camera": "Implemented system entry; simulator unavailable path and physical allow/deny/capture must be distinguished.",
+    "voice": "Vue recorder/preview/selection/main draft and idempotent publishing implemented via the existing capture/DSP/storage bridge. Fixture-input product integration and file privacy tested; actual system acquisition success and speech remain pending because host has no audio input. See verification/p3c-voice/VUE_IMPLEMENTATION.md and vue/README.md.",
+    "location": "Native system boundary implemented under the same handler; actual simulator single-shot and SDK/WK map verified, positive search/reverse gate fails with real empty results. Vue candidate/messages/UI, permission UI, physical and full P4-D remain open. See verification/p4d-location/foundation/README.md."
+  },
+  "capturePlatform": {
+    "status": "Native capture/DSP and Vue recorder/preview/draft/publishing implemented; actual system capture success remains a separate hardware acceptance gate",
+    "methods": {
+      "audio.capture": {
+        "params": "start: {action:start,captureID:UUID,contextID:opaque UUID,maxDuration:seconds}; pause/resume/stop/recover: {action,captureID}",
+        "result": "{captureID,contextID,state,duration,level,reason?,errorKey?,sourceMediaID?,preset?,file?:existing audio descriptor}",
+        "invariants": [
+          "Requires current authenticated account and same unique wemua main-frame bridge",
+          "Repeated start for same ID/context/limit returns same operation; conflicting identity rejected",
+          "Actual AVAudioRecorder time/meter, no web microphone or native business rule",
+          "Finite maxDuration in (0,120] is a platform resource bound; Vue product rule remains 1–60s",
+          "Stop finalizes asynchronously; status reports processing until protected file and ready receipt are saved"
+        ]
+      },
+      "audio.status": {
+        "params": "{}",
+        "result": "{receipts: current account platform operation DTOs only}",
+        "semantics": "Incomplete receipts without live driver report interrupted. Ready duration comes from actual decoded file."
+      },
+      "audio.cancel": {
+        "params": "{captureID:UUID}",
+        "result": "{cancelled:boolean}",
+        "semantics": "Cancels active request/recording/processing only. Completed receipts require explicit discard; saved business media is never removed."
+      },
+      "audio.receipt": {
+        "params": "{captureID:UUID,action:ack|discard}",
+        "result": "{completed:true}",
+        "semantics": "ack requires mediaID in already committed business references; discard rejects media referenced by business or another pending platform operation. Both enforce owner."
+      },
+      "audio.process": {
+        "params": "{captureID:UUID,contextID:opaque UUID,sourceMediaID:owned audio UUID,preset:weather-low-v1}",
+        "result": "same account-scoped operation DTO; processing until validated AAC and ready receipt persist; sourceMediaID/preset returned only to owner",
+        "invariants": [
+          "Same wemua handler and current authenticated owner; no paths or raw audio accepted from H5",
+          "Native AVAudioEngine offline time-pitch, -400 cents/rate1/overlap8, AAC output; implementation preset, not a Lanhu parameter or anonymity guarantee",
+          "Original file never overwritten; input and output pinned by unacknowledged receipt",
+          "Same operation ID/context/source/preset is idempotent; conflicting identity rejected",
+          "Recovery uses audio.capture action recover; cancel/status/receipt are shared platform lifecycle commands",
+          "No business draft selection, 1–60s product eligibility or publishing decisions in Swift"
+        ]
+      }
+    },
+    "receiptStorage": "Protected atomic platform sidecars under Application Support/Wemua/Capture. Operation/owner/context/status/resource IDs; DSP also pins owned sourceMediaID and versioned preset. No business draft/selection/publication or Web database. Old capture receipts without optional DSP fields remain valid; schema1 business file unchanged.",
+    "cleanup": "Unacknowledged receipt media is part of GC/release keep-set. Corrupt receipts skip collection and make release fail closed; they are not silently repaired.",
+    "lifecycle": "No background recording. Inactive/background/interruption/old input route/reset stop and finalize a recoverable receipt; no auto-resume. Session epoch changes cancel pending permission; finished old-owner receipts remain private.",
+    "uiStatus": "Not wired into product UI in this platform batch; do not claim real system permission UX or full P3-C complete.",
+    "acquisitionErrors": {
+      "audio.inputUnavailable": "No usable input route/channels; retry acquisition.",
+      "audio.startFailed": "Recorder/encoder preparation or start failed; retry acquisition, never recover an invented completed file.",
+      "audio.captureFailed": "Capture/finalization failed; preserve any recoverable closed source and prior attachment."
+    }
+  },
+  "socialSafetyFoundation": {
+    "date": "2026-11-12",
+    "status": "Vue supports private person/content reports, user blocking, and direct room reports from Room and Group headers.",
+    "record": "verification/social-safety/foundation/README.md",
+    "privateDocumentField": "socialSafetyByAccount[currentUserID]",
+    "readonlyEnvelopeField": "unavailableUserIDs; neutral union, no private other-account rows, never persisted from H5",
+    "roomReportPolicy": "Room and Group headers open a private report for the room ID. Room reasons are validated separately and alsoBlock must be false.",
+    "reportTargetKinds": [
+      "room",
+      "user",
+      "post",
+      "reply"
+    ],
+    "messageTargetPending": true,
+    "atomicReportAndOptionalBlock": true,
+    "idempotency": "Stable report submissionID plus same normalized payload; conflicting reuse rejected",
+    "blockEdgeOwnership": "Only own private block rows can be changed. A participant may delete a public follow edge; only sender may create. Vue decides pair cleanup.",
+    "publicContentPolicy": "Vue DTO and service hide posts/replies and reject new moment interactions; existing likes/votes and room membership retained. Full chat/call integration pending.",
+    "productUIImplemented": true,
+    "accountDeletionImplemented": false,
+    "nativeBridgeMethodsAdded": 0,
+    "wholeH3Complete": false,
+    "uiRecord": "verification/social-safety/ui/README.md",
+    "reportRoute": {
+      "page": "report",
+      "id": "stable submissionID",
+      "targetKind": "post|reply|user|room",
+      "targetID": "stable target ID",
+      "recovery": "Own saved reportID and bound target identify the receipt. Room targets resolve against the current room directory."
+    }
+  },
+  "ownershipRemovalPlatform": {
+    "date": "2026-11-12",
+    "record": "verification/account-removal/platform/README.md",
+    "schemaSource": "h5/src/data/ownership-schema-v1.json",
+    "sameFileSchema": 1,
+    "newNativeMethods": 0,
+    "vueBusinessIntegrationImplemented": true,
+    "productUIImplemented": true,
+    "completeAccountDeletionAccepted": false,
+    "testedWeb": 74,
+    "testedNativePerDevice": 63,
+    "singleSceneService": true,
+    "productRecord": "verification/account-removal/ui/README.md",
+    "fullSoftwareKeyboardAccepted": false
+  },
+  "ownershipRemovalProduct": {
+    "date": "2026-11-12",
+    "record": "verification/account-removal/ui/README.md",
+    "businessMethods": [
+      "deletion.begin",
+      "deletion.continue",
+      "deletion.ack"
+    ],
+    "newNativeMethods": 0,
+    "sameFileSchema": 1,
+    "bootstrapPrioritizesDurableTask": true,
+    "completionRequiresPlatformReceipt": true,
+    "fullWebBeforeFinalColorFix": 508,
+    "finalAffectedWeb": 37,
+    "actualReleasePhasesPerDevice": 3,
+    "actualQAAccountAndPhotoRemovalVerified": true,
+    "sameEmailNewUserIDVerified": true,
+    "systemFullKeyboardVerified": false,
+    "fullStageAccepted": false,
+    "keyboardFollowup": {
+      "record": "verification/account-removal/keyboard/README.md",
+      "productionCodeChanged": false,
+      "SEActualKeyTouchInBothAppLanguages": true,
+      "SERenderedMatrixAccepted": false,
+      "MaxActualKeyTouchAccepted": false,
+      "MaxAXKeyboardFrame": [
+        0,
+        1034,
+        440,
+        243
+      ],
+      "MaxScreenHeight": 956,
+      "zeroTestRunExcluded": true,
+      "desktopMenuInspectionPendingManualUnlock": true
+    }
+  },
+  "roomChatFoundation": {
+    "date": "2026-11-12",
+    "report": "verification/p4a-room-chat/README.md",
+    "productUIConnected": true,
+    "businessMethods": [
+      "chat.draft",
+      "chat.send",
+      "chat.read",
+      "chat.dismissPrompt"
+    ],
+    "nativeTransport": "existing storage.read / storage.commit only; no chat native methods",
+    "optionalSchema1Fields": [
+      "roomChats {version:1,messages:[id,roomID,authorID,kind,body,createdAt]}",
+      "roomChatByAccount {userID:{drafts,readIDs,dismissedPrompts}}"
+    ],
+    "privacy": "public message whitelist only; own private map only; foreign rows, private metadata and other members preserved; self membership changes only",
+    "removal": "same ownership-schema-v1.json extends roomMessages and read references; no schema bump or second store",
+    "status": "dependency batch accepted; Vue product page connected in later UI batch"
+  },
+  "roomChatProduct": {
+    "date": "2026-11-12",
+    "report": "verification/p4a-room-chat/ui/README.md",
+    "component": "RoomChatPage.vue",
+    "navigation": "same roomID from home/search/recommendations/inbox; flush drafts before leaving",
+    "nativeMethodsAdded": [],
+    "media": "Text, photo, local expression and location product flows connected in separately recorded batches. Room voice confirmed-attachment/data/file dependency implemented; recorder/editor/bubbles/summaries pending.",
+    "scope": "local room text only; no DM, calls or real communication",
+    "completeStage": false
+  },
+  "roomPhotoFoundation": {
+    "date": "2026-11-13",
+    "report": "verification/p4b-room-photos/README.md",
+    "productUIConnected": true,
+    "businessMethods": [
+      "chat.photo.begin",
+      "chat.photo.resolve",
+      "chat.photo.cancel",
+      "chat.photo.send"
+    ],
+    "nativeMethodsAdded": [],
+    "nativeTransport": "same wemua media.pick/cancel/inspect/release + storage.read/commit; 14 existing methods",
+    "optionalSchema1Fields": [
+      "roomChatByAccount[userID].photoSelections[roomID] {mediaOperationID, mediaID?}",
+      "roomChats.messages photo variant {id,roomID,authorID,kind:photo,photoMediaIDs,createdAt}"
+    ],
+    "rules": "Vue single JPEG/message, independent text draft, explicit first-join + send atomic commit, operation ID used for message idempotency; proof must come from actual native descriptors",
+    "privacy": "Only explicit published photo-kind JPEG rows grant public access. Candidates, operation claims and foreign private metadata remain account-private; initial demo-table seed cannot grant foreign bytes. AAC cannot masquerade as photo.",
+    "removal": "existing single ownership schema deletes authored room rows, private selections, read references, owned files and cleaned backup; owner-scoped pending ops cannot pin a deleted foreign owner",
+    "completeStage": false,
+    "productFollowupReport": "verification/p4b-room-photos/ui/README.md"
+  },
+  "roomPhotoProduct": {
+    "date": "2026-11-13",
+    "report": "verification/p4b-room-photos/ui/README.md",
+    "component": "RoomPhotoComposer.vue + same RoomChatPage.vue + PhotoViewer.vue",
+    "productUIConnected": true,
+    "nativeMethodsAdded": [],
+    "productionSwiftChanged": false,
+    "scope": "Vue private candidate/keep/discard/recover/explicit send, real system picker, photo messages/viewer/inbox; local only",
+    "pendingPhysicalAndVisualGates": [
+      "physical camera and permission denial",
+      "iOS17.0",
+      "full schema/font/gradient/radius",
+      "Max full software keyboard matrix and prior separate keyboard cases"
+    ],
+    "completeStage": false
+  },
+  "roomExpressionProduct": {
+    "date": "2026-11-13",
+    "report": "verification/p4c-expressions/README.md",
+    "businessMethods": [
+      "chat.expression.select",
+      "chat.expression.send",
+      "chat.expression.discard"
+    ],
+    "nativeMethodsAdded": [],
+    "nativeCapabilityChange": "allowsInlineMediaPlayback; same origin, CSP and wemua handler",
+    "publicPayload": "kind=expression / emojiID; no remote media URL",
+    "privatePayload": "own expressionSelections by roomID with immutable emojiID/submissionID",
+    "resources": "12 local MP4/config pairs, original grid PNGs and original embedded foreground PNGs",
+    "persistence": "same schema1 file; join and message atomic; replay sends no new message or coin mutation, existing read/navigation persistence remains",
+    "acceptance": "Prior595 full WebKit/22 scoped and SE/Max84 platform retained; recovery8 UI +2 visual, eight state audits, scoped38 + final14, final bundle/data audit; precise motion/live preference/other device gates remain",
+    "completeStage": false,
+    "unjoinedRecoveryEvidence": "recovery/README: SE/Max four phases each, actual persisted same-ID first join/send, cold candidate, EN/TH, keep/discard, private/public A-B; 8 product cases + 2 final visual cases",
+    "confirmationLayout": "center within existing 420pt max width; safe-top height cap; max(24pt,safe-bottom) footer padding; shared text/expression confirmation only"
+  },
+  "roomLocationPreflight": {
+    "date": "2026-11-13",
+    "report": "verification/p4d-location/PLATFORM_PROBE.md",
+    "designs": [
+      "L49",
+      "L50",
+      "L51"
+    ],
+    "liveSliceVersion": 2,
+    "fullSchemaAvailable": false,
+    "productionMethodsAdded": [],
+    "productionLocationUIPresent": false,
+    "schemaChanged": false,
+    "mapCapabilityProbe": {
+      "systemRenderer": "actual MKMapSnapshotter; no injected renderer",
+      "actualWKRendering": [
+        "current wemua-app bundle scheme",
+        "PNG data URI with unchanged production CSP"
+      ],
+      "qaCoordinatesAreDeviceGPS": false,
+      "passedTestsByDedicatedSimulator": {
+        "SE3_iOS17_5": 2,
+        "ProMax_iOS26_5_440pt": 2
+      },
+      "actualBitmapGate": true,
+      "SDKCancelObserved": true,
+      "missingResourceDecodeFailureObserved": true,
+      "productionLocationPermissionVerified": false,
+      "offlineSystemServiceFailureVerified": false,
+      "productionLifecycleCleanupVerified": false
+    },
+    "remaining": [
+      "same-handler minimum system location/maps DTO and lifecycle",
+      "Vue private candidate, atomic message and ownership-removal integration",
+      "L50/L49 product UI, real system permission and EN/TH text",
+      "actual search/reverse, service failure, account/page cancellation and cold recovery",
+      "320/375/390/430 product EN/TH and keyboard, physical/iOS17.0, existing gaps"
+    ]
+  },
+  "locationPlatform": {
+    "date": "2026-11-13",
+    "contract": "verification/p4d-location/FOUNDATION.md",
+    "report": "verification/p4d-location/foundation/README.md",
+    "methods": {
+      "location.status": {
+        "params": "{}",
+        "result": "{authorization,accuracy}; no prompt or coordinates"
+      },
+      "location.request": {
+        "params": "{contextID:UUID,operationID:UUID,action:current|map|search|reverse,...strict action-specific DTO}",
+        "result": "same canonical IDs/action plus current fix, map image/rect/point, or real places[]"
+      },
+      "location.cancel": {
+        "params": "{contextID:UUID,operationID?:UUID}",
+        "result": "{cancelled:boolean}; no operationID closes context"
+      }
+    },
+    "ownership": "Authenticated expected owner bound before acquisition and owner/epoch rechecked after; storage lifecycle revokes stale jobs",
+    "businessWrites": false,
+    "schemaChanged": false,
+    "mapImage": "ephemeral PNG data URI, existing production CSP; no App map cache or second resource server",
+    "bounds": {
+      "maximumJobs": 4,
+      "maximumCurrentJobs": 1,
+      "maximumResults": 20,
+      "requestSeconds": 25,
+      "permissionWaitSeconds": 120,
+      "maximumMapPixels": 4000000,
+      "maximumPNGBytes": 4000000
+    },
+    "replay": "Pending duplicates join; completed private coordinates/maps are not cached; completed/cancelled operation and closed context tombstones are bounded in memory",
+    "cancellation": "Same-handler cancel, task abort, native deadline, background and container teardown; H5 abort/timeout dispatches operation cancellation without uncertain-business-write lock",
+    "noResults": "Only explicit MK placemarkNotFound / CL geocodeFoundNoResult maps to real empty places; provider/network/throttle remains failure",
+    "completeStage": false,
+    "positiveSearchReverseVerified": false,
+    "productPermissionUIVerified": false,
+    "productUIConnected": false
+  },
+  "roomLocationBusiness": {
+    "date": "2026-11-13",
+    "report": "verification/p4d-location/vue-business/README.md",
+    "vueMethods": [
+      "chat.location.select",
+      "chat.location.send",
+      "chat.location.discard"
+    ],
+    "private": "roomChatByAccount[currentUserID].locationSelections[roomID] = {submissionID,location}",
+    "public": "kind=location message with stable ID/room/author/createdAt and location{latitude,longitude,title,address}; no capture/operation/image/private fields",
+    "ownership": "Vue only for coordinates, candidate/replace/join/send/idempotency; NativeStore only typed public projection, protected owner merge and atomic/CAS bytes",
+    "removal": "existing shared ownership schema handles owner room messages/private account map and foreign read IDs in primary and migration backup, preserving other accounts even for identical coordinates",
+    "nativeMethodsAdded": [],
+    "schemaVersion": 1,
+    "optionalFieldsOnly": true,
+    "productionDemoLocationsAdded": false,
+    "dependencyVerified": true,
+    "productUIConnected": true,
+    "locationCardAndInboxUIReady": true,
+    "completeStage": false,
+    "verification": {
+      "webPassed": 92,
+      "selectedNativeBySimulator": {
+        "SE_iOS17_5": 102,
+        "Max_iOS26_5": 102
+      },
+      "discoveredNativeCases": 104,
+      "explicitlyExcluded": [
+        "testLocationSystemMapSearchReverseUseActualProviderAndLeaveBusinessUntouched: previous positive-provider gate still fails",
+        "testLocationActualSimulatorOneShotWithExplicitSetup: this batch does not grant permissions or override position"
+      ],
+      "actualBusinessRuntimeThroughNativeBridge": true,
+      "temporaryStoresOnly": true,
+      "actualQADataUnchanged": true
+    },
+    "remaining": [
+      "See roomLocationProduct.remaining; dependency-layer verification remains historical"
+    ],
+    "historicalVerificationScope": "Earlier dependency batch before product UI; actual UI QA later intentionally adds one owner membership and one message per dedicated simulator."
+  },
+  "roomLocationProduct": {
+    "report": "docs/verification/p4d-location/ui/README.md",
+    "framework": "Vue; no new production Swift or native methods",
+    "nativeMethodsAdded": [],
+    "schemaVersion": 1,
+    "operations": [
+      "existing chat.location.select/send/discard in BusinessRuntime",
+      "existing location.status/request/cancel on wemua"
+    ],
+    "currentTimeUnit": "CLLocation capturedAt is Unix epoch seconds; Vue millisecond clock is divided by 1000 for freshness; not persisted or published",
+    "mapBoundary": "Vue conservative IEEE-754 span margin; native resource guard unchanged",
+    "stateOwnership": "unsaved browsing is ephemeral; explicit Send saves private candidate; explicit join+send commits same stable ID; readonly public viewing never acquires GPS",
+    "finalWebPassed": 629,
+    "finalSelectedUIEach": 4,
+    "fullCurrentStageComplete": false,
+    "remaining": [
+      "positive real provider search/reverse result gate",
+      "actual allowed-location current provenance/background product flow; native timestamp uses epoch seconds",
+      "full schema/font/gradient/shadow and dedicated close/search/halo-inner assets",
+      "Thai IME, real multi-touch world edge/dateline, live system preference changes, iOS17.0 and physical devices",
+      "unrelated L7/room keyboard gates require their own rechecks"
+    ],
+    "currentProvenanceFollowup": {
+      "report": "docs/verification/p4d-location/current/README.md",
+      "lifecycle": "hidden clears current metadata and invalidates pending result generation; visible/focus/save refresh clock; chosen point remains; no automatic native reacquisition",
+      "nativeMethodsAdded": [],
+      "systemConsentAndSimulatedCoordinateUIEach": 1,
+      "webFullPassed": 631,
+      "physicalGPSVerified": false,
+      "waitingSystemCaptureCancellationVerified": false,
+      "schemaVersion": 1
+    }
+  },
+  "roomVoiceFoundation": {
+    "date": "2026-11-13",
+    "scope": "Historical confirmed-attachment dependency batch; product follow-up is roomVoiceProduct",
+    "private": "roomChatByAccount[currentUserID].voiceSelections[roomID] = {submissionID,voice:VoiceAttachment}",
+    "public": "roomChats.messages voice variant {id,roomID,authorID,kind:voice,voice:{mediaID,duration,disguise},createdAt}",
+    "methods": [
+      "chat.voice.select",
+      "chat.voice.send",
+      "chat.voice.discard"
+    ],
+    "owner": "Vue BusinessRuntime; existing media.inspect and storage.commit only",
+    "native": "Typed public AAC grant, owner merge and selected-only projection; no business or new handler methods",
+    "rules": "1–60s actual owned AAC for every referenced file; explicit replacement/join; CAS/idempotent send; keep independent drafts; block strips voice; shared removal/GC manifest",
+    "evidence": "verification/p4e-room-voice/foundation/README.md",
+    "tests": {
+      "webFull": 639,
+      "webTargeted": 15,
+      "nativePerDedicatedSimulator": 109,
+      "newNativeTests": 7,
+      "excludedNativeTests": [
+        "testLocationSystemMapSearchReverseUseActualProviderAndLeaveBusinessUntouched",
+        "testLocationActualSimulatorOneShotWithExplicitSetup"
+      ]
+    },
+    "notClaimed": [
+      "room recording editor/capture receipt restoration",
+      "product cold launch/voice touch/playback UI",
+      "actual microphone or actual DSP from fixture AAC",
+      "full P4-E/P4/H3/H2"
+    ]
+  },
+  "roomVoiceProduct": {
+    "currentSendAction": "Use recording commits the Audio Room message and first membership together via chat.voice.sendEditor. Legacy saved selections still require a user action to send.",
+    "date": "2026-11-13",
+    "report": "docs/verification/p4e-room-voice/ui/README.md",
+    "owner": "Vue BusinessRuntime, RoomVoiceComposer, shared VoiceRecorder/VoiceSession/HTMLAudio; no production Swift changes",
+    "nativeMethodsAdded": [],
+    "nativeMethodCount": 17,
+    "schemaVersion": 1,
+    "private": "roomChatByAccount[currentUserID].voiceEditors[roomID]={id,revision,editor}; independent confirmed voiceSelections and text/other attachment drafts",
+    "methods": [
+      "chat.voice.openEditor",
+      "chat.voice.saveEditor",
+      "chat.voice.useEditor",
+      "chat.voice.discardEditor"
+    ],
+    "public": "selected voice mediaID/duration/disguise only; raw/unselected/process/editor fields never public",
+    "captureBoundary": "capturePending saved before capture; matching native ready raw receipt is required to clear pending with same operation; all same-context unresolved receipts block use; persisted ready before ack",
+    "cancelAndRetry": "serialized editor revisions; native start failure reacquires, ready-save failure retries same receipt; cancel waiting text-save prevents late editor opening without erasing text; keep/discard independent claims",
+    "publishingGuard": "existing room editor blocks select/send even when an older confirmed attachment exists; actual owned AAC and 1–60s checked by service",
+    "storage": "original schema1 protected JSON; existing CAS, generic private media refs/GC/removal manifest; no Web DB",
+    "design": "cached L53/L74/L59/L69/L77/L78/L79; full schema/font/gradient/shadow/gray mic and dedicated room recorder/bubble specs remain missing",
+    "verification": {
+      "webFull": 661,
+      "webTargeted": 60,
+      "nativeSelectedPerSimulator": 110,
+      "nativeExplicitExclusions": [
+        "testLocationSystemMapSearchReverseUseActualProviderAndLeaveBusinessUntouched",
+        "testLocationActualSimulatorOneShotWithExplicitSetup"
+      ],
+      "actualNativeDSPAndHTMLAudioFromFixtureAAC": true,
+      "systemMicrophonePositiveVerified": false,
+      "physicalDeviceVerified": false,
+      "actualSystemRefusalColdTouchPerSimulator": 1,
+      "allBusinessDomainsAndOriginalMediaUnchanged": true
+    },
+    "productUIConnected": true,
+    "completeStage": false,
+    "remaining": [
+      "real microphone/human audition/60s/interruption and cold selected-audio product touch",
+      "one earlier Max cold-Continue failure unexplained despite later successful full runs",
+      "precise Lanhu fonts/schema/gradient/shadow/gray mic and room-specific states",
+      "iOS17.0, physical devices, Thai IME and existing unrelated keyboard/location-positive gates"
+    ]
+  },
+  "connectionFoundation": {
+    "date": "2026-11-13",
+    "evidence": "docs/verification/p4f-connections/foundation/README.md",
+    "method": "connections.follow {userID,following:boolean}; Vue only, exact two params",
+    "persistence": "existing community.follows directed edges; original JSON/schema1; no new store or native method",
+    "publicDTO": "profiles: stable identity/name/avatar/characterID/own/following/followedBy/mutual/unique visible followerCount/followingCount; profileError on damaged feature",
+    "privacy": "no email/credentials/private weather/timezone/tests/drafts; unavailable users excluded; actual account identity wins demo collision",
+    "semantics": "desired-state no-op does not commit; current direction only; real mutual; explicit save/failure retry; either block rejects new follow; unblock never restores",
+    "nativeBoundary": "sender ownership including first community table; recipient may remove existing incoming edge; unrelated edges protected; only two UUID fields on own new rows",
+    "legacyCompatibility": "seed room messages only for present independent demo authors, excluding real account ID collisions; do not rebuild empty author catalogue",
+    "verification": {
+      "webFull": 674,
+      "webTargeted": 24,
+      "nativeSelectedEach": 114,
+      "nativeExcludedEach": 2,
+      "actualVueBridgeProtectedStoreRoundtrip": true,
+      "allProtectedQABytesUnchanged": true
+    },
+    "nativeMethodsAdded": [],
+    "nativeMethodCount": 17,
+    "schemaVersion": 1,
+    "productUIConnected": true,
+    "fullStageComplete": false,
+    "remaining": [
+      "public profile editing and explicit real-account public biography/interests/weather storage",
+      "room avatar direct profile entry coordination and follow-list management",
+      "private conversation ownership/read/drafts and L26 UI",
+      "mutual-follow local call execution; no actual remote communication",
+      "complete schema/font/root gradient/L27 dedicated Chat and Video glyphs/Followed state",
+      "all existing independent device/microphone/keyboard/location-positive gates"
+    ],
+    "productUIEvidence": "docs/verification/p4f-connections/ui/README.md"
+  },
+  "connectionProduct": {
+    "date": "2026-11-13",
+    "evidence": "docs/verification/p4f-connections/ui/README.md",
+    "scope": "L2/L27/L28 shared Vue public profile, real author/reply/Me entries, desired-state follow/unfollow, real Me counts and mutual-follow guard only",
+    "methods": [
+      "connections.follow {userID,following:boolean}",
+      "connections.video {userID}; Vue service guard; no call starts"
+    ],
+    "profileDTO": "existing safe fields plus bio LocalText|null and interestIDs; only independent demo actors have static public biography/interests in this batch",
+    "privacy": "actual account identity always wins; no demo fallback bio/interests for real accounts; no private weather/firstMood/tests/email/credentials/timezone/drafts; real public edit path is pending",
+    "relationSemantics": "save before UI state; no reverse follow, messages or unread; no-op remains no-op; either block restricts both directions; actual mutual required for video guard",
+    "unimplementedActions": "Chat gives explicit dismissible unavailable feedback; mutual video also gives pending feedback; no communication or permission request; profile editing stays P6",
+    "assets": "L25 four original decoration PNGs and extracted original SVG panels; separate original L2 bell and rectangle/filter/gradient; local Chat glyph and L19 Video glyph remain recorded visual substitutions",
+    "accessibility": "existing TouchButton pointer lifecycle; modal ancestor isolation; localized visible purple focus-visible, no global focus suppression",
+    "verification": {
+      "webFull": 702,
+      "webUnexpected": 0,
+      "webSkipped": 0,
+      "webFlaky": 0,
+      "profileUITestsIncluded": 26,
+      "connectionsTestsIncluded": 15,
+      "nativeSelectedEach": 114,
+      "nativeExcludedEach": 2,
+      "currentProductionH5ActualTouchEach": 1,
+      "actualLanguages": [
+        "en",
+        "th"
+      ],
+      "webWidths": [
+        320,
+        375,
+        390,
+        430
+      ],
+      "actualSimulatorWidths": [
+        375,
+        440
+      ],
+      "actualColdLaunchAndReduceMotion": true,
+      "productionFileCountIncludingManifest": 212,
+      "ordinaryReleaseAndInstalledMatch": true,
+      "originalAccountCounts": [
+        4,
+        6
+      ],
+      "originalRoomMessagesEach": 19,
+      "originalMediaFiles": [
+        14,
+        10
+      ],
+      "allBusinessAndOtherProtectedFilesUnchanged": true
+    },
+    "nativeMethodsAdded": [],
+    "nativeMethodCount": 17,
+    "schemaVersion": 1,
+    "productProfileReadFollowConnected": true,
+    "fullPixelAcceptance": false,
+    "fullStageComplete": false,
+    "remaining": [
+      "public profile editing and explicit real-account public biography/interests/weather storage",
+      "room avatar direct profile entry coordination and follow-list management",
+      "private conversation ownership/read/drafts and L26 UI",
+      "mutual-follow local call execution; no actual remote communication",
+      "complete schema/font/root gradient/L27 dedicated Chat and Video glyphs/Followed state",
+      "all existing independent device/microphone/keyboard/location-positive gates",
+      "actual A/B product page login matrix, iOS17.0 boundary, physical device, Thai IME and historic independent gates"
+    ],
+    "directBusinessFollowup": "directMessageFoundation; product Chat remains unavailable until separate L26 batch"
+  },
+  "directMessageFoundation": {
+    "date": "2026-11-13",
+    "evidence": "docs/verification/p4g-direct-messages/foundation/README.md",
+    "vueMethods": [
+      "direct.open",
+      "direct.profileOpen",
+      "direct.draft",
+      "direct.send",
+      "direct.read",
+      "direct.dismissPrompt"
+    ],
+    "persistence": "original JSON/schema1 optional directMessages {version:1,conversations,messages}, directByAccount private map; no Web store/second Bridge; no automatic seed",
+    "conversation": "canonical leftUserID < rightUserID pair, stable UUID; explicit open, one pair only, empty conversation does not create message/follow/unread",
+    "message": "immutable UUID/submissionID, conversationID, current authorID, original body string, createdAt; Vue trimmed 1-500 visible graphemes",
+    "private": "current participant drafts by conversation, <=5000 draft graphemes for correction, readIDs and dismissedPrompts; no peer private rows",
+    "send": "same-ID exact retry is no-op; target/author/text mismatch rejected; message and matching draft clear in one CAS; failed/unknown save must retain/reconcile, no automatic peer response",
+    "read": "explicit visible incoming message ID range only; do not clear all unread on navigation",
+    "safety": "either block disallows new conversation/message; saved history read-only, old draft retained, restricted unread zero; unblock never restores follows; deleted peer archive cannot send",
+    "nativeBoundary": "authenticated session participants only, not credential/onboarding scope; third party/anonymous cannot see pair IDs/body/drafts; sender-only append, immutable participants/messages and field whitelist; missing incoming rows preserve hidden/old archives; own private-map merge",
+    "deletion": "same H5 ownership schema clears deleted author messages, own private record, unsafe peer drafts and deleted-message read refs in primary/backup; retains peer-authored archives and unrelated pair; minimal UUID-only conversation header remains to locate peer history; no old identity inherited on re-registration",
+    "corruption": "neutral optional-feature error projection; preserve malformed stored value on unrelated commits; no silent reseed",
+    "verification": {
+      "webFull": 718,
+      "webUnexpected": 0,
+      "webSkipped": 0,
+      "webFlaky": 0,
+      "newDirectWebIncluded": 16,
+      "nativeSelectedEach": 125,
+      "nativeNewDirectIncludedEach": 11,
+      "nativeExcludedEach": 2,
+      "actualCurrentVueBridgeTemporaryStoreRoundtripEach": 1,
+      "coldNativeStoreRead": true,
+      "productTouchAcceptance": false,
+      "originalProtectedFilesEach": [
+        16,
+        12
+      ],
+      "allOriginalProtectedBytesUnchanged": true,
+      "accounts": [
+        4,
+        6
+      ],
+      "roomMessagesEach": 19,
+      "productionFilesIncludingManifest": 212,
+      "ordinaryReleaseAndInstalledMatch": true
+    },
+    "nativeMethodsAdded": [],
+    "nativeMethodCount": 17,
+    "schemaVersion": 1,
+    "productUIConnected": false,
+    "fullStageComplete": false,
+    "remaining": [
+      "L26 product UI, Profile Chat entry and L1 real private summaries",
+      "actual touch/keyboard/cold routing and account matrix on dedicated simulators",
+      "private media ownership/read/GC/removal before attachments",
+      "complete Schema/fonts/root gradient/dedicated glyphs",
+      "physical device/iOS17.0/Thai IME/microphone and existing location-positive gates"
+    ],
+    "phaseSnapshot": "Foundation batch only; subsequent product UI tracked in directMessageProduct"
+  },
+  "directMessageProduct": {
+    "date": "2026-11-13",
+    "evidence": "docs/verification/p4g-direct-messages/ui/README.md",
+    "connected": [
+      "Profile Chat saved direct.open route",
+      "L1 actual text conversation summaries",
+      "L26 shared text page",
+      "stable target report/block menu",
+      "read-only unavailable archives"
+    ],
+    "vueOwns": [
+      "message rendering and local character portrait variants",
+      "draft queue, busy/cancel/reconciliation and retry",
+      "saved-message direction accessibility groups",
+      "visible incoming ID reads",
+      "independent stack and scroll return",
+      "mutual-follow system guard dialog and explicit pending media/video feedback"
+    ],
+    "nativeProductionChanges": [],
+    "nativeMethodCount": 17,
+    "schemaVersion": 1,
+    "additionalSeedOrAccounts": false,
+    "verification": {
+      "webFull": 737,
+      "webFullFailed": 0,
+      "webFullSkipped": 0,
+      "webFullFlaky": 0,
+      "webTargeted": 45,
+      "separateLongThaiSupplement": 1,
+      "seFirstStrictENTHABFlow": 1,
+      "seCurrentSavedGroupColdDraftKeyboardSupplement": 1,
+      "reportNavigationEach": 1,
+      "maxBusinessOnlyENTHABFlow": 1,
+      "nativeSelectedEach": 125,
+      "nativeExcludedEach": 2,
+      "releaseColdFocusGeometryEach": 1,
+      "maxSoftwareKeyboardAccepted": false,
+      "oldMaxHeaderPanResolved": false,
+      "probeCleanupColdEmptyEach": 1,
+      "systemSelectAllMenuAccepted": false
+    },
+    "visualGaps": [
+      "full Schema",
+      "exact root gradient and font versions",
+      "L26 dedicated video glyph",
+      "old intermittent Max cold-focus header pan not reproduced/explained",
+      "Max cold-resume software key matrix"
+    ],
+    "remaining": [
+      "private media ownership/participant authorization, GC and deletion",
+      "private photos/voice/real communication",
+      "physical device/iOS17.0/Thai IME and independent earlier gates"
+    ],
+    "dataAudit": {
+      "evidence": "docs/verification/p4g-direct-messages/ui/bundle-data-check.json",
+      "passed": true,
+      "productionFiles": 212,
+      "newQAConversationsEach": 1,
+      "newQAMessagesEach": 4,
+      "noRemainingQADraftText": true,
+      "emptyQADraftMetadata": true,
+      "unrelatedBusinessAndProtectedFilesPreserved": true,
+      "ordinaryReleaseInstalledAndLaunchedEach": true
+    },
+    "productUIConnected": true,
+    "fullStageComplete": false
+  },
+  "directPhotoFoundation": {
+    "date": "2026-11-13",
+    "evidence": "docs/verification/p4h-direct-photos/foundation/README.md",
+    "vueMethods": [
+      "direct.photo.begin",
+      "direct.photo.resolve",
+      "direct.photo.cancel",
+      "direct.photo.send"
+    ],
+    "nativeMethodsAdded": [],
+    "nativeMethodCount": 17,
+    "schemaVersion": 1,
+    "persistence": "Existing directMessages.version1 retains original no-kind text rows; photo rows contain base IDs/time, kind:photo and one photoMediaIDs; optional directByAccount[owner].photoSelections holds mediaOperationID/mediaID; no automatic initialization",
+    "proof": "BusinessRuntime fetches owned operation/ID proof through existing media.inspect; no caller proof, JPEG <=2048 edge/10MB single attachment; sender ownership and actual file kind checked again at native commit",
+    "resources": "Same wemua-app://bundle/media/<UUID>.jpg. Valid saved private message grants the current pair only; excluded from public post/room whitelist. Recipient read does not imply media.inspect/release ownership. Unsent operation stays private and is pinned across GC before mediaID writeback.",
+    "transactions": "Explicit send appends stable operationID photo and clears only matching candidate in one CAS; text draft unchanged; failure retained, unknown outcome reconciled and same-ID exact retry no-op; cancel does not message/follow; conflicts rejected",
+    "safety": "Either block/deletion denies new photo interaction; own candidate may be discarded and immutable successful send replayed; saved attachments remain historical read-only. Anonymous, credential-only and third-party reads denied.",
+    "removal": "Same H5 ownership schema cleans deleted-author photo rows, own private map/files, and peer photo candidates targeting invalid conversations in primary/backup; peer-authored and unrelated history/files retained",
+    "compatibility": "Original JPEG sidecars without kind remain readable and byte-identical; existing actual device data unchanged",
+    "verification": {
+      "webFull": 749,
+      "webFullFailed": 0,
+      "webFullSkipped": 0,
+      "webFullFlaky": 0,
+      "webTargeted": 41,
+      "newBusinessTestsIncluded": 11,
+      "separatePhotoTypePreviewSupplement": 1,
+      "nativeSelectedEach": 133,
+      "nativeNewDirectPhotoEach": 8,
+      "nativeExcludedEach": 2,
+      "firstNativeEach": {
+        "pass": 132,
+        "fail": 1,
+        "cause": "Test expected normal release of referenced file to succeed; existing safeguard correctly rejected. Assertion corrected; product release guard unchanged."
+      },
+      "actualCurrentVueUniqueBridgeProtectedStoreProductionOriginProbeEach": 1,
+      "probePositiveFlagsEach": 13,
+      "productionFiles": 212,
+      "ordinaryReleaseInstalledAndLaunchedEach": true,
+      "allOriginalProtectedBytesUnchanged": true
+    },
+    "productUIOpened": false,
+    "typeFallbackAndInboxPreviewOnly": true,
+    "systemPickerPermissionAccepted": false,
+    "fullVisualAccepted": false,
+    "fullStageComplete": false
+  },
+  "directPhotoProduct": {
+    "date": "2026-11-16",
+    "evidence": "docs/verification/p4h-direct-photos/ui/README.md",
+    "vueComponent": "h5/src/components/ChatPhotoComposer.vue",
+    "productUIOpened": true,
+    "nativeMethodsAdded": [],
+    "nativeMethodCount": 17,
+    "schemaVersion": 1,
+    "scope": [
+      "system Photos/Camera via existing media methods",
+      "private single-photo candidate/keep/recover/discard",
+      "explicit send with independent text draft",
+      "actual photo bubble/viewer and pair-only read"
+    ],
+    "publicRoomJoinInPrivateSend": false,
+    "verification": {
+      "webFull": 762,
+      "webFailed": 0,
+      "nativeSelectedEach": 134,
+      "nativeExcludedEach": 2,
+      "currentProductReadOnlyEN_TH_ABEach": 1,
+      "productionFiles": 212,
+      "originalAccounts": [
+        4,
+        6
+      ],
+      "roomMessagesEach": 19,
+      "privateMessagesEach": 5,
+      "actualNewPhotoEach": 1,
+      "sourceVersionNote": "SE134 before final CSS-only color28 fix; NativeStore/BusinessRuntime/StoreTests unchanged. Final two-device stage53 validates actual current UI."
+    },
+    "mediaURLViewQuery": "Ephemeral view/account/attempt; persisted mediaID unchanged, query cannot authorize caller",
+    "nativeChange": "Preserve unchanged mood-array order on projection roundtrip; historical order-only change retained, row contents unchanged",
+    "visual": "ImageIO honors embedded sRGB; original and actual final EN/TH tray samples28. Earlier AppKit-derived37 invalidated. Full schema/fonts/root gradient still missing",
+    "systemCameraPhysicalAccepted": false,
+    "fullVisualAccepted": false,
+    "fullStageComplete": false,
+    "remaining": [
+      "private AAC participant authorization/GC/removal then Vue recorder",
+      "Max full keyboard matrix and old intermittent header",
+      "actual microphone/location positives, physical devices, iOS17.0",
+      "Max transient local-page load failure not explained by later pass"
+    ],
+    "privateVoiceFollowUpEvidence": "docs/verification/p4h-direct-voice/foundation/README.md"
+  },
+  "directVoiceFoundation": {
+    "date": "2026-11-16",
+    "evidence": "docs/verification/p4h-direct-voice/foundation/README.md",
+    "vueMethods": [
+      "direct.voice.openEditor",
+      "direct.voice.saveEditor",
+      "direct.voice.useEditor",
+      "direct.voice.discardEditor",
+      "direct.voice.select",
+      "direct.voice.send",
+      "direct.voice.discard"
+    ],
+    "nativeMethodCount": 17,
+    "nativeMethodsAdded": [],
+    "schemaVersion": 1,
+    "privateState": "Optional directByAccount[owner].voiceEditors/voiceSelections with stable editorID/revision, confirmed candidate origin, source refs; old data not initialized",
+    "messagePayload": "Existing no-kind text/photo retained; kind:voice + only voice{mediaID,duration,disguise}, base IDs/time; raw/editor/process data never projected to peer",
+    "proof": "Runtime obtains owned AAC metadata via same media.inspect; product1-60s remains Vue. Native protects selected file owner/type and declared duration matches native metadata. Same-context ready capture, then save refs before ack. Common boundary with room voice.",
+    "resourceGrant": "Same wemua-app://bundle/media/<UUID>.m4a; signed-in pair only for saved selected attachment, not public post/room whitelist. No peer inspect/release grant; anonymous, credential-only and C denied.",
+    "removal": "Same H5 schema cleans invalid peer voice selection/editor; current-owner data/files removed from primary+backup, peer authorship/raw and unrelated files retained",
+    "verification": {
+      "webFull": 779,
+      "newBusinessIncluded": 15,
+      "newTypeFallbackIncluded": 2,
+      "webTargetedBeforeOriginIDHardening": 55,
+      "nativeSelectedEach": 142,
+      "newNativeIncludedEach": 8,
+      "nativeExcludedEach": 2,
+      "finalFixtureFocusedEach": 2,
+      "actualCurrentVueProtectedStoreProductionOriginFlagsEach": 17,
+      "productionFileCount": 212,
+      "allActualProtectedBytesUnchanged": true
+    },
+    "productVoiceUIOpened": false,
+    "realMicrophoneAccepted": false,
+    "metadataDecodeIsPlaybackOrPhysicalPermission": false,
+    "fullVisualAccepted": false,
+    "fullStageComplete": false
+  },
+  "directVoiceProduct": {
+    "currentSendAction": "Use recording commits the selected voice to the current writable conversation via direct.voice.sendEditor.",
+    "date": "2026-11-16",
+    "evidence": "docs/verification/p4h-direct-voice/ui/README.md",
+    "vueComponents": [
+      "ChatVoiceComposer",
+      "VoiceRecorder",
+      "VoiceNote",
+      "DirectChatPage"
+    ],
+    "sharedTargets": [
+      "roomID",
+      "conversationID"
+    ],
+    "nativeProductionChanges": false,
+    "nativeMethodsAdded": [],
+    "nativeMethodCount": 17,
+    "schemaVersion": 1,
+    "privateTextDraftIndependent": true,
+    "privateSendJoinsRoom": false,
+    "onlySelectedAudioPairGrant": true,
+    "scopedMediaQuery": "Per view, authenticated account and retry; no grant, no persistent identifier change",
+    "cleanup": [
+      "hidden/pagehide/unmount playback pause",
+      "cancelled open ignores late draft flush",
+      "strict participant and immutable selected AAC boundaries unchanged"
+    ],
+    "verification": {
+      "webFull": 794,
+      "webTargeted": 77,
+      "nativeCoreSelectedPerDevice": 142,
+      "excludedNativeTests": [
+        "testLocationSystemMapSearchReverseUseActualProviderAndLeaveBusinessUntouched",
+        "testLocationActualSimulatorOneShotWithExplicitSetup"
+      ],
+      "negativeProductFinalPerDevice": "1/1; Max first system-toggle failure retained",
+      "fixtureImportPerDevice": "1/1, explicit QA operation, not microphone",
+      "positiveMax": "1/1",
+      "positiveSE": "test55 failed recipient offscreen touch after send/cold; independent test56 recipient1/1, no resend",
+      "actualNewQAVoiceMessagesPerDevice": 1,
+      "productionFileCount": 212
+    },
+    "realSystemRecordingAccepted": false,
+    "physicalListeningAccepted": false,
+    "fullVisualAccepted": false,
+    "fullStageComplete": false
+  },
+  "directExpressionProduct": {
+    "date": "2026-11-16",
+    "evidence": "docs/verification/p4i-direct-expressions/README.md",
+    "vueMethods": [
+      "direct.expression.select",
+      "direct.expression.send",
+      "direct.expression.discard"
+    ],
+    "nativeMethodCount": 17,
+    "nativeMethodsAdded": [],
+    "nativeProductionChange": "Existing private message structural projection accepts kind/emojiID; same participant/sender/immutable merge",
+    "schemaVersion": 1,
+    "privateState": "Per-account/conversation optional expressionSelections{submissionID,emojiID}; never initialized by browsing",
+    "messageFields": [
+      "id",
+      "conversationID",
+      "authorID",
+      "kind",
+      "emojiID",
+      "createdAt"
+    ],
+    "privateSendJoinsRoom": false,
+    "otherDraftsPreserved": true,
+    "explicitSend": true,
+    "bundleResourcesOnly": true,
+    "newMediaGrant": false,
+    "newMediaFiles": false,
+    "legacyIDConflict": "Own matched candidate can be discarded without altering conflicting drafts; new send remains rejected",
+    "unknownOutcome": "Cancel then bootstrap reconciliation; saved result is never resent",
+    "removal": "Same ownership-schema-v1 main/backup policy; clear invalid peer candidate and preserve peer/unrelated authorship",
+    "verification": {
+      "webFullFinal": 821,
+      "webTargetedEarlier": 64,
+      "extraUnknownOutcomeUI": 1,
+      "nativeCoreSelectedPerDevice": 147,
+      "excludedNativeTests": [
+        "testLocationSystemMapSearchReverseUseActualProviderAndLeaveBusinessUntouched",
+        "testLocationActualSimulatorOneShotWithExplicitSetup"
+      ],
+      "currentRuntimeFlagsPerDevice": 14,
+      "actualUIStagesPerDevice": {
+        "57": "1/1 recovery/isolation/discard",
+        "58": "1/1 explicit send/static replay/read",
+        "59": "1/1 actual local animation ends",
+        "59-final": "1/1 read-only on final product, no resend"
+      },
+      "actualNewQAMessagesPerDevice": 1,
+      "productionFileCount": 212
+    },
+    "fullVisualAccepted": false,
+    "fullPhaseComplete": false
+  },
+  "directLocationProduct": {
+    "date": "2026-11-16",
+    "businessOwner": "Vue BusinessRuntime",
+    "vueMethods": [
+      "direct.location.select",
+      "direct.location.send",
+      "direct.location.discard"
+    ],
+    "bridgeMethodsAdded": 0,
+    "schemaVersion": 1,
+    "privateState": "directByAccount[accountID].locationSelections[conversationID]",
+    "messageFields": [
+      "id",
+      "conversationID",
+      "authorID",
+      "kind",
+      "location",
+      "createdAt"
+    ],
+    "locationFields": [
+      "latitude",
+      "longitude",
+      "title",
+      "address"
+    ],
+    "systemOnlyEphemeral": [
+      "horizontalAccuracy",
+      "capturedAt",
+      "accuracy",
+      "permission",
+      "current provenance",
+      "map bitmap",
+      "search receipts"
+    ],
+    "sameDeletionManifest": true,
+    "privateLocationDoesNotJoinRoomOrGrantPublicRead": true,
+    "verification": "docs/verification/p4j-direct-locations/README.md",
+    "fullPhaseComplete": false,
+    "verificationSummary": {
+      "fullWebBeforeFinishing": 849,
+      "finalAffectedWeb": 78,
+      "finalNativeLocationPerDevice": 5,
+      "actualUIRecoveryAndSendEachPerDevice": "1/1",
+      "productionFiles": 212,
+      "schema": 1,
+      "bridgeMethods": 17,
+      "dataAudit": "docs/verification/p4j-direct-locations/bundle-data-check.json"
+    }
+  },
+  "localVideoPreviewFoundation": {
+    "date": "2026-11-16",
+    "scope": "Platform local preview only; no connected/remote call, peer media, files or database rows",
+    "handler": "wemua",
+    "methods": [
+      "video.status",
+      "video.request",
+      "video.cancel"
+    ],
+    "actions": {
+      "start": [
+        "contextID",
+        "operationID",
+        "action",
+        "camera",
+        "microphone",
+        "position",
+        "rect"
+      ],
+      "camera": [
+        "contextID",
+        "operationID",
+        "action",
+        "enabled"
+      ],
+      "microphone": [
+        "contextID",
+        "operationID",
+        "action",
+        "enabled"
+      ],
+      "switch": [
+        "contextID",
+        "operationID",
+        "action",
+        "position"
+      ],
+      "layout": [
+        "contextID",
+        "operationID",
+        "action",
+        "rect"
+      ]
+    },
+    "rect": [
+      "x",
+      "y",
+      "width",
+      "height",
+      "radius"
+    ],
+    "rectCoordinates": "CSS px at viewport scale1 equals native WebView point; bounded and clipped to the same native host",
+    "states": [
+      "idle",
+      "starting",
+      "ready",
+      "stopping",
+      "closed"
+    ],
+    "cancelAcknowledgement": "Only after actual driver.stop; concurrent cancellations share the same stop task",
+    "privacy": "No file/audio/video transmission; microphone samples discarded; SDK layer under transparent H5; no getUserMedia or second bridge",
+    "ownership": "Full authenticated owner plus native epoch; revoke hides immediately and scope-changing replies wait for stop",
+    "lifecycle": "Page/window/process/background/interruption/account change stop; permission-caused inactivity is distinguished; never auto resume",
+    "platformLimits": {
+      "leaseSeconds": 15,
+      "pendingPermissionLeaseSeconds": 120,
+      "operationsPerContext": 256,
+      "closedContextSnapshots": 32
+    },
+    "businessOwner": "Vue retains relation eligibility, local page state, navigation and copy; native capability has no peer or call record",
+    "persistenceSchema": 1,
+    "productUIReady": false,
+    "realCameraPositiveVerified": false,
+    "verification": "docs/verification/p4k-local-video/foundation/README.md",
+    "completePhase": false,
+    "verificationResults": {
+      "fullWeb": {
+        "passed": 861,
+        "failed": 0,
+        "scope": "Before final native-only cleanup/serial-input changes; Web source unchanged"
+      },
+      "selectedNativeCore": {
+        "se": 165,
+        "max": 165,
+        "explicitlyExcluded": [
+          "testLocationSystemMapSearchReverseUseActualProviderAndLeaveBusinessUntouched",
+          "testLocationActualSimulatorOneShotWithExplicitSetup"
+        ],
+        "scope": "Before final native cleanup acknowledgement and serial-input changes"
+      },
+      "finalNativePreviewSubset": {
+        "se": 13,
+        "max": 13,
+        "failed": 0,
+        "scope": "Final delivery binary"
+      },
+      "allProtectedBytesUnchanged": true,
+      "productionFileCount": 212,
+      "realCameraPositiveVerified": false,
+      "productUIReady": false
+    }
+  },
+  "localVideoPreviewProduct": {
+    "date": "2026-11-16",
+    "scope": "L19 local preview only; no remote connection, timer, files or call rows",
+    "handler": "wemua",
+    "bridgeMethodCount": 20,
+    "schemaVersion": 1,
+    "productionSwiftAdded": false,
+    "businessOwner": "Vue BusinessRuntime / VideoSession / shared Vue page",
+    "guard": "connections.video is fresh eligibility only; actual target, not self, both follows, bidirectional restrictions; recheck before capability actions and heartbeats",
+    "navigation": "Stable userID in existing video route; return to profile or direct source with text draft preserved; cold route does not auto start capture",
+    "start": "Explicit camera on, microphone initially off; changes displayed only after native acknowledgement",
+    "stop": "Cancel and leaving wait for actual stop; failed close retries the same disposed context; native stopping heartbeat waits instead of becoming idle",
+    "safetyMenu": "Stops local capability first; shared menu bound to same userID",
+    "persistence": "No new entity or database. Existing account navigation only; no follow/read/message side effect from the preview itself",
+    "localAssets": [
+      "VideoMic",
+      "VideoCamera",
+      "VideoEnd"
+    ],
+    "knownGeometry": {
+      "logicalSize": [
+        375,
+        812
+      ],
+      "tile": [
+        254,
+        132,
+        106,
+        154
+      ],
+      "controlSize": [
+        54,
+        54
+      ],
+      "controlX": [
+        20,
+        160.5,
+        301
+      ],
+      "controlY": 709,
+      "titleXY": [
+        66,
+        58
+      ],
+      "touchTarget": [
+        44,
+        44
+      ]
+    },
+    "fallbackGeometry": {
+      "tileRadius": 16,
+      "exactOriginalRadiusKnown": false,
+      "background": "Existing local palette; exact original gradient/scrims unavailable",
+      "font": "Existing local font; original Noto Sans KR version unavailable",
+      "missingGlyphs": [
+        "L19 back",
+        "L19 more",
+        "signal",
+        "switch camera",
+        "muted/off states"
+      ]
+    },
+    "verification": {
+      "fullWeb": 881,
+      "relatedWeb": 70,
+      "selectedNativeCorePerDevice": 166,
+      "coreBoundary": "Before last Vue heartbeat/Direct changes; two existing location gates explicitly excluded",
+      "finalPreviewNativePerDevice": 14,
+      "actualTouchPerDevice": {
+        "test": "test63VideoLocalPreviewRealMutualEntriesUnavailableCameraColdEnglishThaiAndUndoQAFollows",
+        "passed": 1,
+        "total": 1
+      },
+      "previousTouchFailuresPerDevice": 2,
+      "realSDKCameraAvailable": false,
+      "realCameraPositiveVerified": false,
+      "microphoneSystemPositiveVerified": false,
+      "allProtectedBytesEqualOriginalBaseline": true,
+      "QAEdgesAddedAndRemovedViaProductUI": true,
+      "productionFiles": 215,
+      "ordinaryInstalledExecutableAndResourcesMatch": true
+    },
+    "productUIImplemented": true,
+    "localUnavailableFlowVerified": true,
+    "realRemoteCommunicationImplemented": false,
+    "completePhase": false,
+    "record": "docs/verification/p4k-local-video/ui/README.md"
+  },
+  "skySecretsFoundation": {
+    "date": "2026-11-16",
+    "businessOwner": "Vue BusinessRuntime",
+    "catalogue": "h5/src/data/character-catalog.json",
+    "methods": [
+      "secrets.observe",
+      "secrets.begin",
+      "secrets.select",
+      "secrets.cancel",
+      "secrets.requote",
+      "secrets.confirm",
+      "secrets.reveal",
+      "secrets.characterViewed"
+    ],
+    "optionalSchema1PrivateMaps": [
+      "skySecretsByAccount",
+      "coinCreditsByAccount"
+    ],
+    "selection": [
+      "id",
+      "mode",
+      "dayKey",
+      "slot"
+    ],
+    "draw": [
+      "id",
+      "mode",
+      "slot",
+      "quoteDay",
+      "dayKey",
+      "confirmedAt",
+      "cost",
+      "characterID",
+      "revealedAt?"
+    ],
+    "book": [
+      "version",
+      "zone",
+      "baseCollection",
+      "observedAt",
+      "draws",
+      "unseen",
+      "selection?"
+    ],
+    "credit": [
+      "id",
+      "transactionID",
+      "productID",
+      "coins",
+      "createdAt"
+    ],
+    "nativeBoundary": "Private projection, read-only credits, immutable committed history, account/collection increment consistency, total debits within protected credits; no catalogue/odds/daily reset/10Coins calculation",
+    "creditWriterImplemented": false,
+    "creditQAFixtureIsNotStoreKit": true,
+    "clock": "Fixed account IANA Gregorian day; observedAt plus runtime monotonic elapsed; DST-aware next local date; offline future-clock manipulation remains a limitation",
+    "transaction": "Explicit selected quote and final confirm -> atomic saved result/cost/count -> reveal; exact replay returns saved result; pending reveal before new draw; no avatar/weather mutation",
+    "ownershipRemoval": "Single H5 manifest removes owner maps and drawID navigation from primary/backup; preserves other owners",
+    "verification": "docs/verification/p5a-sky-secrets/foundation/README.md",
+    "verificationResults": {
+      "fullWeb": 899,
+      "selectedNativeCore": {
+        "se": 174,
+        "max": 174,
+        "failed": 0,
+        "skipped": 0,
+        "explicitlyExcluded": [
+          "testLocationActualSimulatorOneShotWithExplicitSetup",
+          "testLocationSystemMapSearchReverseUseActualProviderAndLeaveBusinessUntouched"
+        ]
+      },
+      "actualCurrentVueBridgeFlags": 16,
+      "productionFileCount": 215,
+      "allActualProtectedBytesUnchanged": true
+    },
+    "productUIReady": false,
+    "roleUseReady": false,
+    "animationReady": false,
+    "shareReady": false,
+    "walletReady": false,
+    "storeKitReady": false,
+    "completePhase": false
+  },
+  "skySecretsProduct": {
+    "date": "2026-11-17",
+    "businessOwner": "Vue BusinessRuntime",
+    "view": "h5/src/components/SkySecretsPage.vue",
+    "routes": [
+      "skySecrets",
+      "skyDraw",
+      "skyChosen",
+      "skyExtra",
+      "skyInsufficient",
+      "skyReveal",
+      "skyResult",
+      "skyCollection",
+      "skyCharacter",
+      "skyRules",
+      "skyAvatars"
+    ],
+    "newBusinessMethod": "characters.use",
+    "nativeMethodsAdded": [],
+    "bridgeMethods": 20,
+    "schemaVersion": 1,
+    "useEligibility": "Four valid starter rights OR a positive drawn count in the five-character pool; validates in service and saves before feedback",
+    "authorPortraitSource": "h5/src/business/characters.ts; shared by current account/profile/post/reply/room/direct/safety DTOs",
+    "unknownAck": "Bootstrap read before any retry, saved pending draw resumes without grant/debit",
+    "clockUI": "Expired selection needs explicit requote; extra preview returns to free home when new daily eligibility is available",
+    "resources": "Original standalone SVG/card/deck and PNG/hidden preview; HTML EN/TH caption. No production design URL or development path",
+    "verification": "docs/verification/p5b-sky-secrets-ui/README.md",
+    "verificationResults": {
+      "fixedFullWeb": 917,
+      "selectedNativeCore": {
+        "se": 175,
+        "max": 175,
+        "failed": 0,
+        "skipped": 0,
+        "explicitlyExcluded": [
+          "testLocationActualSimulatorOneShotWithExplicitSetup",
+          "testLocationSystemMapSearchReverseUseActualProviderAndLeaveBusinessUntouched"
+        ],
+        "scope": "Final current production H5, including NEW-after-mounted-navigation behavior and actual preview pixel gate"
+      },
+      "finalRenderedPreviewSubset": {
+        "se": 1,
+        "max": 1,
+        "actualPixelGate": true,
+        "sourceDeclaredSVG": [
+          241,
+          297
+        ],
+        "observedWKNaturalWidth": 240,
+        "scope": "One actual render case included within each current 175 full suite; earlier separate 1/1 results retained, not summed",
+        "includedInCurrentCore": true
+      },
+      "actualCancelReduceMotion": {
+        "se": 1,
+        "max": 1,
+        "beforeFinalVisualPolish": true
+      },
+      "actualOnceFreeDraw": {
+        "se": 1,
+        "max": 1,
+        "seScope": "Before last caption/touch corrections",
+        "maxScope": "After correction; before final preview PNG replacement"
+      },
+      "finalReadOnlyUI": {
+        "se": 1,
+        "max": 1,
+        "noAnotherDraw": true,
+        "scope": "Before final preview PNG replacement; final component separately verified with actual WK pixels"
+      },
+      "productionFileCount": 227,
+      "protectedFileCount": {
+        "se": 20,
+        "max": 16
+      },
+      "actualAccounts": {
+        "se": 4,
+        "max": 6
+      },
+      "actualRoomMessagesEach": 19,
+      "actualDirectMessagesEach": 8,
+      "actualQAFreeDrawsPerDevice": {
+        "A": 1,
+        "B": 0
+      },
+      "actualCreditGrantsOrPaidDraws": 0,
+      "originalBackupsMediaReceiptsUnchanged": true,
+      "wholeMainJSONUnchanged": false
+    },
+    "staticProductUIReady": true,
+    "roleUseReady": true,
+    "preciseVisualVerified": false,
+    "animationReady": false,
+    "actualShareReady": false,
+    "shareTargetDecision": "Pending async question: L66 moment composer versus prior system share plan",
+    "walletReady": false,
+    "storeKitReady": false,
+    "completePhase": false,
+    "newFlagClearing": "Only after navigation persisted and detail mounted; a failed detail route retains NEW"
+  },
+  "skyCompletionProduct": {
+    "date": "2026-11-17",
+    "owner": "Vue presentation only; same BusinessRuntime persists confirm and reveal first",
+    "view": "h5/src/components/SkyCompletionPlayback.vue",
+    "player": "h5/src/services/vapPlayer.ts (unchanged, one muted inline non-looping decoder)",
+    "catalog": "h5/resources/sky-completions.json",
+    "available": [
+      "cloud_friend",
+      "moon_dreamer",
+      "aurora_muse",
+      "eclipse_prince"
+    ],
+    "missing": [
+      "frost_empress completion movie",
+      "original 90-PNG fps or total duration",
+      "text-free or Thai baked card",
+      "sound policy/listening",
+      "WebContent peak memory",
+      "actual product touch animation"
+    ],
+    "timing": {
+      "fps": 20,
+      "frames": 125,
+      "seconds": 6.25
+    },
+    "resourceRectangle": {
+      "output": [
+        750,
+        1334
+      ],
+      "packed": [
+        1136,
+        1344
+      ],
+      "rgb": [
+        0,
+        0,
+        750,
+        1334
+      ],
+      "alpha": [
+        754,
+        0,
+        375,
+        667
+      ]
+    },
+    "coldRecovery": "Persisted result only; no automatic replay/re-draw/charge",
+    "close": "Natural end, explicit skip, Escape, pagehide/background, reduced-motion-on release GPU/decoder/listeners/timers; navigation only",
+    "failure": "Busy with timeout, fresh-canvas retry or skip; no new financial command",
+    "languages": [
+      "en",
+      "th"
+    ],
+    "bakedCardLanguageGap": true,
+    "nativeMethodsAdded": [],
+    "bridgeMethods": 20,
+    "schemaVersion": 1,
+    "verification": "docs/verification/p5c-sky-completions/README.md",
+    "verificationResults": {
+      "fixedFullWeb": 938,
+      "selectedNativeCoreEach": 176,
+      "explicitlyExcluded": [
+        "testLocationActualSimulatorOneShotWithExplicitSetup",
+        "testLocationSystemMapSearchReverseUseActualProviderAndLeaveBusinessUntouched"
+      ],
+      "actualSystemReducedSubsetEach": 1,
+      "subsetNotAdditionalDistinctTest": true,
+      "productionFileCount": 235,
+      "actualNewDraws": 0,
+      "actualNewCredits": 0,
+      "entireProtectedTreeByteIdentical": true,
+      "actualUserTouchAnimationVerified": false
+    },
+    "fullAnimationComplete": false,
+    "completePhase": false,
+    "nameSource": "Existing character-catalog EN/TH names, verified for all four roles in both languages"
+  },
+  "skyShuffleSequence": {
+    "decisionDate": "2026-11-17",
+    "userConfirmed": "Play once",
+    "frames": 90,
+    "loop": false,
+    "autoReplay": false,
+    "fps": null,
+    "durationSeconds": 4,
+    "implemented": true,
+    "decisionRecord": "docs/verification/p5c-sky-completions/SEQUENCE_PLAYBACK_DECISION.md",
+    "noDrawOrChargeBeforeFinalConfirmation": true,
+    "derivedAverageFrameRate": 22.5,
+    "timingSource": "User-specified total duration; original export fps remains unknown",
+    "durationConfirmed": true,
+    "implementationRecord": "docs/verification/p5c-sky-shuffle/README.md",
+    "decodedFrameSlots": 3,
+    "elapsedTimeScheduling": true,
+    "coldRecoveryAutoplay": false,
+    "startsOnlyAfterSavedSelection": true,
+    "sourceExportFPSKnown": false
+  },
+  "storeKitFoundation": {
+    "date": "2026-11-17",
+    "scope": "Native verified-system/protected-file dependency; not a new Bridge API or wallet UI",
+    "record": "docs/verification/p5d-storekit-foundation/README.md",
+    "trustedCatalog": "H5/iap-products.json",
+    "products": 7,
+    "currencyID": "coins",
+    "creditOwnership": "SDK-verified original appAccountToken; never current UI account fallback",
+    "persistBeforeFinish": true,
+    "sameProtectedJSONAndSchema": 1,
+    "privateProtectionKey": "nativePurchaseProtection",
+    "privateProjectionToH5": false,
+    "preGrantRevocationAndColdStaleReplayDenied": true,
+    "alreadyCreditedRefundPolicy": "pending user reply; not automatically settled",
+    "productionPurchaseEntry": false,
+    "bridgeMethodCountUnchanged": 20,
+    "realLocalSDKProofDevices": [
+      "iPhone SE3 iOS17.5",
+      "iPhone15ProMax 430x932 iOS17.5"
+    ],
+    "max26_5SDKGate": "Code3/empty products remains unresolved; does not replace with another runtime",
+    "automaticAppObserverAndVueWallet": "next implementation batch",
+    "noLivePaymentOrSandboxClaim": true
+  },
+  "walletCatalog": {
+    "date": "2026-11-17",
+    "page": "L23 v3",
+    "owner": "Vue WalletPage / ProductCatalogSession",
+    "methods": [
+      "iap.products",
+      "iap.cancel"
+    ],
+    "sameHandler": "wemua",
+    "schema": 1,
+    "readOnly": true,
+    "automaticPurchase": false,
+    "continueEnabled": false,
+    "prices": "current Product.displayPrice only; missing stays unavailable",
+    "sourceOfPacks": "same generated iap-products.json from confirmed user mapping",
+    "cancelOrdering": "epoch+owner+operation; bounded ephemeral cancellation markers; no persisted record",
+    "visualGaps": [
+      "DDS",
+      "exact font version",
+      "root/button gradients",
+      "card radii and selected state"
+    ],
+    "SDK26_5GateStillOpen": true,
+    "next": "persisted purchase orchestration, transaction updates, unfinished recovery; no in-app refund entry, post-credit platform revocation settlement remains a separate gate"
+  },
+  "purchaseIntentFoundation": {
+    "date": "2026-11-17",
+    "businessOwner": "Vue BusinessRuntime; purchase.begin/confirm/cancel/observe are not native methods",
+    "storage": "schema1 purchaseIntentsByAccount; only current authenticated account projected",
+    "identity": [
+      "id canonical UUID",
+      "productID",
+      "displayPrice (quoted text, never credit amount)",
+      "createdAt"
+    ],
+    "immutableDecisions": [
+      "confirmedAt?",
+      "cancelledAt? (before confirmation only)"
+    ],
+    "snapshotStates": [
+      "review",
+      "awaitingSystem",
+      "cancelled"
+    ],
+    "notAPaymentReceipt": true,
+    "bridgeMethodsRemain": 22,
+    "lazyInitialization": true,
+    "replay": "same ID and same SKU/price returns saved state; conflicting reuse fails; no automatic expiry or resubmit",
+    "nativeIntegrity": "append-only identity/history, one-way decisions, account isolation and cross-account request ID uniqueness; no pack or payment business method",
+    "deletion": "same H5 ownership-schema-v1.json removes only owner map in main/backup",
+    "productUIEnabled": false,
+    "systemDispatchEnabled": false,
+    "nextRequired": [
+      "connect the P5-D3C native-issued durable claim to the Vue-confirmed request through the same Bridge",
+      "original account appAccountToken; current SDK price recheck",
+      "bind trusted system outcome to request; only then release confirmed hold",
+      "startup unfinished and Transaction.updates; never replay an uncertain system purchase automatically",
+      "preserve no-grant failure/unknown/pending semantics and the unresolved post-credit platform revocation settlement gate; no automatic debt or clawback authorized",
+      "connect trusted owner-only outcomes after deletion/recovery; native digest ownership and no-rebind protection implemented in P5-D3C"
+    ],
+    "quoteOriginVerified": false,
+    "systemQuoteRevalidationRequired": true
+  },
+  "coinSpendProtection": {
+    "date": "2026-11-17",
+    "businessOwner": "Vue BusinessRuntime",
+    "currentPaidUse": "extra card draw only, 10 Coins",
+    "entryCheck": "before creating or replacing a paid selection",
+    "finalCheck": "fresh authoritative balance before randomness, debit, result or collection update",
+    "insufficient": "cancelable Vue recharge prompt; cancellation keeps source and existing choice; wallet return never auto-spends",
+    "inAppRefundEntry": false,
+    "automaticClawbackAuthorized": false,
+    "negativeBalanceOrDebtAuthorized": false,
+    "platformRevocation": "still recognized; cannot be disabled by omitting an App refund entry; post-credit settlement remains unresolved",
+    "purchaseContinueEnabled": false,
+    "schema": 1,
+    "bridgeMethodsRemain": 22,
+    "evidence": "docs/verification/p5d3b-spend-guard/README.md"
+  },
+  "nativePurchaseClaimFoundation": {
+    "date": "2026-11-17",
+    "owner": "Native StoreKit/system verification and protected atomic financial integrity only; Vue still owns business/UI",
+    "privateRoot": "nativePurchaseClaims, schema1 same protected JSON",
+    "stored": [
+      "SHA256 request UUID key",
+      "SHA256 native token UUID",
+      "SHA256 original account UUID",
+      "productID",
+      "phase",
+      "verified transaction digest when applicable"
+    ],
+    "notStoredOrExported": [
+      "raw request UUID in this private root",
+      "raw token",
+      "raw owner UUID in this private root",
+      "quoted price copy",
+      "JWS"
+    ],
+    "phases": [
+      "claimed",
+      "pending",
+      "cancelled",
+      "unknown",
+      "unresolved",
+      "credited",
+      "revokedBeforeGrant",
+      "deletedOwner",
+      "revocationPending"
+    ],
+    "onePermit": "atomic claim before SDK call; repeated or cold calls return saved state and never purchase again",
+    "price": "fresh Product.products query and exact current Product.displayPrice comparison before claim",
+    "policy": "productionEnabled=false from trusted generated map; internal dispatch only after system-verified AppTransaction with same bundle and Xcode environment",
+    "processingDefault": "claimed-only; legacy owner-UUID mode is an explicit historical native-test opt-in",
+    "settlement": "verified transaction, request outcome, receipt and original-owner credit share one atomic write before finish",
+    "updates": "owned native task with explicit start/stop/deinit; only claimed transactions processed; App startup and Vue lifecycle hookup not yet wired",
+    "cold": "new NativeStore and unfinished helper tested; not a completed cold product UI flow",
+    "deletion": "same H5 manifest removes owner business intents; private minimal security digests remain with retired owner in main/backup; no rebind or resurrection",
+    "revocation": "post-credit revocation stays unresolved; no auto debit/debt/character removal or false finish; finished-consumable SDK delivery gate remains open",
+    "productPaymentBridgeEnabled": false,
+    "vueContinueEnabled": false,
+    "bridgeMethodsRemain": 22,
+    "schema": 1,
+    "evidence": "docs/verification/p5d3c-native-claims/README.md"
+  },
+  "nativePurchaseResults": {
+    "date": "2026-11-17",
+    "methods": [
+      "iap.status",
+      "iap.recover",
+      "iap.abandon"
+    ],
+    "transport": "same wemua handler; current authenticated owner and epoch only",
+    "envelope": "purchaseResults {version:1, results:[{intentID,productID,state}]} or purchaseResultsError; never a business-document mutation",
+    "nativeOnly": "No tokens, digests, JWS, other accounts or amounts in results; claims remain private same schema1 JSON",
+    "abandon": "Explicit terminal notDispatched only if no dispatch claim; an already-issued permit cannot be cancelled by this method",
+    "vue": "Derived states release confirmed hold only for trusted native terminal facts; no client result field or credit mutation",
+    "lifecycle": "Scene-owned claimed-only listener and unfinished recovery at startup/foreground; no purchase replay",
+    "bridgeMethods": 25,
+    "paymentUIEnabled": false,
+    "productionEnabled": false,
+    "next": "Connect explicit Vue confirmation to system purchase and complete wallet UI; production remains gated"
+  },
+  "walletPurchaseFlow": {
+    "date": "2026-11-17",
+    "businessOwner": "Vue BusinessRuntime and wallet components",
+    "nativeRole": "App-owned StoreKit job, verified Xcode/build eligibility, current scene presentation, native quote recheck, protected dispatch and settlement",
+    "bridgeMethods": 26,
+    "newMethod": "iap.purchase intentID only",
+    "availability": "iap.status purchaseAllowed and systemBusy; envelope purchaseResults remains readonly version1 results only",
+    "productionEnabled": false,
+    "uiEnabled": "only if native signed environment/build policy allows; no debug/environment/H5 bypass",
+    "async": "12s coalesced eligibility and unissued preflight deadline; never cancel issued payment; JS wait can stop without holding Vue business queue",
+    "confirmedState": "saved before SDK; unknown/pending never repurchases automatically",
+    "nextGates": [
+      "actual pointer/device and cold process UI evidence",
+      "real payment sheet/Sandbox/live product ownership",
+      "historical 26.5 SDK/refund/physical/minimum OS/precise visual gates"
+    ]
+  },
+  "profileEditProduct": {
+    "design": "L8 version 3; 38 fallback layers, 6 slices; DDS unavailable",
+    "businessOwner": "Vue BusinessRuntime profile.save",
+    "transportUnchanged": 26,
+    "schemaUnchanged": 1,
+    "publicFields": [
+      "nickname",
+      "avatarID",
+      "publicProfile.bio",
+      "publicProfile.interestIDs"
+    ],
+    "privateFieldsNeverInferred": [
+      "legacy interestIDs",
+      "weather",
+      "Mind Test results",
+      "email",
+      "timeZoneID",
+      "credentials"
+    ],
+    "receipt": "owner-only publicProfile revision + operationID; excluded from other-account projection",
+    "rules": {
+      "nickname": "confirmed trim 2-20 visible characters; duplicates allowed",
+      "bio": "provisional 0-200 visible characters",
+      "interests": "provisional 0-5 stable catalog IDs; current catalog has 3 choices"
+    },
+    "draft": "local unsaved form; explicit discard; no public write until Save; unsaved process death not persisted",
+    "avatar": "only starter entitlement or actually collected character; no photo avatar",
+    "financialImpact": "none; no StoreKit or wallet mutation",
+    "evidence": "docs/verification/p6a-profile-edit/README.md"
+  },
+  "notificationPreferencesProduct": {
+    "design": "L5 version 2; original and fallback annotations, one exported Back glyph",
+    "owner": "Vue BusinessRuntime notifications.set",
+    "transportUnchanged": 26,
+    "schemaUnchanged": 1,
+    "privateAccountField": "notificationPreferences",
+    "keys": [
+      "push",
+      "messages",
+      "repliesMentions",
+      "roomUpdates",
+      "productUpdates"
+    ],
+    "default": "five true display preferences only; no write on read",
+    "masterOff": "retain category flags; disable category changes; service rechecks",
+    "savedOnlyAfterWrite": true,
+    "osPermission": "not changed, not requested, not asserted; remote delivery not connected",
+    "nativeProductionChanges": false,
+    "deletion": "existing whole owned account removal, main and backup; no new root ownership key",
+    "homeBell": "not connected to this settings page or invented interaction list",
+    "evidence": "docs/verification/p6b-notifications/README.md"
+  },
+  "feedbackProduct": {
+    "designs": [
+      "L3 filled",
+      "L4 empty"
+    ],
+    "owner": "Vue BusinessRuntime feedback.draft/submit/ack",
+    "transportUnchanged": 26,
+    "schemaUnchanged": 1,
+    "nativeProductionChanges": false,
+    "privateAccountField": "feedback",
+    "draft": "stable UUID draft/submission IDs and monotonic revision; persist immediately through existing protected file; no write for empty read/cancel",
+    "submission": "explicit flush and validate durable revision; one atomic receipt plus draft removal; same ID idempotent",
+    "receipt": "local device account only; not delivered to support; ack keeps history",
+    "limitsSupplementalNotLanhu": {
+      "bodyVisibleCharacters": [
+        1,
+        500
+      ],
+      "optionalNormalizedEmailMaxCodeUnits": 254,
+      "draftBodyVisibleCharacters": 2000,
+      "draftBodyCodeUnits": 16384,
+      "draftEmailCodeUnits": 1000
+    },
+    "cancelAndUnknown": "preserve earlier durable draft; explicitly discard only unsaved local edits; reconcile unknown before new submission",
+    "privacy": "current owner only, no public profile export; existing whole-account main and backup deletion",
+    "remoteServiceConnected": false,
+    "evidence": "docs/verification/p6c-feedback/README.md"
+  },
+  "meProduct": {
+    "design": "L84 version2, 375x1157 logical; eight independent slices reviewed",
+    "owner": "Vue MeContent with existing Snapshot and BusinessRuntime",
+    "newBusinessMethods": [],
+    "existingMutation": "characters.use desired avatar, saved before Using; no Coins, draws or grants",
+    "transportUnchanged": 26,
+    "schemaUnchanged": 1,
+    "nativeProductionChanges": false,
+    "identity": "current account only; published bio/interest IDs only; no email/debug scaffolding in root",
+    "relations": "same public profiles DTO; following and mutual counts, read-only list, stable userID to existing profile",
+    "collection": "only five actually drawn character counts>0; duplicates one tile; four starter grants remain in avatar picker and do not count 0/5",
+    "balance": "same financial projection; no financial initialization or secrets.observe on browse; corrupted projection unknown",
+    "moments": "same stable postID authorID, own posts only",
+    "layoutRestore": "Me current local images decoded and fonts ready before restoring; actual user pointerdown wins; leave cleanup",
+    "safeArea": "fixed same-background top inset protects system status pixels without changing original scroll navigation",
+    "verified": "98 related Web; SE375 and ProMax430 iOS17.5 actualv6 each1/1; 335 production files and read-only data audit",
+    "stillOpen": [
+      "exact DDS/gradient/radii/font version",
+      "Eclipse/Frost compact original avatar",
+      "physical phones/iOS17.0/26.5 product",
+      "full P6/P7 and historical gates"
+    ],
+    "evidence": "docs/verification/p6d-me/README.md"
+  },
+  "currentScopeReconciliation": {
+    "date": "2026-11-18",
+    "previousGlobalUnimplementedListWasStale": [
+      "public profile editing/explicit public fields and follow-list management",
+      "draw animation and actual discovery sharing",
+      "wallet UI, verified native StoreKit credits, transaction replay handling and product/device acceptance gates"
+    ],
+    "implementedNow": [
+      "public profile edit and real read-only following/friends lists",
+      "90-frame once4s shuffle and four original completion animations",
+      "wallet and real local StoreKit system purchase/recovery flow"
+    ],
+    "notInferredComplete": [
+      "formal payments/platform revocation",
+      "Frost completion and exact Thai card-face resources",
+      "actual discovery sharing target",
+      "moment voice replies",
+      "complete P6/P7"
+    ],
+    "evidence": "docs/verification/p7a-20261201/README.md"
+  },
+  "pageInputReset": {
+    "date": "2026-12-01",
+    "scope": "login and registration only, departing page",
+    "savedContent": "preserved",
+    "otherModules": "existing draft retention and back behavior restored",
+    "bridgeMethodsAdded": false
+  },
+  "p7aCurrentVerification": {
+    "date": "2026-12-01",
+    "status": "evidencedSubitemsRecorded",
+    "evidence": "docs/verification/p7a-20261201/README.md",
+    "authFormResetScope": "login-and-registration-only",
+    "feedback": "centered-buttonless-toast-2000ms-and-loading-without-cancel",
+    "unknownMutation": "explicit-page-level-saved-status-reconciliation",
+    "qaBundles": [
+      "com.lisBuatoia.WemuaP7A20261201",
+      "com.lisBuatoia.WemuaP7Final20261201"
+    ],
+    "protectedExistingData": "hash-before-after-no-reset",
+    "completion": "evidence-only; full phase and historical gates remain open",
+    "webRegression": {
+      "passed": 1200,
+      "failed": 0,
+      "skipped": 0,
+      "flaky": 0,
+      "evidence": "docs/verification/p7a-20261201/full-final/report.json"
+    },
+    "bundleFiles": 332,
+    "fullPhaseComplete": false,
+    "nativeEvidence": "six distinct scenario families per device across explicitly named runs; not one all-green legacy suite",
+    "approvedSystemScreenshots": 104,
+    "originalProtectedFilesUnchanged": 25,
+    "systemReduceMotionRestored": "both original0; current final test08 on/search/off 1/1 each",
+    "nativeNegativeSuiteReplayed": false,
+    "report": "docs/verification/p7a-20261201/README.md",
+    "canonicalVisual": "L45 Small steps club same-state search on SE/Max each1/1; see VISUAL_REVIEW.md"
+  }
+}

@@ -1,0 +1,29 @@
+[
+  {
+    "kind": "deny-atomic-write",
+    "directory": "/Users/linqian/Library/Developer/CoreSimulator/Devices/97431E12-0FF9-4ED5-8B31-C61085BBEC38/data/Containers/Data/Application/7DE579D5-C181-485A-A13C-89FE368F181D/Library/Application Support/Wemua",
+    "note": "Only disposable QA application directory permissions; production has no failure toggle"
+  },
+  {
+    "kind": "restore-atomic-write",
+    "directory": "/Users/linqian/Library/Developer/CoreSimulator/Devices/97431E12-0FF9-4ED5-8B31-C61085BBEC38/data/Containers/Data/Application/7DE579D5-C181-485A-A13C-89FE368F181D/Library/Application Support/Wemua",
+    "note": "Only disposable QA application directory permissions; production has no failure toggle"
+  },
+  {
+    "kind": "expired-local-code",
+    "email": "new.sky@example.com",
+    "before": {
+      "id": "2F62F592-45F4-4DC6-A0B8-C3E39B7EBC73",
+      "issuedAt": 815366269.720843,
+      "expiresAt": 815366869.720843,
+      "resendAvailableAt": 815366329.720843
+    },
+    "after": {
+      "issuedAt": 815365670.3515251,
+      "id": "2F62F592-45F4-4DC6-A0B8-C3E39B7EBC73",
+      "expiresAt": 815366270.3515251,
+      "resendAvailableAt": 815365730.3515251
+    },
+    "note": "App terminated before fixture; no system clock change; other accounts left intact"
+  }
+]

@@ -1,0 +1,188 @@
+{
+  "config": {
+    "argv": [
+      "/usr/local/bin/node",
+      "/Users/linqian/Documents/wemua/h5/node_modules/.bin/playwright",
+      "test",
+      "tests/moment-layout.spec.ts",
+      "-g",
+      "en poll: reply design baseline",
+      "--output=../docs/verification/h2-moment-keyboard/editing/baseline-before"
+    ],
+    "configFile": "/Users/linqian/Documents/wemua/h5/playwright.config.ts",
+    "rootDir": "/Users/linqian/Documents/wemua/h5/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/Users/linqian/Documents/wemua/docs/verification/h2-moment-keyboard/editing/baseline-before",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "/Users/linqian/Documents/wemua/h5/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/Users/linqian/Documents/wemua/docs/verification/h2-moment-keyboard/editing/baseline-before",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "",
+        "testDir": "/Users/linqian/Documents/wemua/h5/tests",
+        "snapshotDir": "/Users/linqian/Documents/wemua/h5/tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "browserName": "webkit",
+          "baseURL": "http://127.0.0.1:4173",
+          "trace": "retain-on-failure"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "test-results/results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.0",
+    "workers": 2,
+    "webServer": {
+      "command": "npm run preview",
+      "url": "http://127.0.0.1:4173",
+      "reuseExistingServer": false
+    }
+  },
+  "suites": [
+    {
+      "title": "moment-layout.spec.ts",
+      "file": "moment-layout.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "en poll: reply design baseline at 375 by 812",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 1116,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m722\u001b[39m\nReceived: \u001b[31m711\u001b[39m",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m722\u001b[39m\nReceived: \u001b[31m711\u001b[39m\n    at /Users/linqian/Documents/wemua/h5/tests/moment-layout.spec.ts:14:24",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/moment-layout.spec.ts",
+                      "column": 24,
+                      "line": 14
+                    },
+                    "snippet": " \u001b[90m 12 |\u001b[39m       \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mscreenshot({path\u001b[33m:\u001b[39minfo\u001b[33m.\u001b[39moutputPath(\u001b[32m\"design-baseline.png\"\u001b[39m)})\u001b[33m;\u001b[39m\n \u001b[90m 13 |\u001b[39m       expect(input\u001b[33m!\u001b[39m\u001b[33m.\u001b[39mx)\u001b[33m.\u001b[39mtoBe(\u001b[35m57\u001b[39m)\u001b[33m;\u001b[39mexpect(input\u001b[33m!\u001b[39m\u001b[33m.\u001b[39mwidth)\u001b[33m.\u001b[39mtoBe(\u001b[35m244\u001b[39m)\u001b[33m;\u001b[39mexpect(input\u001b[33m!\u001b[39m\u001b[33m.\u001b[39mheight)\u001b[33m.\u001b[39mtoBe(\u001b[35m47\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 14 |\u001b[39m       expect(input\u001b[33m!\u001b[39m\u001b[33m.\u001b[39my)\u001b[33m.\u001b[39mtoBe(\u001b[35m722\u001b[39m)\u001b[33m;\u001b[39mexpect(send\u001b[33m!\u001b[39m\u001b[33m.\u001b[39mx)\u001b[33m.\u001b[39mtoBe(\u001b[35m316\u001b[39m)\u001b[33m;\u001b[39mexpect(send\u001b[33m!\u001b[39m\u001b[33m.\u001b[39my)\u001b[33m.\u001b[39mtoBe(\u001b[35m724\u001b[39m)\u001b[33m;\u001b[39mexpect(send\u001b[33m!\u001b[39m\u001b[33m.\u001b[39mheight)\u001b[33m.\u001b[39mtoBe(\u001b[35m44\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 15 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 16 |\u001b[39m\n \u001b[90m 17 |\u001b[39m \u001b[90m// Layout-only evidence, independent of the host mouse driver. The original\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/moment-layout.spec.ts",
+                        "column": 24,
+                        "line": 14
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m722\u001b[39m\nReceived: \u001b[31m711\u001b[39m\n\n  12 |       await page.screenshot({path:info.outputPath(\"design-baseline.png\")});\n  13 |       expect(input!.x).toBe(57);expect(input!.width).toBe(244);expect(input!.height).toBe(47);\n> 14 |       expect(input!.y).toBe(722);expect(send!.x).toBe(316);expect(send!.y).toBe(724);expect(send!.height).toBe(44);\n     |                        ^\n  15 |     });\n  16 |\n  17 | // Layout-only evidence, independent of the host mouse driver. The original\n    at /Users/linqian/Documents/wemua/h5/tests/moment-layout.spec.ts:14:24"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-11T16:42:33.246Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/docs/verification/h2-moment-keyboard/editing/baseline-before/moment-layout-en-poll-reply-design-baseline-at-375-by-812/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/docs/verification/h2-moment-keyboard/editing/baseline-before/moment-layout-en-poll-reply-design-baseline-at-375-by-812/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/moment-layout.spec.ts",
+                    "column": 24,
+                    "line": 14
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "083c7a658a9760177827-10ab7de6949bf9da078d",
+          "file": "moment-layout.spec.ts",
+          "line": 7,
+          "column": 5
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-11-11T16:42:30.961Z",
+    "duration": 4693.7300000000005,
+    "expected": 0,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}

@@ -1,0 +1,1916 @@
+{
+  "config": {
+    "argv": [
+      "/usr/local/bin/node",
+      "/Users/linqian/Documents/wemua/h5/node_modules/.bin/playwright",
+      "test",
+      "tests/room-voice-ui.spec.ts",
+      "tests/voice-ui.spec.ts",
+      "tests/room-voices-business.spec.ts",
+      "tests/voice-session.spec.ts",
+      "--workers=1",
+      "--reporter=json"
+    ],
+    "configFile": "/Users/linqian/Documents/wemua/h5/playwright.config.ts",
+    "rootDir": "/Users/linqian/Documents/wemua/h5/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/Users/linqian/Documents/wemua/h5/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "/Users/linqian/Documents/wemua/h5/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/Users/linqian/Documents/wemua/h5/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "",
+        "testDir": "/Users/linqian/Documents/wemua/h5/tests",
+        "snapshotDir": "/Users/linqian/Documents/wemua/h5/tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "browserName": "webkit",
+          "baseURL": "http://127.0.0.1:4173",
+          "trace": "retain-on-failure"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.0",
+    "workers": 1,
+    "webServer": {
+      "command": "npm run preview",
+      "url": "http://127.0.0.1:4173",
+      "reuseExistingServer": false
+    }
+  },
+  "suites": [
+    {
+      "title": "room-voice-ui.spec.ts",
+      "file": "room-voice-ui.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "room voice 320 en: local recorder, preview, explicit send, own bubble and real summary",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1770,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T09:27:16.730Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "823b4dacb920a77a08f4-dc0112071e7f3d20b901",
+          "file": "room-voice-ui.spec.ts",
+          "line": 9,
+          "column": 72
+        },
+        {
+          "title": "room voice 320 th: local recorder, preview, explicit send, own bubble and real summary",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 6488,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('conversation.D2B00000-0000-4000-8000-000000000007')\nExpected substring: \u001b[32m\"ข้อความเสียง\"\u001b[39m\nReceived string:    \u001b[31m\"ชมรมก้าวเล็ก ๆบันทึกเสียง17:272\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" getByTestId('conversation.D2B00000-0000-4000-8000-000000000007') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('conversation.D2B00000-0000-4000-8000-000000000007')\u001b[22m\n\u001b[2m    14 × locator resolved to <button type=\"button\" aria-busy=\"false\" class=\"touch-button plain conversation-row\" id=\"conversation.D2B00000-0000-4000-8000-000000000007\" data-testid=\"conversation.D2B00000-0000-4000-8000-000000000007\">…</button>\u001b[22m\n\u001b[2m       - unexpected value \"ชมรมก้าวเล็ก ๆบันทึกเสียง17:272\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('conversation.D2B00000-0000-4000-8000-000000000007')\nExpected substring: \u001b[32m\"ข้อความเสียง\"\u001b[39m\nReceived string:    \u001b[31m\"ชมรมก้าวเล็ก ๆบันทึกเสียง17:272\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" getByTestId('conversation.D2B00000-0000-4000-8000-000000000007') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('conversation.D2B00000-0000-4000-8000-000000000007')\u001b[22m\n\u001b[2m    14 × locator resolved to <button type=\"button\" aria-busy=\"false\" class=\"touch-button plain conversation-row\" id=\"conversation.D2B00000-0000-4000-8000-000000000007\" data-testid=\"conversation.D2B00000-0000-4000-8000-000000000007\">…</button>\u001b[22m\n\u001b[2m       - unexpected value \"ชมรมก้าวเล็ก ๆบันทึกเสียง17:272\"\u001b[22m\n\n    at /Users/linqian/Documents/wemua/h5/tests/room-voice-ui.spec.ts:25:158",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/room-voice-ui.spec.ts",
+                      "column": 158,
+                      "line": 25
+                    },
+                    "snippet": " \u001b[90m 23 |\u001b[39m  expect(current\u001b[33m.\u001b[39mroomChatByAccount[qa\u001b[33m.\u001b[39maccountA]\u001b[33m.\u001b[39mdrafts[chatRoomID]\u001b[33m.\u001b[39mtext)\u001b[33m.\u001b[39mtoBe(\u001b[32m'Keep these room words.'\u001b[39m)\u001b[33m;\u001b[39mexpect(current\u001b[33m.\u001b[39mroomDirectory\u001b[33m.\u001b[39mrooms\u001b[33m.\u001b[39mfind((r\u001b[33m:\u001b[39many)\u001b[33m=>\u001b[39mr\u001b[33m.\u001b[39mid\u001b[33m===\u001b[39mchatRoomID)\u001b[33m.\u001b[39mmemberIDs\u001b[33m.\u001b[39mfilter((id\u001b[33m:\u001b[39mstring)\u001b[33m=>\u001b[39mid\u001b[33m===\u001b[39mqa\u001b[33m.\u001b[39maccountA))\u001b[33m.\u001b[39mtoHaveLength(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 24 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mscreenshot({path\u001b[33m:\u001b[39m\u001b[32m`${directory}/${width}-${language}-sent.png`\u001b[39m})\u001b[33m;\u001b[39mexpect(\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39mdocument\u001b[33m.\u001b[39mdocumentElement\u001b[33m.\u001b[39mscrollWidth\u001b[33m<=\u001b[39minnerWidth))\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 25 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'navigation.back'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'tab.messages'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'conversation.'\u001b[39m\u001b[33m+\u001b[39mchatRoomID))\u001b[33m.\u001b[39mtoContainText(language\u001b[33m===\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m?\u001b[39m\u001b[32m'Voice note'\u001b[39m\u001b[33m:\u001b[39m\u001b[32m'ข้อความเสียง'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                                                                              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 26 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 27 |\u001b[39m test(\u001b[32m'room voice ready save failure recovers same capture, selection failure keeps editor, and send failure preserves attachment'\u001b[39m\u001b[33m,\u001b[39m\u001b[36masync\u001b[39m({page})\u001b[33m=>\u001b[39m{\n \u001b[90m 28 |\u001b[39m  \u001b[36mawait\u001b[39m setup(page)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'chat.voice'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'voice.start'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39m(window \u001b[36mas\u001b[39m any)\u001b[33m.\u001b[39mfailVoiceSave\u001b[33m=\u001b[39m\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'voice.stop'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'voice.retry'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39mexpect(\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39m(window \u001b[36mas\u001b[39m any)\u001b[33m.\u001b[39mvoiceAcks))\u001b[33m.\u001b[39mtoBe(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/room-voice-ui.spec.ts",
+                        "column": 158,
+                        "line": 25
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('conversation.D2B00000-0000-4000-8000-000000000007')\nExpected substring: \u001b[32m\"ข้อความเสียง\"\u001b[39m\nReceived string:    \u001b[31m\"ชมรมก้าวเล็ก ๆบันทึกเสียง17:272\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" getByTestId('conversation.D2B00000-0000-4000-8000-000000000007') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('conversation.D2B00000-0000-4000-8000-000000000007')\u001b[22m\n\u001b[2m    14 × locator resolved to <button type=\"button\" aria-busy=\"false\" class=\"touch-button plain conversation-row\" id=\"conversation.D2B00000-0000-4000-8000-000000000007\" data-testid=\"conversation.D2B00000-0000-4000-8000-000000000007\">…</button>\u001b[22m\n\u001b[2m       - unexpected value \"ชมรมก้าวเล็ก ๆบันทึกเสียง17:272\"\u001b[22m\n\n\n  23 |  expect(current.roomChatByAccount[qa.accountA].drafts[chatRoomID].text).toBe('Keep these room words.');expect(current.roomDirectory.rooms.find((r:any)=>r.id===chatRoomID).memberIDs.filter((id:string)=>id===qa.accountA)).toHaveLength(1);\n  24 |  await page.screenshot({path:`${directory}/${width}-${language}-sent.png`});expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);\n> 25 |  await page.getByTestId('navigation.back').click();await page.getByTestId('tab.messages').click();await expect(page.getByTestId('conversation.'+chatRoomID)).toContainText(language==='en'?'Voice note':'ข้อความเสียง');\n     |                                                                                                                                                              ^\n  26 | });\n  27 | test('room voice ready save failure recovers same capture, selection failure keeps editor, and send failure preserves attachment',async({page})=>{\n  28 |  await setup(page);await page.getByTestId('chat.voice').click();await page.getByTestId('voice.start').click();await page.evaluate(()=>(window as any).failVoiceSave=true);await page.getByTestId('voice.stop').click();await expect(page.getByTestId('voice.retry')).toBeVisible();expect(await page.evaluate(()=>(window as any).voiceAcks)).toBe(0);\n    at /Users/linqian/Documents/wemua/h5/tests/room-voice-ui.spec.ts:25:158"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T09:27:19.031Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/room-voice-ui-room-voice-3-c7b6b-own-bubble-and-real-summary/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/room-voice-ui-room-voice-3-c7b6b-own-bubble-and-real-summary/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/room-voice-ui.spec.ts",
+                    "column": 158,
+                    "line": 25
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "823b4dacb920a77a08f4-a81cb07734d120ef5938",
+          "file": "room-voice-ui.spec.ts",
+          "line": 9,
+          "column": 72
+        },
+        {
+          "title": "room voice 375 en: local recorder, preview, explicit send, own bubble and real summary",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1423,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T09:27:25.893Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "823b4dacb920a77a08f4-bb0eb1b9d0ce69926c2b",
+          "file": "room-voice-ui.spec.ts",
+          "line": 9,
+          "column": 72
+        },
+        {
+          "title": "room voice 375 th: local recorder, preview, explicit send, own bubble and real summary",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 6360,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('conversation.D2B00000-0000-4000-8000-000000000007')\nExpected substring: \u001b[32m\"ข้อความเสียง\"\u001b[39m\nReceived string:    \u001b[31m\"ชมรมก้าวเล็ก ๆบันทึกเสียง17:272\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" getByTestId('conversation.D2B00000-0000-4000-8000-000000000007') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('conversation.D2B00000-0000-4000-8000-000000000007')\u001b[22m\n\u001b[2m    14 × locator resolved to <button type=\"button\" aria-busy=\"false\" class=\"touch-button plain conversation-row\" id=\"conversation.D2B00000-0000-4000-8000-000000000007\" data-testid=\"conversation.D2B00000-0000-4000-8000-000000000007\">…</button>\u001b[22m\n\u001b[2m       - unexpected value \"ชมรมก้าวเล็ก ๆบันทึกเสียง17:272\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('conversation.D2B00000-0000-4000-8000-000000000007')\nExpected substring: \u001b[32m\"ข้อความเสียง\"\u001b[39m\nReceived string:    \u001b[31m\"ชมรมก้าวเล็ก ๆบันทึกเสียง17:272\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" getByTestId('conversation.D2B00000-0000-4000-8000-000000000007') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('conversation.D2B00000-0000-4000-8000-000000000007')\u001b[22m\n\u001b[2m    14 × locator resolved to <button type=\"button\" aria-busy=\"false\" class=\"touch-button plain conversation-row\" id=\"conversation.D2B00000-0000-4000-8000-000000000007\" data-testid=\"conversation.D2B00000-0000-4000-8000-000000000007\">…</button>\u001b[22m\n\u001b[2m       - unexpected value \"ชมรมก้าวเล็ก ๆบันทึกเสียง17:272\"\u001b[22m\n\n    at /Users/linqian/Documents/wemua/h5/tests/room-voice-ui.spec.ts:25:158",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/room-voice-ui.spec.ts",
+                      "column": 158,
+                      "line": 25
+                    },
+                    "snippet": " \u001b[90m 23 |\u001b[39m  expect(current\u001b[33m.\u001b[39mroomChatByAccount[qa\u001b[33m.\u001b[39maccountA]\u001b[33m.\u001b[39mdrafts[chatRoomID]\u001b[33m.\u001b[39mtext)\u001b[33m.\u001b[39mtoBe(\u001b[32m'Keep these room words.'\u001b[39m)\u001b[33m;\u001b[39mexpect(current\u001b[33m.\u001b[39mroomDirectory\u001b[33m.\u001b[39mrooms\u001b[33m.\u001b[39mfind((r\u001b[33m:\u001b[39many)\u001b[33m=>\u001b[39mr\u001b[33m.\u001b[39mid\u001b[33m===\u001b[39mchatRoomID)\u001b[33m.\u001b[39mmemberIDs\u001b[33m.\u001b[39mfilter((id\u001b[33m:\u001b[39mstring)\u001b[33m=>\u001b[39mid\u001b[33m===\u001b[39mqa\u001b[33m.\u001b[39maccountA))\u001b[33m.\u001b[39mtoHaveLength(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 24 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mscreenshot({path\u001b[33m:\u001b[39m\u001b[32m`${directory}/${width}-${language}-sent.png`\u001b[39m})\u001b[33m;\u001b[39mexpect(\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39mdocument\u001b[33m.\u001b[39mdocumentElement\u001b[33m.\u001b[39mscrollWidth\u001b[33m<=\u001b[39minnerWidth))\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 25 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'navigation.back'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'tab.messages'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'conversation.'\u001b[39m\u001b[33m+\u001b[39mchatRoomID))\u001b[33m.\u001b[39mtoContainText(language\u001b[33m===\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m?\u001b[39m\u001b[32m'Voice note'\u001b[39m\u001b[33m:\u001b[39m\u001b[32m'ข้อความเสียง'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                                                                              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 26 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 27 |\u001b[39m test(\u001b[32m'room voice ready save failure recovers same capture, selection failure keeps editor, and send failure preserves attachment'\u001b[39m\u001b[33m,\u001b[39m\u001b[36masync\u001b[39m({page})\u001b[33m=>\u001b[39m{\n \u001b[90m 28 |\u001b[39m  \u001b[36mawait\u001b[39m setup(page)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'chat.voice'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'voice.start'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39m(window \u001b[36mas\u001b[39m any)\u001b[33m.\u001b[39mfailVoiceSave\u001b[33m=\u001b[39m\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'voice.stop'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'voice.retry'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39mexpect(\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39m(window \u001b[36mas\u001b[39m any)\u001b[33m.\u001b[39mvoiceAcks))\u001b[33m.\u001b[39mtoBe(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/room-voice-ui.spec.ts",
+                        "column": 158,
+                        "line": 25
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('conversation.D2B00000-0000-4000-8000-000000000007')\nExpected substring: \u001b[32m\"ข้อความเสียง\"\u001b[39m\nReceived string:    \u001b[31m\"ชมรมก้าวเล็ก ๆบันทึกเสียง17:272\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" getByTestId('conversation.D2B00000-0000-4000-8000-000000000007') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('conversation.D2B00000-0000-4000-8000-000000000007')\u001b[22m\n\u001b[2m    14 × locator resolved to <button type=\"button\" aria-busy=\"false\" class=\"touch-button plain conversation-row\" id=\"conversation.D2B00000-0000-4000-8000-000000000007\" data-testid=\"conversation.D2B00000-0000-4000-8000-000000000007\">…</button>\u001b[22m\n\u001b[2m       - unexpected value \"ชมรมก้าวเล็ก ๆบันทึกเสียง17:272\"\u001b[22m\n\n\n  23 |  expect(current.roomChatByAccount[qa.accountA].drafts[chatRoomID].text).toBe('Keep these room words.');expect(current.roomDirectory.rooms.find((r:any)=>r.id===chatRoomID).memberIDs.filter((id:string)=>id===qa.accountA)).toHaveLength(1);\n  24 |  await page.screenshot({path:`${directory}/${width}-${language}-sent.png`});expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);\n> 25 |  await page.getByTestId('navigation.back').click();await page.getByTestId('tab.messages').click();await expect(page.getByTestId('conversation.'+chatRoomID)).toContainText(language==='en'?'Voice note':'ข้อความเสียง');\n     |                                                                                                                                                              ^\n  26 | });\n  27 | test('room voice ready save failure recovers same capture, selection failure keeps editor, and send failure preserves attachment',async({page})=>{\n  28 |  await setup(page);await page.getByTestId('chat.voice').click();await page.getByTestId('voice.start').click();await page.evaluate(()=>(window as any).failVoiceSave=true);await page.getByTestId('voice.stop').click();await expect(page.getByTestId('voice.retry')).toBeVisible();expect(await page.evaluate(()=>(window as any).voiceAcks)).toBe(0);\n    at /Users/linqian/Documents/wemua/h5/tests/room-voice-ui.spec.ts:25:158"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T09:27:27.470Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/room-voice-ui-room-voice-3-c584f-own-bubble-and-real-summary/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/room-voice-ui-room-voice-3-c584f-own-bubble-and-real-summary/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/room-voice-ui.spec.ts",
+                    "column": 158,
+                    "line": 25
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "823b4dacb920a77a08f4-46437c0053dcd568ab73",
+          "file": "room-voice-ui.spec.ts",
+          "line": 9,
+          "column": 72
+        },
+        {
+          "title": "room voice 390 en: local recorder, preview, explicit send, own bubble and real summary",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1410,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T09:27:34.185Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "823b4dacb920a77a08f4-2248046fa817eca4ffd4",
+          "file": "room-voice-ui.spec.ts",
+          "line": 9,
+          "column": 72
+        },
+        {
+          "title": "room voice 390 th: local recorder, preview, explicit send, own bubble and real summary",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 6520,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('conversation.D2B00000-0000-4000-8000-000000000007')\nExpected substring: \u001b[32m\"ข้อความเสียง\"\u001b[39m\nReceived string:    \u001b[31m\"ชมรมก้าวเล็ก ๆบันทึกเสียง17:272\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" getByTestId('conversation.D2B00000-0000-4000-8000-000000000007') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('conversation.D2B00000-0000-4000-8000-000000000007')\u001b[22m\n\u001b[2m    14 × locator resolved to <button type=\"button\" aria-busy=\"false\" class=\"touch-button plain conversation-row\" id=\"conversation.D2B00000-0000-4000-8000-000000000007\" data-testid=\"conversation.D2B00000-0000-4000-8000-000000000007\">…</button>\u001b[22m\n\u001b[2m       - unexpected value \"ชมรมก้าวเล็ก ๆบันทึกเสียง17:272\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('conversation.D2B00000-0000-4000-8000-000000000007')\nExpected substring: \u001b[32m\"ข้อความเสียง\"\u001b[39m\nReceived string:    \u001b[31m\"ชมรมก้าวเล็ก ๆบันทึกเสียง17:272\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" getByTestId('conversation.D2B00000-0000-4000-8000-000000000007') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('conversation.D2B00000-0000-4000-8000-000000000007')\u001b[22m\n\u001b[2m    14 × locator resolved to <button type=\"button\" aria-busy=\"false\" class=\"touch-button plain conversation-row\" id=\"conversation.D2B00000-0000-4000-8000-000000000007\" data-testid=\"conversation.D2B00000-0000-4000-8000-000000000007\">…</button>\u001b[22m\n\u001b[2m       - unexpected value \"ชมรมก้าวเล็ก ๆบันทึกเสียง17:272\"\u001b[22m\n\n    at /Users/linqian/Documents/wemua/h5/tests/room-voice-ui.spec.ts:25:158",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/room-voice-ui.spec.ts",
+                      "column": 158,
+                      "line": 25
+                    },
+                    "snippet": " \u001b[90m 23 |\u001b[39m  expect(current\u001b[33m.\u001b[39mroomChatByAccount[qa\u001b[33m.\u001b[39maccountA]\u001b[33m.\u001b[39mdrafts[chatRoomID]\u001b[33m.\u001b[39mtext)\u001b[33m.\u001b[39mtoBe(\u001b[32m'Keep these room words.'\u001b[39m)\u001b[33m;\u001b[39mexpect(current\u001b[33m.\u001b[39mroomDirectory\u001b[33m.\u001b[39mrooms\u001b[33m.\u001b[39mfind((r\u001b[33m:\u001b[39many)\u001b[33m=>\u001b[39mr\u001b[33m.\u001b[39mid\u001b[33m===\u001b[39mchatRoomID)\u001b[33m.\u001b[39mmemberIDs\u001b[33m.\u001b[39mfilter((id\u001b[33m:\u001b[39mstring)\u001b[33m=>\u001b[39mid\u001b[33m===\u001b[39mqa\u001b[33m.\u001b[39maccountA))\u001b[33m.\u001b[39mtoHaveLength(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 24 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mscreenshot({path\u001b[33m:\u001b[39m\u001b[32m`${directory}/${width}-${language}-sent.png`\u001b[39m})\u001b[33m;\u001b[39mexpect(\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39mdocument\u001b[33m.\u001b[39mdocumentElement\u001b[33m.\u001b[39mscrollWidth\u001b[33m<=\u001b[39minnerWidth))\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 25 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'navigation.back'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'tab.messages'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'conversation.'\u001b[39m\u001b[33m+\u001b[39mchatRoomID))\u001b[33m.\u001b[39mtoContainText(language\u001b[33m===\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m?\u001b[39m\u001b[32m'Voice note'\u001b[39m\u001b[33m:\u001b[39m\u001b[32m'ข้อความเสียง'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                                                                              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 26 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 27 |\u001b[39m test(\u001b[32m'room voice ready save failure recovers same capture, selection failure keeps editor, and send failure preserves attachment'\u001b[39m\u001b[33m,\u001b[39m\u001b[36masync\u001b[39m({page})\u001b[33m=>\u001b[39m{\n \u001b[90m 28 |\u001b[39m  \u001b[36mawait\u001b[39m setup(page)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'chat.voice'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'voice.start'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39m(window \u001b[36mas\u001b[39m any)\u001b[33m.\u001b[39mfailVoiceSave\u001b[33m=\u001b[39m\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'voice.stop'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'voice.retry'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39mexpect(\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39m(window \u001b[36mas\u001b[39m any)\u001b[33m.\u001b[39mvoiceAcks))\u001b[33m.\u001b[39mtoBe(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/room-voice-ui.spec.ts",
+                        "column": 158,
+                        "line": 25
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('conversation.D2B00000-0000-4000-8000-000000000007')\nExpected substring: \u001b[32m\"ข้อความเสียง\"\u001b[39m\nReceived string:    \u001b[31m\"ชมรมก้าวเล็ก ๆบันทึกเสียง17:272\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" getByTestId('conversation.D2B00000-0000-4000-8000-000000000007') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('conversation.D2B00000-0000-4000-8000-000000000007')\u001b[22m\n\u001b[2m    14 × locator resolved to <button type=\"button\" aria-busy=\"false\" class=\"touch-button plain conversation-row\" id=\"conversation.D2B00000-0000-4000-8000-000000000007\" data-testid=\"conversation.D2B00000-0000-4000-8000-000000000007\">…</button>\u001b[22m\n\u001b[2m       - unexpected value \"ชมรมก้าวเล็ก ๆบันทึกเสียง17:272\"\u001b[22m\n\n\n  23 |  expect(current.roomChatByAccount[qa.accountA].drafts[chatRoomID].text).toBe('Keep these room words.');expect(current.roomDirectory.rooms.find((r:any)=>r.id===chatRoomID).memberIDs.filter((id:string)=>id===qa.accountA)).toHaveLength(1);\n  24 |  await page.screenshot({path:`${directory}/${width}-${language}-sent.png`});expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);\n> 25 |  await page.getByTestId('navigation.back').click();await page.getByTestId('tab.messages').click();await expect(page.getByTestId('conversation.'+chatRoomID)).toContainText(language==='en'?'Voice note':'ข้อความเสียง');\n     |                                                                                                                                                              ^\n  26 | });\n  27 | test('room voice ready save failure recovers same capture, selection failure keeps editor, and send failure preserves attachment',async({page})=>{\n  28 |  await setup(page);await page.getByTestId('chat.voice').click();await page.getByTestId('voice.start').click();await page.evaluate(()=>(window as any).failVoiceSave=true);await page.getByTestId('voice.stop').click();await expect(page.getByTestId('voice.retry')).toBeVisible();expect(await page.evaluate(()=>(window as any).voiceAcks)).toBe(0);\n    at /Users/linqian/Documents/wemua/h5/tests/room-voice-ui.spec.ts:25:158"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T09:27:35.743Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/room-voice-ui-room-voice-3-9df0b-own-bubble-and-real-summary/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/room-voice-ui-room-voice-3-9df0b-own-bubble-and-real-summary/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/room-voice-ui.spec.ts",
+                    "column": 158,
+                    "line": 25
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "823b4dacb920a77a08f4-48c32822322ed799a52d",
+          "file": "room-voice-ui.spec.ts",
+          "line": 9,
+          "column": 72
+        },
+        {
+          "title": "room voice 430 en: local recorder, preview, explicit send, own bubble and real summary",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1397,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T09:27:42.627Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "823b4dacb920a77a08f4-4df0f31e9caa374d7563",
+          "file": "room-voice-ui.spec.ts",
+          "line": 9,
+          "column": 72
+        },
+        {
+          "title": "room voice 430 th: local recorder, preview, explicit send, own bubble and real summary",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 6529,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('conversation.D2B00000-0000-4000-8000-000000000007')\nExpected substring: \u001b[32m\"ข้อความเสียง\"\u001b[39m\nReceived string:    \u001b[31m\"ชมรมก้าวเล็ก ๆบันทึกเสียง17:272\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" getByTestId('conversation.D2B00000-0000-4000-8000-000000000007') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('conversation.D2B00000-0000-4000-8000-000000000007')\u001b[22m\n\u001b[2m    14 × locator resolved to <button type=\"button\" aria-busy=\"false\" class=\"touch-button plain conversation-row\" id=\"conversation.D2B00000-0000-4000-8000-000000000007\" data-testid=\"conversation.D2B00000-0000-4000-8000-000000000007\">…</button>\u001b[22m\n\u001b[2m       - unexpected value \"ชมรมก้าวเล็ก ๆบันทึกเสียง17:272\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('conversation.D2B00000-0000-4000-8000-000000000007')\nExpected substring: \u001b[32m\"ข้อความเสียง\"\u001b[39m\nReceived string:    \u001b[31m\"ชมรมก้าวเล็ก ๆบันทึกเสียง17:272\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" getByTestId('conversation.D2B00000-0000-4000-8000-000000000007') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('conversation.D2B00000-0000-4000-8000-000000000007')\u001b[22m\n\u001b[2m    14 × locator resolved to <button type=\"button\" aria-busy=\"false\" class=\"touch-button plain conversation-row\" id=\"conversation.D2B00000-0000-4000-8000-000000000007\" data-testid=\"conversation.D2B00000-0000-4000-8000-000000000007\">…</button>\u001b[22m\n\u001b[2m       - unexpected value \"ชมรมก้าวเล็ก ๆบันทึกเสียง17:272\"\u001b[22m\n\n    at /Users/linqian/Documents/wemua/h5/tests/room-voice-ui.spec.ts:25:158",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/room-voice-ui.spec.ts",
+                      "column": 158,
+                      "line": 25
+                    },
+                    "snippet": " \u001b[90m 23 |\u001b[39m  expect(current\u001b[33m.\u001b[39mroomChatByAccount[qa\u001b[33m.\u001b[39maccountA]\u001b[33m.\u001b[39mdrafts[chatRoomID]\u001b[33m.\u001b[39mtext)\u001b[33m.\u001b[39mtoBe(\u001b[32m'Keep these room words.'\u001b[39m)\u001b[33m;\u001b[39mexpect(current\u001b[33m.\u001b[39mroomDirectory\u001b[33m.\u001b[39mrooms\u001b[33m.\u001b[39mfind((r\u001b[33m:\u001b[39many)\u001b[33m=>\u001b[39mr\u001b[33m.\u001b[39mid\u001b[33m===\u001b[39mchatRoomID)\u001b[33m.\u001b[39mmemberIDs\u001b[33m.\u001b[39mfilter((id\u001b[33m:\u001b[39mstring)\u001b[33m=>\u001b[39mid\u001b[33m===\u001b[39mqa\u001b[33m.\u001b[39maccountA))\u001b[33m.\u001b[39mtoHaveLength(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 24 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mscreenshot({path\u001b[33m:\u001b[39m\u001b[32m`${directory}/${width}-${language}-sent.png`\u001b[39m})\u001b[33m;\u001b[39mexpect(\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39mdocument\u001b[33m.\u001b[39mdocumentElement\u001b[33m.\u001b[39mscrollWidth\u001b[33m<=\u001b[39minnerWidth))\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 25 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'navigation.back'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'tab.messages'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'conversation.'\u001b[39m\u001b[33m+\u001b[39mchatRoomID))\u001b[33m.\u001b[39mtoContainText(language\u001b[33m===\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m?\u001b[39m\u001b[32m'Voice note'\u001b[39m\u001b[33m:\u001b[39m\u001b[32m'ข้อความเสียง'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                                                                              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 26 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 27 |\u001b[39m test(\u001b[32m'room voice ready save failure recovers same capture, selection failure keeps editor, and send failure preserves attachment'\u001b[39m\u001b[33m,\u001b[39m\u001b[36masync\u001b[39m({page})\u001b[33m=>\u001b[39m{\n \u001b[90m 28 |\u001b[39m  \u001b[36mawait\u001b[39m setup(page)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'chat.voice'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'voice.start'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39m(window \u001b[36mas\u001b[39m any)\u001b[33m.\u001b[39mfailVoiceSave\u001b[33m=\u001b[39m\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'voice.stop'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'voice.retry'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39mexpect(\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39m(window \u001b[36mas\u001b[39m any)\u001b[33m.\u001b[39mvoiceAcks))\u001b[33m.\u001b[39mtoBe(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/room-voice-ui.spec.ts",
+                        "column": 158,
+                        "line": 25
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('conversation.D2B00000-0000-4000-8000-000000000007')\nExpected substring: \u001b[32m\"ข้อความเสียง\"\u001b[39m\nReceived string:    \u001b[31m\"ชมรมก้าวเล็ก ๆบันทึกเสียง17:272\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" getByTestId('conversation.D2B00000-0000-4000-8000-000000000007') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('conversation.D2B00000-0000-4000-8000-000000000007')\u001b[22m\n\u001b[2m    14 × locator resolved to <button type=\"button\" aria-busy=\"false\" class=\"touch-button plain conversation-row\" id=\"conversation.D2B00000-0000-4000-8000-000000000007\" data-testid=\"conversation.D2B00000-0000-4000-8000-000000000007\">…</button>\u001b[22m\n\u001b[2m       - unexpected value \"ชมรมก้าวเล็ก ๆบันทึกเสียง17:272\"\u001b[22m\n\n\n  23 |  expect(current.roomChatByAccount[qa.accountA].drafts[chatRoomID].text).toBe('Keep these room words.');expect(current.roomDirectory.rooms.find((r:any)=>r.id===chatRoomID).memberIDs.filter((id:string)=>id===qa.accountA)).toHaveLength(1);\n  24 |  await page.screenshot({path:`${directory}/${width}-${language}-sent.png`});expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);\n> 25 |  await page.getByTestId('navigation.back').click();await page.getByTestId('tab.messages').click();await expect(page.getByTestId('conversation.'+chatRoomID)).toContainText(language==='en'?'Voice note':'ข้อความเสียง');\n     |                                                                                                                                                              ^\n  26 | });\n  27 | test('room voice ready save failure recovers same capture, selection failure keeps editor, and send failure preserves attachment',async({page})=>{\n  28 |  await setup(page);await page.getByTestId('chat.voice').click();await page.getByTestId('voice.start').click();await page.evaluate(()=>(window as any).failVoiceSave=true);await page.getByTestId('voice.stop').click();await expect(page.getByTestId('voice.retry')).toBeVisible();expect(await page.evaluate(()=>(window as any).voiceAcks)).toBe(0);\n    at /Users/linqian/Documents/wemua/h5/tests/room-voice-ui.spec.ts:25:158"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T09:27:44.172Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/room-voice-ui-room-voice-4-0cd1f-own-bubble-and-real-summary/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/room-voice-ui-room-voice-4-0cd1f-own-bubble-and-real-summary/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/room-voice-ui.spec.ts",
+                    "column": 158,
+                    "line": 25
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "823b4dacb920a77a08f4-aaf26bfaefc7e29879e4",
+          "file": "room-voice-ui.spec.ts",
+          "line": 9,
+          "column": 72
+        },
+        {
+          "title": "room voice ready save failure recovers same capture, selection failure keeps editor, and send failure preserves attachment",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 727,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T09:27:51.064Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "823b4dacb920a77a08f4-1ca95c86e08cecaa3a46",
+          "file": "room-voice-ui.spec.ts",
+          "line": 27,
+          "column": 1
+        },
+        {
+          "title": "room permission refusal and explicit editor discard retain original attachment and independent text",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 667,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T09:27:51.949Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "823b4dacb920a77a08f4-c0e7cc6ab9f7135ece66",
+          "file": "room-voice-ui.spec.ts",
+          "line": 35,
+          "column": 1
+        },
+        {
+          "title": "confirmed private attachment survives cold-view data reload without re-recording or joining",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1208,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T09:27:52.621Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "823b4dacb920a77a08f4-3c78d492cd56e333453c",
+          "file": "room-voice-ui.spec.ts",
+          "line": 41,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "room-voices-business.spec.ts",
+      "file": "room-voices-business.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "room candidate cold-restores privately without joining or changing independent drafts",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 20,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T09:27:53.870Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0c815a6e2b1af926f84d-6cc80c13c1614a3f944b",
+          "file": "room-voices-business.spec.ts",
+          "line": 21,
+          "column": 1
+        },
+        {
+          "title": "atomic join/send failure retains candidate and text; concurrent/replayed send publishes selected file once",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 27,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T09:27:53.894Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0c815a6e2b1af926f84d-eaac4fafefe129f0b4dd",
+          "file": "room-voices-business.spec.ts",
+          "line": 32,
+          "column": 1
+        },
+        {
+          "title": "actual owned AAC metadata is verified before select and again before send; missing source still allows explicit discard",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 17,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T09:27:53.925Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0c815a6e2b1af926f84d-df5eec686f2e18555e83",
+          "file": "room-voices-business.spec.ts",
+          "line": 45,
+          "column": 1
+        },
+        {
+          "title": "1/60 boundaries pass; spoofed duration, raw outside range, malformed or private fields fail without writes",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 22,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T09:27:53.948Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0c815a6e2b1af926f84d-21f27abef57894af82d9",
+          "file": "room-voices-business.spec.ts",
+          "line": 54,
+          "column": 1
+        },
+        {
+          "title": "explicit replacement/discard preserves originals on failure and rejects late stale operations",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 54,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T09:27:53.981Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0c815a6e2b1af926f84d-409db866b5e9efb6e5a4",
+          "file": "room-voices-business.spec.ts",
+          "line": 67,
+          "column": 1
+        },
+        {
+          "title": "voice reserves stable IDs against text/photo/expression/location/other-room candidates in both directions",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 31,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T09:27:54.062Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0c815a6e2b1af926f84d-7da8a0ac231134e63000",
+          "file": "room-voices-business.spec.ts",
+          "line": 79,
+          "column": 1
+        },
+        {
+          "title": "corrupt private/public voice fails explicitly and never silently resets original data",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 6,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T09:27:54.110Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0c815a6e2b1af926f84d-2add1de6f71893890684",
+          "file": "room-voices-business.spec.ts",
+          "line": 94,
+          "column": 1
+        },
+        {
+          "title": "A/B private candidates, public block folding, language IDs and removal ownership remain isolated",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 44,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T09:27:54.126Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0c815a6e2b1af926f84d-5a701eb8aa02751914f2",
+          "file": "room-voices-business.spec.ts",
+          "line": 101,
+          "column": 1
+        },
+        {
+          "title": "private room editor cold-restores operation and revision without altering confirmed voice or main publishing draft",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 12,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T09:27:54.176Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0c815a6e2b1af926f84d-6187207b81bf01903235",
+          "file": "room-voices-business.spec.ts",
+          "line": 118,
+          "column": 1
+        },
+        {
+          "title": "ready editor use derives the exact attachment, rejects pending receipt, atomically replaces then leaves newer editor on old retry",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 14,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T09:27:54.193Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0c815a6e2b1af926f84d-e6dee5a9c7f9d5190aef",
+          "file": "room-voices-business.spec.ts",
+          "line": 127,
+          "column": 1
+        },
+        {
+          "title": "editor writes reject stale revision, forged metadata, null/malformed editor and unsafe cross-kind IDs",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 8,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T09:27:54.212Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0c815a6e2b1af926f84d-d14e9918855d0ee92320",
+          "file": "room-voices-business.spec.ts",
+          "line": 136,
+          "column": 1
+        },
+        {
+          "title": "editor explicit discard cancels owned operation, failed commit retains editor and confirmed candidate; successful retry preserves other drafts",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 8,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T09:27:54.234Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0c815a6e2b1af926f84d-9b2d86af1c365ee26968",
+          "file": "room-voices-business.spec.ts",
+          "line": 143,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "voice-session.spec.ts",
+      "file": "voice-session.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "native completion is saved before ack, with no invented clock or selected attachment",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T09:27:54.291Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "4d12d00bfa69f4757d1b-9c2621f32c5aa0316d0c",
+          "file": "voice-session.spec.ts",
+          "line": 35,
+          "column": 1
+        },
+        {
+          "title": "failed ready-file save keeps receipt and retries without recording or acknowledging twice",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T09:27:54.296Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "4d12d00bfa69f4757d1b-54ca73b9b1d4850400a4",
+          "file": "voice-session.spec.ts",
+          "line": 39,
+          "column": 1
+        },
+        {
+          "title": "requested disguise selects a real processed descriptor only after saving and acknowledgement",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T09:27:54.304Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "4d12d00bfa69f4757d1b-a57fd6964002dd959afb",
+          "file": "voice-session.spec.ts",
+          "line": 43,
+          "column": 1
+        },
+        {
+          "title": "late permission response after cancellation never revives capture or changes the prior candidate",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 104,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T09:27:54.312Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "4d12d00bfa69f4757d1b-2cc3add0ff3ff47400fe",
+          "file": "voice-session.spec.ts",
+          "line": 46,
+          "column": 1
+        },
+        {
+          "title": "processing failure retains the source and can return to the previous raw choice",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 0,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T09:27:54.420Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "4d12d00bfa69f4757d1b-9a2522e389b06cafbb66",
+          "file": "voice-session.spec.ts",
+          "line": 51,
+          "column": 1
+        },
+        {
+          "title": "receipts from a different draft are ignored and do not auto-import private files",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 0,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T09:27:54.424Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "4d12d00bfa69f4757d1b-895496bbbdb1a5acb8b7",
+          "file": "voice-session.spec.ts",
+          "line": 54,
+          "column": 1
+        },
+        {
+          "title": "audio.inputUnavailable retries acquisition rather than recovering a nonexistent audio file",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 0,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T09:27:54.427Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "4d12d00bfa69f4757d1b-b88cf651f38aedc4f61f",
+          "file": "voice-session.spec.ts",
+          "line": 57,
+          "column": 65
+        },
+        {
+          "title": "audio.startFailed retries acquisition rather than recovering a nonexistent audio file",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 0,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T09:27:54.431Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "4d12d00bfa69f4757d1b-3935ebe6687d9f2616f8",
+          "file": "voice-session.spec.ts",
+          "line": 57,
+          "column": 65
+        },
+        {
+          "title": "re-record persists pending before native start, cannot select old audio, and explicit cancellation restores it",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T09:27:54.435Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "4d12d00bfa69f4757d1b-6c3de2f5d0a2c65b42a2",
+          "file": "voice-session.spec.ts",
+          "line": 61,
+          "column": 1
+        },
+        {
+          "title": "a saved pending re-record with no native receipt is interrupted and starts fresh on retry",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T09:27:54.446Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "4d12d00bfa69f4757d1b-7bae44d79cdac023489c",
+          "file": "voice-session.spec.ts",
+          "line": 68,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "voice-ui.spec.ts",
+      "file": "voice-ui.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "320 en real-slice recorder states and selected voice publishing",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1255,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T09:27:54.454Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "869ca9dd7bdac2c6dac1-4f9997d56e3aa69c3863",
+          "file": "voice-ui.spec.ts",
+          "line": 6,
+          "column": 72
+        },
+        {
+          "title": "320 th real-slice recorder states and selected voice publishing",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1573,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T09:27:55.714Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "869ca9dd7bdac2c6dac1-1ba662e6e98de8543cc3",
+          "file": "voice-ui.spec.ts",
+          "line": 6,
+          "column": 72
+        },
+        {
+          "title": "375 en real-slice recorder states and selected voice publishing",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1215,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T09:27:57.294Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "869ca9dd7bdac2c6dac1-6e96e73f8f44dbd04d0f",
+          "file": "voice-ui.spec.ts",
+          "line": 6,
+          "column": 72
+        },
+        {
+          "title": "375 th real-slice recorder states and selected voice publishing",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1247,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T09:27:58.517Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "869ca9dd7bdac2c6dac1-28c5c2e944f25b1055f1",
+          "file": "voice-ui.spec.ts",
+          "line": 6,
+          "column": 72
+        },
+        {
+          "title": "390 en real-slice recorder states and selected voice publishing",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1401,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T09:27:59.768Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "869ca9dd7bdac2c6dac1-cfaeef3deebeb6716ba4",
+          "file": "voice-ui.spec.ts",
+          "line": 6,
+          "column": 72
+        },
+        {
+          "title": "390 th real-slice recorder states and selected voice publishing",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1324,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T09:28:01.177Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "869ca9dd7bdac2c6dac1-f447763283a384f0b35c",
+          "file": "voice-ui.spec.ts",
+          "line": 6,
+          "column": 72
+        },
+        {
+          "title": "430 en real-slice recorder states and selected voice publishing",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1354,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T09:28:02.517Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "869ca9dd7bdac2c6dac1-209ed8e1c4430a6ba7c9",
+          "file": "voice-ui.spec.ts",
+          "line": 6,
+          "column": 72
+        },
+        {
+          "title": "430 th real-slice recorder states and selected voice publishing",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1380,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T09:28:03.887Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "869ca9dd7bdac2c6dac1-fd1294a1d3cf61c33a49",
+          "file": "voice-ui.spec.ts",
+          "line": 6,
+          "column": 72
+        },
+        {
+          "title": "ready-file write failure retains completion for retry and acknowledges only after saving",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 548,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T09:28:05.275Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "869ca9dd7bdac2c6dac1-4155d3e9159ef88da92b",
+          "file": "voice-ui.spec.ts",
+          "line": 18,
+          "column": 1
+        },
+        {
+          "title": "permission refusal is actionable and returns without losing the original moment",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 521,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T09:28:05.829Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "869ca9dd7bdac2c6dac1-5cee7bbeb4951df6abfe",
+          "file": "voice-ui.spec.ts",
+          "line": 22,
+          "column": 1
+        },
+        {
+          "title": "375×812 original-design anchors use genuine cuts with expanded touch targets",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 462,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T09:28:06.356Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "measured-original-anchors",
+                      "contentType": "application/json",
+                      "body": "WwogIHsKICAgICJzZWxlY3RvciI6ICIudm9pY2Utc2Nyb2xsPmgyIiwKICAgICJ4IjogMjAsCiAgICAieSI6IDExMCwKICAgICJ3aWR0aCI6IDMzNSwKICAgICJoZWlnaHQiOiAzNgogIH0sCiAgewogICAgInNlbGVjdG9yIjogIi52b2ljZS1tYWluIiwKICAgICJ4IjogMTEzLjUsCiAgICAieSI6IDIyMywKICAgICJ3aWR0aCI6IDE0OCwKICAgICJoZWlnaHQiOiAxNDgKICB9LAogIHsKICAgICJzZWxlY3RvciI6ICIudm9pY2Utc2V0dGluZ3MiLAogICAgIngiOiAyMCwKICAgICJ5IjogNTYxLAogICAgIndpZHRoIjogMzM1LAogICAgImhlaWdodCI6IDc2CiAgfSwKICB7CiAgICAic2VsZWN0b3IiOiAiLnZvaWNlLWZvb3Rlcj4ucHJpbWFyeSIsCiAgICAieCI6IDIyLAogICAgInkiOiA3MTMsCiAgICAid2lkdGgiOiAzMzEsCiAgICAiaGVpZ2h0IjogNTQKICB9Cl0="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "869ca9dd7bdac2c6dac1-e33ea3c77879bf57ead5",
+          "file": "voice-ui.spec.ts",
+          "line": 25,
+          "column": 1
+        },
+        {
+          "title": "failed attachment selection shows feedback in recorder and retains the saved private clip",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 635,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T09:28:06.823Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "869ca9dd7bdac2c6dac1-347c3929f696cdb49a22",
+          "file": "voice-ui.spec.ts",
+          "line": 34,
+          "column": 1
+        },
+        {
+          "title": "replacing a poll with voice can cancel without altering the poll, then confirm atomically",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 738,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T09:28:07.462Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "869ca9dd7bdac2c6dac1-ff113da4ff7959bd47e4",
+          "file": "voice-ui.spec.ts",
+          "line": 38,
+          "column": 1
+        },
+        {
+          "title": "failed disguise retains original selection and can be turned off without recording again",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 769,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T09:28:08.209Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "869ca9dd7bdac2c6dac1-7d97acb3d7d1e64b981f",
+          "file": "voice-ui.spec.ts",
+          "line": 43,
+          "column": 1
+        },
+        {
+          "title": "dragging off the start control cancels the touch rather than asking for microphone access",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 490,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T09:28:08.985Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "869ca9dd7bdac2c6dac1-805e400c13f771044f27",
+          "file": "voice-ui.spec.ts",
+          "line": 47,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-11-13T09:27:16.006Z",
+    "duration": 53543.575000000004,
+    "expected": 44,
+    "skipped": 0,
+    "unexpected": 4,
+    "flaky": 0
+  }
+}

@@ -1,0 +1,40 @@
+Attributes: Switch, 0x105b334a0, {{292.0, 88.0}, {51.0, 31.0}}, label: 'Reduce Motion', value: 0
+Element subtree:
+ →Switch, 0x105b334a0, {{292.0, 88.0}, {51.0, 31.0}}, label: 'Reduce Motion', value: 0
+Path to element:
+ →Application, 0x105b29720, pid: 50893, label: 'Settings'
+  ↳Window, 0x105b29e50, {{0.0, 0.0}, {375.0, 667.0}}
+   ↳Other, 0x105b29010, {{0.0, 0.0}, {375.0, 667.0}}
+    ↳Other, 0x105b2b730, {{0.0, 0.0}, {375.0, 667.0}}
+     ↳Other, 0x105b27c60, {{0.0, 0.0}, {375.0, 667.0}}
+      ↳Other, 0x105b28700, {{0.0, 0.0}, {375.0, 667.0}}
+       ↳Other, 0x105b27ff0, {{0.0, 0.0}, {375.0, 667.0}}
+        ↳Other, 0x105b2b3d0, {{0.0, 0.0}, {375.0, 667.0}}
+         ↳Other, 0x105b28370, {{0.0, 0.0}, {375.0, 667.0}}
+          ↳Other, 0x105b102b0, {{0.0, 0.0}, {375.0, 667.0}}
+           ↳Other, 0x105b0b180, {{0.0, 0.0}, {375.0, 667.0}}
+            ↳Other, 0x105b32b10, {{0.0, 0.0}, {375.0, 667.0}}
+             ↳Table, 0x105b0fc60, {{0.0, 0.0}, {375.0, 667.0}}
+              ↳Cell, 0x105b3bae0, {{16.0, 81.5}, {343.0, 44.0}}, label: 'Reduce Motion', value: 0
+               ↳Switch, 0x105b334a0, {{292.0, 88.0}, {51.0, 31.0}}, label: 'Reduce Motion', value: 0
+Query chain:
+ →Find: Application 'com.apple.Preferences'
+  Output: {
+    Application, 0x107843fa0, pid: 50893, label: 'Settings'
+  }
+  ↪︎Find: Descendants matching type Switch
+    Output: {
+      Switch, 0x105b5c650, {{292.0, 88.0}, {51.0, 31.0}}, label: 'Reduce Motion', value: 0
+      Switch, 0x10480c7d0, {{292.0, 195.5}, {51.0, 31.0}}, label: 'Auto-Play Message Effects', value: 1
+      Switch, 0x107911350, {{292.0, 303.0}, {51.0, 31.0}}, label: 'Auto-Play Animated Images', value: 1
+      Switch, 0x105b60f00, {{292.0, 410.5}, {51.0, 31.0}}, label: 'Dim Flashing Lights', value: 0
+      Switch, 0x105b615c0, {{292.0, 550.0}, {51.0, 31.0}}, label: 'Auto-Play Video Previews', value: 1
+    }
+    ↪︎Find: Elements matching predicate 'label CONTAINS[c] "Reduce Motion" OR label CONTAINS "减弱动态效果"'
+      Output: {
+        Switch, 0x105b5f640, {{292.0, 88.0}, {51.0, 31.0}}, label: 'Reduce Motion', value: 0
+      }
+      ↪︎Find: First Match
+        Output: {
+          Switch, 0x107851510, {{292.0, 88.0}, {51.0, 31.0}}, label: 'Reduce Motion', value: 0
+        }

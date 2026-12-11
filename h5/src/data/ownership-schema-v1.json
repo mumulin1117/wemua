@@ -1,0 +1,773 @@
+{
+  "version": 1,
+  "sets": [
+    "owners",
+    "emails",
+    "posts",
+    "replies",
+    "reports",
+    "roomMessages",
+    "directConversations",
+    "directMessages",
+    "cardDraws"
+  ],
+  "sources": [
+    {
+      "path": [
+        "community",
+        "posts"
+      ],
+      "set": "posts",
+      "idKey": "id",
+      "any": [
+        {
+          "key": [
+            "authorID"
+          ],
+          "set": "owners"
+        }
+      ]
+    },
+    {
+      "path": [
+        "community",
+        "replies"
+      ],
+      "set": "replies",
+      "idKey": "id",
+      "any": [
+        {
+          "key": [
+            "authorID"
+          ],
+          "set": "owners"
+        },
+        {
+          "key": [
+            "postID"
+          ],
+          "set": "posts"
+        }
+      ]
+    },
+    {
+      "path": [
+        "socialSafetyByAccount",
+        "@",
+        "reports"
+      ],
+      "set": "reports",
+      "idKey": "id"
+    },
+    {
+      "path": [
+        "socialSafetyByAccount",
+        "*",
+        "reports"
+      ],
+      "set": "reports",
+      "idKey": "id",
+      "any": [
+        {
+          "key": [
+            "target",
+            "userID"
+          ],
+          "set": "owners"
+        },
+        {
+          "key": [
+            "target",
+            "id"
+          ],
+          "set": "owners"
+        },
+        {
+          "key": [
+            "target",
+            "id"
+          ],
+          "set": "posts"
+        },
+        {
+          "key": [
+            "target",
+            "id"
+          ],
+          "set": "replies"
+        }
+      ]
+    },
+    {
+      "path": [
+        "roomChats",
+        "messages"
+      ],
+      "set": "roomMessages",
+      "idKey": "id",
+      "any": [
+        {
+          "key": [
+            "authorID"
+          ],
+          "set": "owners"
+        }
+      ]
+    },
+    {
+      "path": [
+        "directMessages",
+        "conversations"
+      ],
+      "set": "directConversations",
+      "idKey": "id",
+      "any": [
+        {
+          "key": [
+            "leftUserID"
+          ],
+          "set": "owners"
+        },
+        {
+          "key": [
+            "rightUserID"
+          ],
+          "set": "owners"
+        }
+      ]
+    },
+    {
+      "path": [
+        "directMessages",
+        "messages"
+      ],
+      "set": "directMessages",
+      "idKey": "id",
+      "any": [
+        {
+          "key": [
+            "authorID"
+          ],
+          "set": "owners"
+        }
+      ]
+    },
+    {
+      "path": [
+        "skySecretsByAccount",
+        "@",
+        "draws"
+      ],
+      "idKey": "id",
+      "set": "cardDraws"
+    }
+  ],
+  "rules": [
+    {
+      "op": "keys",
+      "path": [
+        "h5NavigationByAccount",
+        "*",
+        "offsets"
+      ],
+      "set": "cardDraws",
+      "part": "tokens"
+    },
+    {
+      "op": "rows",
+      "path": [
+        "h5NavigationByAccount",
+        "*",
+        "stacks",
+        "*"
+      ],
+      "any": [
+        {
+          "key": [
+            "id"
+          ],
+          "set": "cardDraws"
+        }
+      ]
+    },
+    {
+      "op": "keys",
+      "path": [
+        "coinCreditsByAccount"
+      ],
+      "set": "owners"
+    },
+    {
+      "op": "keys",
+      "path": [
+        "skySecretsByAccount"
+      ],
+      "set": "owners"
+    },
+    {
+      "op": "rows",
+      "path": [
+        "directMessages",
+        "messages"
+      ],
+      "any": [
+        {
+          "key": [
+            "id"
+          ],
+          "set": "directMessages"
+        }
+      ]
+    },
+    {
+      "op": "keys",
+      "path": [
+        "directByAccount"
+      ],
+      "set": "owners"
+    },
+    {
+      "op": "keys",
+      "path": [
+        "directByAccount",
+        "*",
+        "drafts"
+      ],
+      "set": "directConversations"
+    },
+    {
+      "op": "keys",
+      "path": [
+        "directByAccount",
+        "*",
+        "photoSelections"
+      ],
+      "set": "directConversations"
+    },
+    {
+      "op": "keys",
+      "path": [
+        "directByAccount",
+        "*",
+        "voiceSelections"
+      ],
+      "set": "directConversations"
+    },
+    {
+      "op": "keys",
+      "path": [
+        "directByAccount",
+        "*",
+        "voiceEditors"
+      ],
+      "set": "directConversations"
+    },
+    {
+      "op": "keys",
+      "path": [
+        "directByAccount",
+        "*",
+        "expressionSelections"
+      ],
+      "set": "directConversations"
+    },
+    {
+      "op": "keys",
+      "path": [
+        "directByAccount",
+        "*",
+        "locationSelections"
+      ],
+      "set": "directConversations"
+    },
+    {
+      "op": "strings",
+      "path": [
+        "directByAccount",
+        "*",
+        "readIDs",
+        "*"
+      ],
+      "set": "directMessages"
+    },
+    {
+      "op": "rows",
+      "path": [
+        "roomChats",
+        "messages"
+      ],
+      "any": [
+        {
+          "key": [
+            "id"
+          ],
+          "set": "roomMessages"
+        }
+      ]
+    },
+    {
+      "op": "keys",
+      "path": [
+        "roomChatByAccount"
+      ],
+      "set": "owners"
+    },
+    {
+      "op": "strings",
+      "path": [
+        "roomChatByAccount",
+        "*",
+        "readIDs",
+        "*"
+      ],
+      "set": "roomMessages"
+    },
+    {
+      "op": "rows",
+      "path": [
+        "accounts"
+      ],
+      "any": [
+        {
+          "key": [
+            "id"
+          ],
+          "set": "owners"
+        }
+      ]
+    },
+    {
+      "op": "rows",
+      "path": [
+        "community",
+        "authors"
+      ],
+      "any": [
+        {
+          "key": [
+            "id"
+          ],
+          "set": "owners"
+        }
+      ]
+    },
+    {
+      "op": "rows",
+      "path": [
+        "community",
+        "posts"
+      ],
+      "any": [
+        {
+          "key": [
+            "id"
+          ],
+          "set": "posts"
+        }
+      ]
+    },
+    {
+      "op": "rows",
+      "path": [
+        "community",
+        "replies"
+      ],
+      "any": [
+        {
+          "key": [
+            "id"
+          ],
+          "set": "replies"
+        }
+      ]
+    },
+    {
+      "op": "rows",
+      "path": [
+        "community",
+        "likes"
+      ],
+      "any": [
+        {
+          "key": [
+            "userID"
+          ],
+          "set": "owners"
+        },
+        {
+          "key": [
+            "postID"
+          ],
+          "set": "posts"
+        }
+      ]
+    },
+    {
+      "op": "rows",
+      "path": [
+        "community",
+        "votes"
+      ],
+      "any": [
+        {
+          "key": [
+            "userID"
+          ],
+          "set": "owners"
+        },
+        {
+          "key": [
+            "postID"
+          ],
+          "set": "posts"
+        }
+      ]
+    },
+    {
+      "op": "rows",
+      "path": [
+        "community",
+        "follows"
+      ],
+      "any": [
+        {
+          "key": [
+            "userID"
+          ],
+          "set": "owners"
+        },
+        {
+          "key": [
+            "authorID"
+          ],
+          "set": "owners"
+        }
+      ]
+    },
+    {
+      "op": "rows",
+      "path": [
+        "moodRecords"
+      ],
+      "any": [
+        {
+          "key": [
+            "userID"
+          ],
+          "set": "owners"
+        }
+      ]
+    },
+    {
+      "op": "keys",
+      "path": [
+        "navigationByAccount"
+      ],
+      "set": "owners"
+    },
+    {
+      "op": "keys",
+      "path": [
+        "h5NavigationByAccount"
+      ],
+      "set": "owners"
+    },
+    {
+      "op": "keys",
+      "path": [
+        "publishingByAccount"
+      ],
+      "set": "owners"
+    },
+    {
+      "op": "keys",
+      "path": [
+        "mindTests",
+        "recordsByAccount"
+      ],
+      "set": "owners"
+    },
+    {
+      "op": "keys",
+      "path": [
+        "socialSafetyByAccount"
+      ],
+      "set": "owners"
+    },
+    {
+      "op": "rows",
+      "path": [
+        "socialSafetyByAccount",
+        "*",
+        "blocks"
+      ],
+      "any": [
+        {
+          "key": [
+            "userID"
+          ],
+          "set": "owners"
+        }
+      ]
+    },
+    {
+      "op": "rows",
+      "path": [
+        "socialSafetyByAccount",
+        "*",
+        "reports"
+      ],
+      "any": [
+        {
+          "key": [
+            "id"
+          ],
+          "set": "reports"
+        }
+      ]
+    },
+    {
+      "op": "keys",
+      "path": [
+        "community",
+        "replyDrafts"
+      ],
+      "set": "owners",
+      "part": "prefix"
+    },
+    {
+      "op": "keys",
+      "path": [
+        "community",
+        "replyDrafts"
+      ],
+      "set": "posts",
+      "part": "suffix"
+    },
+    {
+      "op": "rows",
+      "path": [
+        "h5NavigationByAccount",
+        "*",
+        "stacks",
+        "*"
+      ],
+      "any": [
+        {
+          "key": [
+            "id"
+          ],
+          "set": "posts"
+        },
+        {
+          "key": [
+            "id"
+          ],
+          "set": "replies"
+        },
+        {
+          "key": [
+            "id"
+          ],
+          "set": "reports"
+        },
+        {
+          "key": [
+            "id"
+          ],
+          "set": "owners"
+        },
+        {
+          "key": [
+            "targetID"
+          ],
+          "set": "posts"
+        },
+        {
+          "key": [
+            "targetID"
+          ],
+          "set": "replies"
+        },
+        {
+          "key": [
+            "targetID"
+          ],
+          "set": "owners"
+        }
+      ]
+    },
+    {
+      "op": "strings",
+      "path": [
+        "roomDirectory",
+        "rooms",
+        "*",
+        "memberIDs"
+      ],
+      "set": "owners"
+    },
+    {
+      "op": "keys",
+      "path": [
+        "registrationDrafts"
+      ],
+      "set": "emails"
+    },
+    {
+      "op": "keys",
+      "path": [
+        "verificationChallenges"
+      ],
+      "set": "emails"
+    },
+    {
+      "op": "object",
+      "path": [
+        "pendingRegistration"
+      ],
+      "any": [
+        {
+          "key": [
+            "verifiedUserID"
+          ],
+          "set": "owners"
+        },
+        {
+          "key": [
+            "email"
+          ],
+          "set": "emails"
+        }
+      ]
+    },
+    {
+      "op": "object",
+      "path": [
+        "session"
+      ],
+      "any": [
+        {
+          "key": [
+            "userID"
+          ],
+          "set": "owners"
+        }
+      ]
+    },
+    {
+      "op": "string",
+      "path": [
+        "registrationEmailDraft"
+      ],
+      "set": "emails"
+    },
+    {
+      "op": "string",
+      "path": [
+        "wemuaCurrentEmail"
+      ],
+      "set": "emails"
+    },
+    {
+      "op": "string",
+      "path": [
+        "wemuaCurrentUserID"
+      ],
+      "set": "owners"
+    },
+    {
+      "op": "keys",
+      "path": [
+        "h5NavigationByAccount",
+        "*",
+        "offsets"
+      ],
+      "set": "owners",
+      "part": "tokens"
+    },
+    {
+      "op": "keys",
+      "path": [
+        "h5NavigationByAccount",
+        "*",
+        "offsets"
+      ],
+      "set": "posts",
+      "part": "tokens"
+    },
+    {
+      "op": "keys",
+      "path": [
+        "h5NavigationByAccount",
+        "*",
+        "offsets"
+      ],
+      "set": "replies",
+      "part": "tokens"
+    },
+    {
+      "op": "keys",
+      "path": [
+        "h5NavigationByAccount",
+        "*",
+        "offsets"
+      ],
+      "set": "reports",
+      "part": "tokens"
+    },
+    {
+      "op": "false",
+      "path": [
+        "wemuaIsLoggedIn"
+      ]
+    },
+    {
+      "op": "false",
+      "path": [
+        "registrationFormActive"
+      ]
+    },
+    {
+      "op": "park",
+      "path": [
+        "pendingRegistration"
+      ],
+      "destination": [
+        "registrationDrafts"
+      ],
+      "keyField": "email"
+    },
+    {
+      "op": "drop",
+      "path": [
+        "session"
+      ]
+    },
+    {
+      "op": "drop",
+      "path": [
+        "registrationEmailDraft"
+      ]
+    },
+    {
+      "op": "drop",
+      "path": [
+        "wemuaCurrentEmail"
+      ]
+    },
+    {
+      "op": "drop",
+      "path": [
+        "wemuaCurrentUserID"
+      ]
+    },
+    {
+      "op": "keys",
+      "path": [
+        "purchaseIntentsByAccount"
+      ],
+      "set": "owners"
+    }
+  ]
+}

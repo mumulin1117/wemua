@@ -1,0 +1,187 @@
+{
+  "config": {
+    "argv": [
+      "/usr/local/bin/node",
+      "/Users/linqian/Documents/wemua/h5/node_modules/.bin/playwright",
+      "test",
+      "tests/rooms.spec.ts",
+      "-g",
+      "375 en: search controls accept edge"
+    ],
+    "configFile": "/Users/linqian/Documents/wemua/h5/playwright.config.ts",
+    "rootDir": "/Users/linqian/Documents/wemua/h5/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/Users/linqian/Documents/wemua/h5/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "/Users/linqian/Documents/wemua/h5/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/Users/linqian/Documents/wemua/h5/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "",
+        "testDir": "/Users/linqian/Documents/wemua/h5/tests",
+        "snapshotDir": "/Users/linqian/Documents/wemua/h5/tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "browserName": "webkit",
+          "baseURL": "http://127.0.0.1:4173",
+          "trace": "retain-on-failure"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "test-results/results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.0",
+    "workers": 2,
+    "webServer": {
+      "command": "npm run preview",
+      "url": "http://127.0.0.1:4173",
+      "reuseExistingServer": false
+    }
+  },
+  "suites": [
+    {
+      "title": "rooms.spec.ts",
+      "file": "rooms.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "375 en: search controls accept edge taps without moving their artwork",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 6120,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveValue\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('search.query')\nExpected: \u001b[32m\"\"\u001b[39m\nReceived: \u001b[31m\"small steps club\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveValue\" getByTestId('search.query') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('search.query')\u001b[22m\n\u001b[2m    14 × locator resolved to <input type=\"search\" id=\"room-query\" enterkeyhint=\"search\" data-testid=\"search.query\" placeholder=\"Find a room or topic\"/>\u001b[22m\n\u001b[2m       - unexpected value \"small steps club\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveValue\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('search.query')\nExpected: \u001b[32m\"\"\u001b[39m\nReceived: \u001b[31m\"small steps club\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveValue\" getByTestId('search.query') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('search.query')\u001b[22m\n\u001b[2m    14 × locator resolved to <input type=\"search\" id=\"room-query\" enterkeyhint=\"search\" data-testid=\"search.query\" placeholder=\"Find a room or topic\"/>\u001b[22m\n\u001b[2m       - unexpected value \"small steps club\"\u001b[22m\n\n    at /Users/linqian/Documents/wemua/h5/tests/rooms.spec.ts:488:27",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/rooms.spec.ts",
+                      "column": 27,
+                      "line": 488
+                    },
+                    "snippet": " \u001b[90m 486 |\u001b[39m       \u001b[90m// Tap outside the 14px artwork, within the intended touch target.\u001b[39m\n \u001b[90m 487 |\u001b[39m       \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mclick(icon\u001b[33m.\u001b[39mx \u001b[33m+\u001b[39m icon\u001b[33m.\u001b[39mwidth \u001b[33m+\u001b[39m \u001b[35m6\u001b[39m\u001b[33m,\u001b[39m icon\u001b[33m.\u001b[39my \u001b[33m+\u001b[39m icon\u001b[33m.\u001b[39mheight \u001b[33m/\u001b[39m \u001b[35m2\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 488 |\u001b[39m       \u001b[36mawait\u001b[39m expect(query)\u001b[33m.\u001b[39mtoHaveValue(\u001b[32m\"\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                           \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 489 |\u001b[39m       \u001b[36mawait\u001b[39m query\u001b[33m.\u001b[39mfill(\u001b[32m\"small steps club\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 490 |\u001b[39m       \u001b[36mconst\u001b[39m quiet \u001b[33m=\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m\"search.feeling.quiet_moments\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 491 |\u001b[39m       \u001b[36mconst\u001b[39m chip \u001b[33m=\u001b[39m (\u001b[36mawait\u001b[39m quiet\u001b[33m.\u001b[39mboundingBox())\u001b[33m!\u001b[39m\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/rooms.spec.ts",
+                        "column": 27,
+                        "line": 488
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveValue\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('search.query')\nExpected: \u001b[32m\"\"\u001b[39m\nReceived: \u001b[31m\"small steps club\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveValue\" getByTestId('search.query') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('search.query')\u001b[22m\n\u001b[2m    14 × locator resolved to <input type=\"search\" id=\"room-query\" enterkeyhint=\"search\" data-testid=\"search.query\" placeholder=\"Find a room or topic\"/>\u001b[22m\n\u001b[2m       - unexpected value \"small steps club\"\u001b[22m\n\n\n  486 |       // Tap outside the 14px artwork, within the intended touch target.\n  487 |       await page.mouse.click(icon.x + icon.width + 6, icon.y + icon.height / 2);\n> 488 |       await expect(query).toHaveValue(\"\");\n      |                           ^\n  489 |       await query.fill(\"small steps club\");\n  490 |       const quiet = page.getByTestId(\"search.feeling.quiet_moments\");\n  491 |       const chip = (await quiet.boundingBox())!;\n    at /Users/linqian/Documents/wemua/h5/tests/rooms.spec.ts:488:27"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-11T05:53:39.693Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/rooms-375-en-search-contro-cc223-ithout-moving-their-artwork/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/rooms-375-en-search-contro-cc223-ithout-moving-their-artwork/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/rooms.spec.ts",
+                    "column": 27,
+                    "line": 488
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "c60be36dadaf24e75fb7-acdde8c20cdda3c2127e",
+          "file": "rooms.spec.ts",
+          "line": 476,
+          "column": 5
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-11-11T05:53:39.020Z",
+    "duration": 7584.0599999999995,
+    "expected": 0,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}

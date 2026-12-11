@@ -1,0 +1,623 @@
+{
+  "config": {
+    "argv": [
+      "/usr/local/bin/node",
+      "/Users/linqian/Documents/wemua/h5/node_modules/.bin/playwright",
+      "test",
+      "tests/direct-photos-ui.spec.ts",
+      "--reporter=json"
+    ],
+    "configFile": "/Users/linqian/Documents/wemua/h5/playwright.config.ts",
+    "rootDir": "/Users/linqian/Documents/wemua/h5/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/Users/linqian/Documents/wemua/h5/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "/Users/linqian/Documents/wemua/h5/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/Users/linqian/Documents/wemua/h5/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "",
+        "testDir": "/Users/linqian/Documents/wemua/h5/tests",
+        "snapshotDir": "/Users/linqian/Documents/wemua/h5/tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "browserName": "webkit",
+          "baseURL": "http://127.0.0.1:4173",
+          "trace": "retain-on-failure"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.0",
+    "workers": 2,
+    "webServer": {
+      "command": "npm run preview",
+      "url": "http://127.0.0.1:4173",
+      "reuseExistingServer": false
+    }
+  },
+  "suites": [
+    {
+      "title": "direct-photos-ui.spec.ts",
+      "file": "direct-photos-ui.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "private photo 320 en: shared candidate, true image, retained draft, local viewer and inbox",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1412,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T14:52:59.570Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ede6d9cceda1787a7963-194d9a7edbb659a22892",
+          "file": "direct-photos-ui.spec.ts",
+          "line": 16,
+          "column": 72
+        },
+        {
+          "title": "private photo 320 th: shared candidate, true image, retained draft, local viewer and inbox",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 749,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T14:53:01.200Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ede6d9cceda1787a7963-fe1923bfcac1c7f40f1f",
+          "file": "direct-photos-ui.spec.ts",
+          "line": 16,
+          "column": 72
+        },
+        {
+          "title": "private photo 375 en: shared candidate, true image, retained draft, local viewer and inbox",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 346,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeCloseTo\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m, \u001b[22mprecision\u001b[2m)\u001b[22m\n\nExpected: \u001b[32m613\u001b[39m\nReceived: \u001b[31m592\u001b[39m\n\nExpected precision:    0\nExpected difference: < \u001b[32m0.5\u001b[39m\nReceived difference:   \u001b[31m21\u001b[39m",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeCloseTo\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m, \u001b[22mprecision\u001b[2m)\u001b[22m\n\nExpected: \u001b[32m613\u001b[39m\nReceived: \u001b[31m592\u001b[39m\n\nExpected precision:    0\nExpected difference: < \u001b[32m0.5\u001b[39m\nReceived difference:   \u001b[31m21\u001b[39m\n    at /Users/linqian/Documents/wemua/h5/tests/direct-photos-ui.spec.ts:18:102",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/direct-photos-ui.spec.ts",
+                      "column": 102,
+                      "line": 18
+                    },
+                    "snippet": " \u001b[90m 16 |\u001b[39m \u001b[36mfor\u001b[39m(\u001b[36mconst\u001b[39m width \u001b[36mof\u001b[39m [\u001b[35m320\u001b[39m\u001b[33m,\u001b[39m\u001b[35m375\u001b[39m\u001b[33m,\u001b[39m\u001b[35m390\u001b[39m\u001b[33m,\u001b[39m\u001b[35m430\u001b[39m])\u001b[36mfor\u001b[39m(\u001b[36mconst\u001b[39m language \u001b[36mof\u001b[39m [\u001b[32m'en'\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'th'\u001b[39m])test(\u001b[32m`private photo ${width} ${language}: shared candidate, true image, retained draft, local viewer and inbox`\u001b[39m\u001b[33m,\u001b[39m\u001b[36masync\u001b[39m({page})\u001b[33m=>\u001b[39m{\n \u001b[90m 17 |\u001b[39m  \u001b[36mawait\u001b[39m setup(page\u001b[33m,\u001b[39mwidth\u001b[33m,\u001b[39mlanguage)\u001b[33m;\u001b[39m\u001b[36mconst\u001b[39m dict\u001b[33m=\u001b[39mlanguage\u001b[33m===\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m?\u001b[39men\u001b[33m:\u001b[39mth\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'direct.input'\u001b[39m)\u001b[33m.\u001b[39mfill(words)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'direct.attachments'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'direct.tray'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 18 |\u001b[39m  \u001b[36mif\u001b[39m(width\u001b[33m===\u001b[39m\u001b[35m375\u001b[39m){\u001b[36mconst\u001b[39m input\u001b[33m=\u001b[39m(\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'direct.input'\u001b[39m)\u001b[33m.\u001b[39mboundingBox())\u001b[33m!\u001b[39m\u001b[33m;\u001b[39mexpect(input\u001b[33m.\u001b[39my)\u001b[33m.\u001b[39mtoBeCloseTo(\u001b[35m613\u001b[39m\u001b[33m,\u001b[39m\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'direct.photos'\u001b[39m)\u001b[33m.\u001b[39mlocator(\u001b[32m'span'\u001b[39m))\u001b[33m.\u001b[39mtoHaveCSS(\u001b[32m'font-size'\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'11px'\u001b[39m)\u001b[33m;\u001b[39m}\n \u001b[90m    |\u001b[39m                                                                                                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 19 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mscreenshot({path\u001b[33m:\u001b[39m\u001b[32m`${dir}/${width}-${language}-tray.png`\u001b[39m})\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'direct.photos'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m ready(page)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'direct.input'\u001b[39m))\u001b[33m.\u001b[39mtoBeDisabled()\u001b[33m;\u001b[39mexpect(\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'direct.title'\u001b[39m)\u001b[33m.\u001b[39mevaluate(e\u001b[33m=>\u001b[39m\u001b[33m!\u001b[39m\u001b[33m!\u001b[39me\u001b[33m.\u001b[39mclosest(\u001b[32m'[inert]'\u001b[39m)))\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 20 |\u001b[39m  \u001b[36mawait\u001b[39m expect(modal(page)\u001b[33m.\u001b[39mlocator(\u001b[32m'h2'\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(dict[\u001b[32m'chat.photo.title'\u001b[39m])\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(modal(page))\u001b[33m.\u001b[39mnot\u001b[33m.\u001b[39mtoContainText(dict[\u001b[32m'chat.join.detail'\u001b[39m])\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mscreenshot({path\u001b[33m:\u001b[39m\u001b[32m`${dir}/${width}-${language}-candidate.png`\u001b[39m})\u001b[33m;\u001b[39m\n \u001b[90m 21 |\u001b[39m  \u001b[36mconst\u001b[39m before\u001b[33m=\u001b[39m\u001b[36mawait\u001b[39m state(page)\u001b[33m,\u001b[39mcandidate\u001b[33m=\u001b[39mbefore\u001b[33m.\u001b[39mdirectByAccount[owner]\u001b[33m.\u001b[39mphotoSelections[cid]\u001b[33m;\u001b[39mexpect(before\u001b[33m.\u001b[39mdirectMessages\u001b[33m.\u001b[39mmessages)\u001b[33m.\u001b[39mtoEqual([])\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'chat.photo.keep'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'direct.input'\u001b[39m))\u001b[33m.\u001b[39mtoHaveValue(words)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'direct.photo.continue'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m ready(page)\u001b[33m;\u001b[39mexpect((\u001b[36mawait\u001b[39m state(page))\u001b[33m.\u001b[39mdirectByAccount[owner]\u001b[33m.\u001b[39mphotoSelections[cid])\u001b[33m.\u001b[39mtoEqual(candidate)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'chat.photo.send'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(modal(page))\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/direct-photos-ui.spec.ts",
+                        "column": 102,
+                        "line": 18
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeCloseTo\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m, \u001b[22mprecision\u001b[2m)\u001b[22m\n\nExpected: \u001b[32m613\u001b[39m\nReceived: \u001b[31m592\u001b[39m\n\nExpected precision:    0\nExpected difference: < \u001b[32m0.5\u001b[39m\nReceived difference:   \u001b[31m21\u001b[39m\n\n  16 | for(const width of [320,375,390,430])for(const language of ['en','th'])test(`private photo ${width} ${language}: shared candidate, true image, retained draft, local viewer and inbox`,async({page})=>{\n  17 |  await setup(page,width,language);const dict=language==='en'?en:th;await page.getByTestId('direct.input').fill(words);await page.getByTestId('direct.attachments').click();await expect(page.getByTestId('direct.tray')).toBeVisible();\n> 18 |  if(width===375){const input=(await page.getByTestId('direct.input').boundingBox())!;expect(input.y).toBeCloseTo(613,0);await expect(page.getByTestId('direct.photos').locator('span')).toHaveCSS('font-size','11px');}\n     |                                                                                                      ^\n  19 |  await page.screenshot({path:`${dir}/${width}-${language}-tray.png`});await page.getByTestId('direct.photos').click();await ready(page);await expect(page.getByTestId('direct.input')).toBeDisabled();expect(await page.getByTestId('direct.title').evaluate(e=>!!e.closest('[inert]'))).toBe(true);\n  20 |  await expect(modal(page).locator('h2')).toHaveText(dict['chat.photo.title']);await expect(modal(page)).not.toContainText(dict['chat.join.detail']);await page.screenshot({path:`${dir}/${width}-${language}-candidate.png`});\n  21 |  const before=await state(page),candidate=before.directByAccount[owner].photoSelections[cid];expect(before.directMessages.messages).toEqual([]);await page.getByTestId('chat.photo.keep').click();await expect(page.getByTestId('direct.input')).toHaveValue(words);await page.getByTestId('direct.photo.continue').click();await ready(page);expect((await state(page)).directByAccount[owner].photoSelections[cid]).toEqual(candidate);await page.getByTestId('chat.photo.send').click();await expect(modal(page)).toHaveCount(0);\n    at /Users/linqian/Documents/wemua/h5/tests/direct-photos-ui.spec.ts:18:102"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T14:53:01.953Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/direct-photos-ui-private-p-75742-raft-local-viewer-and-inbox/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/direct-photos-ui-private-p-75742-raft-local-viewer-and-inbox/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/direct-photos-ui.spec.ts",
+                    "column": 102,
+                    "line": 18
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "ede6d9cceda1787a7963-414fbd7cf57b734d4cc7",
+          "file": "direct-photos-ui.spec.ts",
+          "line": 16,
+          "column": 72
+        },
+        {
+          "title": "private photo 375 th: shared candidate, true image, retained draft, local viewer and inbox",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 515,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeCloseTo\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m, \u001b[22mprecision\u001b[2m)\u001b[22m\n\nExpected: \u001b[32m613\u001b[39m\nReceived: \u001b[31m592\u001b[39m\n\nExpected precision:    0\nExpected difference: < \u001b[32m0.5\u001b[39m\nReceived difference:   \u001b[31m21\u001b[39m",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeCloseTo\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m, \u001b[22mprecision\u001b[2m)\u001b[22m\n\nExpected: \u001b[32m613\u001b[39m\nReceived: \u001b[31m592\u001b[39m\n\nExpected precision:    0\nExpected difference: < \u001b[32m0.5\u001b[39m\nReceived difference:   \u001b[31m21\u001b[39m\n    at /Users/linqian/Documents/wemua/h5/tests/direct-photos-ui.spec.ts:18:102",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/direct-photos-ui.spec.ts",
+                      "column": 102,
+                      "line": 18
+                    },
+                    "snippet": " \u001b[90m 16 |\u001b[39m \u001b[36mfor\u001b[39m(\u001b[36mconst\u001b[39m width \u001b[36mof\u001b[39m [\u001b[35m320\u001b[39m\u001b[33m,\u001b[39m\u001b[35m375\u001b[39m\u001b[33m,\u001b[39m\u001b[35m390\u001b[39m\u001b[33m,\u001b[39m\u001b[35m430\u001b[39m])\u001b[36mfor\u001b[39m(\u001b[36mconst\u001b[39m language \u001b[36mof\u001b[39m [\u001b[32m'en'\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'th'\u001b[39m])test(\u001b[32m`private photo ${width} ${language}: shared candidate, true image, retained draft, local viewer and inbox`\u001b[39m\u001b[33m,\u001b[39m\u001b[36masync\u001b[39m({page})\u001b[33m=>\u001b[39m{\n \u001b[90m 17 |\u001b[39m  \u001b[36mawait\u001b[39m setup(page\u001b[33m,\u001b[39mwidth\u001b[33m,\u001b[39mlanguage)\u001b[33m;\u001b[39m\u001b[36mconst\u001b[39m dict\u001b[33m=\u001b[39mlanguage\u001b[33m===\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m?\u001b[39men\u001b[33m:\u001b[39mth\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'direct.input'\u001b[39m)\u001b[33m.\u001b[39mfill(words)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'direct.attachments'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'direct.tray'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 18 |\u001b[39m  \u001b[36mif\u001b[39m(width\u001b[33m===\u001b[39m\u001b[35m375\u001b[39m){\u001b[36mconst\u001b[39m input\u001b[33m=\u001b[39m(\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'direct.input'\u001b[39m)\u001b[33m.\u001b[39mboundingBox())\u001b[33m!\u001b[39m\u001b[33m;\u001b[39mexpect(input\u001b[33m.\u001b[39my)\u001b[33m.\u001b[39mtoBeCloseTo(\u001b[35m613\u001b[39m\u001b[33m,\u001b[39m\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'direct.photos'\u001b[39m)\u001b[33m.\u001b[39mlocator(\u001b[32m'span'\u001b[39m))\u001b[33m.\u001b[39mtoHaveCSS(\u001b[32m'font-size'\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'11px'\u001b[39m)\u001b[33m;\u001b[39m}\n \u001b[90m    |\u001b[39m                                                                                                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 19 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mscreenshot({path\u001b[33m:\u001b[39m\u001b[32m`${dir}/${width}-${language}-tray.png`\u001b[39m})\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'direct.photos'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m ready(page)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'direct.input'\u001b[39m))\u001b[33m.\u001b[39mtoBeDisabled()\u001b[33m;\u001b[39mexpect(\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'direct.title'\u001b[39m)\u001b[33m.\u001b[39mevaluate(e\u001b[33m=>\u001b[39m\u001b[33m!\u001b[39m\u001b[33m!\u001b[39me\u001b[33m.\u001b[39mclosest(\u001b[32m'[inert]'\u001b[39m)))\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 20 |\u001b[39m  \u001b[36mawait\u001b[39m expect(modal(page)\u001b[33m.\u001b[39mlocator(\u001b[32m'h2'\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(dict[\u001b[32m'chat.photo.title'\u001b[39m])\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(modal(page))\u001b[33m.\u001b[39mnot\u001b[33m.\u001b[39mtoContainText(dict[\u001b[32m'chat.join.detail'\u001b[39m])\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mscreenshot({path\u001b[33m:\u001b[39m\u001b[32m`${dir}/${width}-${language}-candidate.png`\u001b[39m})\u001b[33m;\u001b[39m\n \u001b[90m 21 |\u001b[39m  \u001b[36mconst\u001b[39m before\u001b[33m=\u001b[39m\u001b[36mawait\u001b[39m state(page)\u001b[33m,\u001b[39mcandidate\u001b[33m=\u001b[39mbefore\u001b[33m.\u001b[39mdirectByAccount[owner]\u001b[33m.\u001b[39mphotoSelections[cid]\u001b[33m;\u001b[39mexpect(before\u001b[33m.\u001b[39mdirectMessages\u001b[33m.\u001b[39mmessages)\u001b[33m.\u001b[39mtoEqual([])\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'chat.photo.keep'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'direct.input'\u001b[39m))\u001b[33m.\u001b[39mtoHaveValue(words)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'direct.photo.continue'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m ready(page)\u001b[33m;\u001b[39mexpect((\u001b[36mawait\u001b[39m state(page))\u001b[33m.\u001b[39mdirectByAccount[owner]\u001b[33m.\u001b[39mphotoSelections[cid])\u001b[33m.\u001b[39mtoEqual(candidate)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'chat.photo.send'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(modal(page))\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/direct-photos-ui.spec.ts",
+                        "column": 102,
+                        "line": 18
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeCloseTo\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m, \u001b[22mprecision\u001b[2m)\u001b[22m\n\nExpected: \u001b[32m613\u001b[39m\nReceived: \u001b[31m592\u001b[39m\n\nExpected precision:    0\nExpected difference: < \u001b[32m0.5\u001b[39m\nReceived difference:   \u001b[31m21\u001b[39m\n\n  16 | for(const width of [320,375,390,430])for(const language of ['en','th'])test(`private photo ${width} ${language}: shared candidate, true image, retained draft, local viewer and inbox`,async({page})=>{\n  17 |  await setup(page,width,language);const dict=language==='en'?en:th;await page.getByTestId('direct.input').fill(words);await page.getByTestId('direct.attachments').click();await expect(page.getByTestId('direct.tray')).toBeVisible();\n> 18 |  if(width===375){const input=(await page.getByTestId('direct.input').boundingBox())!;expect(input.y).toBeCloseTo(613,0);await expect(page.getByTestId('direct.photos').locator('span')).toHaveCSS('font-size','11px');}\n     |                                                                                                      ^\n  19 |  await page.screenshot({path:`${dir}/${width}-${language}-tray.png`});await page.getByTestId('direct.photos').click();await ready(page);await expect(page.getByTestId('direct.input')).toBeDisabled();expect(await page.getByTestId('direct.title').evaluate(e=>!!e.closest('[inert]'))).toBe(true);\n  20 |  await expect(modal(page).locator('h2')).toHaveText(dict['chat.photo.title']);await expect(modal(page)).not.toContainText(dict['chat.join.detail']);await page.screenshot({path:`${dir}/${width}-${language}-candidate.png`});\n  21 |  const before=await state(page),candidate=before.directByAccount[owner].photoSelections[cid];expect(before.directMessages.messages).toEqual([]);await page.getByTestId('chat.photo.keep').click();await expect(page.getByTestId('direct.input')).toHaveValue(words);await page.getByTestId('direct.photo.continue').click();await ready(page);expect((await state(page)).directByAccount[owner].photoSelections[cid]).toEqual(candidate);await page.getByTestId('chat.photo.send').click();await expect(modal(page)).toHaveCount(0);\n    at /Users/linqian/Documents/wemua/h5/tests/direct-photos-ui.spec.ts:18:102"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T14:53:02.580Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/direct-photos-ui-private-p-b650e-raft-local-viewer-and-inbox/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/direct-photos-ui-private-p-b650e-raft-local-viewer-and-inbox/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/direct-photos-ui.spec.ts",
+                    "column": 102,
+                    "line": 18
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "ede6d9cceda1787a7963-8ca830bb1323b6a83249",
+          "file": "direct-photos-ui.spec.ts",
+          "line": 16,
+          "column": 72
+        },
+        {
+          "title": "private photo 390 en: shared candidate, true image, retained draft, local viewer and inbox",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 886,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T14:53:03.503Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ede6d9cceda1787a7963-3e259f6f9830a195a0be",
+          "file": "direct-photos-ui.spec.ts",
+          "line": 16,
+          "column": 72
+        },
+        {
+          "title": "private photo 390 th: shared candidate, true image, retained draft, local viewer and inbox",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 687,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T14:53:04.511Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ede6d9cceda1787a7963-699996fca9df2d77af77",
+          "file": "direct-photos-ui.spec.ts",
+          "line": 16,
+          "column": 72
+        },
+        {
+          "title": "private photo 430 en: shared candidate, true image, retained draft, local viewer and inbox",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 725,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T14:53:05.203Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ede6d9cceda1787a7963-36fb12b98244144f6ec3",
+          "file": "direct-photos-ui.spec.ts",
+          "line": 16,
+          "column": 72
+        },
+        {
+          "title": "private photo 430 th: shared candidate, true image, retained draft, local viewer and inbox",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 716,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T14:53:05.932Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ede6d9cceda1787a7963-aeffbab3488d9b774084",
+          "file": "direct-photos-ui.spec.ts",
+          "line": 16,
+          "column": 72
+        },
+        {
+          "title": "photo failure retains selected file, independent text and permits retry without duplicate message",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 411,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T14:53:06.651Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ede6d9cceda1787a7963-69c94d5847265e149b24",
+          "file": "direct-photos-ui.spec.ts",
+          "line": 26,
+          "column": 1
+        },
+        {
+          "title": "cold same operation recovers without reopening native picker and discard releases only the candidate",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 565,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T14:53:07.066Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ede6d9cceda1787a7963-4101d51c1c39549d30a7",
+          "file": "direct-photos-ui.spec.ts",
+          "line": 29,
+          "column": 1
+        },
+        {
+          "title": "system cancel and camera failure do not change text or create messages; panel retains all four usable controls",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 556,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T14:53:07.634Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ede6d9cceda1787a7963-590d66069a8ed32c0983",
+          "file": "direct-photos-ui.spec.ts",
+          "line": 32,
+          "column": 1
+        },
+        {
+          "title": "failed image and retry keep view, source offset and text; photo history remains viewable when blocked",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 5400,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('.photo-viewer-retry')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" locator('.photo-viewer-retry') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('.photo-viewer-retry')\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('.photo-viewer-retry')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" locator('.photo-viewer-retry') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('.photo-viewer-retry')\u001b[22m\n\n    at /Users/linqian/Documents/wemua/h5/tests/direct-photos-ui.spec.ts:36:672",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/direct-photos-ui.spec.ts",
+                      "column": 672,
+                      "line": 36
+                    },
+                    "snippet": " \u001b[90m 34 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 35 |\u001b[39m test(\u001b[32m'failed image and retry keep view, source offset and text; photo history remains viewable when blocked'\u001b[39m\u001b[33m,\u001b[39m\u001b[36masync\u001b[39m({page})\u001b[33m=>\u001b[39m{\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 36 |\u001b[39m  \u001b[36mconst\u001b[39m doc\u001b[33m=\u001b[39mdocument()\u001b[33m;\u001b[39mdoc\u001b[33m.\u001b[39mdirectMessages\u001b[33m.\u001b[39mmessages\u001b[33m=\u001b[39m[{id\u001b[33m:\u001b[39mf\u001b[33m.\u001b[39mmessageA\u001b[33m,\u001b[39mconversationID\u001b[33m:\u001b[39mcid\u001b[33m,\u001b[39mauthorID\u001b[33m:\u001b[39mowner\u001b[33m,\u001b[39mkind\u001b[33m:\u001b[39m\u001b[32m'photo'\u001b[39m\u001b[33m,\u001b[39mphotoMediaIDs\u001b[33m:\u001b[39m[photoID]\u001b[33m,\u001b[39mcreatedAt\u001b[33m:\u001b[39m\u001b[35m820000001\u001b[39m}]\u001b[33m;\u001b[39mdoc\u001b[33m.\u001b[39msocialSafetyByAccount\u001b[33m=\u001b[39m{[owner]\u001b[33m:\u001b[39m{blocks\u001b[33m:\u001b[39m[{userID\u001b[33m:\u001b[39mpeer\u001b[33m,\u001b[39mcreatedAt\u001b[33m:\u001b[39m\u001b[35m0\u001b[39m}]\u001b[33m,\u001b[39mreports\u001b[33m:\u001b[39m[]}}\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m setup(page\u001b[33m,\u001b[39m\u001b[35m320\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'th'\u001b[39m\u001b[33m,\u001b[39mdoc)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'direct.readonly'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mconst\u001b[39m photo\u001b[33m=\u001b[39mpage\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'direct.photo.view.'\u001b[39m\u001b[33m+\u001b[39mf\u001b[33m.\u001b[39mmessageA)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m photo\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'.image-viewer>img'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'.image-close'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(id\u001b[33m=>\u001b[39m(window \u001b[36mas\u001b[39m any)\u001b[33m.\u001b[39mroomPhotoImageMissing\u001b[33m=\u001b[39m[id]\u001b[33m,\u001b[39mphotoID)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m photo\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'.photo-viewer-retry'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39m(window \u001b[36mas\u001b[39m any)\u001b[33m.\u001b[39mroomPhotoImageMissing\u001b[33m=\u001b[39m[])\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'.photo-viewer-retry button'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'.image-viewer>img'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'.image-close'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'direct.input'\u001b[39m))\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 37 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 38 |\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/direct-photos-ui.spec.ts",
+                        "column": 672,
+                        "line": 36
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('.photo-viewer-retry')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" locator('.photo-viewer-retry') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('.photo-viewer-retry')\u001b[22m\n\n\n  34 | });\n  35 | test('failed image and retry keep view, source offset and text; photo history remains viewable when blocked',async({page})=>{\n> 36 |  const doc=document();doc.directMessages.messages=[{id:f.messageA,conversationID:cid,authorID:owner,kind:'photo',photoMediaIDs:[photoID],createdAt:820000001}];doc.socialSafetyByAccount={[owner]:{blocks:[{userID:peer,createdAt:0}],reports:[]}};await setup(page,320,'th',doc);await expect(page.getByTestId('direct.readonly')).toBeVisible();const photo=page.getByTestId('direct.photo.view.'+f.messageA);await photo.click();await expect(page.locator('.image-viewer>img')).toBeVisible();await page.locator('.image-close').click();await page.evaluate(id=>(window as any).roomPhotoImageMissing=[id],photoID);await photo.click();await expect(page.locator('.photo-viewer-retry')).toBeVisible();await page.evaluate(()=>(window as any).roomPhotoImageMissing=[]);await page.locator('.photo-viewer-retry button').click();await expect(page.locator('.image-viewer>img')).toBeVisible();await page.locator('.image-close').click();await expect(page.getByTestId('direct.input')).toHaveCount(0);\n     |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                ^\n  37 | });\n  38 |\n    at /Users/linqian/Documents/wemua/h5/tests/direct-photos-ui.spec.ts:36:672"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T14:53:08.194Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/direct-photos-ui-failed-im-460d0-mains-viewable-when-blocked/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/direct-photos-ui-failed-im-460d0-mains-viewable-when-blocked/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/direct-photos-ui.spec.ts",
+                    "column": 672,
+                    "line": 36
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "ede6d9cceda1787a7963-a0931490caf6a5e20cb5",
+          "file": "direct-photos-ui.spec.ts",
+          "line": 35,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-11-13T14:52:58.989Z",
+    "duration": 14700.226999999999,
+    "expected": 9,
+    "skipped": 0,
+    "unexpected": 3,
+    "flaky": 0
+  }
+}

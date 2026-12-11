@@ -1,0 +1,30 @@
+{
+  "distFiles": 115,
+  "payloadFiles": 114,
+  "checks": {
+    "synced": {
+      "files": 115,
+      "matchesDist": true
+    },
+    "debug": {
+      "files": 115,
+      "matchesDist": true
+    },
+    "release": {
+      "files": 115,
+      "matchesDist": true
+    },
+    "installedSe": {
+      "files": 115,
+      "matchesDist": true,
+      "executableMatchesRelease": true
+    },
+    "installedMax": {
+      "files": 115,
+      "matchesDist": true,
+      "executableMatchesRelease": true
+    }
+  },
+  "QAPathsInProduction": [],
+  "H5UnchangedFromPreviousCaptureRelease": true
+}

@@ -1,0 +1,385 @@
+{
+  "date": "2026-11-11",
+  "web": {
+    "uniqueCases": 296,
+    "stats": {
+      "startTime": "2026-11-11T07:22:48.017Z",
+      "duration": 180304.355,
+      "expected": 296,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "summary": "web-complete/results.json",
+    "log": "web-complete-final-tests.log",
+    "widths": [
+      320,
+      375,
+      390,
+      430
+    ],
+    "languages": [
+      "en",
+      "th"
+    ]
+  },
+  "scoreOracleCases": 768,
+  "builds": {
+    "production": "web-final-build.log",
+    "sync": "web-final-sync.log",
+    "debug": "complete-final-build.log",
+    "release": "release-final-build.log",
+    "failedQAReleaseBuild": "release-qa-scheme-failed.log"
+  },
+  "batches": [
+    {
+      "batch": "fresh-max-final",
+      "summary": "fresh-max-final-summary.json",
+      "result": "Passed",
+      "total": 4,
+      "passed": 4,
+      "failed": 0,
+      "skipped": 0,
+      "failures": []
+    },
+    {
+      "batch": "fresh-se-final",
+      "summary": "fresh-se-final-summary.json",
+      "result": "Failed",
+      "total": 4,
+      "passed": 3,
+      "failed": 1,
+      "skipped": 0,
+      "failures": [
+        {
+          "failureText": "XCTAssertTrue failed",
+          "targetName": "WemuaAuthUITests",
+          "testIdentifier": 3,
+          "testIdentifierString": "WemuaH5UITests/test02VueRoomSearchThaiEmptyColdRestoreAndAccountIsolation()",
+          "testIdentifierURL": "test://com.apple.xcode/WemuanoneBed/WemuaAuthUITests/WemuaH5UITests/test02VueRoomSearchThaiEmptyColdRestoreAndAccountIsolation",
+          "testName": "test02VueRoomSearchThaiEmptyColdRestoreAndAccountIsolation()"
+        }
+      ]
+    },
+    {
+      "batch": "fresh-se-first",
+      "summary": "fresh-se-first-summary.json",
+      "result": "Failed",
+      "total": 12,
+      "passed": 7,
+      "failed": 5,
+      "skipped": 0,
+      "failures": [
+        {
+          "failureText": "XCTAssertEqual failed: (\"XCTWaiterResult(rawValue: 2)\") is not equal to (\"XCTWaiterResult(rawValue: 1)\")",
+          "targetName": "WemuaAuthUITests",
+          "testIdentifier": 8,
+          "testIdentifierString": "WemuaH5UITests/test00AEnableSystemReduceMotion()",
+          "testIdentifierURL": "test://com.apple.xcode/WemuanoneBed/WemuaAuthUITests/WemuaH5UITests/test00AEnableSystemReduceMotion",
+          "testName": "test00AEnableSystemReduceMotion()"
+        },
+        {
+          "failureText": "XCTAssertTrue failed - eula.cancel",
+          "targetName": "WemuaAuthUITests",
+          "testIdentifier": 9,
+          "testIdentifierString": "WemuaH5UITests/test00BundledH5ConsentLoginWeatherMindAndColdRestore()",
+          "testIdentifierURL": "test://com.apple.xcode/WemuanoneBed/WemuaAuthUITests/WemuaH5UITests/test00BundledH5ConsentLoginWeatherMindAndColdRestore",
+          "testName": "test00BundledH5ConsentLoginWeatherMindAndColdRestore()"
+        },
+        {
+          "failureText": "XCTAssertEqual failed: (\"XCTWaiterResult(rawValue: 2)\") is not equal to (\"XCTWaiterResult(rawValue: 1)\") - welcome.create",
+          "targetName": "WemuaAuthUITests",
+          "testIdentifier": 10,
+          "testIdentifierString": "WemuaH5UITests/test01RegistrationAndEnglishThaiKeyboard()",
+          "testIdentifierURL": "test://com.apple.xcode/WemuanoneBed/WemuaAuthUITests/WemuaH5UITests/test01RegistrationAndEnglishThaiKeyboard",
+          "testName": "test01RegistrationAndEnglishThaiKeyboard()"
+        },
+        {
+          "failureText": "XCTAssertEqual failed: (\"XCTWaiterResult(rawValue: 2)\") is not equal to (\"XCTWaiterResult(rawValue: 1)\") - welcome.login",
+          "targetName": "WemuaAuthUITests",
+          "testIdentifier": 11,
+          "testIdentifierString": "WemuaH5UITests/test02VueRoomSearchThaiEmptyColdRestoreAndAccountIsolation()",
+          "testIdentifierURL": "test://com.apple.xcode/WemuanoneBed/WemuaAuthUITests/WemuaH5UITests/test02VueRoomSearchThaiEmptyColdRestoreAndAccountIsolation",
+          "testName": "test02VueRoomSearchThaiEmptyColdRestoreAndAccountIsolation()"
+        },
+        {
+          "failureText": "XCTAssertTrue failed",
+          "targetName": "WemuaAuthUITests",
+          "testIdentifier": 12,
+          "testIdentifierString": "WemuaH5UITests/test03ThaiRoomKeyboardAndSettingsRoundTrip()",
+          "testIdentifierURL": "test://com.apple.xcode/WemuanoneBed/WemuaAuthUITests/WemuaH5UITests/test03ThaiRoomKeyboardAndSettingsRoundTrip",
+          "testName": "test03ThaiRoomKeyboardAndSettingsRoundTrip()"
+        }
+      ]
+    },
+    {
+      "batch": "moments-max",
+      "summary": "moments-max-summary.json",
+      "result": "Passed",
+      "total": 1,
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "failures": []
+    },
+    {
+      "batch": "moments-se-closed",
+      "summary": "moments-se-closed-summary.json",
+      "result": "Passed",
+      "total": 1,
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "failures": []
+    },
+    {
+      "batch": "moments-se-final",
+      "summary": "moments-se-final-summary.json",
+      "result": "Failed",
+      "total": 1,
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "failures": [
+        {
+          "failureText": "XCTAssertTrue failed",
+          "targetName": "WemuaAuthUITests",
+          "testIdentifier": 1,
+          "testIdentifierString": "WemuaH5UITests/test04VueMomentLikeReplyDraftAndColdRestore()",
+          "testIdentifierURL": "test://com.apple.xcode/WemuanoneBed/WemuaAuthUITests/WemuaH5UITests/test04VueMomentLikeReplyDraftAndColdRestore",
+          "testName": "test04VueMomentLikeReplyDraftAndColdRestore()"
+        }
+      ]
+    },
+    {
+      "batch": "moments-se",
+      "summary": "moments-se-summary.json",
+      "result": "Failed",
+      "total": 1,
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "failures": [
+        {
+          "failureText": "XCTAssertTrue failed",
+          "targetName": "WemuaAuthUITests",
+          "testIdentifier": 1,
+          "testIdentifierString": "WemuaH5UITests/test04VueMomentLikeReplyDraftAndColdRestore()",
+          "testIdentifierURL": "test://com.apple.xcode/WemuanoneBed/WemuaAuthUITests/WemuaH5UITests/test04VueMomentLikeReplyDraftAndColdRestore",
+          "testName": "test04VueMomentLikeReplyDraftAndColdRestore()"
+        }
+      ]
+    },
+    {
+      "batch": "moments-se-wait",
+      "summary": "moments-se-wait-summary.json",
+      "result": "Failed",
+      "total": 1,
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "failures": [
+        {
+          "failureText": "XCTAssertEqual failed: (\"XCTWaiterResult(rawValue: 2)\") is not equal to (\"XCTWaiterResult(rawValue: 1)\") - navigation.back",
+          "targetName": "WemuaAuthUITests",
+          "testIdentifier": 1,
+          "testIdentifierString": "WemuaH5UITests/test04VueMomentLikeReplyDraftAndColdRestore()",
+          "testIdentifierURL": "test://com.apple.xcode/WemuanoneBed/WemuaAuthUITests/WemuaH5UITests/test04VueMomentLikeReplyDraftAndColdRestore",
+          "testName": "test04VueMomentLikeReplyDraftAndColdRestore()"
+        }
+      ]
+    },
+    {
+      "batch": "motion-max",
+      "summary": "motion-max-summary.json",
+      "result": "Passed",
+      "total": 1,
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "failures": []
+    },
+    {
+      "batch": "motion-se",
+      "summary": "motion-se-summary.json",
+      "result": "Passed",
+      "total": 1,
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "failures": []
+    },
+    {
+      "batch": "platform-final",
+      "summary": "platform-final-summary.json",
+      "result": "Passed",
+      "total": 8,
+      "passed": 8,
+      "failed": 0,
+      "skipped": 0,
+      "failures": []
+    },
+    {
+      "batch": "platform-nine",
+      "summary": "platform-nine-summary.json",
+      "result": "Passed",
+      "total": 9,
+      "passed": 9,
+      "failed": 0,
+      "skipped": 0,
+      "failures": []
+    },
+    {
+      "batch": "se-consent-retry",
+      "summary": "se-consent-retry-summary.json",
+      "result": "Passed",
+      "total": 1,
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "failures": []
+    },
+    {
+      "batch": "se-query-diagnostic",
+      "summary": "se-query-diagnostic-summary.json",
+      "result": "Passed",
+      "total": 1,
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "failures": []
+    },
+    {
+      "batch": "upgrade-max-complete",
+      "summary": "upgrade-max-complete-summary.json",
+      "result": "Failed",
+      "total": 2,
+      "passed": 1,
+      "failed": 1,
+      "skipped": 0,
+      "failures": [
+        {
+          "failureText": "XCTAssertTrue failed",
+          "targetName": "WemuaAuthUITests",
+          "testIdentifier": 2,
+          "testIdentifierString": "WemuaH5UITests/test04VueMomentLikeReplyDraftAndColdRestore()",
+          "testIdentifierURL": "test://com.apple.xcode/WemuanoneBed/WemuaAuthUITests/WemuaH5UITests/test04VueMomentLikeReplyDraftAndColdRestore",
+          "testName": "test04VueMomentLikeReplyDraftAndColdRestore()"
+        }
+      ]
+    },
+    {
+      "batch": "upgrade-max-diagnostic",
+      "summary": "upgrade-max-diagnostic-summary.json",
+      "result": "Failed",
+      "total": 1,
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "failures": [
+        {
+          "failureText": "XCTAssertTrue failed - home.search",
+          "targetName": "WemuaAuthUITests",
+          "testIdentifier": 1,
+          "testIdentifierString": "WemuaH5UITests/test03ThaiRoomKeyboardAndSettingsRoundTrip()",
+          "testIdentifierURL": "test://com.apple.xcode/WemuanoneBed/WemuaAuthUITests/WemuaH5UITests/test03ThaiRoomKeyboardAndSettingsRoundTrip",
+          "testName": "test03ThaiRoomKeyboardAndSettingsRoundTrip()"
+        }
+      ]
+    },
+    {
+      "batch": "upgrade-max-final",
+      "summary": "upgrade-max-final-summary.json",
+      "result": "Failed",
+      "total": 2,
+      "passed": 1,
+      "failed": 1,
+      "skipped": 0,
+      "failures": [
+        {
+          "failureText": "XCTAssertTrue failed - กลับ",
+          "targetName": "WemuaAuthUITests",
+          "testIdentifier": 2,
+          "testIdentifierString": "WemuaH5UITests/test03ThaiRoomKeyboardAndSettingsRoundTrip()",
+          "testIdentifierURL": "test://com.apple.xcode/WemuanoneBed/WemuaAuthUITests/WemuaH5UITests/test03ThaiRoomKeyboardAndSettingsRoundTrip",
+          "testName": "test03ThaiRoomKeyboardAndSettingsRoundTrip()"
+        }
+      ]
+    },
+    {
+      "batch": "upgrade-max-first",
+      "summary": "upgrade-max-first-summary.json",
+      "result": "Failed",
+      "total": 2,
+      "passed": 0,
+      "failed": 2,
+      "skipped": 0,
+      "failures": [
+        {
+          "failureText": "XCTAssertTrue failed",
+          "targetName": "WemuaAuthUITests",
+          "testIdentifier": 1,
+          "testIdentifierString": "WemuaH5UITests/test02VueRoomSearchThaiEmptyColdRestoreAndAccountIsolation()",
+          "testIdentifierURL": "test://com.apple.xcode/WemuanoneBed/WemuaAuthUITests/WemuaH5UITests/test02VueRoomSearchThaiEmptyColdRestoreAndAccountIsolation",
+          "testName": "test02VueRoomSearchThaiEmptyColdRestoreAndAccountIsolation()"
+        },
+        {
+          "failureText": "Failed to tap \"การตั้งค่า\" Button: No matches found for first query match sequence: `Descendants matching type Button` -> `Elements matching predicate '\"การตั้งค่า\" IN identifiers'`, given input WebView\nPossibly caused by runtime issues:\nAutomation type mismatch: computed Other from legacy attributes vs WebView from modern attribute. Input attributes and values: {\n    \"XC_kAXXCAttributeAutomationType\" = 58;\n    \"XC_kAXXCAttributeElementBaseType\" = UIView;\n    \"XC_kAXXCAttributeElementType\" = WKWebView;\n    \"XC_kAXXCAttributeTraits\" = 146028888064;\n}\nAutomation type mismatch: computed Other from legacy attributes vs WebView from modern attribute. Input attributes and values: {\n    \"XC_kAXXCAttributeAutomationType\" = 58;\n    \"XC_kAXXCAttributeElementBaseType\" = UIView;\n    \"XC_kAXXCAttributeElementType\" = WKContentView;\n    \"XC_kAXXCAttributeTraits\" = 146028888064;\n}\nSee test report attachments for more detail.",
+          "targetName": "WemuaAuthUITests",
+          "testIdentifier": 2,
+          "testIdentifierString": "WemuaH5UITests/test03ThaiRoomKeyboardAndSettingsRoundTrip()",
+          "testIdentifierURL": "test://com.apple.xcode/WemuanoneBed/WemuaAuthUITests/WemuaH5UITests/test03ThaiRoomKeyboardAndSettingsRoundTrip",
+          "testName": "test03ThaiRoomKeyboardAndSettingsRoundTrip()"
+        }
+      ]
+    },
+    {
+      "batch": "upgrade-se-complete",
+      "summary": "upgrade-se-complete-summary.json",
+      "result": "Failed",
+      "total": 3,
+      "passed": 2,
+      "failed": 1,
+      "skipped": 0,
+      "failures": [
+        {
+          "failureText": "XCTAssertTrue failed",
+          "targetName": "WemuaAuthUITests",
+          "testIdentifier": 3,
+          "testIdentifierString": "WemuaH5UITests/test04VueMomentLikeReplyDraftAndColdRestore()",
+          "testIdentifierURL": "test://com.apple.xcode/WemuanoneBed/WemuaAuthUITests/WemuaH5UITests/test04VueMomentLikeReplyDraftAndColdRestore",
+          "testName": "test04VueMomentLikeReplyDraftAndColdRestore()"
+        }
+      ]
+    }
+  ],
+  "latestEffectiveEvidence": {
+    "nativeBoundary": "platform-nine",
+    "newInstallSE": [
+      "fresh-se-final",
+      "se-query-diagnostic"
+    ],
+    "newInstallMax": "fresh-max-final",
+    "upgradeSearchSE": "upgrade-se-complete (test02 and test03 passed; test04 selector failed)",
+    "upgradeThaiMax": "upgrade-max-complete (test03 passed; test04 selector failed)",
+    "momentSE": "moments-se-closed",
+    "momentMax": "moments-max",
+    "actualSystemReduceMotion": [
+      "motion-se",
+      "motion-max"
+    ]
+  },
+  "countsNotSummedAcrossRetries": true,
+  "bundles": "bundle-consistency.json",
+  "data": "data-integrity.json",
+  "legacyDecoding": "schema-compatibility.json",
+  "visualStatus": "Partial: unchanged CSS regression checked; SE moment keyboard title enters status area and input blue focus ring remain; existing Lanhu precision gaps retained",
+  "notVerified": [
+    "physical iPhone",
+    "iOS 17.0 boundary",
+    "Release runtime UI",
+    "real backend/communication/StoreKit/Sandbox",
+    "unimplemented publishing/chat/safety/draw/wallet"
+  ],
+  "nextPrerequisite": "H2 moment detail keyboard Safe Area and themed focus cleanup, then P3-A publishing"
+}

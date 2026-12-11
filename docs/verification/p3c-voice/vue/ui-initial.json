@@ -1,0 +1,793 @@
+{
+  "config": {
+    "argv": [
+      "/usr/local/bin/node",
+      "/Users/linqian/Documents/wemua/h5/node_modules/.bin/playwright",
+      "test",
+      "tests/voice-ui.spec.ts",
+      "--workers=1",
+      "--reporter=json"
+    ],
+    "configFile": "/Users/linqian/Documents/wemua/h5/playwright.config.ts",
+    "rootDir": "/Users/linqian/Documents/wemua/h5/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/Users/linqian/Documents/wemua/h5/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "/Users/linqian/Documents/wemua/h5/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/Users/linqian/Documents/wemua/h5/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "",
+        "testDir": "/Users/linqian/Documents/wemua/h5/tests",
+        "snapshotDir": "/Users/linqian/Documents/wemua/h5/tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "browserName": "webkit",
+          "baseURL": "http://127.0.0.1:4173",
+          "trace": "retain-on-failure"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.0",
+    "workers": 1,
+    "webServer": {
+      "command": "npm run preview",
+      "url": "http://127.0.0.1:4173",
+      "reuseExistingServer": false
+    }
+  },
+  "suites": [
+    {
+      "title": "voice-ui.spec.ts",
+      "file": "voice-ui.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "320 en real-slice recorder states and selected voice publishing",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 6392,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('voice.stop')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByTestId('voice.stop') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('voice.stop')\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('voice.stop')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByTestId('voice.stop') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('voice.stop')\u001b[22m\n\n    at /Users/linqian/Documents/wemua/h5/tests/voice-ui.spec.ts:9:93",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/voice-ui.spec.ts",
+                      "column": 93,
+                      "line": 9
+                    },
+                    "snippet": " \u001b[90m  7 |\u001b[39m  \u001b[36mawait\u001b[39m voiceFixture(page\u001b[33m,\u001b[39mwidth\u001b[33m,\u001b[39mlanguage)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39maddStyleTag({content\u001b[33m:\u001b[39m\u001b[32m`:root{--safe-top:${width<390?20:62}px;--safe-bottom:${width<390?0:34}px}`\u001b[39m})\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m open(page)\u001b[33m;\u001b[39m\n \u001b[90m  8 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mscreenshot({path\u001b[33m:\u001b[39mpath\u001b[33m.\u001b[39mjoin(shots\u001b[33m,\u001b[39m\u001b[32m`${width}-${language}-idle.png`\u001b[39m)})\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m  9 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'voice.start'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'voice.stop'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39m(window \u001b[36mas\u001b[39m any)\u001b[33m.\u001b[39madvanceVoice(\u001b[35m24\u001b[39m))\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'voice.time'\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(\u001b[32m'00:24'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 10 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mscreenshot({path\u001b[33m:\u001b[39mpath\u001b[33m.\u001b[39mjoin(shots\u001b[33m,\u001b[39m\u001b[32m`${width}-${language}-recording.png`\u001b[39m)})\u001b[33m;\u001b[39m\n \u001b[90m 11 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'voice.primary'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'voice.status'\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(language\u001b[33m===\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m?\u001b[39m\u001b[32m'Recording paused'\u001b[39m\u001b[33m:\u001b[39m\u001b[32m'หยุดบันทึกชั่วคราว'\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'voice.primary'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 12 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'voice.stop'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'voice.use'\u001b[39m))\u001b[33m.\u001b[39mtoBeEnabled()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mscreenshot({path\u001b[33m:\u001b[39mpath\u001b[33m.\u001b[39mjoin(shots\u001b[33m,\u001b[39m\u001b[32m`${width}-${language}-preview.png`\u001b[39m)})\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/voice-ui.spec.ts",
+                        "column": 93,
+                        "line": 9
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('voice.stop')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByTestId('voice.stop') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('voice.stop')\u001b[22m\n\n\n   7 |  await voiceFixture(page,width,language);await page.addStyleTag({content:`:root{--safe-top:${width<390?20:62}px;--safe-bottom:${width<390?0:34}px}`});await open(page);\n   8 |  await page.screenshot({path:path.join(shots,`${width}-${language}-idle.png`)});\n>  9 |  await page.getByTestId('voice.start').click();await expect(page.getByTestId('voice.stop')).toBeVisible();await page.evaluate(()=>(window as any).advanceVoice(24));await expect(page.getByTestId('voice.time')).toHaveText('00:24');\n     |                                                                                             ^\n  10 |  await page.screenshot({path:path.join(shots,`${width}-${language}-recording.png`)});\n  11 |  await page.getByTestId('voice.primary').click();await expect(page.getByTestId('voice.status')).toHaveText(language==='en'?'Recording paused':'หยุดบันทึกชั่วคราว');await page.getByTestId('voice.primary').click();\n  12 |  await page.getByTestId('voice.stop').click();await expect(page.getByTestId('voice.use')).toBeEnabled();await page.screenshot({path:path.join(shots,`${width}-${language}-preview.png`)});\n    at /Users/linqian/Documents/wemua/h5/tests/voice-ui.spec.ts:9:93"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-12T07:20:59.045Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/voice-ui-320-en-real-slice-adc09-d-selected-voice-publishing/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/voice-ui-320-en-real-slice-adc09-d-selected-voice-publishing/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/voice-ui.spec.ts",
+                    "column": 93,
+                    "line": 9
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "869ca9dd7bdac2c6dac1-4f9997d56e3aa69c3863",
+          "file": "voice-ui.spec.ts",
+          "line": 6,
+          "column": 72
+        },
+        {
+          "title": "320 th real-slice recorder states and selected voice publishing",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 6574,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('voice.stop')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByTestId('voice.stop') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('voice.stop')\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('voice.stop')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByTestId('voice.stop') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('voice.stop')\u001b[22m\n\n    at /Users/linqian/Documents/wemua/h5/tests/voice-ui.spec.ts:9:93",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/voice-ui.spec.ts",
+                      "column": 93,
+                      "line": 9
+                    },
+                    "snippet": " \u001b[90m  7 |\u001b[39m  \u001b[36mawait\u001b[39m voiceFixture(page\u001b[33m,\u001b[39mwidth\u001b[33m,\u001b[39mlanguage)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39maddStyleTag({content\u001b[33m:\u001b[39m\u001b[32m`:root{--safe-top:${width<390?20:62}px;--safe-bottom:${width<390?0:34}px}`\u001b[39m})\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m open(page)\u001b[33m;\u001b[39m\n \u001b[90m  8 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mscreenshot({path\u001b[33m:\u001b[39mpath\u001b[33m.\u001b[39mjoin(shots\u001b[33m,\u001b[39m\u001b[32m`${width}-${language}-idle.png`\u001b[39m)})\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m  9 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'voice.start'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'voice.stop'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39m(window \u001b[36mas\u001b[39m any)\u001b[33m.\u001b[39madvanceVoice(\u001b[35m24\u001b[39m))\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'voice.time'\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(\u001b[32m'00:24'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 10 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mscreenshot({path\u001b[33m:\u001b[39mpath\u001b[33m.\u001b[39mjoin(shots\u001b[33m,\u001b[39m\u001b[32m`${width}-${language}-recording.png`\u001b[39m)})\u001b[33m;\u001b[39m\n \u001b[90m 11 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'voice.primary'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'voice.status'\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(language\u001b[33m===\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m?\u001b[39m\u001b[32m'Recording paused'\u001b[39m\u001b[33m:\u001b[39m\u001b[32m'หยุดบันทึกชั่วคราว'\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'voice.primary'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 12 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'voice.stop'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'voice.use'\u001b[39m))\u001b[33m.\u001b[39mtoBeEnabled()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mscreenshot({path\u001b[33m:\u001b[39mpath\u001b[33m.\u001b[39mjoin(shots\u001b[33m,\u001b[39m\u001b[32m`${width}-${language}-preview.png`\u001b[39m)})\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/voice-ui.spec.ts",
+                        "column": 93,
+                        "line": 9
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('voice.stop')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByTestId('voice.stop') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('voice.stop')\u001b[22m\n\n\n   7 |  await voiceFixture(page,width,language);await page.addStyleTag({content:`:root{--safe-top:${width<390?20:62}px;--safe-bottom:${width<390?0:34}px}`});await open(page);\n   8 |  await page.screenshot({path:path.join(shots,`${width}-${language}-idle.png`)});\n>  9 |  await page.getByTestId('voice.start').click();await expect(page.getByTestId('voice.stop')).toBeVisible();await page.evaluate(()=>(window as any).advanceVoice(24));await expect(page.getByTestId('voice.time')).toHaveText('00:24');\n     |                                                                                             ^\n  10 |  await page.screenshot({path:path.join(shots,`${width}-${language}-recording.png`)});\n  11 |  await page.getByTestId('voice.primary').click();await expect(page.getByTestId('voice.status')).toHaveText(language==='en'?'Recording paused':'หยุดบันทึกชั่วคราว');await page.getByTestId('voice.primary').click();\n  12 |  await page.getByTestId('voice.stop').click();await expect(page.getByTestId('voice.use')).toBeEnabled();await page.screenshot({path:path.join(shots,`${width}-${language}-preview.png`)});\n    at /Users/linqian/Documents/wemua/h5/tests/voice-ui.spec.ts:9:93"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-12T07:21:10.175Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/voice-ui-320-th-real-slice-23bb4-d-selected-voice-publishing/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/voice-ui-320-th-real-slice-23bb4-d-selected-voice-publishing/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/voice-ui.spec.ts",
+                    "column": 93,
+                    "line": 9
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "869ca9dd7bdac2c6dac1-1ba662e6e98de8543cc3",
+          "file": "voice-ui.spec.ts",
+          "line": 6,
+          "column": 72
+        },
+        {
+          "title": "375 en real-slice recorder states and selected voice publishing",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 6039,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('voice.stop')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByTestId('voice.stop') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('voice.stop')\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('voice.stop')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByTestId('voice.stop') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('voice.stop')\u001b[22m\n\n    at /Users/linqian/Documents/wemua/h5/tests/voice-ui.spec.ts:9:93",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/voice-ui.spec.ts",
+                      "column": 93,
+                      "line": 9
+                    },
+                    "snippet": " \u001b[90m  7 |\u001b[39m  \u001b[36mawait\u001b[39m voiceFixture(page\u001b[33m,\u001b[39mwidth\u001b[33m,\u001b[39mlanguage)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39maddStyleTag({content\u001b[33m:\u001b[39m\u001b[32m`:root{--safe-top:${width<390?20:62}px;--safe-bottom:${width<390?0:34}px}`\u001b[39m})\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m open(page)\u001b[33m;\u001b[39m\n \u001b[90m  8 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mscreenshot({path\u001b[33m:\u001b[39mpath\u001b[33m.\u001b[39mjoin(shots\u001b[33m,\u001b[39m\u001b[32m`${width}-${language}-idle.png`\u001b[39m)})\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m  9 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'voice.start'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'voice.stop'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39m(window \u001b[36mas\u001b[39m any)\u001b[33m.\u001b[39madvanceVoice(\u001b[35m24\u001b[39m))\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'voice.time'\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(\u001b[32m'00:24'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 10 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mscreenshot({path\u001b[33m:\u001b[39mpath\u001b[33m.\u001b[39mjoin(shots\u001b[33m,\u001b[39m\u001b[32m`${width}-${language}-recording.png`\u001b[39m)})\u001b[33m;\u001b[39m\n \u001b[90m 11 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'voice.primary'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'voice.status'\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(language\u001b[33m===\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m?\u001b[39m\u001b[32m'Recording paused'\u001b[39m\u001b[33m:\u001b[39m\u001b[32m'หยุดบันทึกชั่วคราว'\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'voice.primary'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 12 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'voice.stop'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'voice.use'\u001b[39m))\u001b[33m.\u001b[39mtoBeEnabled()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mscreenshot({path\u001b[33m:\u001b[39mpath\u001b[33m.\u001b[39mjoin(shots\u001b[33m,\u001b[39m\u001b[32m`${width}-${language}-preview.png`\u001b[39m)})\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/voice-ui.spec.ts",
+                        "column": 93,
+                        "line": 9
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('voice.stop')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByTestId('voice.stop') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('voice.stop')\u001b[22m\n\n\n   7 |  await voiceFixture(page,width,language);await page.addStyleTag({content:`:root{--safe-top:${width<390?20:62}px;--safe-bottom:${width<390?0:34}px}`});await open(page);\n   8 |  await page.screenshot({path:path.join(shots,`${width}-${language}-idle.png`)});\n>  9 |  await page.getByTestId('voice.start').click();await expect(page.getByTestId('voice.stop')).toBeVisible();await page.evaluate(()=>(window as any).advanceVoice(24));await expect(page.getByTestId('voice.time')).toHaveText('00:24');\n     |                                                                                             ^\n  10 |  await page.screenshot({path:path.join(shots,`${width}-${language}-recording.png`)});\n  11 |  await page.getByTestId('voice.primary').click();await expect(page.getByTestId('voice.status')).toHaveText(language==='en'?'Recording paused':'หยุดบันทึกชั่วคราว');await page.getByTestId('voice.primary').click();\n  12 |  await page.getByTestId('voice.stop').click();await expect(page.getByTestId('voice.use')).toBeEnabled();await page.screenshot({path:path.join(shots,`${width}-${language}-preview.png`)});\n    at /Users/linqian/Documents/wemua/h5/tests/voice-ui.spec.ts:9:93"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-12T07:21:17.551Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/voice-ui-375-en-real-slice-ff9f6-d-selected-voice-publishing/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/voice-ui-375-en-real-slice-ff9f6-d-selected-voice-publishing/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/voice-ui.spec.ts",
+                    "column": 93,
+                    "line": 9
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "869ca9dd7bdac2c6dac1-6e96e73f8f44dbd04d0f",
+          "file": "voice-ui.spec.ts",
+          "line": 6,
+          "column": 72
+        },
+        {
+          "title": "375 th real-slice recorder states and selected voice publishing",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 5933,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('voice.stop')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByTestId('voice.stop') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('voice.stop')\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('voice.stop')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByTestId('voice.stop') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('voice.stop')\u001b[22m\n\n    at /Users/linqian/Documents/wemua/h5/tests/voice-ui.spec.ts:9:93",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/voice-ui.spec.ts",
+                      "column": 93,
+                      "line": 9
+                    },
+                    "snippet": " \u001b[90m  7 |\u001b[39m  \u001b[36mawait\u001b[39m voiceFixture(page\u001b[33m,\u001b[39mwidth\u001b[33m,\u001b[39mlanguage)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39maddStyleTag({content\u001b[33m:\u001b[39m\u001b[32m`:root{--safe-top:${width<390?20:62}px;--safe-bottom:${width<390?0:34}px}`\u001b[39m})\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m open(page)\u001b[33m;\u001b[39m\n \u001b[90m  8 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mscreenshot({path\u001b[33m:\u001b[39mpath\u001b[33m.\u001b[39mjoin(shots\u001b[33m,\u001b[39m\u001b[32m`${width}-${language}-idle.png`\u001b[39m)})\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m  9 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'voice.start'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'voice.stop'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39m(window \u001b[36mas\u001b[39m any)\u001b[33m.\u001b[39madvanceVoice(\u001b[35m24\u001b[39m))\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'voice.time'\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(\u001b[32m'00:24'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 10 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mscreenshot({path\u001b[33m:\u001b[39mpath\u001b[33m.\u001b[39mjoin(shots\u001b[33m,\u001b[39m\u001b[32m`${width}-${language}-recording.png`\u001b[39m)})\u001b[33m;\u001b[39m\n \u001b[90m 11 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'voice.primary'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'voice.status'\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(language\u001b[33m===\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m?\u001b[39m\u001b[32m'Recording paused'\u001b[39m\u001b[33m:\u001b[39m\u001b[32m'หยุดบันทึกชั่วคราว'\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'voice.primary'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 12 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'voice.stop'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'voice.use'\u001b[39m))\u001b[33m.\u001b[39mtoBeEnabled()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mscreenshot({path\u001b[33m:\u001b[39mpath\u001b[33m.\u001b[39mjoin(shots\u001b[33m,\u001b[39m\u001b[32m`${width}-${language}-preview.png`\u001b[39m)})\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/voice-ui.spec.ts",
+                        "column": 93,
+                        "line": 9
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('voice.stop')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByTestId('voice.stop') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('voice.stop')\u001b[22m\n\n\n   7 |  await voiceFixture(page,width,language);await page.addStyleTag({content:`:root{--safe-top:${width<390?20:62}px;--safe-bottom:${width<390?0:34}px}`});await open(page);\n   8 |  await page.screenshot({path:path.join(shots,`${width}-${language}-idle.png`)});\n>  9 |  await page.getByTestId('voice.start').click();await expect(page.getByTestId('voice.stop')).toBeVisible();await page.evaluate(()=>(window as any).advanceVoice(24));await expect(page.getByTestId('voice.time')).toHaveText('00:24');\n     |                                                                                             ^\n  10 |  await page.screenshot({path:path.join(shots,`${width}-${language}-recording.png`)});\n  11 |  await page.getByTestId('voice.primary').click();await expect(page.getByTestId('voice.status')).toHaveText(language==='en'?'Recording paused':'หยุดบันทึกชั่วคราว');await page.getByTestId('voice.primary').click();\n  12 |  await page.getByTestId('voice.stop').click();await expect(page.getByTestId('voice.use')).toBeEnabled();await page.screenshot({path:path.join(shots,`${width}-${language}-preview.png`)});\n    at /Users/linqian/Documents/wemua/h5/tests/voice-ui.spec.ts:9:93"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-12T07:21:24.271Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/voice-ui-375-th-real-slice-b73b3-d-selected-voice-publishing/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/voice-ui-375-th-real-slice-b73b3-d-selected-voice-publishing/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/voice-ui.spec.ts",
+                    "column": 93,
+                    "line": 9
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "869ca9dd7bdac2c6dac1-28c5c2e944f25b1055f1",
+          "file": "voice-ui.spec.ts",
+          "line": 6,
+          "column": 72
+        },
+        {
+          "title": "390 en real-slice recorder states and selected voice publishing",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 5675,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('voice.stop')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByTestId('voice.stop') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('voice.stop')\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('voice.stop')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByTestId('voice.stop') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('voice.stop')\u001b[22m\n\n    at /Users/linqian/Documents/wemua/h5/tests/voice-ui.spec.ts:9:93",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/voice-ui.spec.ts",
+                      "column": 93,
+                      "line": 9
+                    },
+                    "snippet": " \u001b[90m  7 |\u001b[39m  \u001b[36mawait\u001b[39m voiceFixture(page\u001b[33m,\u001b[39mwidth\u001b[33m,\u001b[39mlanguage)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39maddStyleTag({content\u001b[33m:\u001b[39m\u001b[32m`:root{--safe-top:${width<390?20:62}px;--safe-bottom:${width<390?0:34}px}`\u001b[39m})\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m open(page)\u001b[33m;\u001b[39m\n \u001b[90m  8 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mscreenshot({path\u001b[33m:\u001b[39mpath\u001b[33m.\u001b[39mjoin(shots\u001b[33m,\u001b[39m\u001b[32m`${width}-${language}-idle.png`\u001b[39m)})\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m  9 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'voice.start'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'voice.stop'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39m(window \u001b[36mas\u001b[39m any)\u001b[33m.\u001b[39madvanceVoice(\u001b[35m24\u001b[39m))\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'voice.time'\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(\u001b[32m'00:24'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 10 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mscreenshot({path\u001b[33m:\u001b[39mpath\u001b[33m.\u001b[39mjoin(shots\u001b[33m,\u001b[39m\u001b[32m`${width}-${language}-recording.png`\u001b[39m)})\u001b[33m;\u001b[39m\n \u001b[90m 11 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'voice.primary'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'voice.status'\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(language\u001b[33m===\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m?\u001b[39m\u001b[32m'Recording paused'\u001b[39m\u001b[33m:\u001b[39m\u001b[32m'หยุดบันทึกชั่วคราว'\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'voice.primary'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 12 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'voice.stop'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'voice.use'\u001b[39m))\u001b[33m.\u001b[39mtoBeEnabled()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mscreenshot({path\u001b[33m:\u001b[39mpath\u001b[33m.\u001b[39mjoin(shots\u001b[33m,\u001b[39m\u001b[32m`${width}-${language}-preview.png`\u001b[39m)})\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/voice-ui.spec.ts",
+                        "column": 93,
+                        "line": 9
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('voice.stop')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByTestId('voice.stop') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('voice.stop')\u001b[22m\n\n\n   7 |  await voiceFixture(page,width,language);await page.addStyleTag({content:`:root{--safe-top:${width<390?20:62}px;--safe-bottom:${width<390?0:34}px}`});await open(page);\n   8 |  await page.screenshot({path:path.join(shots,`${width}-${language}-idle.png`)});\n>  9 |  await page.getByTestId('voice.start').click();await expect(page.getByTestId('voice.stop')).toBeVisible();await page.evaluate(()=>(window as any).advanceVoice(24));await expect(page.getByTestId('voice.time')).toHaveText('00:24');\n     |                                                                                             ^\n  10 |  await page.screenshot({path:path.join(shots,`${width}-${language}-recording.png`)});\n  11 |  await page.getByTestId('voice.primary').click();await expect(page.getByTestId('voice.status')).toHaveText(language==='en'?'Recording paused':'หยุดบันทึกชั่วคราว');await page.getByTestId('voice.primary').click();\n  12 |  await page.getByTestId('voice.stop').click();await expect(page.getByTestId('voice.use')).toBeEnabled();await page.screenshot({path:path.join(shots,`${width}-${language}-preview.png`)});\n    at /Users/linqian/Documents/wemua/h5/tests/voice-ui.spec.ts:9:93"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-12T07:21:30.713Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/voice-ui-390-en-real-slice-b717b-d-selected-voice-publishing/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/voice-ui-390-en-real-slice-b717b-d-selected-voice-publishing/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/voice-ui.spec.ts",
+                    "column": 93,
+                    "line": 9
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "869ca9dd7bdac2c6dac1-cfaeef3deebeb6716ba4",
+          "file": "voice-ui.spec.ts",
+          "line": 6,
+          "column": 72
+        },
+        {
+          "title": "390 th real-slice recorder states and selected voice publishing",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 5931,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('voice.stop')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByTestId('voice.stop') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('voice.stop')\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('voice.stop')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByTestId('voice.stop') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('voice.stop')\u001b[22m\n\n    at /Users/linqian/Documents/wemua/h5/tests/voice-ui.spec.ts:9:93",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/voice-ui.spec.ts",
+                      "column": 93,
+                      "line": 9
+                    },
+                    "snippet": " \u001b[90m  7 |\u001b[39m  \u001b[36mawait\u001b[39m voiceFixture(page\u001b[33m,\u001b[39mwidth\u001b[33m,\u001b[39mlanguage)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39maddStyleTag({content\u001b[33m:\u001b[39m\u001b[32m`:root{--safe-top:${width<390?20:62}px;--safe-bottom:${width<390?0:34}px}`\u001b[39m})\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m open(page)\u001b[33m;\u001b[39m\n \u001b[90m  8 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mscreenshot({path\u001b[33m:\u001b[39mpath\u001b[33m.\u001b[39mjoin(shots\u001b[33m,\u001b[39m\u001b[32m`${width}-${language}-idle.png`\u001b[39m)})\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m  9 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'voice.start'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'voice.stop'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39m(window \u001b[36mas\u001b[39m any)\u001b[33m.\u001b[39madvanceVoice(\u001b[35m24\u001b[39m))\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'voice.time'\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(\u001b[32m'00:24'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 10 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mscreenshot({path\u001b[33m:\u001b[39mpath\u001b[33m.\u001b[39mjoin(shots\u001b[33m,\u001b[39m\u001b[32m`${width}-${language}-recording.png`\u001b[39m)})\u001b[33m;\u001b[39m\n \u001b[90m 11 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'voice.primary'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'voice.status'\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(language\u001b[33m===\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m?\u001b[39m\u001b[32m'Recording paused'\u001b[39m\u001b[33m:\u001b[39m\u001b[32m'หยุดบันทึกชั่วคราว'\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'voice.primary'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 12 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'voice.stop'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'voice.use'\u001b[39m))\u001b[33m.\u001b[39mtoBeEnabled()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mscreenshot({path\u001b[33m:\u001b[39mpath\u001b[33m.\u001b[39mjoin(shots\u001b[33m,\u001b[39m\u001b[32m`${width}-${language}-preview.png`\u001b[39m)})\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/voice-ui.spec.ts",
+                        "column": 93,
+                        "line": 9
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('voice.stop')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByTestId('voice.stop') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('voice.stop')\u001b[22m\n\n\n   7 |  await voiceFixture(page,width,language);await page.addStyleTag({content:`:root{--safe-top:${width<390?20:62}px;--safe-bottom:${width<390?0:34}px}`});await open(page);\n   8 |  await page.screenshot({path:path.join(shots,`${width}-${language}-idle.png`)});\n>  9 |  await page.getByTestId('voice.start').click();await expect(page.getByTestId('voice.stop')).toBeVisible();await page.evaluate(()=>(window as any).advanceVoice(24));await expect(page.getByTestId('voice.time')).toHaveText('00:24');\n     |                                                                                             ^\n  10 |  await page.screenshot({path:path.join(shots,`${width}-${language}-recording.png`)});\n  11 |  await page.getByTestId('voice.primary').click();await expect(page.getByTestId('voice.status')).toHaveText(language==='en'?'Recording paused':'หยุดบันทึกชั่วคราว');await page.getByTestId('voice.primary').click();\n  12 |  await page.getByTestId('voice.stop').click();await expect(page.getByTestId('voice.use')).toBeEnabled();await page.screenshot({path:path.join(shots,`${width}-${language}-preview.png`)});\n    at /Users/linqian/Documents/wemua/h5/tests/voice-ui.spec.ts:9:93"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-12T07:21:36.823Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/voice-ui-390-th-real-slice-65842-d-selected-voice-publishing/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/voice-ui-390-th-real-slice-65842-d-selected-voice-publishing/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/voice-ui.spec.ts",
+                    "column": 93,
+                    "line": 9
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "869ca9dd7bdac2c6dac1-f447763283a384f0b35c",
+          "file": "voice-ui.spec.ts",
+          "line": 6,
+          "column": 72
+        },
+        {
+          "title": "430 en real-slice recorder states and selected voice publishing",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 6,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 5811,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('voice.stop')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByTestId('voice.stop') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('voice.stop')\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('voice.stop')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByTestId('voice.stop') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('voice.stop')\u001b[22m\n\n    at /Users/linqian/Documents/wemua/h5/tests/voice-ui.spec.ts:9:93",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/voice-ui.spec.ts",
+                      "column": 93,
+                      "line": 9
+                    },
+                    "snippet": " \u001b[90m  7 |\u001b[39m  \u001b[36mawait\u001b[39m voiceFixture(page\u001b[33m,\u001b[39mwidth\u001b[33m,\u001b[39mlanguage)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39maddStyleTag({content\u001b[33m:\u001b[39m\u001b[32m`:root{--safe-top:${width<390?20:62}px;--safe-bottom:${width<390?0:34}px}`\u001b[39m})\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m open(page)\u001b[33m;\u001b[39m\n \u001b[90m  8 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mscreenshot({path\u001b[33m:\u001b[39mpath\u001b[33m.\u001b[39mjoin(shots\u001b[33m,\u001b[39m\u001b[32m`${width}-${language}-idle.png`\u001b[39m)})\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m  9 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'voice.start'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'voice.stop'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39m(window \u001b[36mas\u001b[39m any)\u001b[33m.\u001b[39madvanceVoice(\u001b[35m24\u001b[39m))\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'voice.time'\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(\u001b[32m'00:24'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 10 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mscreenshot({path\u001b[33m:\u001b[39mpath\u001b[33m.\u001b[39mjoin(shots\u001b[33m,\u001b[39m\u001b[32m`${width}-${language}-recording.png`\u001b[39m)})\u001b[33m;\u001b[39m\n \u001b[90m 11 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'voice.primary'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'voice.status'\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(language\u001b[33m===\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m?\u001b[39m\u001b[32m'Recording paused'\u001b[39m\u001b[33m:\u001b[39m\u001b[32m'หยุดบันทึกชั่วคราว'\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'voice.primary'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 12 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'voice.stop'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'voice.use'\u001b[39m))\u001b[33m.\u001b[39mtoBeEnabled()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mscreenshot({path\u001b[33m:\u001b[39mpath\u001b[33m.\u001b[39mjoin(shots\u001b[33m,\u001b[39m\u001b[32m`${width}-${language}-preview.png`\u001b[39m)})\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/voice-ui.spec.ts",
+                        "column": 93,
+                        "line": 9
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('voice.stop')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByTestId('voice.stop') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('voice.stop')\u001b[22m\n\n\n   7 |  await voiceFixture(page,width,language);await page.addStyleTag({content:`:root{--safe-top:${width<390?20:62}px;--safe-bottom:${width<390?0:34}px}`});await open(page);\n   8 |  await page.screenshot({path:path.join(shots,`${width}-${language}-idle.png`)});\n>  9 |  await page.getByTestId('voice.start').click();await expect(page.getByTestId('voice.stop')).toBeVisible();await page.evaluate(()=>(window as any).advanceVoice(24));await expect(page.getByTestId('voice.time')).toHaveText('00:24');\n     |                                                                                             ^\n  10 |  await page.screenshot({path:path.join(shots,`${width}-${language}-recording.png`)});\n  11 |  await page.getByTestId('voice.primary').click();await expect(page.getByTestId('voice.status')).toHaveText(language==='en'?'Recording paused':'หยุดบันทึกชั่วคราว');await page.getByTestId('voice.primary').click();\n  12 |  await page.getByTestId('voice.stop').click();await expect(page.getByTestId('voice.use')).toBeEnabled();await page.screenshot({path:path.join(shots,`${width}-${language}-preview.png`)});\n    at /Users/linqian/Documents/wemua/h5/tests/voice-ui.spec.ts:9:93"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-12T07:21:43.255Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/voice-ui-430-en-real-slice-08819-d-selected-voice-publishing/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/voice-ui-430-en-real-slice-08819-d-selected-voice-publishing/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/voice-ui.spec.ts",
+                    "column": 93,
+                    "line": 9
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "869ca9dd7bdac2c6dac1-209ed8e1c4430a6ba7c9",
+          "file": "voice-ui.spec.ts",
+          "line": 6,
+          "column": 72
+        },
+        {
+          "title": "430 th real-slice recorder states and selected voice publishing",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 7,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 6243,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('voice.stop')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByTestId('voice.stop') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('voice.stop')\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('voice.stop')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByTestId('voice.stop') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('voice.stop')\u001b[22m\n\n    at /Users/linqian/Documents/wemua/h5/tests/voice-ui.spec.ts:9:93",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/voice-ui.spec.ts",
+                      "column": 93,
+                      "line": 9
+                    },
+                    "snippet": " \u001b[90m  7 |\u001b[39m  \u001b[36mawait\u001b[39m voiceFixture(page\u001b[33m,\u001b[39mwidth\u001b[33m,\u001b[39mlanguage)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39maddStyleTag({content\u001b[33m:\u001b[39m\u001b[32m`:root{--safe-top:${width<390?20:62}px;--safe-bottom:${width<390?0:34}px}`\u001b[39m})\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m open(page)\u001b[33m;\u001b[39m\n \u001b[90m  8 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mscreenshot({path\u001b[33m:\u001b[39mpath\u001b[33m.\u001b[39mjoin(shots\u001b[33m,\u001b[39m\u001b[32m`${width}-${language}-idle.png`\u001b[39m)})\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m  9 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'voice.start'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'voice.stop'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39m(window \u001b[36mas\u001b[39m any)\u001b[33m.\u001b[39madvanceVoice(\u001b[35m24\u001b[39m))\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'voice.time'\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(\u001b[32m'00:24'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 10 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mscreenshot({path\u001b[33m:\u001b[39mpath\u001b[33m.\u001b[39mjoin(shots\u001b[33m,\u001b[39m\u001b[32m`${width}-${language}-recording.png`\u001b[39m)})\u001b[33m;\u001b[39m\n \u001b[90m 11 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'voice.primary'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'voice.status'\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(language\u001b[33m===\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m?\u001b[39m\u001b[32m'Recording paused'\u001b[39m\u001b[33m:\u001b[39m\u001b[32m'หยุดบันทึกชั่วคราว'\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'voice.primary'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 12 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'voice.stop'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'voice.use'\u001b[39m))\u001b[33m.\u001b[39mtoBeEnabled()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mscreenshot({path\u001b[33m:\u001b[39mpath\u001b[33m.\u001b[39mjoin(shots\u001b[33m,\u001b[39m\u001b[32m`${width}-${language}-preview.png`\u001b[39m)})\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/voice-ui.spec.ts",
+                        "column": 93,
+                        "line": 9
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('voice.stop')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByTestId('voice.stop') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('voice.stop')\u001b[22m\n\n\n   7 |  await voiceFixture(page,width,language);await page.addStyleTag({content:`:root{--safe-top:${width<390?20:62}px;--safe-bottom:${width<390?0:34}px}`});await open(page);\n   8 |  await page.screenshot({path:path.join(shots,`${width}-${language}-idle.png`)});\n>  9 |  await page.getByTestId('voice.start').click();await expect(page.getByTestId('voice.stop')).toBeVisible();await page.evaluate(()=>(window as any).advanceVoice(24));await expect(page.getByTestId('voice.time')).toHaveText('00:24');\n     |                                                                                             ^\n  10 |  await page.screenshot({path:path.join(shots,`${width}-${language}-recording.png`)});\n  11 |  await page.getByTestId('voice.primary').click();await expect(page.getByTestId('voice.status')).toHaveText(language==='en'?'Recording paused':'หยุดบันทึกชั่วคราว');await page.getByTestId('voice.primary').click();\n  12 |  await page.getByTestId('voice.stop').click();await expect(page.getByTestId('voice.use')).toBeEnabled();await page.screenshot({path:path.join(shots,`${width}-${language}-preview.png`)});\n    at /Users/linqian/Documents/wemua/h5/tests/voice-ui.spec.ts:9:93"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-12T07:21:49.580Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/voice-ui-430-th-real-slice-83bb5-d-selected-voice-publishing/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/voice-ui-430-th-real-slice-83bb5-d-selected-voice-publishing/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/voice-ui.spec.ts",
+                    "column": 93,
+                    "line": 9
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "869ca9dd7bdac2c6dac1-fd1294a1d3cf61c33a49",
+          "file": "voice-ui.spec.ts",
+          "line": 6,
+          "column": 72
+        },
+        {
+          "title": "ready-file write failure retains completion for retry and acknowledges only after saving",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 8,
+                  "parallelIndex": 0,
+                  "status": "timedOut",
+                  "duration": 30353,
+                  "error": {
+                    "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
+                    "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                    },
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/voice-ui.spec.ts",
+                        "column": 187,
+                        "line": 19
+                      },
+                      "message": "Error: locator.click: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByTestId('voice.stop')\u001b[22m\n\n\n  17 | });\n  18 | test('ready-file write failure retains completion for retry and acknowledges only after saving',async({page})=>{\n> 19 |  await voiceFixture(page);await open(page);await page.getByTestId('voice.start').click();await page.evaluate(()=>(window as any).failVoiceSave=true);await page.getByTestId('voice.stop').click();await expect(page.getByTestId('voice.retry')).toBeVisible();\n     |                                                                                                                                                                                           ^\n  20 |  expect(await page.evaluate(()=>(window as any).voiceAcks)).toBe(0);await page.evaluate(()=>(window as any).failVoiceSave=false);await page.getByTestId('voice.retry').click();await expect(page.getByTestId('voice.use')).toBeEnabled();expect(await page.evaluate(()=>(window as any).voiceStarts)).toBe(1);expect(await page.evaluate(()=>(window as any).voiceAcks)).toBe(1);\n  21 | });\n  22 | test('permission refusal is actionable and returns without losing the original moment',async({page})=>{\n    at /Users/linqian/Documents/wemua/h5/tests/voice-ui.spec.ts:19:187"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-12T07:21:57.178Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/voice-ui-ready-file-write--55a77-nowledges-only-after-saving/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/voice-ui-ready-file-write--55a77-nowledges-only-after-saving/trace.zip"
+                    }
+                  ]
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "869ca9dd7bdac2c6dac1-4155d3e9159ef88da92b",
+          "file": "voice-ui.spec.ts",
+          "line": 18,
+          "column": 1
+        },
+        {
+          "title": "permission refusal is actionable and returns without losing the original moment",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 9,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 7252,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('voice.retry')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByTestId('voice.retry') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('voice.retry')\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('voice.retry')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByTestId('voice.retry') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('voice.retry')\u001b[22m\n\n    at /Users/linqian/Documents/wemua/h5/tests/voice-ui.spec.ts:23:340",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/voice-ui.spec.ts",
+                      "column": 340,
+                      "line": 23
+                    },
+                    "snippet": " \u001b[90m 21 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 22 |\u001b[39m test(\u001b[32m'permission refusal is actionable and returns without losing the original moment'\u001b[39m\u001b[33m,\u001b[39m\u001b[36masync\u001b[39m({page})\u001b[33m=>\u001b[39m{\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 23 |\u001b[39m  \u001b[36mawait\u001b[39m voiceFixture(page)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'main.compose'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'publish.body'\u001b[39m)\u001b[33m.\u001b[39mfill(\u001b[32m'Kept words'\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'publish.voice'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39m(window \u001b[36mas\u001b[39m any)\u001b[33m.\u001b[39mvoicePermissionDenied\u001b[33m=\u001b[39m\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'voice.start'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'voice.retry'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'navigation.back'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'publish.body'\u001b[39m))\u001b[33m.\u001b[39mtoHaveValue(\u001b[32m'Kept words'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                                                                                                                                                                                                                                                                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 24 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 25 |\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/voice-ui.spec.ts",
+                        "column": 340,
+                        "line": 23
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('voice.retry')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByTestId('voice.retry') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('voice.retry')\u001b[22m\n\n\n  21 | });\n  22 | test('permission refusal is actionable and returns without losing the original moment',async({page})=>{\n> 23 |  await voiceFixture(page);await page.getByTestId('main.compose').click();await page.getByTestId('publish.body').fill('Kept words');await page.getByTestId('publish.voice').click();await page.evaluate(()=>(window as any).voicePermissionDenied=true);await page.getByTestId('voice.start').click();await expect(page.getByTestId('voice.retry')).toBeVisible();await page.getByTestId('navigation.back').click();await expect(page.getByTestId('publish.body')).toHaveValue('Kept words');\n     |                                                                                                                                                                                                                                                                                                                                                    ^\n  24 | });\n  25 |\n    at /Users/linqian/Documents/wemua/h5/tests/voice-ui.spec.ts:23:340"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-12T07:22:30.031Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/voice-ui-permission-refusa-12be2--losing-the-original-moment/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/voice-ui-permission-refusa-12be2--losing-the-original-moment/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/voice-ui.spec.ts",
+                    "column": 340,
+                    "line": 23
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "869ca9dd7bdac2c6dac1-5cee7bbeb4951df6abfe",
+          "file": "voice-ui.spec.ts",
+          "line": 22,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-11-12T07:20:57.844Z",
+    "duration": 101104.05099999999,
+    "expected": 0,
+    "skipped": 0,
+    "unexpected": 10,
+    "flaky": 0
+  }
+}

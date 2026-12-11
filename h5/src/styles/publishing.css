@@ -1,0 +1,507 @@
+/* P3-A: measured 375pt Lanhu artboard, flexible width and independent keyboard scroll. */
+.compose-page {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  padding: var(--safe-top) max(20px, var(--safe-right))
+    max(12px, var(--safe-bottom)) max(20px, var(--safe-left));
+  background: linear-gradient(180deg, #211839 0%, #101017 32%, #101017 100%);
+}
+.compose-page > .page-header {
+  flex: none;
+  min-height: 44px;
+  padding-top: 0;
+  margin-inline: -5px;
+}
+.compose-scroll {
+  flex: 1;
+  min-height: 0;
+  /* Preserve the designed -5px media-card offset, plus its 4px focus outline. */
+  margin-inline: -9px;
+  padding-inline: 9px;
+  overflow-y: auto;
+  overflow-x: hidden;
+  overscroll-behavior-y: contain;
+  scroll-padding: 20px 0 30px;
+  scrollbar-width: none;
+  padding-bottom: 24px;
+}
+.compose-identity {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 13px;
+  margin-bottom: 24px;
+  min-height: 44px;
+}
+.compose-identity > img {
+  width: 44px;
+  height: 44px;
+  flex: none;
+  border-radius: 50%;
+}
+.compose-identity strong {
+  font-size: 14px;
+  line-height: 21px;
+}
+.compose-identity p {
+  font-size: 10px;
+  line-height: 15px;
+  color: var(--secondary);
+  margin-top: 4px;
+}
+.compose-writing {
+  border-radius: 25px;
+  background: var(--field);
+  min-height: 250px;
+  overflow: hidden;
+}
+.compose-writing textarea {
+  border-radius: 25px;
+  min-height: 250px;
+  padding: 18px;
+  font-size: 14px;
+  line-height: 21px;
+  resize: none;
+  display: block;
+}
+.compose-writing textarea::placeholder {
+  color: var(--secondary);
+  opacity: 1;
+}
+.compose-writing:has(.compose-poll-preview) textarea {
+  min-height: 100px;
+  height: 100px;
+}
+.compose-counter {
+  text-align: end;
+  color: var(--secondary);
+  font-size: 10px;
+  line-height: 15px;
+  height: 0;
+  margin: 0;
+  position: relative;
+  top: -20px;
+  padding-right: 12px;
+}
+.compose-context-title,
+.compose-expression-title {
+  font-size: 14px;
+  line-height: 21px;
+  margin: 20px 0 15px;
+}
+.compose-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.compose-chips .touch-button {
+  border-radius: 30px;
+  padding: 6px 19px;
+  min-height: 34px;
+  font-size: 12px;
+  line-height: 18px;
+  font-weight: 600;
+}
+.compose-mood {
+  background: #2b2741;
+  color: #b09aff;
+  min-width: 99px;
+}
+.compose-topic {
+  background: var(--field);
+  color: var(--secondary);
+}
+.compose-expression-title {
+  margin-top: 20px;
+  margin-bottom: 21px;
+}
+.compose-media {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 11px;
+  margin-inline: -5px 12px;
+}
+.compose-media .touch-button {
+  border: 1.5px solid #363444;
+  border-radius: 21px;
+  min-height: 84px;
+  flex-direction: column;
+  gap: 12px;
+  background: var(--field);
+  font-size: 13px;
+  line-height: 20px;
+  padding: 14px 4px 10px;
+}
+.compose-media img {
+  width: 24px;
+  height: 24px;
+  flex: none;
+}
+.compose-media .touch-button:first-child img {
+  width: 19px;
+  height: 19px;
+  margin-block: 2.5px;
+}
+.compose-footer {
+  flex: none;
+  padding: 10px 2px 11px;
+  background: #101017;
+}
+.compose-footer > .primary {
+  width: 100%;
+  min-height: 54px;
+  margin: 0;
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 700;
+}
+.compose-save-status {
+  color: var(--secondary);
+  font-size: 10px;
+  text-align: center;
+}
+.compose-subtitle {
+  font-size: 24px;
+  line-height: 36px;
+  margin-top: 22px;
+}
+.compose-subdetail {
+  color: var(--secondary);
+  font-size: 12px;
+  line-height: 18px;
+  margin-top: 6px;
+}
+.compose-poll-form {
+  margin-top: 27px;
+}
+.compose-poll-form label {
+  display: block;
+  font-size: 14px;
+  line-height: 21px;
+  margin-bottom: 8px;
+}
+.compose-poll-form textarea {
+  min-height: 90px;
+  resize: none;
+  padding: 16px;
+  font-size: 13px;
+  line-height: 20px;
+}
+.compose-poll-form input {
+  font-size: 13px;
+  border-radius: 15px;
+}
+.compose-poll-form small {
+  display: block;
+  text-align: end;
+  font-size: 10px;
+  color: var(--secondary);
+  height: 0;
+  margin: 0;
+  position: relative;
+  top: 4px;
+}
+.compose-poll-preview {
+  margin: 0 18px 14px;
+  padding: 13px;
+  background: #2b2741;
+  border: 1px solid #393347;
+  border-radius: 15px;
+}
+.compose-poll-preview > strong {
+  font-size: 12px;
+  line-height: 18px;
+  display: block;
+  margin-bottom: 10px;
+  white-space: pre-wrap;
+}
+.compose-poll-preview > div {
+  padding: 10px 9px;
+  border-radius: 11px;
+  background: #22222d;
+  margin-top: 6px;
+  font-size: 11px;
+  white-space: pre-wrap;
+}
+.compose-poll-preview > div > span {
+  color: #b09aff;
+  margin-right: 10px;
+  font-weight: 700;
+}
+.compose-poll-preview > p {
+  font-size: 9px;
+  color: var(--secondary);
+  margin-top: 12px;
+}
+.compose-poll-preview > .touch-button {
+  color: var(--purple);
+  font-size: 11px;
+  padding: 0;
+  min-height: 44px;
+}
+.compose-topic-search {
+  position: relative;
+  margin: 23px 0 25px;
+}
+.compose-topic-search > img {
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  left: 13px;
+  top: 15px;
+  pointer-events: none;
+}
+.compose-topic-search > input {
+  height: 50px;
+  padding-left: 42px;
+  font-size: 12px;
+  border-radius: 15px;
+}
+.compose-topics {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.compose-topics > .touch-button {
+  text-align: start;
+  justify-content: flex-start;
+  gap: 14px;
+  border-radius: 15px;
+  min-height: 64px;
+  background: #22222d;
+  border: 1px solid #363444;
+  padding: 12px 16px;
+  font-size: 13px;
+  font-weight: 600;
+}
+.compose-topics > .touch-button.selected {
+  border-color: #aa94ff;
+  background: #2b2741;
+}
+.compose-topics img {
+  width: 19px;
+  height: 32px;
+  flex: none;
+}
+.compose-topics span {
+  flex: 1;
+}
+.compose-topics .topic-tick {
+  width: 12px;
+  height: 9px;
+}
+.compose-topic-footnote {
+  text-align: center;
+  color: var(--secondary);
+  font-size: 11px;
+  line-height: 17px;
+  margin-top: 22px;
+}
+.publish-success {
+  text-align: center;
+}
+.publish-success > img {
+  width: 192px;
+  height: 192px;
+  margin: 79px auto 43px;
+  display: block;
+}
+.publish-success > h2 {
+  font-size: 26px;
+  line-height: 39px;
+  font-weight: 700;
+}
+.publish-success > p {
+  color: var(--secondary);
+  font-size: 12px;
+  line-height: 21px;
+  margin-top: 32px;
+  white-space: pre-line;
+}
+.compose-dialog {
+  max-height: calc(100% - var(--safe-top) - var(--safe-bottom) - 20px);
+  overflow-y: auto;
+}
+.compose-dialog > .touch-button {
+  width: 100%;
+  margin-top: 8px;
+}
+.compose-dialog h2 {
+  font-size: 20px;
+}
+.compose-dialog .weather-grid {
+  margin-top: 15px;
+  gap: 10px;
+}
+.compose-dialog .weather-option {
+  min-height: 140px;
+}
+.compose-page input:focus,
+.compose-page textarea:focus {
+  outline: 1.5px solid var(--purple);
+  outline-offset: -1.5px;
+  caret-color: var(--purple);
+}
+.compose-page .touch-button:focus-visible {
+  outline: 2px solid var(--purple);
+  outline-offset: 2px;
+}
+:root[data-keyboard="true"] .compose-page {
+  padding-bottom: 8px;
+}
+:root[data-keyboard="true"] .compose-footer {
+  padding-block: 6px 0;
+}
+:root[data-keyboard="true"] .publish-success > img {
+  margin-top: 20px;
+}
+
+.compose-stage-topic .compose-subtitle {
+  font-size: 14px;
+  line-height: 21px;
+  margin-top: 20px;
+}
+.compose-stage-topic .compose-subdetail {
+  margin-top: 4px;
+}
+.compose-topic-search {
+  margin-top: 23px;
+  margin-bottom: 15px;
+}
+.compose-topic-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 18px;
+  min-height: 21px;
+}
+.compose-topic-heading h3 {
+  font-size: 14px;
+  line-height: 21px;
+}
+.compose-topic-heading > span {
+  font-size: 11px;
+  color: var(--purple);
+}
+.compose-topics {
+  gap: 10px;
+}
+.compose-topics .topic-plus {
+  width: 14px;
+  height: 18px;
+}
+.compose-poll-form {
+  margin-top: 20px;
+}
+.compose-poll-form label:not(:first-child) {
+  margin-top: 20px;
+}
+.compose-poll-form input,
+.compose-poll-form textarea {
+  border: 1px solid #393347;
+  border-radius: 16px;
+}
+.compose-poll-form textarea {
+  padding-top: 31px;
+  padding-bottom: 31px;
+}
+.compose-poll-note {
+  background: var(--field);
+  border-radius: 19px;
+  padding: 16px;
+  margin-top: 20px;
+  min-height: 82px;
+}
+.compose-poll-note > strong {
+  font-size: 13px;
+  line-height: 20px;
+  font-weight: 600;
+}
+.compose-poll-note > p {
+  font-size: 10px;
+  line-height: 15px;
+  color: var(--secondary);
+  margin-top: 5px;
+}
+
+.compose-writing:has(.compose-poll-preview) {
+  height: 250px;
+  display: flex;
+  flex-direction: column;
+}
+.compose-writing:has(.compose-poll-preview) textarea {
+  min-height: 75px;
+  height: 75px;
+  flex: 0 0 75px;
+  padding-bottom: 18px;
+}
+.compose-poll-preview {
+  margin: 0 18px 24px;
+  padding: 15px 16px;
+  min-height: 0;
+  height: 150px;
+  flex: 0 0 150px;
+  overflow-y: auto;
+  border: 0;
+  border-radius: 20px;
+  background: #34323f;
+}
+.compose-poll-preview > strong {
+  font-size: 13px;
+  line-height: 20px;
+  font-weight: 600;
+  min-height: 40px;
+  margin-bottom: 0;
+}
+.compose-poll-preview > div {
+  padding: 0;
+  background: transparent;
+  border-radius: 0;
+  margin-top: 8px;
+  font-size: 11px;
+  line-height: 17px;
+}
+.compose-poll-preview > div > span {
+  color: var(--ink);
+  margin-right: 10px;
+  font-weight: 400;
+}
+.compose-poll-preview > p {
+  font-size: 10px;
+  line-height: 15px;
+  margin-top: 8px;
+}
+.compose-writing:not(:has(.compose-poll-preview)) textarea {
+  padding-bottom: 35px;
+}
+
+/* Exact available L61/L76 annotations; touch targets retain their container size. */
+.compose-page > .page-header h1 {padding-inline:54px}
+.compose-writing {box-shadow:0 8px 20px rgba(0,0,0,.3)}
+.compose-identity > img {border:1px solid rgba(54,52,68,1);background:rgba(41,38,63,1)}
+.compose-mood {background:rgba(41,38,63,1);color:rgba(175,156,255,1)}
+.compose-media .touch-button {min-height:82px;border-width:1px}
+.compose-media .touch-button:first-child img {width:17px;height:17px;margin-block:3.5px}
+
+/* L9 keeps the same 250pt writing container; photos scroll inside, never the app sideways. */
+.compose-writing:has(.compose-photo-strip) {height:250px;display:flex;flex-direction:column}
+.compose-writing:has(.compose-photo-strip) textarea {height:130px;min-height:130px;flex:0 0 130px}
+.compose-photo-strip {display:flex;gap:10px;height:107px;flex:0 0 107px;margin-bottom:13px;padding-inline:13px;overflow-x:auto;overflow-y:hidden;touch-action:pan-x;scroll-snap-type:x proximity;scrollbar-width:none}
+.compose-photo-strip .touch-button {touch-action:pan-x}
+.compose-photo-tile {position:relative;flex:0 0 107px;height:107px;scroll-snap-align:start}
+.compose-photo-tile .photo-preview {display:block;width:107px;height:107px;padding:0;border-radius:10px;overflow:hidden}
+.compose-photo-tile .photo-preview>img {display:block;width:100%;height:100%;object-fit:cover}
+.compose-photo-tile .photo-remove {position:absolute;right:0;top:0;width:44px;height:44px;padding:0;z-index:1}
+.compose-photo-tile .photo-remove>img {position:absolute;right:7px;top:7px;width:18px;height:18px}
+.candidate-photos {display:flex;overflow-x:auto;gap:10px;margin-top:16px;touch-action:pan-x}
+.candidate-photos>img {height:107px;width:107px;object-fit:cover;border-radius:10px;flex:none}
+.photo-management {max-height:45dvh;overflow-y:auto;margin-top:14px}
+.photo-management>div {display:flex;align-items:center;gap:6px;border-bottom:1px solid #363444;padding-block:8px}
+.photo-management img {width:44px;height:44px;border-radius:8px;object-fit:cover}
+.photo-management span {color:var(--secondary);flex:1}
+.photo-management .touch-button {min-height:44px;padding:6px}
+.photo-unavailable {display:flex;align-items:center;justify-content:center;min-height:44px;width:100%;max-width:100%;padding:8px;color:var(--secondary);font-size:11px;line-height:1.6;overflow-wrap:anywhere;background:var(--field)}
+.photo-viewer-retry {position:absolute;inset-inline:20px;bottom:calc(var(--safe-bottom) + 16px);text-align:center;background:var(--field);border-radius:16px;padding:12px}
+.image-viewer>.photo-unavailable {width:calc(100% - 40px)}

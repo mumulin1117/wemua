@@ -1,0 +1,257 @@
+{
+  "config": {
+    "argv": [
+      "/usr/local/bin/node",
+      "/Users/linqian/Documents/wemua/h5/node_modules/.bin/playwright",
+      "test",
+      "tests/moment-keyboard.spec.ts",
+      "-g",
+      "earlier write is pending",
+      "--output=../docs/verification/h2-moment-keyboard/editing/rapid-leave-before"
+    ],
+    "configFile": "/Users/linqian/Documents/wemua/h5/playwright.config.ts",
+    "rootDir": "/Users/linqian/Documents/wemua/h5/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/Users/linqian/Documents/wemua/docs/verification/h2-moment-keyboard/editing/rapid-leave-before",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "/Users/linqian/Documents/wemua/h5/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/Users/linqian/Documents/wemua/docs/verification/h2-moment-keyboard/editing/rapid-leave-before",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "",
+        "testDir": "/Users/linqian/Documents/wemua/h5/tests",
+        "snapshotDir": "/Users/linqian/Documents/wemua/h5/tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "browserName": "webkit",
+          "baseURL": "http://127.0.0.1:4173",
+          "trace": "retain-on-failure"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "test-results/results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.0",
+    "workers": 2,
+    "webServer": {
+      "command": "npm run preview",
+      "url": "http://127.0.0.1:4173",
+      "reuseExistingServer": false
+    }
+  },
+  "suites": [
+    {
+      "title": "moment-keyboard.spec.ts",
+      "file": "moment-keyboard.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "en: latest reply draft survives leaving while an earlier write is pending",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 6070,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveValue\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('moment.reply')\nExpected: \u001b[32m\"WemuaSky\u001b[7m3\u001b[27m\"\u001b[39m\nReceived: \u001b[31m\"WemuaSky\u001b[7m2\u001b[27m\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveValue\" getByTestId('moment.reply') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('moment.reply')\u001b[22m\n\u001b[2m    14 × locator resolved to <input id=\"reply-input\" data-testid=\"moment.reply\" placeholder=\"Write something kind…\"/>\u001b[22m\n\u001b[2m       - unexpected value \"WemuaSky2\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveValue\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('moment.reply')\nExpected: \u001b[32m\"WemuaSky\u001b[7m3\u001b[27m\"\u001b[39m\nReceived: \u001b[31m\"WemuaSky\u001b[7m2\u001b[27m\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveValue\" getByTestId('moment.reply') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('moment.reply')\u001b[22m\n\u001b[2m    14 × locator resolved to <input id=\"reply-input\" data-testid=\"moment.reply\" placeholder=\"Write something kind…\"/>\u001b[22m\n\u001b[2m       - unexpected value \"WemuaSky2\"\u001b[22m\n\n    at /Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts:188:25",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts",
+                      "column": 25,
+                      "line": 188
+                    },
+                    "snippet": " \u001b[90m 186 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m\"moment.open.\"\u001b[39m \u001b[33m+\u001b[39m demo\u001b[33m.\u001b[39mcommunity\u001b[33m.\u001b[39mposts[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mid)\u001b[33m.\u001b[39mfirst()\u001b[33m.\u001b[39mfocus()\u001b[33m;\u001b[39m\n \u001b[90m 187 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mkeyboard\u001b[33m.\u001b[39mpress(\u001b[32m\"Enter\"\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 188 |\u001b[39m     \u001b[36mawait\u001b[39m expect(input)\u001b[33m.\u001b[39mtoHaveValue(latest)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                         \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 189 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mreload()\u001b[33m;\u001b[39m\n \u001b[90m 190 |\u001b[39m     \u001b[36mawait\u001b[39m expect(input)\u001b[33m.\u001b[39mtoHaveValue(latest)\u001b[33m;\u001b[39m\n \u001b[90m 191 |\u001b[39m   })\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts",
+                        "column": 25,
+                        "line": 188
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveValue\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('moment.reply')\nExpected: \u001b[32m\"WemuaSky\u001b[7m3\u001b[27m\"\u001b[39m\nReceived: \u001b[31m\"WemuaSky\u001b[7m2\u001b[27m\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveValue\" getByTestId('moment.reply') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('moment.reply')\u001b[22m\n\u001b[2m    14 × locator resolved to <input id=\"reply-input\" data-testid=\"moment.reply\" placeholder=\"Write something kind…\"/>\u001b[22m\n\u001b[2m       - unexpected value \"WemuaSky2\"\u001b[22m\n\n\n  186 |     await page.getByTestId(\"moment.open.\" + demo.community.posts[0].id).first().focus();\n  187 |     await page.keyboard.press(\"Enter\");\n> 188 |     await expect(input).toHaveValue(latest);\n      |                         ^\n  189 |     await page.reload();\n  190 |     await expect(input).toHaveValue(latest);\n  191 |   });\n    at /Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts:188:25"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-11T15:13:54.759Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/docs/verification/h2-moment-keyboard/editing/rapid-leave-before/moment-keyboard-en-latest--b9502-an-earlier-write-is-pending/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/docs/verification/h2-moment-keyboard/editing/rapid-leave-before/moment-keyboard-en-latest--b9502-an-earlier-write-is-pending/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts",
+                    "column": 25,
+                    "line": 188
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "a0ab2a895e3b282d42b4-29d306c5f07e1da0d8b7",
+          "file": "moment-keyboard.spec.ts",
+          "line": 163,
+          "column": 3
+        },
+        {
+          "title": "th: latest reply draft survives leaving while an earlier write is pending",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 5479,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveValue\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('moment.reply')\nExpected: \u001b[32m\"WemuaSky\u001b[7m3\u001b[27m\"\u001b[39m\nReceived: \u001b[31m\"WemuaSky\u001b[7m2\u001b[27m\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveValue\" getByTestId('moment.reply') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('moment.reply')\u001b[22m\n\u001b[2m    14 × locator resolved to <input id=\"reply-input\" data-testid=\"moment.reply\" placeholder=\"เขียนข้อความดี ๆ สักหน่อย…\"/>\u001b[22m\n\u001b[2m       - unexpected value \"WemuaSky2\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveValue\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('moment.reply')\nExpected: \u001b[32m\"WemuaSky\u001b[7m3\u001b[27m\"\u001b[39m\nReceived: \u001b[31m\"WemuaSky\u001b[7m2\u001b[27m\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveValue\" getByTestId('moment.reply') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('moment.reply')\u001b[22m\n\u001b[2m    14 × locator resolved to <input id=\"reply-input\" data-testid=\"moment.reply\" placeholder=\"เขียนข้อความดี ๆ สักหน่อย…\"/>\u001b[22m\n\u001b[2m       - unexpected value \"WemuaSky2\"\u001b[22m\n\n    at /Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts:188:25",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts",
+                      "column": 25,
+                      "line": 188
+                    },
+                    "snippet": " \u001b[90m 186 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m\"moment.open.\"\u001b[39m \u001b[33m+\u001b[39m demo\u001b[33m.\u001b[39mcommunity\u001b[33m.\u001b[39mposts[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mid)\u001b[33m.\u001b[39mfirst()\u001b[33m.\u001b[39mfocus()\u001b[33m;\u001b[39m\n \u001b[90m 187 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mkeyboard\u001b[33m.\u001b[39mpress(\u001b[32m\"Enter\"\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 188 |\u001b[39m     \u001b[36mawait\u001b[39m expect(input)\u001b[33m.\u001b[39mtoHaveValue(latest)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                         \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 189 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mreload()\u001b[33m;\u001b[39m\n \u001b[90m 190 |\u001b[39m     \u001b[36mawait\u001b[39m expect(input)\u001b[33m.\u001b[39mtoHaveValue(latest)\u001b[33m;\u001b[39m\n \u001b[90m 191 |\u001b[39m   })\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts",
+                        "column": 25,
+                        "line": 188
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveValue\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('moment.reply')\nExpected: \u001b[32m\"WemuaSky\u001b[7m3\u001b[27m\"\u001b[39m\nReceived: \u001b[31m\"WemuaSky\u001b[7m2\u001b[27m\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveValue\" getByTestId('moment.reply') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('moment.reply')\u001b[22m\n\u001b[2m    14 × locator resolved to <input id=\"reply-input\" data-testid=\"moment.reply\" placeholder=\"เขียนข้อความดี ๆ สักหน่อย…\"/>\u001b[22m\n\u001b[2m       - unexpected value \"WemuaSky2\"\u001b[22m\n\n\n  186 |     await page.getByTestId(\"moment.open.\" + demo.community.posts[0].id).first().focus();\n  187 |     await page.keyboard.press(\"Enter\");\n> 188 |     await expect(input).toHaveValue(latest);\n      |                         ^\n  189 |     await page.reload();\n  190 |     await expect(input).toHaveValue(latest);\n  191 |   });\n    at /Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts:188:25"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-11T15:14:01.860Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/docs/verification/h2-moment-keyboard/editing/rapid-leave-before/moment-keyboard-th-latest--6bab5-an-earlier-write-is-pending/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/docs/verification/h2-moment-keyboard/editing/rapid-leave-before/moment-keyboard-th-latest--6bab5-an-earlier-write-is-pending/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts",
+                    "column": 25,
+                    "line": 188
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "a0ab2a895e3b282d42b4-7d9e945c5d8c01db25cf",
+          "file": "moment-keyboard.spec.ts",
+          "line": 163,
+          "column": 3
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-11-11T15:13:54.010Z",
+    "duration": 13577.005,
+    "expected": 0,
+    "skipped": 0,
+    "unexpected": 2,
+    "flaky": 0
+  }
+}

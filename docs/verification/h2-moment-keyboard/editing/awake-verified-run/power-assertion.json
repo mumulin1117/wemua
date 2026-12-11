@@ -1,0 +1,15 @@
+{
+  "utilityPID": 23542,
+  "assertionPID": 23544,
+  "assertions": [
+    "pid 23544(caffeinate): [0x0008a187000592a7] 00:00:00 PreventUserIdleDisplaySleep named: \"caffeinate command-line tool\"",
+    "pid 23544(caffeinate): [0x0008a187000992a8] 00:00:00 UserIsActive named: \"caffeinate command-line tool\""
+  ],
+  "timeUTC": "2026-11-11T17:27:26.849630+00:00",
+  "arguments": [
+    "-d",
+    "-u",
+    "-w",
+    "23542"
+  ]
+}

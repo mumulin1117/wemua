@@ -1,0 +1,51 @@
+{
+  "devicesAndConfigurations": [
+    {
+      "device": {
+        "architecture": "arm64",
+        "deviceId": "6238E15B-1AA1-4A31-8981-C743DD1F2791",
+        "deviceName": "Wemua H5 Cleanup QA Max",
+        "modelName": "iPhone 17 Pro Max",
+        "osBuildNumber": "23F77",
+        "osVersion": "26.5",
+        "platform": "iOS Simulator"
+      },
+      "expectedFailures": 0,
+      "failedTests": 1,
+      "passedTests": 12,
+      "skippedTests": 0,
+      "testPlanConfiguration": {
+        "configurationId": "1",
+        "configurationName": "Test Scheme Action"
+      }
+    }
+  ],
+  "environmentDescription": "WemuaAuthQA \u00b7 Built with macOS 26.5.1",
+  "expectedFailures": 0,
+  "failedTests": 1,
+  "finishTime": 1794830302.092,
+  "passedTests": 12,
+  "result": "Failed",
+  "skippedTests": 0,
+  "startTime": 1794830268.683,
+  "statistics": [],
+  "testFailures": [
+    {
+      "failureText": "XCTAssertEqual failed: (\"nil\") is not equal to (\"Optional(\"video.closed\")\")",
+      "targetName": "WemuaStoreTests",
+      "testIdentifier": 9,
+      "testIdentifierString": "WemuaStoreTests/testVideoPreviewLeaseBackgroundAndHiddenLayoutReleaseCaptureWithoutAutoResume()",
+      "testIdentifierURL": "test://com.apple.xcode/WemuanoneBed/WemuaStoreTests/WemuaStoreTests/testVideoPreviewLeaseBackgroundAndHiddenLayoutReleaseCaptureWithoutAutoResume",
+      "testName": "testVideoPreviewLeaseBackgroundAndHiddenLayoutReleaseCaptureWithoutAutoResume()"
+    }
+  ],
+  "title": "Test - WemuaAuthQA",
+  "topInsights": [
+    {
+      "category": "Longest Test Runs",
+      "impact": "65% of duration",
+      "text": "1 longest test run with outlier durations exceeding 2.62s (three standard deviations)"
+    }
+  ],
+  "totalTestCount": 13
+}

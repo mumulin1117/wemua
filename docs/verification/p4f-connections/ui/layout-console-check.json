@@ -1,0 +1,101 @@
+{
+  "checkedAt": "2026-11-13T12:38:15.929241+00:00",
+  "scope": "Captured build and XCTest logs only, not universal live-console certification",
+  "testedSourceHashCount": 149,
+  "allTestedSourcesUnchanged": true,
+  "productionSwiftComparedWithFoundation": [
+    "WemuanoneBed/WemuanoneBed/NativeMediaFiles.swift",
+    "WemuanoneBed/WemuanoneBed/NativeOwnershipRemoval.swift",
+    "WemuanoneBed/WemuanoneBed/NativeLocationCoordinator.swift",
+    "WemuanoneBed/WemuanoneBed/H5ContainerController.swift",
+    "WemuanoneBed/WemuanoneBed/NativeVoiceProcessor.swift",
+    "WemuanoneBed/WemuanoneBed/NativeCaptureJournal.swift",
+    "WemuanoneBed/WemuanoneBed/NativeCaptureCoordinator.swift",
+    "WemuanoneBed/WemuanoneBed/NativeStore.swift",
+    "WemuanoneBed/WemuanoneBed/AppDelegate.swift",
+    "WemuanoneBed/WemuanoneBed/PhotoPickerCoordinator.swift",
+    "WemuanoneBed/WemuanoneBed/SceneDelegate.swift"
+  ],
+  "productionSwiftUnchanged": true,
+  "logs": {
+    "h5-build.log": {
+      "patterns": {
+        "constraintConflict": 0,
+        "horizontalOverflow": 0,
+        "renderingOverflow": 0,
+        "uncaughtJS": 0
+      },
+      "warningLines": []
+    },
+    "h5-sync.log": {
+      "patterns": {
+        "constraintConflict": 0,
+        "horizontalOverflow": 0,
+        "renderingOverflow": 0,
+        "uncaughtJS": 0
+      },
+      "warningLines": []
+    },
+    "native-build.log": {
+      "patterns": {
+        "constraintConflict": 0,
+        "horizontalOverflow": 0,
+        "renderingOverflow": 0,
+        "uncaughtJS": 0
+      },
+      "warningLines": [
+        "--- xcodebuild: WARNING: Using the first of multiple matching destinations:"
+      ]
+    },
+    "release-build.log": {
+      "patterns": {
+        "constraintConflict": 0,
+        "horizontalOverflow": 0,
+        "renderingOverflow": 0,
+        "uncaughtJS": 0
+      },
+      "warningLines": []
+    },
+    "se-touch.log": {
+      "patterns": {
+        "constraintConflict": 0,
+        "horizontalOverflow": 0,
+        "renderingOverflow": 0,
+        "uncaughtJS": 0
+      },
+      "warningLines": [
+        "--- xcodebuild: WARNING: Using the first of multiple matching destinations:"
+      ]
+    },
+    "max-touch.log": {
+      "patterns": {
+        "constraintConflict": 0,
+        "horizontalOverflow": 0,
+        "renderingOverflow": 0,
+        "uncaughtJS": 0
+      },
+      "warningLines": []
+    },
+    "se-platform.log": {
+      "patterns": {
+        "constraintConflict": 0,
+        "horizontalOverflow": 0,
+        "renderingOverflow": 0,
+        "uncaughtJS": 0
+      },
+      "warningLines": [
+        "--- xcodebuild: WARNING: Using the first of multiple matching destinations:",
+        "2026-11-13 20:06:05.820258+0800 WemuanoneBed[1262:28430358] [TextInteraction] Warning: -[BETextInput attributedMarkedText] is unimplemented"
+      ]
+    },
+    "max-platform.log": {
+      "patterns": {
+        "constraintConflict": 0,
+        "horizontalOverflow": 0,
+        "renderingOverflow": 0,
+        "uncaughtJS": 0
+      },
+      "warningLines": []
+    }
+  }
+}

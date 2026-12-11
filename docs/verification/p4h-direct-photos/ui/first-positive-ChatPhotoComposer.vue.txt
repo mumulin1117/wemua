@@ -1,0 +1,272 @@
+<script setup lang="ts">
+import { computed, onBeforeUnmount, onMounted, ref, watch } from "vue";
+import { snapshot, request, t } from "../services/state";
+import { bridgeCall, BridgeError, requestID } from "../services/bridge";
+import {
+  pickPhotos,
+  inspectPhotoOperation,
+  releasePhotos,
+} from "../services/photos";
+import { useTask } from "../composables/task";
+import { useModalIsolation } from "../composables/modalIsolation";
+import TouchButton from "./TouchButton.vue";
+import TaskStatus from "./TaskStatus.vue";
+import PhotoImage from "./PhotoImage.vue";
+const props = defineProps<{ target: {kind:'room'|'direct';id:string}; source?: "library" | "camera" }>();
+const direct = props.target.kind === 'direct';
+const conversation = computed(()=>snapshot.value?.direct?.conversations.find(c=>c.id===props.target.id));
+const method = (action:string)=>(direct?'direct':'chat')+'.photo.'+action;
+const emit = defineEmits<{ close: []; sent: [] }>();
+const ownerID = snapshot.value?.account?.id ?? null;
+const selection = computed(
+  () => direct?conversation.value?.photoSelection:snapshot.value?.roomChat?.photoSelections?.[props.target.id],
+);
+const room = computed(() =>
+  snapshot.value?.rooms.find((r) => r.id === props.target.id),
+);
+const requiresJoin = computed(()=>!direct&&!room.value?.joined);
+const operationID = ref(
+  selection.value?.mediaOperationID ?? requestID().toUpperCase(),
+);
+const verifiedMediaID = ref(""),
+  imageFailed = ref(false),
+  attempt = ref(0);
+const root = ref<HTMLElement>();
+useModalIsolation(root);
+const { busy, error, uncertain, run, cancel } = useTask();
+const locked = computed(() => busy.value || uncertain.value);
+const canSend = computed(
+  () =>
+    !!selection.value?.mediaID &&
+    verifiedMediaID.value === selection.value.mediaID &&
+    !imageFailed.value &&
+    (!direct || !!conversation.value?.available) &&
+    !locked.value,
+);
+let active = true,
+  lastAction = "recover";
+function guard() {
+  if (!active) throw new DOMException("Aborted", "AbortError");
+  if (snapshot.value?.account?.id !== ownerID)
+    throw new BridgeError("h5.staleAccount");
+}
+function params() {
+  return { [direct?'conversationID':'roomID']: props.target.id, mediaOperationID: operationID.value };
+}
+function published() {
+  return (direct?conversation.value?.messages:snapshot.value?.roomChat?.messages)?.some(
+    (m) =>
+      m.id === operationID.value &&
+      (direct ? 'conversationID' in m && m.conversationID===props.target.id : 'roomID' in m && m.roomID===props.target.id) &&
+      m.own &&
+      m.kind === "photo",
+  );
+}
+function finish(result: string | undefined) {
+  if (!active || !result) return;
+  if (result === "sent") emit("sent");
+  if (result === "sent" || result === "cancelled") emit("close");
+}
+async function resolve(signal: AbortSignal) {
+  guard();
+  await request(method("resolve"), params(), signal);
+  guard();
+  verifiedMediaID.value = selection.value?.mediaID ?? "";
+  return selection.value ? "ready" : "cancelled";
+}
+async function choose(source: "library" | "camera") {
+  if (locked.value || selection.value?.mediaID) return;
+  lastAction = "choose";
+  verifiedMediaID.value = "";
+  const result = await run(async (signal) => {
+    guard();
+    // Recover an unfinished import before opening another system request.
+    if (selection.value) {
+      operationID.value = selection.value.mediaOperationID;
+      await resolve(signal);
+      if (selection.value) return "ready";
+    }
+    operationID.value = requestID().toUpperCase();
+    await request(method("begin"), params(), signal);
+    guard();
+    await pickPhotos(source, 1, signal, operationID.value);
+    guard();
+    return resolve(signal);
+  });
+  finish(result);
+}
+async function recover() {
+  verifiedMediaID.value = "";
+  attempt.value++;
+  imageFailed.value = false;
+  const result = await run(async (signal) => {
+    guard();
+    await request("bootstrap", {}, signal);
+    guard();
+    if (published()) return "sent";
+    if (selection.value) {
+      operationID.value = selection.value.mediaOperationID;
+      return resolve(signal);
+    }
+    return lastAction === "discard" || lastAction === "recover"
+      ? "cancelled"
+      : "empty";
+  });
+  finish(result);
+}
+async function send() {
+  if (!canSend.value) return;
+  lastAction = "send";
+  const mediaID = selection.value!.mediaID!;
+  const result = await run(async (signal) => {
+    guard();
+    await request(
+      method("send"),
+      { ...params(), mediaID, ...(direct?{}:{confirmJoin:requiresJoin.value}) },
+      signal,
+    );
+    guard();
+    return "sent";
+  });
+  finish(result);
+}
+async function discard() {
+  if (locked.value) return;
+  lastAction = "discard";
+  const result = await run(async (signal) => {
+    guard();
+    await request(method("cancel"), params(), signal);
+    guard();
+    // Stop the producer and clear its durable claim before removing bytes.
+    // Any failure remains retryable; existing orphan GC is the fallback.
+    const files = await inspectPhotoOperation(operationID.value, signal);
+    guard();
+    await releasePhotos([...files.items.map((f) => f.id), ...files.missingIDs]);
+    guard();
+    return "cancelled";
+  });
+  finish(result);
+}
+function leave() {
+  if (!locked.value) emit("close");
+}
+function suspend() {
+  cancel();
+  void bridgeCall(
+    "media.cancel",
+    { operationID: operationID.value },
+    ownerID,
+  ).catch(() => {});
+}
+watch(error, (value) => {
+  if (value === "media.missing") verifiedMediaID.value = "";
+});
+onMounted(() => {
+  (document.activeElement as HTMLElement)?.blur();
+  window.addEventListener("pagehide", suspend);
+  if (selection.value) void recover();
+  else if (props.source) void choose(props.source);
+});
+onBeforeUnmount(() => {
+  active = false;
+  window.removeEventListener("pagehide", suspend);
+  suspend();
+});
+</script>
+<template>
+  <div
+    ref="root"
+    class="modal-mask notice-mask chat-photo-mask"
+    @keydown.esc="leave"
+  >
+    <section
+      role="dialog"
+      aria-modal="true"
+      :aria-label="t('chat.photo.title')"
+      class="notice-dialog chat-photo-dialog"
+      data-testid="chat.photo.editor"
+    >
+      <h2>
+        {{
+          t(
+            selection?.mediaID && requiresJoin
+              ? "chat.join.title"
+              : "chat.photo.title",
+          )
+        }}
+      </h2>
+      <p>
+        {{
+          t(
+            selection?.mediaID && requiresJoin
+              ? "chat.join.detail"
+              : "chat.photo.detail",
+          )
+        }}
+      </p>
+      <div v-if="selection?.mediaID" class="chat-photo-preview">
+        <PhotoImage
+          :reference="'media:' + selection.mediaID"
+          :attempt="attempt"
+          :alt="t('chat.photo.label')"
+          @failed="imageFailed = true"
+          @loaded="imageFailed = false"
+        />
+      </div>
+      <p v-if="direct && !conversation?.available" role="alert">{{t("direct.unavailable")}}</p>
+      <p v-if="imageFailed" role="alert">{{ t("media.missing") }}</p>
+      <TaskStatus
+        :busy="busy"
+        :error="error"
+        :uncertain="uncertain"
+        @cancel="cancel"
+        @reload="recover"
+      />
+      <TouchButton
+        v-if="(error || imageFailed) && !busy && !uncertain"
+        data-testid="chat.photo.retry"
+        @activate="recover"
+        >{{ t("retry") }}</TouchButton
+      >
+      <template v-if="selection?.mediaID">
+        <TouchButton
+          kind="primary gradient"
+          :disabled="!canSend"
+          :busy="busy"
+          data-testid="chat.photo.send"
+          @activate="send"
+          >{{
+            t(requiresJoin ? "chat.join.send" : "chat.photo.send")
+          }}</TouchButton
+        >
+      </template>
+      <template v-else-if="!busy && !uncertain">
+        <TouchButton
+          :disabled="locked"
+          data-testid="chat.photo.library"
+          @activate="choose('library')"
+          >{{ t("media.library") }}</TouchButton
+        >
+        <TouchButton
+          :disabled="locked"
+          data-testid="chat.photo.camera"
+          @activate="choose('camera')"
+          >{{ t("media.camera") }}</TouchButton
+        >
+      </template>
+      <TouchButton
+        v-if="selection"
+        :disabled="locked"
+        data-testid="chat.photo.discard"
+        @activate="discard"
+        >{{ t("chat.photo.discard") }}</TouchButton
+      >
+      <TouchButton
+        :disabled="locked"
+        data-testid="chat.photo.keep"
+        @activate="leave"
+        >{{ t(selection ? "chat.photo.keep" : "close") }}</TouchButton
+      >
+    </section>
+  </div>
+</template>

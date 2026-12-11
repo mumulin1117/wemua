@@ -1,0 +1,11 @@
+{
+  "source": "wemua-rich-feed-web-full-final.log",
+  "expected": 1263,
+  "unexpected": 1,
+  "skipped": 0,
+  "durationMinutes": 9.8,
+  "failedTest": "sky-secrets-business.spec.ts: explicit avatar use checks starter-or-drawn eligibility and synchronizes all author DTOs without altering grants or weather",
+  "reason": "旧断言按快照数组第0项查本人帖子；已修正为稳定postID，生产代码不变",
+  "recheck": "web-final-recheck-results.json",
+  "note": "本文件从保留的原始日志提取汇总，不冒充原Playwright JSON报告。"
+}

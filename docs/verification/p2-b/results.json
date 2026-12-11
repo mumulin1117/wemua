@@ -1,0 +1,116 @@
+{
+  "date": "2026-11-03",
+  "phase": "P2-B",
+  "wholeP1Complete": false,
+  "wholeP2Complete": false,
+  "wholeP4Complete": false,
+  "compile": {
+    "debug": "Passed and operated on both dedicated QA simulators",
+    "release": "Passed generic iOS Simulator build; not separately installed/run",
+    "log": "release-build.log",
+    "minimumIOS": "17.0",
+    "realDeviceTested": false
+  },
+  "interaction": {
+    "status": "Passed",
+    "notes": "Business batches before final typography/width/spacing adjustments. Final visual batches rerun all 31 model cases plus room directory/search/cold restore test10 and EN/TH visual test13. No claim that every historical UI scenario was rerun on the same binary.",
+    "uniqueModelCasesPerDevice": 31,
+    "uniqueUICasesPerDevice": 7,
+    "distinctDeviceCaseCount": 76,
+    "devices": [
+      {
+        "id": "97431E12-0FF9-4ED5-8B31-C61085BBEC38",
+        "name": "iPhone SE 3rd generation",
+        "runtime": "17.5",
+        "logicalSize": "375x667pt",
+        "batches": [
+          {
+            "path": "se-final",
+            "result": "Passed",
+            "totalTests": 37,
+            "passed": 37,
+            "failed": 0
+          },
+          {
+            "path": "se-visual-final",
+            "result": "Passed",
+            "totalTests": 33,
+            "passed": 33,
+            "failed": 0
+          }
+        ],
+        "screenshots": "se/screenshots",
+        "screenshotCount": 48,
+        "readOnlyCheck": "se-final/rooms-read-only-check.json",
+        "layoutLog": "se/layout-log.txt",
+        "readOnlyBusinessSHAEqual": true
+      },
+      {
+        "id": "55DB7B41-4D50-49CF-8F1E-3ADC8266DB9A",
+        "name": "iPhone 17 Pro Max",
+        "runtime": "26.5",
+        "logicalSize": "440x956pt",
+        "batches": [
+          {
+            "path": "max-verified",
+            "result": "Passed",
+            "totalTests": 37,
+            "passed": 37,
+            "failed": 0
+          },
+          {
+            "path": "max-visual-final",
+            "result": "Passed",
+            "totalTests": 33,
+            "passed": 33,
+            "failed": 0
+          }
+        ],
+        "screenshots": "max/screenshots",
+        "screenshotCount": 48,
+        "readOnlyCheck": "max-verified/rooms-read-only-check.json",
+        "layoutLog": "max/layout-log.txt",
+        "readOnlyBusinessSHAEqual": true
+      }
+    ]
+  },
+  "visual": {
+    "status": "Reviewed and corrected; documented differences remain",
+    "changes": [
+      "Native standalone backgrounds/weather/person/back/more/wave assets",
+      "True 62pt group weather artwork and adaptive native labels",
+      "Single-line type badge retained under long titles",
+      "Correct 5.2x10.5 right chevron from original mirrored SVG Vector",
+      "English 1.5x source line boxes; 273pt summary width on 345pt cards",
+      "16pt card-to-recommendation spacing; 22pt empty-state action inset",
+      "Final root viewport scroll restoration after tab bar reappears"
+    ],
+    "sources": "source-audit.json",
+    "assets": "asset-manifest.json",
+    "screenshots": "SCREENSHOTS.md",
+    "comparisonImages": [
+      "comparisons/L45-search-results.png",
+      "comparisons/L44-no-results.png",
+      "comparisons/L46-input-keyboard.png"
+    ],
+    "remaining": [
+      "Full DDS Schema unavailable",
+      "Exact source font file versions unavailable",
+      "Existing dark room/auth gradient, empty-state CTA and home moment gradient/compose glow source parameters remain approximate",
+      "Right chevron not supplied as independent slice; documented native SVG-based contour",
+      "No Thai source mockup; native proofreading pending",
+      "System status bar and keyboard appearance differs by OS; not faked"
+    ],
+    "intentionalDataAndScopeDifferences": [
+      "Member counts computed from actual records (2/3), never design example counts or online claims",
+      "Recommendation names/results from real shared catalogue, current account profile and weather",
+      "L53 chat history/input/AI are out of P2-B; read-only information and honest empty state supplied"
+    ]
+  },
+  "unverified": [
+    "Physical iPhone and iOS 17.0 boundary",
+    "Hardware performance and real services (not connected)",
+    "Full legacy P1 UI suite and new room flows under an actual system Reduce Motion toggle this round; conditional navigation code reviewed and inherited P1 evidence retained",
+    "Complete P2 Mind Test and later publishing/chat/draw/payment stages"
+  ]
+}

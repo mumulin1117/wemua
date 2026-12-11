@@ -1,0 +1,617 @@
+{
+  "purpose": "Final application, assets and QA source hashes after final comparable verification; business batch precedes later visual-only label/spacing corrections",
+  "files": [
+    {
+      "path": "WemuanoneBed/WemuaAuthUITests/WemuaAuthUITests.swift",
+      "sha256": "30f6aeef5d7482dd41c705879142863b39669a42c68e3199767db4e8554c99a3"
+    },
+    {
+      "path": "WemuanoneBed/WemuaAuthUITests/WemuaNavigationUITests.swift",
+      "sha256": "23e88ecae06b7badcc4cb25437aff7a97d6d879e74e22beccaeb475b971d08f2"
+    },
+    {
+      "path": "WemuanoneBed/WemuaAuthUITests/WemuaRegistrationUITests.swift",
+      "sha256": "3fa8fc8f59ca24e627fdfff98115394a94541ce3086f43610f6c081bd990a5c5"
+    },
+    {
+      "path": "WemuanoneBed/WemuaStoreTests/WemuaStoreTests.swift",
+      "sha256": "df6bc99fe958b4516b1a70a6e956cb5fb6991911b8422e785d4326078ee360bc"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/AppDelegate.swift",
+      "sha256": "4644cd5b250830977f2c777d1c9af7ab07dc27a6550a683d6af3eea7c31e3574"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/AccentColor.colorset/Contents.json",
+      "sha256": "9af65086fa30b49252fae1a1225731691de794f7775af74d71befeb507d12b7c"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/AdultCheckbox.imageset/AdultCheckbox.png",
+      "sha256": "7deb63ac8bf84deea1d4df5b3ae1894f8c9fad39cca6a78bed2ec0804c746851"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/AdultCheckbox.imageset/Contents.json",
+      "sha256": "ed1b075c745b5ac86e6c161f2bb12a2040043744d333fa6905d2273c1125fd77"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/AppIcon.appiconset/Contents.json",
+      "sha256": "d776cfae1b33325f70befa1b0fc5e5420c660655603409e8588d94fd8fc6e112"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/AuthBack.imageset/AuthBack.png",
+      "sha256": "9e71c318180995fd09ad5d3d0c2ffd4dbca5b4430262292e15beda4356fe41a1"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/AuthBack.imageset/Contents.json",
+      "sha256": "7746e72ba633a3462287504b0d69a150dad5aac2abf7258444b96b1dbc0df688"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/AuthCloud.imageset/AuthCloud.png",
+      "sha256": "8796821bde39d776064de73efbd034b4c01023ba77a9e939172584150d00b1cf"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/AuthCloud.imageset/Contents.json",
+      "sha256": "86be0d2e40f65073ea1cb1b0a9de15cae120046d85651a361c227b756190327d"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/AuthLaunchBackground.imageset/AuthLaunchBackground.png",
+      "sha256": "0b83a1dc29206f5537e5b3a8d274f4be8eef89ee3f3301f3f5d55aa773c14342"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/AuthLaunchBackground.imageset/Contents.json",
+      "sha256": "5be7b1d7eb20c1083351719d41441e2b929d0578bcd33aefa65632deb37c4a99"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/AvatarCloud.imageset/AvatarCloud.png",
+      "sha256": "f13b5a457bf4ec218b3306212900c368f5ced03e6a0b939bf593d20f8c492734"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/AvatarCloud.imageset/Contents.json",
+      "sha256": "b9bd509aa2c6e7d8199c6bf20d597356a2833ced03b79e03cc14c694fc8a6534"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/AvatarMoon.imageset/AvatarMoon.png",
+      "sha256": "28cc234eaf1ef3b32d6538ab65e3d635e69d41a8c0b342ebc2b503890ec2e8f1"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/AvatarMoon.imageset/Contents.json",
+      "sha256": "5b70159e89340764e2ec9fb5cca63d00af4155c57fd1abcaf6f8328b73ebf64f"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/AvatarRain.imageset/AvatarRain.png",
+      "sha256": "a76b6fc7f0e0e583e7e99c5f678f7ed11c31acc9bd6e9a2357af5ac594b26cc2"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/AvatarRain.imageset/Contents.json",
+      "sha256": "c9bdc6b97b281b565ae0b36e3b3d7450441e67a67cfd49c238c886fefbc89b2a"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/AvatarSunny.imageset/AvatarSunny.png",
+      "sha256": "cdd09fccc197247773c5df7a53a63a246587f803b4c9ae4bec4bdc3f38b6e222"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/AvatarSunny.imageset/Contents.json",
+      "sha256": "4b70eb8a61cba43af20474b1443e2aea1fe40a8cbcc247675dc72b8ca042578e"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/Contents.json",
+      "sha256": "0fd49ba3c3585c709678e0046a821c3c60685ec7063720d30d3a3448be3a208b"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/EditProfileIcon.imageset/Contents.json",
+      "sha256": "649ab6e2ee22d10feaa0de7cdc18798b175774c9ff7060c166db294f02774615"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/EditProfileIcon.imageset/EditProfileIcon.png",
+      "sha256": "4daf0a78ad1dbfc6baa0989b739be7fb9d21e7ad435d331066999f5026543f09"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/EmptyWeather.imageset/Contents.json",
+      "sha256": "c88cab9d6c6c6800cafc0168dbce3599ab8b8babfb0b1799ce8166fad1efa441"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/EmptyWeather.imageset/EmptyWeather.png",
+      "sha256": "6a9c75d2a34a78c275c56c6346bd5a0e5060e24cd946b4ef115fcdafd911460b"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/HomeBell.imageset/Contents.json",
+      "sha256": "51ac6076cb652f7d081dbca0836dc906eef8a57e8c694042fb2fb9ddb4a4cf6b"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/HomeBell.imageset/HomeBell.png",
+      "sha256": "068b7fd1107c6a165e986db8a838dfb85c1c02295ce4bda8165b1a64a5555531"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/HomeWeatherCloud.imageset/Contents.json",
+      "sha256": "cf4295fd509ffc8c38e307ea996219a68d5bb94386ea57d7ea3cb8df7b38cbee"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/HomeWeatherCloud.imageset/HomeWeatherCloud.png",
+      "sha256": "53294d262a778bafd5ff2066f30b514cb508702ca9701343277ce4b1972eba7a"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/HomeWeatherQuiet.imageset/Contents.json",
+      "sha256": "8bd800f24eadd3a277bb74153ba45d317fca37acc4283a483781891bb7a34e64"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/HomeWeatherQuiet.imageset/HomeWeatherQuiet.png",
+      "sha256": "62968f4e350b3c9e094b6de41bd5c9ee8e095aa3a2fb8f368ebdc3567a638a8a"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/HomeWeatherRain.imageset/Contents.json",
+      "sha256": "5b82aa5897ec34d6e600ca2f038b30fc4838a7c04c379af7bd47968c93e19872"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/HomeWeatherRain.imageset/HomeWeatherRain.png",
+      "sha256": "ba024d7e0ac3e9de2a42ba4e177e1d1c1b625cdaae830ed39af0d2a6eda1dcf2"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/HomeWeatherSun.imageset/Contents.json",
+      "sha256": "5a615b2b2426b5a3883e2654fc10461dcc3b70990d3f924ae47a5a445dda927b"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/HomeWeatherSun.imageset/HomeWeatherSun.png",
+      "sha256": "7925828036aaf8a620956d2909e02b7141f32d59525941df6b28895aee8d3924"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/MindTestIllustration.imageset/Contents.json",
+      "sha256": "839c16c794a9f8683104442a3388d3d960b55869aeda63ee80f3d810b87de401"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/MindTestIllustration.imageset/MindTestIllustration.png",
+      "sha256": "4774eb80465dd075fed8bc80063da7e41850e58a81126004162d0a4316c288d4"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/MomentBack.imageset/Contents.json",
+      "sha256": "c7e7face47cc0d41f4406a14eb81a984ccbe840e254c843771d5758aafc59d56"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/MomentBack.imageset/MomentBack.png",
+      "sha256": "9e71c318180995fd09ad5d3d0c2ffd4dbca5b4430262292e15beda4356fe41a1"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/MomentBackdrop.imageset/Contents.json",
+      "sha256": "9d677ad3abc7744f027ce3a7c2486dbf9526e06c7e0cd06965244593eab4a743"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/MomentBackdrop.imageset/MomentBackdrop.png",
+      "sha256": "5328ec2008a7e5807671638184b675488e16bcd708377a11fcbe928d2a28a53c"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/MomentComment.imageset/Contents.json",
+      "sha256": "5da5747eabfa0b90491db5f354b8d924d9efb65e6126c4a1e87c2f8a013903be"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/MomentComment.imageset/MomentComment.png",
+      "sha256": "c226137f010a494a69fab60bc3e78a8943dd9237a8ee6151317b1e76b7c3c931"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/MomentDemoPhoto.imageset/Contents.json",
+      "sha256": "6797f28220138e3388c8ff61cd31db1d579a46140947ba96f5885463118f4289"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/MomentDemoPhoto.imageset/MomentDemoPhoto.png",
+      "sha256": "eba69dfff0f9ff8a006f0f38eb5fef647aae2b5b28e6f7e33aeca751fe2ca6cf"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/MomentHeartFilled.imageset/Contents.json",
+      "sha256": "1bed4a48f291c492e1776a3876eedf7d5a3a02b408e3571229596831fc925b13"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/MomentHeartFilled.imageset/MomentHeartFilled.png",
+      "sha256": "83917e6395423a02e57cc5e3fce1755fbaad69c22fa5a8770339408ee41e44bd"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/MomentHeartOutline.imageset/Contents.json",
+      "sha256": "288caa100e47baa75d83758733f9184de5a9efec43a2d5caa7915a5fdadb5998"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/MomentHeartOutline.imageset/MomentHeartOutline.png",
+      "sha256": "f2460f7776134d6f7aa4f12756dba334dbb1a03804b773551c7cd4bced671045"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/MomentMicrophone.imageset/Contents.json",
+      "sha256": "0badfcf3eb7758356ccf0b30d762d86e72baed1f3efce7bcbace2e09764fd123"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/MomentMicrophone.imageset/MomentMicrophone.png",
+      "sha256": "8c6a562e5988367ce522c01c33459892464f29c43b59fb905b935b300076e647"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/MomentMore.imageset/Contents.json",
+      "sha256": "141e321142d59816b4f017ffa47370d203191c974562561ade1f5caf02ac961d"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/MomentMore.imageset/MomentMore.png",
+      "sha256": "55f19c6a7f744d030e2998836305da8ff8c7e843492657bcad43266febbbe732"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/MomentSend.imageset/Contents.json",
+      "sha256": "45f60f6731ad0a149ea80999f65852024b50751ecf62242bedce3a3c47764a29"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/MomentSend.imageset/MomentSend.png",
+      "sha256": "c1a26cdd0b1253a993b931ef156f21c382dbfc9a5dd8b12ee3ebda17f9aa199b"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/MoodCloudy.imageset/Contents.json",
+      "sha256": "b4d340ec47d83da2558d94e61205ccb9391c3c20ede7f3bc9a3778bd34283c35"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/MoodCloudy.imageset/MoodCloudy.png",
+      "sha256": "96e11743e1aeb83de0665c21bd339211c0862a1745781dd9bebae702e5784123"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/MoodQuiet.imageset/Contents.json",
+      "sha256": "66c2d96ea842a04be7190233a02218b8beb5d0aeaad83da8b749b15f8d0cee4c"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/MoodQuiet.imageset/MoodQuiet.png",
+      "sha256": "0ed19ecab6237f35df273ae2aeff2f98967efb28df67b84f8ec8802748316773"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/MoodRainy.imageset/Contents.json",
+      "sha256": "f74bd62f96872683c2f70c3403113c1bec74b15f651d1385f3b13db46f57076d"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/MoodRainy.imageset/MoodRainy.png",
+      "sha256": "2485d745bf54f170100853d5eb2460b53cf79f9d293e63b019ac1c569d262979"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/MoodSunny.imageset/Contents.json",
+      "sha256": "f425701a9c48184f7601f4a7f76de50a8bb6e71e0a52e0ef34491ef8a3a6dfdc"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/MoodSunny.imageset/MoodSunny.png",
+      "sha256": "a2d08a702fe5a364ecfe9fee701ba92830718d173d0ba9bf4cdbb60f0b284b18"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/NavChevron.imageset/Contents.json",
+      "sha256": "3a05890191801361284176f77bc10b2ae101167f44fd2b18df41b24ceb392e11"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/NavChevron.imageset/NavChevron.png",
+      "sha256": "0debe00f2eda4b8aa5bb8b69b4c684426f1902b0e9059daa56dbbf023f223770"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/PollSelected.imageset/Contents.json",
+      "sha256": "634bdcfe666f699c6ce2e5c948baed2661a26624fc9c96b630c90f483b90f2c1"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/PollSelected.imageset/PollSelected.png",
+      "sha256": "d27dba21c72148db1974bd3c4822e1570c8a77221d99ffeb721ce2deb0eb96e9"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/PollUnselected.imageset/Contents.json",
+      "sha256": "d541adeab3f8126981758ace8c3589545a66934404442a3aaa6563746642be8d"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/PollUnselected.imageset/PollUnselected.png",
+      "sha256": "c1e4e0577e63cfcf9490a3d1b9c0b55b2e04b52ef343623903152c4de6501ee1"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/QuestionIllustration.imageset/Contents.json",
+      "sha256": "3fe1a889fc5bd028847025fc35cc4d34e7cf2b15108ac41f70d28a1afbd7d3a4"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/QuestionIllustration.imageset/QuestionIllustration.png",
+      "sha256": "2f70eba859fab6d7643c4a2e193fdcdc954b03623f75fad2b024b21763648d42"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/ReplyNight.imageset/Contents.json",
+      "sha256": "65a69b809918f17490b11fc2c9f979ceb00962ba720eccf2e4321bb4f9e8b8bc"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/ReplyNight.imageset/ReplyNight.png",
+      "sha256": "19cd4ecb5448a9876bed5a65a1a394ea78436bda6f30a7dae6b5f6cef3097f4f"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/ReplySunny.imageset/Contents.json",
+      "sha256": "432f5445299795157bce57b8f71d55fe48bde88f88b25d1065e1fe478626c645"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/ReplySunny.imageset/ReplySunny.png",
+      "sha256": "b29cc0ecd6ddcbc70338ef8e34e3836d007ff2e96af3ad4ba894c7a4f439e9d7"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/SearchIcon.imageset/Contents.json",
+      "sha256": "8e3cfc69abb74033d2e0b32ab132e49e380ef38f7a1aa9d38c83be94a4660227"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/SearchIcon.imageset/SearchIcon.png",
+      "sha256": "3f6d12a909f8e9820d28ab026bc62a3ad922a6ed0db58f5ae932278cd1ab8645"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/SettingsGear.imageset/Contents.json",
+      "sha256": "1d7543771fe4d508108a1bad48fde59be26f1a4c9fc6e2b9b41936214d1c56f9"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/SettingsGear.imageset/SettingsGear.png",
+      "sha256": "43bebaf17bca6b3ddec22a717abca1d4f8914dd4dcad257115e5d559b21629ba"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/SkySecretsIllustration.imageset/Contents.json",
+      "sha256": "9b0da9fd515483fc264750e33dde727b3360098d74ada9f3b6ce4276a2a31246"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/SkySecretsIllustration.imageset/SkySecretsIllustration.png",
+      "sha256": "f6f6faa40bb5f6682b124d252661ec147988e31863935c45f941767067b18e6e"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/StarterCloud.imageset/Contents.json",
+      "sha256": "f6e4cb67c8e7b264a8856f1f4e1d87b294752421cc48563c5e1b571ac8ae4f90"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/StarterCloud.imageset/StarterCloud.png",
+      "sha256": "8db3174403825ff89af6d8e38571f8554b3c757087dd552afa031e19da1f784c"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/StarterMoon.imageset/Contents.json",
+      "sha256": "a3e9565d80471ae0a128bba39599f53654d908d31811fda8da1fe9760ec9e897"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/StarterMoon.imageset/StarterMoon.png",
+      "sha256": "b5afc5b565242c9ceb0fc7ccd0a451b3a0a0014fbfc8d19567f33b86ebc67c0e"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/StarterRain.imageset/Contents.json",
+      "sha256": "b9b643f8b2dac8b18d6bd3930ffc07733ffbffe2e0fb47dbadd07838d1591efa"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/StarterRain.imageset/StarterRain.png",
+      "sha256": "5d65e4b8f124fbc9b6912b9716b361a03b2ee818351600f602b2876e76381b7a"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/StarterSunny.imageset/Contents.json",
+      "sha256": "05ea1af24588a0a95685e049b68a79b93c3de5eeb5c06c757737bf1fd660fe7a"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/StarterSunny.imageset/StarterSunny.png",
+      "sha256": "c6313c8979b1082cb1453fe2d7465e53fccf969576ea33a7204dddb1f589a8e9"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/TabHomeOff.imageset/Contents.json",
+      "sha256": "f0aba0762fcd431dff97670e42cc0c590d65f3e9b229b9d0c23ca5f84fb50419"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/TabHomeOff.imageset/TabHomeOff.png",
+      "sha256": "abd0b374555aa7da1ecacbc9db40872fc7fb5f0727e0afc6dc17bbf97732d6f4"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/TabHomeOn.imageset/Contents.json",
+      "sha256": "7e59aa70c1e9dd37e06120e454bf803c1579fab2c1a2bdbf2c5e7f9a19da6072"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/TabHomeOn.imageset/TabHomeOn.png",
+      "sha256": "bc74690bfab7969f33b19effc49dfe391a3bf387bf5ca1f0f8883e45dc9f9de8"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/TabMeOff.imageset/Contents.json",
+      "sha256": "af42128ea7501c4edaffc5c39d25f4650d3d53c232e40e52e63df9144e041d5a"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/TabMeOff.imageset/TabMeOff.png",
+      "sha256": "10e16f6f1a853bbe94169fd2973cb990cd9d4bd287e8fefc8916b2f94db8c076"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/TabMeOn.imageset/Contents.json",
+      "sha256": "7f472be9d8c395291eeea13782698d281e871786bf23fc741b6ba8b1a1723972"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/TabMeOn.imageset/TabMeOn.png",
+      "sha256": "1418878e8e16039d49e996430549c5ca46a8d91799b74b7f39585790f6255ca9"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/TabMessagesOff.imageset/Contents.json",
+      "sha256": "8245d9fbaa58fe84f16e90a548748c5c29f8a6bee363fd3886dc2c71bf3110d9"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/TabMessagesOff.imageset/TabMessagesOff.png",
+      "sha256": "011b3ba39d37a1f846599ea0a085eadd7a2a6bfe0dc28f77f80c7b0f30c21520"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/TabMessagesOn.imageset/Contents.json",
+      "sha256": "109c8e9550a8b80ca280122f699f68b0e6106263b5be10b30b291654d670651b"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/TabMessagesOn.imageset/TabMessagesOn.png",
+      "sha256": "0eb9384632f6d56fdfa48bc75a8e0b6d4961754798d37fecee19e86d309d2011"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/TabPlazaOff.imageset/Contents.json",
+      "sha256": "eb9673f08977cabebc19d6dc656b2bac1338af9a726b3f6414d6d3392b59f7f7"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/TabPlazaOff.imageset/TabPlazaOff.png",
+      "sha256": "417e2bc951532f834a58669efd09be4daff77f01d3f06ae5b592cd9617941144"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/TabPlazaOn.imageset/Contents.json",
+      "sha256": "992a616f7c50a938148bcc88395c8dbae0ee3514dcb97b05da19e681a94aee57"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/TabPlazaOn.imageset/TabPlazaOn.png",
+      "sha256": "41ecb4607844ac36fd216e333d7ac2fae6eacc4280348bd4a3326f27add1ae18"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/WeatherCloudBackground.imageset/Contents.json",
+      "sha256": "e1bdfd289cbbf292fc7ca230b21d3478426d45df728e32babd1b1ce9589760d7"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/WeatherCloudBackground.imageset/WeatherCloudBackground.png",
+      "sha256": "2987f0d584561bb88871ef246df212d880bb8414bef3601ed0e10e150d11aa36"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/WeatherQuietBackground.imageset/Contents.json",
+      "sha256": "e7700a3a823d07d2f098c4045bab75277cfa5ccfb4e53b40471fb3619b9c1130"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/WeatherQuietBackground.imageset/WeatherQuietBackground.png",
+      "sha256": "30d2f306638a7a3a5459dc5d2424a8a0f77b82e720abf4a880e1c09f4f3925fa"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/WeatherRainBackground.imageset/Contents.json",
+      "sha256": "b6b65e1b17b2c2bd3fd1431da5f8818c32d0b9debfb97da2034f03f0c349b699"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/WeatherRainBackground.imageset/WeatherRainBackground.png",
+      "sha256": "60b279b7eaf2f40477626c84a7e9f33d596c3c65f9ff1591d29acfa9fc05baec"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/WeatherSunBackground.imageset/Contents.json",
+      "sha256": "65b8395eff8fdc339b4ffbd6e2e29688a75b04fddfcc0168be7e0639755ebac8"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/WeatherSunBackground.imageset/WeatherSunBackground.png",
+      "sha256": "eb24196be8bfaf00f892eeaa35f62c468dff4b84985f0ac17d29e10671c273d5"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/WelcomeCharacter.imageset/Contents.json",
+      "sha256": "031dda4850e02e6d3ddde35ab9ed669047b79aabdff2ab9ee23e331f35ceb60c"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Assets.xcassets/WelcomeCharacter.imageset/WelcomeCharacter.png",
+      "sha256": "d9efc75cb7e0b8dd2316ce5ea4dbcd7bfd34428b6aa885d39d516e3769039c65"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/AuthControllers.swift",
+      "sha256": "224c8a59816b79f16a8e581270b3882629eea29e20d443647cd25788df5eeb31"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/AuthUI.swift",
+      "sha256": "ec43e17436bc84558d96d6432e6a0a0f393df19b7a7f82a098b940df02adad92"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Base.lproj/LaunchScreen.storyboard",
+      "sha256": "b8f6bd06cf9ba08422689af0a221a12ed51dde343fac9ec2c7e2432e00fe945e"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Base.lproj/Main.storyboard",
+      "sha256": "948f4a0591a467d32c21cdf18f15f01d40bcde31c4fffb4cb13b804e6b50b511"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/CommunityModels.swift",
+      "sha256": "c0a21dacb145f52bc68c9df8e61c09c734dc06f08ed20728ef931301cd6c4025"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Fonts/Inter[opsz,wght].ttf",
+      "sha256": "29160a80ff49ddcab2c97711247e08b1fab27a484a329ce8b813d820dc559031"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Fonts/LexendDeca[wght].ttf",
+      "sha256": "d11c12298f431d7e416a1e615d33f2c2b98bda2318a0c186c8c94f08c2d90ce8"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Fonts/Manrope[wght].ttf",
+      "sha256": "3ae11c49db0455a3cc33e37d380f20fdb8c7f8b41dc07625c177e3d87a9d6ae6"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Fonts/NotoSansThai[wdth,wght].ttf",
+      "sha256": "5a1c559bb539583c8a1fd99d1c5b9491e5e14478c9cd2bd0970d5c3096cc9ef8"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Fonts/Poppins-Bold.ttf",
+      "sha256": "983676516167748b74de6f4771fb384c664fd913acb8b471122ecacf5da5ea6c"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Fonts/Poppins-Medium.ttf",
+      "sha256": "90373e7d838d32468438fc3e152dca0bdb12edcab99ea639f158790b1ba1fd05"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Fonts/Poppins-Regular.ttf",
+      "sha256": "7e65201e9b79159e2300267cc885e16c8dcef2424cdfa09a29bfb0980a94a7ba"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Fonts/Poppins-SemiBold.ttf",
+      "sha256": "d3bf1bdaf0550e83da9ac0b1d1d9fe6db086835a83aa28578e609a394b9a0286"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Fonts/inter-OFL.txt",
+      "sha256": "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Fonts/lexenddeca-OFL.txt",
+      "sha256": "5da8505887d0fa7fe963445fd58852707fda34adfeb65af25c99d152bab285bd"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Fonts/manrope-OFL.txt",
+      "sha256": "58172e0c0fac2cda8a37b348164bb55e44b0e69051e557e92b1d3f6910141f7b"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Fonts/notosansthai-OFL.txt",
+      "sha256": "2e98fd23a52d253db8612cd5942c8f2ff4111b21d2367050fdca91d8ccc374a0"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Fonts/poppins-OFL.txt",
+      "sha256": "6be04893d770899a015649c7aa3b582f871b272f8747a92b78b17c3e5c8b2573"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/Info.plist",
+      "sha256": "20d1dc95b8dd59bc9baec877d0481a9c741b276410d92754f0f3621b1222afe5"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/MainControllers.swift",
+      "sha256": "256ab668663206f7ed73ad75ed1b96c1f0eb9f952463c1fbbfce83c550c36402"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/MainHostController.swift",
+      "sha256": "d6311711e569d155baff5a1d8f736af3127798b631ee3b402c9f1076ad067b48"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/MainModels.swift",
+      "sha256": "9fdfb8f626ba30f405de39dfd471919943061b10f9613795f9ef847db3cfe6b1"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/MainUI.swift",
+      "sha256": "1a5bd67bf3028cb1387b08fcbf6e1602b3427167cefd40356970bfd7da5f03c4"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/MomentControllers.swift",
+      "sha256": "1072f5432be97b3c2d1b27cf55a4fb61ae1cf8cdf2a2528779a645f4cacbaea2"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/MomentUI.swift",
+      "sha256": "7b0998b1d7cb902de080fef24fc91011f9d392c83f585d28f9b968893a0634fa"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/RegistrationControllers.swift",
+      "sha256": "70056b0dea897f42c2d466a03262642f4dc3d454e5cbbbc7856857e5dcc05989"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/RegistrationCoordinator.swift",
+      "sha256": "1474e9ae59ce7e84cae957120b95957181f8b7151078368178ee4695c94ebe2b"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/RegistrationModels.swift",
+      "sha256": "1837c83cd5cefacb9ca10e95942a0ae315f1fc328164b8e94ac09cdfc909caab"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/RegistrationUI.swift",
+      "sha256": "4da2f6f90296085d724cf30cc067739b98a846e480dfe38802aab297a32a9d1e"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/SceneDelegate.swift",
+      "sha256": "8c13b7f5971c52e55e9f2f500608de5e70cbda3a47db177a29e1d1c5fcdb54da"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/ViewController.swift",
+      "sha256": "c48823ab65801185777dd4bae5ff1a30014cd3d499aefb8c5b35d4f3aa37170c"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/WeatherSelectionGrid.swift",
+      "sha256": "708e10dcd5f1474df8a7066662f96d4459ae10f0ccdc8d6e0a6722789f8d9836"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/WemuaStore.swift",
+      "sha256": "108db5c3f3f5c1783bd5de31aff224136a5f5525500f8fb89434aa127896ef40"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/en.lproj/Localizable.strings",
+      "sha256": "6f97d964d63e3445d6b76cc543ca86b300e07a23800eb84ca9dc3a586eb1ddc3"
+    },
+    {
+      "path": "WemuanoneBed/WemuanoneBed/th.lproj/Localizable.strings",
+      "sha256": "6bbcf5ff5b1d35793d6cc64949f605596214049ad43c0c8627329341dbd9afb1"
+    }
+  ]
+}

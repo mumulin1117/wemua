@@ -1,0 +1,12 @@
+{
+  "readAt": "2026-11-13",
+  "SE": {
+    "ReduceMotionEnabled": 1,
+    "query": "simctl spawn <dedicated SE> defaults read com.apple.Accessibility ReduceMotionEnabled"
+  },
+  "Max": {
+    "ReduceMotionEnabled": 1,
+    "query": "simctl spawn <dedicated Max> defaults read com.apple.Accessibility ReduceMotionEnabled"
+  },
+  "runtimeToggleRetested": false
+}

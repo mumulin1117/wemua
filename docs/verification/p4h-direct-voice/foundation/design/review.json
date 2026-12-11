@@ -1,0 +1,123 @@
+{
+  "designs": [
+    {
+      "index": 26,
+      "name": "1对1 聊天",
+      "imageID": "8f8d99c3-8908-4b48-9fc5-bedfd30be478",
+      "sliceImageID": "8f8d99c3-8908-4b48-9fc5-bedfd30be478",
+      "sameImage": true,
+      "sliceCount": 3,
+      "fullSchema": false
+    },
+    {
+      "index": 59,
+      "name": "有声音样式",
+      "imageID": "d5a37569-dd4f-4dda-a949-b90f7aa0f513",
+      "sliceImageID": "d5a37569-dd4f-4dda-a949-b90f7aa0f513",
+      "sameImage": true,
+      "sliceCount": 2,
+      "fullSchema": false
+    },
+    {
+      "index": 69,
+      "name": "声音发帖-交互",
+      "imageID": "608166b9-2429-4b9b-8434-4d32e1a5b053",
+      "sliceImageID": "608166b9-2429-4b9b-8434-4d32e1a5b053",
+      "sameImage": true,
+      "sliceCount": 4,
+      "fullSchema": false
+    },
+    {
+      "index": 77,
+      "name": "声音发帖",
+      "imageID": "7e34e3f3-a0cf-42a3-8546-3c975b22662c",
+      "sliceImageID": "7e34e3f3-a0cf-42a3-8546-3c975b22662c",
+      "sameImage": true,
+      "sliceCount": 2,
+      "fullSchema": false
+    },
+    {
+      "index": 78,
+      "name": "发帖",
+      "imageID": "01fb9da9-5a82-415c-a06d-6fd31eb153d6",
+      "sliceImageID": "111000d9-d1e3-4df1-bfdd-e09ab854491b",
+      "sameImage": false,
+      "sliceCount": 5,
+      "fullSchema": false
+    },
+    {
+      "index": 79,
+      "name": "预览",
+      "imageID": "01d78568-c520-4ee4-a2ae-57a62b208185",
+      "sliceImageID": "01d78568-c520-4ee4-a2ae-57a62b208185",
+      "sameImage": true,
+      "sliceCount": 2,
+      "fullSchema": false
+    }
+  ],
+  "fallbackLayerCounts": [
+    42,
+    41,
+    62,
+    56,
+    60,
+    56
+  ],
+  "voiceResourceProvenance": [
+    {
+      "id": "VoiceStart",
+      "source": "docs/verification/p3c-voice/slices/FigmaSlicePNG799447c25d631ac0f899ff7c64805fb9.png",
+      "logicalSize": [
+        148,
+        148
+      ]
+    },
+    {
+      "id": "VoicePause",
+      "source": "docs/verification/p3c-voice/slices/FigmaSlicePNG26f66d49bdb999bdc1570d357cfa85c3.png",
+      "logicalSize": [
+        148,
+        148
+      ]
+    },
+    {
+      "id": "VoicePlay",
+      "source": "docs/verification/p3c-voice/slices/FigmaSlicePNG0ff1198accd5b539af16a820f585807e.png",
+      "logicalSize": [
+        148,
+        148
+      ]
+    },
+    {
+      "id": "VoiceCancel",
+      "source": "docs/verification/p3c-voice/slices/FigmaSlicePNG3822875eab8886105c380032c8b4c681.png",
+      "logicalSize": [
+        50,
+        50
+      ]
+    },
+    {
+      "id": "VoiceStop",
+      "source": "docs/verification/p3c-voice/slices/FigmaSlicePNG2878977ac4df0b005091912902386343.png",
+      "logicalSize": [
+        68,
+        68
+      ]
+    },
+    {
+      "id": "VoiceWave",
+      "source": "docs/verification/p3c-voice/slices/FigmaSlicePNG1cd04cc5f4ed30cb5007fdfce2ad0089.png",
+      "logicalSize": [
+        285,
+        48
+      ]
+    }
+  ],
+  "productUIOpened": false,
+  "pixelAcceptance": false,
+  "fontVersionAndRootGradientStillMissing": true,
+  "remaining": [
+    "Full DDS unavailable for all6; source/font/gradient gaps retained",
+    "L78 exact name and exact detailDetach still return imageID111000d9 rather than01fb9da9; do not use as an L78 slice"
+  ]
+}

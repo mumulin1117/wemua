@@ -1,0 +1,101 @@
+{
+  "date": "2026-11-17",
+  "sourceSHA256": {
+    "AGENTS.md": "6a7507020383ba0e0eb1ac5b9b7512e79cc71475659d0c6fe3e3795cfed90ea5",
+    "h5/src/business/skySecrets.ts": "930ad2126885ab783968398740f3c14515e4cf2788b2626d42b89242dc6fa7d6",
+    "h5/src/components/SkySecretsPage.vue": "04a6e2a91fcc170f146aa2f10b1c80734a04a802bf9c3515fe76d738315438ab",
+    "h5/src/components/CoinRechargePrompt.vue": "32bfe64c33e20ec3e37efe5db4dd013db2e549d76f5c2560fcf7b3c4df58f62a",
+    "h5/src/styles/sky-secrets.css": "b1abb86ed8d54443663a05144509b0d6b5296b826cbb94e7bd6b3a634e91313d",
+    "h5/tests/sky-recharge.spec.ts": "2bb396ec52a5b0d672b86aec33436d9d04cf59b1ecab259371e806cffdced3d7",
+    "h5/tests/sky-secrets-business.spec.ts": "08fdc08d2afd2ff857c3adac38f188f00a23f960db5851ea0ae26e2eaf795d9e",
+    "h5/tests/sky-secrets-ui.spec.ts": "3736a8a99d751ec57220473560ba2a5d1927bb708c585f0d31b5ed75bc84129d",
+    "h5/tests/fixtures/platform.json": "d73960bd1fbc8ac98421989e4bf63e3a055236f65b636cd7413f362b82b24517",
+    "WemuanoneBed/WemuaStoreTests/WemuaStoreTests.swift": "7bfb0541c801048d68320fbeb41e9dcb85df4307a45b5a1e7dc145ebf2feed87",
+    "docs/WEMUA_PRODUCT_RULES.md": "aff2856e24b924b66ac22dd467a94f8fb7ce76403c397b8296f965a09bb09be9",
+    "docs/WEMUA_IAP_CONFIGURATION.md": "37707315f47ad2eb07a0c7bebd645ee318567dd1ecb057fb1f6b5ff35e50db41",
+    "docs/WEMUA_H5_MIGRATION_PLAN.md": "820581f8448f7fdaee5678ff17b1232ad4396182b0a965aafbdbfa00cd03c167",
+    "docs/WEMUA_APP_FLOW.md": "633d817351d5bc94870c6b1bf70d662a40b7ce4d2bf20856cbb68204e010a8ce",
+    "docs/h5-migration/contracts.json": "9b292d8062e90f46a893929eff5adb917b7874491665c0aa697469409b314566",
+    "h5/scripts/verify-wallet-catalog.py": "fd7d0240a90fb8aaa8d72e2d6c690d5008db4764d1d1236bc5999f7a5368e112"
+  },
+  "schema": 1,
+  "bridgeMethods": 22,
+  "productionNativeCodeChanged": false,
+  "inAppRefundEntry": false,
+  "automaticClawbackOrDebt": false,
+  "systemPurchaseEnabled": false,
+  "finalRelatedWebPassed": 291,
+  "webIsNotFullSuite": true,
+  "firstFailuresRetained": true,
+  "baseline": "/tmp/wemua-p5d3b-before",
+  "dedicatedDevices": {
+    "se": "7FFCBDD9-1E75-4A91-AE0A-DEACAEA72D6F",
+    "max17": "7FFAAE90-E053-4A88-A6F1-BA6D8556BD40",
+    "max26": "6238E15B-1AA1-4A31-8981-C743DD1F2791"
+  },
+  "regeneratedCurrentRuntimeProbes": [
+    "generate-connections-probe.mjs",
+    "generate-direct-expression-probe.mjs",
+    "generate-direct-location-probe.mjs",
+    "generate-direct-photo-probe.mjs",
+    "generate-direct-probe.mjs",
+    "generate-direct-voice-probe.mjs",
+    "generate-purchase-intent-probe.mjs",
+    "generate-room-location-probe.mjs",
+    "generate-room-voice-probe.mjs",
+    "generate-sky-secrets-probe.mjs",
+    "generate-video-probe.mjs"
+  ],
+  "currentCoreResultBundles": {
+    "se": "/tmp/wemua-p5d3b-se-core.xcresult",
+    "max17": "/tmp/wemua-p5d3b-max17-core.xcresult",
+    "max26": "/tmp/wemua-p5d3b-max26-core.xcresult"
+  },
+  "nativeUIProofIsDOMDrivenNotPhysicalTouch": true,
+  "postCreditPlatformRevocationSettlement": "open; no false finish or unauthorized debt",
+  "visualGaps": [
+    "no dedicated recharge-dialog design",
+    "DDS",
+    "font version",
+    "root/button gradients"
+  ],
+  "oldIndependentGatesRemainOpen": true,
+  "selectedCore": {
+    "se": {
+      "passed": 191,
+      "failed": 0,
+      "skipped": 0,
+      "excluded": [
+        "testLocationActualSimulatorOneShotWithExplicitSetup",
+        "testLocationSystemMapSearchReverseUseActualProviderAndLeaveBusinessUntouched"
+      ],
+      "resultBundle": "/tmp/wemua-p5d3b-se-core.xcresult"
+    },
+    "max17": {
+      "passed": 191,
+      "failed": 0,
+      "skipped": 0,
+      "excluded": [
+        "testLocationActualSimulatorOneShotWithExplicitSetup",
+        "testLocationSystemMapSearchReverseUseActualProviderAndLeaveBusinessUntouched"
+      ],
+      "resultBundle": "/tmp/wemua-p5d3b-max17-core.xcresult"
+    },
+    "max26": {
+      "passed": 187,
+      "failed": 0,
+      "skipped": 0,
+      "excluded": [
+        "testLocationActualSimulatorOneShotWithExplicitSetup",
+        "testLocationSystemMapSearchReverseUseActualProviderAndLeaveBusinessUntouched",
+        "testStoreKitLocalSevenProductsVerifiedAtomicCreditsRecoveryAndDeletedOwnerReplay",
+        "testStoreKitSDKLoadFailureCancellationPendingApprovalAndDeclinePreserveAtomicWallet",
+        "testStoreKitSDKVerificationFailureQuantityTwoWrongBundleAndRevokedBeforeGrant",
+        "testStoreKitCatalogActualSDKThroughUniqueBridgeReadOnlyWalletENAndTH"
+      ],
+      "resultBundle": "/tmp/wemua-p5d3b-max26-core.xcresult"
+    }
+  },
+  "allSourcePinsVerifiedAfterTests": true,
+  "dataAudit": "final-data-install-audit.json"
+}

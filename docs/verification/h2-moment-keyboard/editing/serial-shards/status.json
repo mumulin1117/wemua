@@ -1,0 +1,178 @@
+[
+  {
+    "shard": 1,
+    "exitCode": 0,
+    "stats": {
+      "startTime": "2026-11-11T17:20:20.693Z",
+      "duration": 23422.587,
+      "expected": 51,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "command": [
+      "./node_modules/.bin/playwright",
+      "test",
+      "--fully-parallel",
+      "--workers=1",
+      "--max-failures=1",
+      "--shard=1/8",
+      "--output=../docs/verification/h2-moment-keyboard/editing/serial-shards/shard-1"
+    ],
+    "completedUTC": "2026-11-11T17:20:44.127921+00:00"
+  },
+  {
+    "shard": 2,
+    "exitCode": 0,
+    "stats": {
+      "startTime": "2026-11-11T17:20:44.365Z",
+      "duration": 38560.201,
+      "expected": 50,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "command": [
+      "./node_modules/.bin/playwright",
+      "test",
+      "--fully-parallel",
+      "--workers=1",
+      "--max-failures=1",
+      "--shard=2/8",
+      "--output=../docs/verification/h2-moment-keyboard/editing/serial-shards/shard-2"
+    ],
+    "completedUTC": "2026-11-11T17:21:22.937803+00:00"
+  },
+  {
+    "shard": 3,
+    "exitCode": 0,
+    "stats": {
+      "startTime": "2026-11-11T17:21:23.161Z",
+      "duration": 40361.731,
+      "expected": 50,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "command": [
+      "./node_modules/.bin/playwright",
+      "test",
+      "--fully-parallel",
+      "--workers=1",
+      "--max-failures=1",
+      "--shard=3/8",
+      "--output=../docs/verification/h2-moment-keyboard/editing/serial-shards/shard-3"
+    ],
+    "completedUTC": "2026-11-11T17:22:03.411889+00:00"
+  },
+  {
+    "shard": 4,
+    "exitCode": 0,
+    "stats": {
+      "startTime": "2026-11-11T17:22:03.800Z",
+      "duration": 41358.2,
+      "expected": 50,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "command": [
+      "./node_modules/.bin/playwright",
+      "test",
+      "--fully-parallel",
+      "--workers=1",
+      "--max-failures=1",
+      "--shard=4/8",
+      "--output=../docs/verification/h2-moment-keyboard/editing/serial-shards/shard-4"
+    ],
+    "completedUTC": "2026-11-11T17:22:45.176077+00:00"
+  },
+  {
+    "shard": 5,
+    "exitCode": 1,
+    "stats": {
+      "startTime": "2026-11-11T17:22:45.553Z",
+      "duration": 38135.405,
+      "expected": 46,
+      "skipped": 3,
+      "unexpected": 1,
+      "flaky": 0
+    },
+    "command": [
+      "./node_modules/.bin/playwright",
+      "test",
+      "--fully-parallel",
+      "--workers=1",
+      "--max-failures=1",
+      "--shard=5/8",
+      "--output=../docs/verification/h2-moment-keyboard/editing/serial-shards/shard-5"
+    ],
+    "completedUTC": "2026-11-11T17:23:23.709764+00:00"
+  },
+  {
+    "shard": 6,
+    "exitCode": 1,
+    "stats": {
+      "startTime": "2026-11-11T17:23:24.031Z",
+      "duration": 7104.793000000001,
+      "expected": 0,
+      "skipped": 49,
+      "unexpected": 1,
+      "flaky": 0
+    },
+    "command": [
+      "./node_modules/.bin/playwright",
+      "test",
+      "--fully-parallel",
+      "--workers=1",
+      "--max-failures=1",
+      "--shard=6/8",
+      "--output=../docs/verification/h2-moment-keyboard/editing/serial-shards/shard-6"
+    ],
+    "completedUTC": "2026-11-11T17:23:31.154199+00:00"
+  },
+  {
+    "shard": 7,
+    "exitCode": 1,
+    "stats": {
+      "startTime": "2026-11-11T17:23:31.366Z",
+      "duration": 31000.142,
+      "expected": 1,
+      "skipped": 48,
+      "unexpected": 1,
+      "flaky": 0
+    },
+    "command": [
+      "./node_modules/.bin/playwright",
+      "test",
+      "--fully-parallel",
+      "--workers=1",
+      "--max-failures=1",
+      "--shard=7/8",
+      "--output=../docs/verification/h2-moment-keyboard/editing/serial-shards/shard-7"
+    ],
+    "completedUTC": "2026-11-11T17:24:02.401180+00:00"
+  },
+  {
+    "shard": 8,
+    "exitCode": 1,
+    "stats": {
+      "startTime": "2026-11-11T17:24:02.727Z",
+      "duration": 32159.316,
+      "expected": 18,
+      "skipped": 31,
+      "unexpected": 1,
+      "flaky": 0
+    },
+    "command": [
+      "./node_modules/.bin/playwright",
+      "test",
+      "--fully-parallel",
+      "--workers=1",
+      "--max-failures=1",
+      "--shard=8/8",
+      "--output=../docs/verification/h2-moment-keyboard/editing/serial-shards/shard-8"
+    ],
+    "completedUTC": "2026-11-11T17:24:34.898714+00:00"
+  }
+]

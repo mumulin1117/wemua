@@ -1,0 +1,46 @@
+{
+  "devicesAndConfigurations" : [
+    {
+      "device" : {
+        "architecture" : "arm64",
+        "deviceId" : "7FFAAE90-E053-4A88-A6F1-BA6D8556BD40",
+        "deviceName" : "Wemua StoreKit QA Max 17.5",
+        "modelName" : "iPhone 15 Pro Max",
+        "osBuildNumber" : "21F79",
+        "osVersion" : "17.5",
+        "platform" : "iOS Simulator"
+      },
+      "expectedFailures" : 0,
+      "failedTests" : 0,
+      "passedTests" : 191,
+      "skippedTests" : 0,
+      "testPlanConfiguration" : {
+        "configurationId" : "1",
+        "configurationName" : "Test Scheme Action"
+      }
+    }
+  ],
+  "environmentDescription" : "WemuaStoreKitQA · Built with macOS 26.5.1",
+  "expectedFailures" : 0,
+  "failedTests" : 0,
+  "finishTime" : 1794899707.11,
+  "passedTests" : 191,
+  "result" : "Passed",
+  "skippedTests" : 0,
+  "startTime" : 1794899540.082,
+  "statistics" : [
+
+  ],
+  "testFailures" : [
+
+  ],
+  "title" : "Test - WemuaStoreKitQA",
+  "topInsights" : [
+    {
+      "category" : "Longest Test Runs",
+      "impact" : "69% of duration",
+      "text" : "2 longest test runs with outlier durations exceeding 16.37s (three standard deviations)"
+    }
+  ],
+  "totalTestCount" : 191
+}

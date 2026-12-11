@@ -1,0 +1,360 @@
+{
+  "date": "2026-11-03",
+  "xcode": "26.6 (17F113)",
+  "minimumIOS": "17.0",
+  "bundleID": "com.lisBuatoia.WemuanoneBed",
+  "release": "BUILD SUCCEEDED; generic iOS Simulator; not separately installed",
+  "visual": "checked with remaining documented differences; not pixel-perfect acceptance",
+  "wholeP1Complete": false,
+  "devices": {
+    "se": {
+      "model": "iPhone SE (3rd generation)",
+      "os": "17.5",
+      "udid": "97431E12-0FF9-4ED5-8B31-C61085BBEC38",
+      "logicalSize": [
+        375,
+        667
+      ],
+      "distinctPassed": 23,
+      "modelControllerResource": 16,
+      "UI": 7,
+      "batches": [
+        {
+          "batch": "se-final",
+          "executed": 19,
+          "outcome": "passed"
+        },
+        {
+          "batch": "se-delivery",
+          "executed": 19,
+          "outcome": "passed"
+        },
+        {
+          "batch": "se-complete",
+          "executed": 18,
+          "outcome": "passed"
+        },
+        {
+          "batch": "se-integration",
+          "executed": 2,
+          "outcome": "passed"
+        }
+      ],
+      "cases": {
+        "WemuaStoreTests.WemuaStoreTests.testAccountIsolationAndStaleSession": {
+          "status": "passed",
+          "seconds": 0.068,
+          "batch": "se-complete",
+          "kind": "model-controller-resource"
+        },
+        "WemuaStoreTests.WemuaStoreTests.testBundledFontsAreActuallySelected": {
+          "status": "passed",
+          "seconds": 0.013,
+          "batch": "se-complete",
+          "kind": "model-controller-resource"
+        },
+        "WemuaStoreTests.WemuaStoreTests.testConsentSessionAndLanguageSurviveReopen": {
+          "status": "passed",
+          "seconds": 0.079,
+          "batch": "se-complete",
+          "kind": "model-controller-resource"
+        },
+        "WemuaStoreTests.WemuaStoreTests.testCredentialErrorsDoNotModifySession": {
+          "status": "passed",
+          "seconds": 0.042,
+          "batch": "se-complete",
+          "kind": "model-controller-resource"
+        },
+        "WemuaStoreTests.WemuaStoreTests.testDailyWeatherAndNavigationWritesAreAtomicAndLogoutDiscardsOnlyNavigation": {
+          "status": "passed",
+          "seconds": 0.071,
+          "batch": "se-complete",
+          "kind": "model-controller-resource"
+        },
+        "WemuaStoreTests.WemuaStoreTests.testDailyWeatherMidnightAndTimeZoneAreIndependentOfFirstMood": {
+          "status": "passed",
+          "seconds": 0.054,
+          "batch": "se-complete",
+          "kind": "model-controller-resource"
+        },
+        "WemuaStoreTests.WemuaStoreTests.testLegacyAuthFileAndFirstFormCanResume": {
+          "status": "passed",
+          "seconds": 0.039,
+          "batch": "se-complete",
+          "kind": "model-controller-resource"
+        },
+        "WemuaStoreTests.WemuaStoreTests.testLegacyFirstMoodMigratesOnceAtOriginalDayAndDoesNotCheckInSeed": {
+          "status": "passed",
+          "seconds": 0.044,
+          "batch": "se-complete",
+          "kind": "model-controller-resource"
+        },
+        "WemuaStoreTests.WemuaStoreTests.testMainResourcesAndNamedFontsLoadAtRuntime": {
+          "status": "passed",
+          "seconds": 0.014,
+          "batch": "se-complete",
+          "kind": "model-controller-resource"
+        },
+        "WemuaStoreTests.WemuaStoreTests.testRegistrationCompletionAndAccountIsolation": {
+          "status": "passed",
+          "seconds": 0.093,
+          "batch": "se-complete",
+          "kind": "model-controller-resource"
+        },
+        "WemuaStoreTests.WemuaStoreTests.testRegistrationValidationAndPersistedDeadlines": {
+          "status": "passed",
+          "seconds": 0.093,
+          "batch": "se-complete",
+          "kind": "model-controller-resource"
+        },
+        "WemuaStoreTests.WemuaStoreTests.testRegistrationWriteFailuresKeepPreviousData": {
+          "status": "passed",
+          "seconds": 0.057,
+          "batch": "se-complete",
+          "kind": "model-controller-resource"
+        },
+        "WemuaStoreTests.WemuaStoreTests.testSeedIsNotRecreatedAndCorruptionIsNotOverwritten": {
+          "status": "passed",
+          "seconds": 0.024,
+          "batch": "se-complete",
+          "kind": "model-controller-resource"
+        },
+        "WemuaStoreTests.WemuaStoreTests.testUnfinishedRegistrationDraftsRemainAccountIsolated": {
+          "status": "passed",
+          "seconds": 0.132,
+          "batch": "se-complete",
+          "kind": "model-controller-resource"
+        },
+        "WemuaStoreTests.WemuaStoreTests.testWriteFailureNeverPublishesSuccess": {
+          "status": "passed",
+          "seconds": 0.063,
+          "batch": "se-complete",
+          "kind": "model-controller-resource"
+        },
+        "WemuaAuthUITests.WemuaAuthUITests.test01CompleteAuthFlow": {
+          "status": "passed",
+          "seconds": 753.673,
+          "batch": "se-final",
+          "kind": "UI"
+        },
+        "WemuaAuthUITests.WemuaAuthUITests.test02NativeKeyboardCapture": {
+          "status": "passed",
+          "seconds": 22.047,
+          "batch": "se-final",
+          "kind": "UI"
+        },
+        "WemuaAuthUITests.WemuaNavigationUITests.testNavigationWeatherAndAccountIsolation": {
+          "status": "passed",
+          "seconds": 189.954,
+          "batch": "se-delivery",
+          "kind": "UI"
+        },
+        "WemuaAuthUITests.WemuaRegistrationUITests.testRegistrationClosureAndAccountIsolation": {
+          "status": "passed",
+          "seconds": 379.897,
+          "batch": "se-integration",
+          "kind": "UI"
+        },
+        "WemuaStoreTests.WemuaStoreTests.testDailyWeatherControllerRetriesSameChoiceAfterWriteFailure": {
+          "status": "passed",
+          "seconds": 0.068,
+          "batch": "se-complete",
+          "kind": "model-controller-resource"
+        },
+        "WemuaAuthUITests.WemuaNavigationUITests.testReducedMotionNavigationFromSystemPreference": {
+          "status": "passed",
+          "seconds": 51.58,
+          "batch": "se-delivery",
+          "kind": "UI"
+        },
+        "WemuaAuthUITests.WemuaNavigationUITests.testVisualRootsAndThaiLayout": {
+          "status": "passed",
+          "seconds": 69.762,
+          "batch": "se-integration",
+          "kind": "UI"
+        },
+        "WemuaAuthUITests.WemuaNavigationUITests.testMeScrollKeepsSelectedTab": {
+          "status": "passed",
+          "seconds": 17.589,
+          "batch": "se-complete",
+          "kind": "UI"
+        }
+      }
+    },
+    "max": {
+      "model": "iPhone 17 Pro Max",
+      "os": "26.5",
+      "udid": "55DB7B41-4D50-49CF-8F1E-3ADC8266DB9A",
+      "logicalSize": [
+        440,
+        956
+      ],
+      "distinctPassed": 23,
+      "modelControllerResource": 16,
+      "UI": 7,
+      "batches": [
+        {
+          "batch": "max-final",
+          "executed": 19,
+          "outcome": "passed"
+        },
+        {
+          "batch": "max-verified",
+          "executed": 18,
+          "outcome": "passed"
+        },
+        {
+          "batch": "max-complete",
+          "executed": 18,
+          "outcome": "passed"
+        },
+        {
+          "batch": "max-integration",
+          "executed": 2,
+          "outcome": "passed"
+        }
+      ],
+      "cases": {
+        "WemuaStoreTests.WemuaStoreTests.testAccountIsolationAndStaleSession": {
+          "status": "passed",
+          "seconds": 0.065,
+          "batch": "max-complete",
+          "kind": "model-controller-resource"
+        },
+        "WemuaStoreTests.WemuaStoreTests.testBundledFontsAreActuallySelected": {
+          "status": "passed",
+          "seconds": 0.007,
+          "batch": "max-complete",
+          "kind": "model-controller-resource"
+        },
+        "WemuaStoreTests.WemuaStoreTests.testConsentSessionAndLanguageSurviveReopen": {
+          "status": "passed",
+          "seconds": 0.07,
+          "batch": "max-complete",
+          "kind": "model-controller-resource"
+        },
+        "WemuaStoreTests.WemuaStoreTests.testCredentialErrorsDoNotModifySession": {
+          "status": "passed",
+          "seconds": 0.043,
+          "batch": "max-complete",
+          "kind": "model-controller-resource"
+        },
+        "WemuaStoreTests.WemuaStoreTests.testDailyWeatherAndNavigationWritesAreAtomicAndLogoutDiscardsOnlyNavigation": {
+          "status": "passed",
+          "seconds": 0.066,
+          "batch": "max-complete",
+          "kind": "model-controller-resource"
+        },
+        "WemuaStoreTests.WemuaStoreTests.testDailyWeatherMidnightAndTimeZoneAreIndependentOfFirstMood": {
+          "status": "passed",
+          "seconds": 0.048,
+          "batch": "max-complete",
+          "kind": "model-controller-resource"
+        },
+        "WemuaStoreTests.WemuaStoreTests.testLegacyAuthFileAndFirstFormCanResume": {
+          "status": "passed",
+          "seconds": 0.043,
+          "batch": "max-complete",
+          "kind": "model-controller-resource"
+        },
+        "WemuaStoreTests.WemuaStoreTests.testLegacyFirstMoodMigratesOnceAtOriginalDayAndDoesNotCheckInSeed": {
+          "status": "passed",
+          "seconds": 0.034,
+          "batch": "max-complete",
+          "kind": "model-controller-resource"
+        },
+        "WemuaStoreTests.WemuaStoreTests.testMainResourcesAndNamedFontsLoadAtRuntime": {
+          "status": "passed",
+          "seconds": 0.008,
+          "batch": "max-complete",
+          "kind": "model-controller-resource"
+        },
+        "WemuaStoreTests.WemuaStoreTests.testRegistrationCompletionAndAccountIsolation": {
+          "status": "passed",
+          "seconds": 0.087,
+          "batch": "max-complete",
+          "kind": "model-controller-resource"
+        },
+        "WemuaStoreTests.WemuaStoreTests.testRegistrationValidationAndPersistedDeadlines": {
+          "status": "passed",
+          "seconds": 0.08,
+          "batch": "max-complete",
+          "kind": "model-controller-resource"
+        },
+        "WemuaStoreTests.WemuaStoreTests.testRegistrationWriteFailuresKeepPreviousData": {
+          "status": "passed",
+          "seconds": 0.049,
+          "batch": "max-complete",
+          "kind": "model-controller-resource"
+        },
+        "WemuaStoreTests.WemuaStoreTests.testSeedIsNotRecreatedAndCorruptionIsNotOverwritten": {
+          "status": "passed",
+          "seconds": 0.022,
+          "batch": "max-complete",
+          "kind": "model-controller-resource"
+        },
+        "WemuaStoreTests.WemuaStoreTests.testUnfinishedRegistrationDraftsRemainAccountIsolated": {
+          "status": "passed",
+          "seconds": 0.1,
+          "batch": "max-complete",
+          "kind": "model-controller-resource"
+        },
+        "WemuaStoreTests.WemuaStoreTests.testWriteFailureNeverPublishesSuccess": {
+          "status": "passed",
+          "seconds": 0.048,
+          "batch": "max-complete",
+          "kind": "model-controller-resource"
+        },
+        "WemuaAuthUITests.WemuaAuthUITests.test01CompleteAuthFlow": {
+          "status": "passed",
+          "seconds": 87.698,
+          "batch": "max-final",
+          "kind": "UI"
+        },
+        "WemuaAuthUITests.WemuaAuthUITests.test02NativeKeyboardCapture": {
+          "status": "passed",
+          "seconds": 18.218,
+          "batch": "max-final",
+          "kind": "UI"
+        },
+        "WemuaAuthUITests.WemuaNavigationUITests.testNavigationWeatherAndAccountIsolation": {
+          "status": "passed",
+          "seconds": 149.268,
+          "batch": "max-verified",
+          "kind": "UI"
+        },
+        "WemuaAuthUITests.WemuaRegistrationUITests.testRegistrationClosureAndAccountIsolation": {
+          "status": "passed",
+          "seconds": 183.818,
+          "batch": "max-integration",
+          "kind": "UI"
+        },
+        "WemuaAuthUITests.WemuaNavigationUITests.testReducedMotionNavigationFromSystemPreference": {
+          "status": "passed",
+          "seconds": 51.414,
+          "batch": "max-verified",
+          "kind": "UI"
+        },
+        "WemuaAuthUITests.WemuaNavigationUITests.testVisualRootsAndThaiLayout": {
+          "status": "passed",
+          "seconds": 63.317,
+          "batch": "max-integration",
+          "kind": "UI"
+        },
+        "WemuaStoreTests.WemuaStoreTests.testDailyWeatherControllerRetriesSameChoiceAfterWriteFailure": {
+          "status": "passed",
+          "seconds": 0.09,
+          "batch": "max-complete",
+          "kind": "model-controller-resource"
+        },
+        "WemuaAuthUITests.WemuaNavigationUITests.testMeScrollKeepsSelectedTab": {
+          "status": "passed",
+          "seconds": 16.729,
+          "batch": "max-complete",
+          "kind": "UI"
+        }
+      }
+    }
+  },
+  "distinctDeviceCaseCoverage": 46
+}

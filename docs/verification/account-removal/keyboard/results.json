@@ -1,0 +1,62 @@
+{
+  "date": "2026-11-12",
+  "scope": "L7 actual native software-keyboard gate and diagnostics; no product implementation change",
+  "status": "behavior-partially-verified-visible-keyboard-not-accepted",
+  "productionCodeChanged": false,
+  "testsAndFixtureChanged": true,
+  "SE": {
+    "behaviorPassed": 1,
+    "behaviorFailed": 0,
+    "appLanguages": [
+      "en",
+      "th"
+    ],
+    "keys": 29,
+    "actualCharacterTap": true,
+    "visibleMatrixAccepted": false,
+    "evidence": "se-summary.json"
+  },
+  "Max": {
+    "finalPassed": 0,
+    "finalFailed": 1,
+    "keys": 35,
+    "keyHittable": false,
+    "actualCharacterTap": false,
+    "keyboardAXFrame": [
+      0,
+      1034,
+      440,
+      243
+    ],
+    "screenSize": [
+      440,
+      956
+    ],
+    "visibleMatrixAccepted": false,
+    "evidence": "max-diagnostic-summary.json",
+    "zeroTestRunExcluded": true,
+    "zeroTestEvidence": "max-zero-summary.json",
+    "priorSameGateFailure": "max-restarted-summary.json"
+  },
+  "directFramebufferCaptured": true,
+  "renderFailureRootCauseConfirmed": false,
+  "simulatorConfiguration": "configuration.json",
+  "desktopInspection": {
+    "lastObserved": "Mac locked; automatic unlock failed",
+    "manualUnlockRequested": true,
+    "menuInspectionCompleted": false
+  },
+  "testBuildPassed": true,
+  "productionH5Rebuilt": false,
+  "existingProductionPackageIdentityVerified": "bundle-check.json",
+  "dataAudit": "data-check.json",
+  "screenshots": "SCREENSHOTS.md",
+  "screenshotCount": 12,
+  "fullL7Accepted": false,
+  "wholeProjectAccepted": false,
+  "next": [
+    "Inspect dedicated Simulator keyboard menus after manual Mac unlock",
+    "Keep visible-keyboard gates open; do not replace real keys with CSS, screenshots or guessed coordinates",
+    "Continue independent planned P4-A design and ownership-boundary work without waiting on this desktop-only dependency"
+  ]
+}

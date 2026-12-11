@@ -1,0 +1,83 @@
+{
+  "date": "2026-11-12",
+  "provider": "Lanhu connector fresh catalog and Sketch fallback annotations",
+  "catalogCount": 86,
+  "reviewedIndices": [
+    6,
+    22,
+    47,
+    48,
+    85
+  ],
+  "fullSchemaAvailable": false,
+  "logicalCanvas": [
+    375,
+    812
+  ],
+  "annotationFile": "design-annotations.txt",
+  "originalImages": [
+    {
+      "index": 6,
+      "id": "1ce89367-2531-47a2-b78f-e8248f248391",
+      "name": "设置",
+      "image": "L6.png",
+      "sha256": "1c3aeb795f50d2e58be9e37648b6e468f4a603d93d3ec2604160a460bc3c9320",
+      "pixels": [
+        750,
+        1624
+      ]
+    },
+    {
+      "index": 22,
+      "id": "2ed797cd-a43d-490d-8ed2-c10cb8906c2d",
+      "name": "黑名单",
+      "image": "L22.png",
+      "sha256": "a8e7a9407343e41a1d9266d2e0cd43835bee00c34ccc4f3adf112d7fd7d49cad",
+      "pixels": [
+        750,
+        1626
+      ]
+    },
+    {
+      "index": 47,
+      "id": "c9812a77-5f5d-494d-9288-6c0dd56f7690",
+      "name": "提交成功",
+      "image": "L47.png",
+      "sha256": "46466f29d1cd2c72b15810b9e7c145dcd0fcee8065599af270ff94f6e0220c6f",
+      "pixels": [
+        750,
+        1624
+      ]
+    },
+    {
+      "index": 48,
+      "id": "bdf1b53e-75d4-4746-9376-6e0ebc1c6760",
+      "name": "举报拉黑",
+      "image": "L48.png",
+      "sha256": "9fdc119b2a81165302e00ac011e7d430ce1337a9f35e4922af19fc232695a51e",
+      "pixels": [
+        750,
+        1624
+      ]
+    },
+    {
+      "index": 85,
+      "id": "0deef289-49ec-4868-ad47-d164944ef6b8",
+      "name": "举报",
+      "image": "L85.png",
+      "sha256": "e8b02c2294d11060c6575e4b7f4a0764506ef9940a831c2be1a5f8502d41dc4b",
+      "pixels": [
+        750,
+        1624
+      ]
+    }
+  ],
+  "fontGap": "TT Norms Pro for L48 not available; local Poppins fallback. Exact source font version remains unverified.",
+  "shapeGaps": [
+    "Full Schema gradients and radii unavailable; existing local visual palette used and explicitly approximate",
+    "L85 selected reason uses the local checked slice clipped to a circle; fill differs from its annotation",
+    "L22 full character-card crop is not an independent slice; local character + native HTML name/unblock used"
+  ],
+  "comparableL85Image": "web/L85-375pt-at2.png",
+  "systemChrome": "OS renders status area and home indicator; no fake clock/battery/home bar"
+}

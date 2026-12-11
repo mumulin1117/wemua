@@ -1,0 +1,42 @@
+{
+  "date": "2026-11-18",
+  "preserved": [
+    "/tmp/wemua-p6d-web-v1.log",
+    "/tmp/wemua-p6d-web-final.log",
+    "/tmp/wemua-p6d-web-v7.log",
+    "/tmp/wemua-p6d-web-v8.log",
+    "/tmp/wemua-p6d-offset-v9.log",
+    "/tmp/wemua-p6d-web-verified.log",
+    "/tmp/wemua-p6d-offset-diagnostic.log",
+    "/tmp/wemua-p6d-web-v10.log",
+    "/tmp/wemua-p6d-offset-layout-diagnostic.log",
+    "/tmp/wemua-p6d-se-ui-v1.xcresult",
+    "/tmp/wemua-p6d-max17-ui-v1.xcresult",
+    "/tmp/wemua-p6d-se-ui-v2.xcresult",
+    "/tmp/wemua-p6d-max17-ui-v2.xcresult",
+    "/tmp/wemua-p6d-se-ui-v3.xcresult",
+    "/tmp/wemua-p6d-max17-ui-v3.xcresult",
+    "/tmp/wemua-p6d-ui-v4-build.log"
+  ],
+  "productFailuresFixed": [
+    "known Use failure lacked explicit Retry",
+    "375 wallet glyph incorrectly centered in capsule",
+    "Settings transparent title covered real Back hit target after P6-C geometry update",
+    "Me restoration waits for current local font readiness; this alone did not fix delayed QA inset"
+  ],
+  "testBoundaryFailures": [
+    "v1 UI starts on saved Settings page, no TabBar until real return",
+    "v2 actual repeated Back exposed product hit target issue; not reclassified as test-only",
+    "v3 public nickname is a Button, not StaticText; Tab Me first match was Home avatar, now query explicitly picks last/bottom tab",
+    "UI v4 first compile used element instead of element-query API",
+    "v4 query compilation corrected to XCUIElementQuery matching(label predicate), not element subscript"
+  ],
+  "scrollInvestigation": "Delayed fixture safe area caused initial maximum-offset clamp. Moving safe area before layout fixed the 6px case; broad runs then exposed image/font layout timing (received1333 vs1319). Production Me now waits current local images to decode and font readiness before restoring; user pointerdown cancels delayed restoration, listener removed on leave. Current 97 related Web pass including delayed-image and user-gesture cases; all prior failures retained, no pixel tolerance relaxed.",
+  "visualRejection": {
+    "version": "actual UI v5, productionv12",
+    "observation": "SE nickname/avatar painted under OS status text after scroll; bottom empty state passed but top visual acceptance rejected",
+    "fix": "productionv13 fixed safe-top background layer; no content deletion or smaller touch areas",
+    "webEvidence": "98 related tests, including exact pre/post actual scroll status-strip PNG comparison",
+    "finalActualEvidence": "v6 replays full actual flow; independent final screenshots"
+  }
+}

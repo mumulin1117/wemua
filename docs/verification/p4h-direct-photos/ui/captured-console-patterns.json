@@ -1,0 +1,31 @@
+{
+  "scope": "Captured final selected test logs only; not complete system console or old failed batches",
+  "patterns": {
+    "native-se/platform-final.log": {
+      "autoLayoutUnsatisfiable": 0,
+      "resizeObserverLoop": 0,
+      "uncaughtException": 0,
+      "fatalSwiftError": 0
+    },
+    "native-max/platform-final.log": {
+      "autoLayoutUnsatisfiable": 0,
+      "resizeObserverLoop": 0,
+      "uncaughtException": 0,
+      "fatalSwiftError": 0
+    },
+    "native-se/srgb28-final/stage53.log": {
+      "autoLayoutUnsatisfiable": 0,
+      "resizeObserverLoop": 0,
+      "uncaughtException": 0,
+      "fatalSwiftError": 0
+    },
+    "native-max/srgb28-final/stage53.log": {
+      "autoLayoutUnsatisfiable": 0,
+      "resizeObserverLoop": 0,
+      "uncaughtException": 0,
+      "fatalSwiftError": 0
+    }
+  },
+  "existingWebKitWarnings": "RBS/process assertion or termination diagnostics retained; no private entitlement added",
+  "nativeLoadRetryActuallyTriggeredInFinalStage53": false
+}

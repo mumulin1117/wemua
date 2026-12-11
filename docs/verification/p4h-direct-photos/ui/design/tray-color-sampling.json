@@ -1,0 +1,39 @@
+{
+  "source": "docs/verification/p4a-room-chat/design/L74.png",
+  "sourceSHA256": "0a09e39d350691bcaef1403ea8479b01cb1e971de5851546fc8cc0e2895d1bf2",
+  "tool": "AppKit NSBitmapImageRep colorAt followed by usingColorSpace(NSColorSpace.sRGB)",
+  "rawSamplesPerPixel": 4,
+  "rawColorSpace": "NSCalibratedRGBColorSpace",
+  "rawPixelAt4_1200": [
+    28,
+    28,
+    28,
+    255
+  ],
+  "samplePositions": [
+    [
+      4,
+      1200
+    ],
+    [
+      4,
+      1400
+    ],
+    [
+      4,
+      1550
+    ]
+  ],
+  "convertedSRGBEach": [
+    37,
+    37,
+    37
+  ],
+  "css": "rgba(37,37,37,1)",
+  "boundary": "Derived from color-profile-aware original PNG, not an unavailable original DDS fill token. Full schema still missing.",
+  "invalidatedAt": "2026-11-16",
+  "validAcceptance": false,
+  "reason": "NSBitmapImageRep.colorAt produced calibrated colors and subsequent usingColorSpace converted both sRGB-tagged PNGs again. ImageIO honors embedded sRGB; original rendered value28, CSS37 screenshot rendered37. Earlier37 inference revoked.",
+  "supersededBy": "../final-tray-imageio-comparison.json",
+  "correctedCSS": "rgba(28,28,28,1)"
+}

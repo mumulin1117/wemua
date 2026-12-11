@@ -1,0 +1,1427 @@
+{
+  "config": {
+    "argv": [
+      "/usr/local/bin/node",
+      "/Users/linqian/Documents/wemua/h5/node_modules/.bin/playwright",
+      "test",
+      "tests/room-chat-business.spec.ts",
+      "tests/account-removal.spec.ts",
+      "tests/account-removal-runtime.spec.ts"
+    ],
+    "configFile": "/Users/linqian/Documents/wemua/h5/playwright.config.ts",
+    "rootDir": "/Users/linqian/Documents/wemua/h5/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 2
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/Users/linqian/Documents/wemua/h5/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 2
+        },
+        "id": "",
+        "name": "",
+        "testDir": "/Users/linqian/Documents/wemua/h5/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/Users/linqian/Documents/wemua/h5/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 2
+        },
+        "name": "",
+        "testDir": "/Users/linqian/Documents/wemua/h5/tests",
+        "snapshotDir": "/Users/linqian/Documents/wemua/h5/tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "browserName": "webkit",
+          "baseURL": "http://127.0.0.1:4173",
+          "trace": "retain-on-failure"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "test-results/results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.0",
+    "workers": 2,
+    "webServer": {
+      "command": "npm run preview",
+      "url": "http://127.0.0.1:4173",
+      "reuseExistingServer": false
+    }
+  },
+  "suites": [
+    {
+      "title": "account-removal-runtime.spec.ts",
+      "file": "account-removal-runtime.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "Vue requires current password and explicit confirmation before any deletion write",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 48,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-12T13:58:36.591Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "49c9d76fb6efbdc71a9a-9dcc07e220e764ae460e",
+          "file": "account-removal-runtime.spec.ts",
+          "line": 17,
+          "column": 1
+        },
+        {
+          "title": "Vue rejects arbitrary owner/policy, malformed operation and already cancelled requests",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-12T13:58:36.656Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "49c9d76fb6efbdc71a9a-b1f189cac9cfdc7e1886",
+          "file": "account-removal-runtime.spec.ts",
+          "line": 23,
+          "column": 1
+        },
+        {
+          "title": "accepted begin exposes only cleanup and disables every ordinary business write",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-12T13:58:36.666Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "49c9d76fb6efbdc71a9a-26690259c006c31a1c9a",
+          "file": "account-removal-runtime.spec.ts",
+          "line": 28,
+          "column": 1
+        },
+        {
+          "title": "deletion uses only the existing verify/commit methods and sends no business document or nominated owner",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-12T13:58:36.673Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "49c9d76fb6efbdc71a9a-34e8ee7510d4f8e0a4cd",
+          "file": "account-removal-runtime.spec.ts",
+          "line": 33,
+          "column": 1
+        },
+        {
+          "title": "first write failure leaves account intact and exact same operation can retry",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-12T13:58:36.681Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "49c9d76fb6efbdc71a9a-11b2d6b76a055c45bac3",
+          "file": "account-removal-runtime.spec.ts",
+          "line": 39,
+          "column": 1
+        },
+        {
+          "title": "cold bootstrap prioritizes persisted cleanup without initialization or other account activation",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-12T13:58:36.687Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "49c9d76fb6efbdc71a9a-145a9f4a38be1a88f952",
+          "file": "account-removal-runtime.spec.ts",
+          "line": 42,
+          "column": 1
+        },
+        {
+          "title": "file cleanup failure remains recoverable, completion and acknowledgement are separate",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-12T13:58:36.692Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "49c9d76fb6efbdc71a9a-8525e1f8fe36110115c3",
+          "file": "account-removal-runtime.spec.ts",
+          "line": 47,
+          "column": 1
+        },
+        {
+          "title": "repeated begin reconciles accepted operation without another verify or commit",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-12T13:58:36.700Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "49c9d76fb6efbdc71a9a-5660b264a80f9d5e07b0",
+          "file": "account-removal-runtime.spec.ts",
+          "line": 52,
+          "column": 1
+        },
+        {
+          "title": "complete receipt survives fresh runtime until user returns to welcome",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-12T13:58:36.704Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "49c9d76fb6efbdc71a9a-fc5822af6364d617d64e",
+          "file": "account-removal-runtime.spec.ts",
+          "line": 55,
+          "column": 1
+        },
+        {
+          "title": "deleted email is absent, another account still logs in, same email registers as a new ID",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-12T13:58:36.715Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "49c9d76fb6efbdc71a9a-5a33c7c974d5d576ab52",
+          "file": "account-removal-runtime.spec.ts",
+          "line": 58,
+          "column": 1
+        },
+        {
+          "title": "a lost begin response is recovered by bootstrap and never returned as a live account",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-12T13:58:36.725Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "49c9d76fb6efbdc71a9a-80f47783c4e1067dc5dd",
+          "file": "account-removal-runtime.spec.ts",
+          "line": 63,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "account-removal.spec.ts",
+      "file": "account-removal.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "removal erases A credentials and owned data, retaining B and installation preferences",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 5,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-12T13:58:36.592Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "f423c53e0a3b6f3305f3-778d088e6c9e883c40eb",
+          "file": "account-removal.spec.ts",
+          "line": 11,
+          "column": 1
+        },
+        {
+          "title": "owned post dependencies are erased while B independent post, reply, like and vote remain",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 1,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-12T13:58:36.612Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "f423c53e0a3b6f3305f3-6830ffc1b6fe65e123cb",
+          "file": "account-removal.spec.ts",
+          "line": 16,
+          "column": 1
+        },
+        {
+          "title": "foreign private blocks and reports referencing A disappear without deleting unrelated B safety data",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 0,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-12T13:58:36.621Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "f423c53e0a3b6f3305f3-78cc638059f431d64bdc",
+          "file": "account-removal.spec.ts",
+          "line": 19,
+          "column": 1
+        },
+        {
+          "title": "room membership and dependent navigation are pruned; search and unrelated offsets remain",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 1,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-12T13:58:36.625Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "f423c53e0a3b6f3305f3-a0e0276671cbc448d080",
+          "file": "account-removal.spec.ts",
+          "line": 22,
+          "column": 1
+        },
+        {
+          "title": "registration secrets and legacy current-account aliases are erased only for A",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 1,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-12T13:58:36.629Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "f423c53e0a3b6f3305f3-57668f4957ce630c1345",
+          "file": "account-removal.spec.ts",
+          "line": 25,
+          "column": 1
+        },
+        {
+          "title": "backup-owned post IDs also remove dependencies retained in the primary file",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 1,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-12T13:58:36.636Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "f423c53e0a3b6f3305f3-a94c27c68f94c62cb6f8",
+          "file": "account-removal.spec.ts",
+          "line": 28,
+          "column": 1
+        },
+        {
+          "title": "planning and applying do not mutate input; recovered cleanup is idempotent",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 1,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-12T13:58:36.641Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "f423c53e0a3b6f3305f3-decf11da6538793e63ae",
+          "file": "account-removal.spec.ts",
+          "line": 31,
+          "column": 1
+        },
+        {
+          "title": "the same policy removes B without changing A account fields or inventing replacement data",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 0,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-12T13:58:36.645Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "f423c53e0a3b6f3305f3-1b3c46f60695e16da2bd",
+          "file": "account-removal.spec.ts",
+          "line": 34,
+          "column": 1
+        },
+        {
+          "title": "malformed affected records fail closed and preserve the supplied file graph",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 3,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-12T13:58:36.652Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "f423c53e0a3b6f3305f3-895fbd829653742d3868",
+          "file": "account-removal.spec.ts",
+          "line": 37,
+          "column": 1
+        },
+        {
+          "title": "empty optional collections and null legacy fields are compatible",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 0,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-12T13:58:36.658Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "f423c53e0a3b6f3305f3-5ea4f08b04c95af880da",
+          "file": "account-removal.spec.ts",
+          "line": 40,
+          "column": 1
+        },
+        {
+          "title": "a deleted seeded account is not recreated on Vue bootstrap",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 1,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-12T13:58:36.661Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "f423c53e0a3b6f3305f3-a9b0d088bd3ead98d7c3",
+          "file": "account-removal.spec.ts",
+          "line": 43,
+          "column": 1
+        },
+        {
+          "title": "native policy payload is copied from the sole H5 schema source, without another rule list",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 1,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-12T13:58:36.671Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "f423c53e0a3b6f3305f3-ae808d52fdc9e25134d4",
+          "file": "account-removal.spec.ts",
+          "line": 46,
+          "column": 1
+        },
+        {
+          "title": "another account pending registration is parked privately and cannot become the active account after A deletion",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 0,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-12T13:58:36.675Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "f423c53e0a3b6f3305f3-5af79e541980be0dcb92",
+          "file": "account-removal.spec.ts",
+          "line": 49,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "room-chat-business.spec.ts",
+      "file": "room-chat-business.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "room demo seeds once with independent real members, no auto join, messages or read state owned by current user",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 11,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-12T13:58:36.683Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "de62dd008ff4643c363f-a510a79e62c342ed529a",
+          "file": "room-chat-business.spec.ts",
+          "line": 16,
+          "column": 1
+        },
+        {
+          "title": "browsing an unjoined room does not join or mark messages read",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 2,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-12T13:58:36.698Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "de62dd008ff4643c363f-895b30afabc8824a744b",
+          "file": "room-chat-business.spec.ts",
+          "line": 20,
+          "column": 1
+        },
+        {
+          "title": "first send requires explicit membership confirmation and saves join/message/draft together",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 8,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-12T13:58:36.703Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "de62dd008ff4643c363f-d3f2c11c42b20bf33527",
+          "file": "room-chat-business.spec.ts",
+          "line": 23,
+          "column": 1
+        },
+        {
+          "title": "send failure retains exact draft and does not join or create a message",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 3,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-12T13:58:36.715Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "de62dd008ff4643c363f-de6a1b3472f453047138",
+          "file": "room-chat-business.spec.ts",
+          "line": 27,
+          "column": 1
+        },
+        {
+          "title": "concurrent retries create one stable message, repeated same input is idempotent, conflicting input is rejected",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 2,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-12T13:58:36.726Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "de62dd008ff4643c363f-4939fb2967952ae6d8d3",
+          "file": "room-chat-business.spec.ts",
+          "line": 30,
+          "column": 1
+        },
+        {
+          "title": "obsolete draft write after successful send cannot resurrect input or overwrite a newer draft",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 3,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-12T13:58:36.732Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "de62dd008ff4643c363f-4044ff75484b02c64314",
+          "file": "room-chat-business.spec.ts",
+          "line": 33,
+          "column": 1
+        },
+        {
+          "title": "send uses grapheme count 1–500, whitespace cannot send, and a failed oversize draft stays available",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 3,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-12T13:58:36.738Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "de62dd008ff4643c363f-58f06949ec187e3ddf9b",
+          "file": "room-chat-business.spec.ts",
+          "line": 36,
+          "column": 1
+        },
+        {
+          "title": "invalid IDs, nonboolean confirmation, stale draft and foreign message-ID reuse cannot mutate state",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 3,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-12T13:58:36.744Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "de62dd008ff4643c363f-bb4b054e6d6f371d418b",
+          "file": "room-chat-business.spec.ts",
+          "line": 39,
+          "column": 1
+        },
+        {
+          "title": "reads are per stable message ID, only displayed valid room records can be marked",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 2,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-12T13:58:36.754Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "de62dd008ff4643c363f-6e3fd2b47d32c61d7d4e",
+          "file": "room-chat-business.spec.ts",
+          "line": 42,
+          "column": 1
+        },
+        {
+          "title": "draft, prompt dismissal and current read state survive fresh runtime and language switch without changing text or IDs",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 3,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-12T13:58:36.759Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "de62dd008ff4643c363f-8d3eb0dcc2a0236fb2ec",
+          "file": "room-chat-business.spec.ts",
+          "line": 45,
+          "column": 1
+        },
+        {
+          "title": "A/B drafts and read cursors isolate, public messages share without automatic B membership",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "failed",
+                  "duration": 6,
+                  "error": {
+                    "message": "Error: chat.conflictingSubmission",
+                    "stack": "Error: chat.conflictingSubmission\n    at requireRule (/Users/linqian/Documents/wemua/h5/src/business/rules.ts:14:18)\n    at roomChatIntent (/Users/linqian/Documents/wemua/h5/src/business/roomChat.ts:16:12)\n    at BusinessRuntime.apply (/Users/linqian/Documents/wemua/h5/src/business/runtime.ts:609:36)\n    at /Users/linqian/Documents/wemua/h5/src/business/runtime.ts:289:22\n    at call (/Users/linqian/Documents/wemua/h5/tests/room-chat-business.spec.ts:11:46)\n    at /Users/linqian/Documents/wemua/h5/tests/room-chat-business.spec.ts:49:737",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/src/business/rules.ts",
+                      "column": 18,
+                      "line": 14
+                    },
+                    "snippet": "\u001b[90m   at \u001b[39m../src/business/rules.ts:14\n\n \u001b[90m 12 |\u001b[39m     \u001b[33m.\u001b[39mlength\u001b[33m;\u001b[39m\n \u001b[90m 13 |\u001b[39m \u001b[36mexport\u001b[39m \u001b[36mfunction\u001b[39m requireRule(ok\u001b[33m:\u001b[39m unknown\u001b[33m,\u001b[39m key \u001b[33m=\u001b[39m \u001b[32m\"save.failed\"\u001b[39m)\u001b[33m:\u001b[39m asserts ok {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 14 |\u001b[39m   \u001b[36mif\u001b[39m (\u001b[33m!\u001b[39mok) \u001b[36mthrow\u001b[39m \u001b[36mnew\u001b[39m \u001b[33mBridgeError\u001b[39m(key)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                  \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 15 |\u001b[39m }\n \u001b[90m 16 |\u001b[39m \u001b[90m// Preserve Foundation whitespacesAndNewlines, including NEL / ZERO WIDTH SPACE.\u001b[39m\n \u001b[90m 17 |\u001b[39m \u001b[36mexport\u001b[39m \u001b[36mconst\u001b[39m trimInput \u001b[33m=\u001b[39m (value\u001b[33m:\u001b[39m string) \u001b[33m=>\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/src/business/rules.ts",
+                        "column": 18,
+                        "line": 14
+                      },
+                      "message": "Error: chat.conflictingSubmission\n\n   at ../src/business/rules.ts:14\n\n  12 |     .length;\n  13 | export function requireRule(ok: unknown, key = \"save.failed\"): asserts ok {\n> 14 |   if (!ok) throw new BridgeError(key);\n     |                  ^\n  15 | }\n  16 | // Preserve Foundation whitespacesAndNewlines, including NEL / ZERO WIDTH SPACE.\n  17 | export const trimInput = (value: string) =>\n    at requireRule (/Users/linqian/Documents/wemua/h5/src/business/rules.ts:14:18)\n    at roomChatIntent (/Users/linqian/Documents/wemua/h5/src/business/roomChat.ts:16:12)\n    at BusinessRuntime.apply (/Users/linqian/Documents/wemua/h5/src/business/runtime.ts:609:36)\n    at /Users/linqian/Documents/wemua/h5/src/business/runtime.ts:289:22\n    at call (/Users/linqian/Documents/wemua/h5/tests/room-chat-business.spec.ts:11:46)\n    at /Users/linqian/Documents/wemua/h5/tests/room-chat-business.spec.ts:49:737"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-12T13:58:36.764Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/room-chat-business-A-B-dra-f0401-hout-automatic-B-membership/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/room-chat-business-A-B-dra-f0401-hout-automatic-B-membership/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/src/business/rules.ts",
+                    "column": 18,
+                    "line": 14
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "de62dd008ff4643c363f-3dd7537de75f21c17d4e",
+          "file": "room-chat-business.spec.ts",
+          "line": 48,
+          "column": 1
+        },
+        {
+          "title": "blocked room messages fold without content/identity metadata and do not count as unread; room membership stays",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 12,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-12T13:58:36.934Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "de62dd008ff4643c363f-14fe85078fc17f1c8dc3",
+          "file": "room-chat-business.spec.ts",
+          "line": 51,
+          "column": 1
+        },
+        {
+          "title": "account deletion removes authored room messages, private state, membership and foreign read references only",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-12T13:58:36.959Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "de62dd008ff4643c363f-5e7a23b0c06af037a466",
+          "file": "room-chat-business.spec.ts",
+          "line": 54,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-11-12T13:58:35.926Z",
+    "duration": 1049.78,
+    "expected": 36,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}

@@ -1,0 +1,273 @@
+{
+  "date": "2026-11-03",
+  "debugBuild": "passed and run on both devices",
+  "releaseBuild": "passed generic iOS Simulator; not separately installed",
+  "interaction": "passed in accepted batches",
+  "visual": "source comparison performed; explicit remaining differences in report",
+  "distinctDeviceCases": 60,
+  "counting": "Unique test methods per device merged across accepted business and later visual batches; repeated model execution is not added. This is not 60 independent business flows.",
+  "devices": [
+    {
+      "device": "se",
+      "udid": "97431E12-0FF9-4ED5-8B31-C61085BBEC38",
+      "cases": {
+        "WemuaStoreTests.WemuaStoreTests testAccountIsolationAndStaleSession": {
+          "result": "passed",
+          "batch": "se-comparable-final"
+        },
+        "WemuaStoreTests.WemuaStoreTests testBundledFontsAreActuallySelected": {
+          "result": "passed",
+          "batch": "se-comparable-final"
+        },
+        "WemuaStoreTests.WemuaStoreTests testConsentSessionAndLanguageSurviveReopen": {
+          "result": "passed",
+          "batch": "se-comparable-final"
+        },
+        "WemuaStoreTests.WemuaStoreTests testCredentialErrorsDoNotModifySession": {
+          "result": "passed",
+          "batch": "se-comparable-final"
+        },
+        "WemuaStoreTests.WemuaStoreTests testDailyWeatherAndNavigationWritesAreAtomicAndLogoutDiscardsOnlyNavigation": {
+          "result": "passed",
+          "batch": "se-comparable-final"
+        },
+        "WemuaStoreTests.WemuaStoreTests testDailyWeatherControllerRetriesSameChoiceAfterWriteFailure": {
+          "result": "passed",
+          "batch": "se-comparable-final"
+        },
+        "WemuaStoreTests.WemuaStoreTests testDailyWeatherMidnightAndTimeZoneAreIndependentOfFirstMood": {
+          "result": "passed",
+          "batch": "se-comparable-final"
+        },
+        "WemuaStoreTests.WemuaStoreTests testLegacyAuthFileAndFirstFormCanResume": {
+          "result": "passed",
+          "batch": "se-comparable-final"
+        },
+        "WemuaStoreTests.WemuaStoreTests testLegacyFirstMoodMigratesOnceAtOriginalDayAndDoesNotCheckInSeed": {
+          "result": "passed",
+          "batch": "se-comparable-final"
+        },
+        "WemuaStoreTests.WemuaStoreTests testMainResourcesAndNamedFontsLoadAtRuntime": {
+          "result": "passed",
+          "batch": "se-comparable-final"
+        },
+        "WemuaStoreTests.WemuaStoreTests testMomentDecorationDoesNotDetermineContentHeight": {
+          "result": "passed",
+          "batch": "se-comparable-final"
+        },
+        "WemuaStoreTests.WemuaStoreTests testMomentFollowingUsesPersistedRelationshipsAndFirstMoodIsImmutable": {
+          "result": "passed",
+          "batch": "se-comparable-final"
+        },
+        "WemuaStoreTests.WemuaStoreTests testMomentLikeTogglePersistsAndAccountIsolation": {
+          "result": "passed",
+          "batch": "se-comparable-final"
+        },
+        "WemuaStoreTests.WemuaStoreTests testMomentPollZeroVoteDuplicateExpiryAndRounding": {
+          "result": "passed",
+          "batch": "se-comparable-final"
+        },
+        "WemuaStoreTests.WemuaStoreTests testMomentReplyDraftAndIdempotentSubmission": {
+          "result": "passed",
+          "batch": "se-comparable-final"
+        },
+        "WemuaStoreTests.WemuaStoreTests testMomentReplyDraftsRemainPrivateAcrossAccounts": {
+          "result": "passed",
+          "batch": "se-comparable-final"
+        },
+        "WemuaStoreTests.WemuaStoreTests testMomentsSeedOnceAndPreserveExistingAccount": {
+          "result": "passed",
+          "batch": "se-comparable-final"
+        },
+        "WemuaStoreTests.WemuaStoreTests testMomentWriteFailureKeepsDraftAndAllowsExactlyOneRetry": {
+          "result": "passed",
+          "batch": "se-comparable-final"
+        },
+        "WemuaStoreTests.WemuaStoreTests testRegistrationCompletionAndAccountIsolation": {
+          "result": "passed",
+          "batch": "se-comparable-final"
+        },
+        "WemuaStoreTests.WemuaStoreTests testRegistrationValidationAndPersistedDeadlines": {
+          "result": "passed",
+          "batch": "se-comparable-final"
+        },
+        "WemuaStoreTests.WemuaStoreTests testRegistrationWriteFailuresKeepPreviousData": {
+          "result": "passed",
+          "batch": "se-comparable-final"
+        },
+        "WemuaStoreTests.WemuaStoreTests testSeedIsNotRecreatedAndCorruptionIsNotOverwritten": {
+          "result": "passed",
+          "batch": "se-comparable-final"
+        },
+        "WemuaStoreTests.WemuaStoreTests testUnfinishedRegistrationDraftsRemainAccountIsolated": {
+          "result": "passed",
+          "batch": "se-comparable-final"
+        },
+        "WemuaStoreTests.WemuaStoreTests testWriteFailureNeverPublishesSuccess": {
+          "result": "passed",
+          "batch": "se-comparable-final"
+        },
+        "WemuaAuthUITests.WemuaMomentsUITests test00AuthenticationRegression": {
+          "result": "passed",
+          "batch": "se-verified"
+        },
+        "WemuaAuthUITests.WemuaMomentsUITests test01BrowseReplyFailureDraftAndColdRecovery": {
+          "result": "passed",
+          "batch": "se-verified"
+        },
+        "WemuaAuthUITests.WemuaMomentsUITests test02PollVoteExpiredAndRestored": {
+          "result": "passed",
+          "batch": "se-verified"
+        },
+        "WemuaAuthUITests.WemuaMomentsUITests test03ThaiNewAccountIsolationAndWeatherRegression": {
+          "result": "passed",
+          "batch": "se-verified"
+        },
+        "WemuaAuthUITests.WemuaMomentsUITests test04FinalVisualNavigationAndLongInput": {
+          "result": "passed",
+          "batch": "se-delivery"
+        },
+        "WemuaAuthUITests.WemuaMomentsUITests test05ComparableFinalDetailStates": {
+          "result": "passed",
+          "batch": "se-comparable-final"
+        }
+      },
+      "uniqueCaseCount": 30,
+      "modelControllerResourceCases": 24,
+      "uiScenarios": 6,
+      "screenshots": 44
+    },
+    {
+      "device": "max",
+      "udid": "55DB7B41-4D50-49CF-8F1E-3ADC8266DB9A",
+      "cases": {
+        "WemuaStoreTests.WemuaStoreTests testAccountIsolationAndStaleSession": {
+          "result": "passed",
+          "batch": "max-comparable-final"
+        },
+        "WemuaStoreTests.WemuaStoreTests testBundledFontsAreActuallySelected": {
+          "result": "passed",
+          "batch": "max-comparable-final"
+        },
+        "WemuaStoreTests.WemuaStoreTests testConsentSessionAndLanguageSurviveReopen": {
+          "result": "passed",
+          "batch": "max-comparable-final"
+        },
+        "WemuaStoreTests.WemuaStoreTests testCredentialErrorsDoNotModifySession": {
+          "result": "passed",
+          "batch": "max-comparable-final"
+        },
+        "WemuaStoreTests.WemuaStoreTests testDailyWeatherAndNavigationWritesAreAtomicAndLogoutDiscardsOnlyNavigation": {
+          "result": "passed",
+          "batch": "max-comparable-final"
+        },
+        "WemuaStoreTests.WemuaStoreTests testDailyWeatherControllerRetriesSameChoiceAfterWriteFailure": {
+          "result": "passed",
+          "batch": "max-comparable-final"
+        },
+        "WemuaStoreTests.WemuaStoreTests testDailyWeatherMidnightAndTimeZoneAreIndependentOfFirstMood": {
+          "result": "passed",
+          "batch": "max-comparable-final"
+        },
+        "WemuaStoreTests.WemuaStoreTests testLegacyAuthFileAndFirstFormCanResume": {
+          "result": "passed",
+          "batch": "max-comparable-final"
+        },
+        "WemuaStoreTests.WemuaStoreTests testLegacyFirstMoodMigratesOnceAtOriginalDayAndDoesNotCheckInSeed": {
+          "result": "passed",
+          "batch": "max-comparable-final"
+        },
+        "WemuaStoreTests.WemuaStoreTests testMainResourcesAndNamedFontsLoadAtRuntime": {
+          "result": "passed",
+          "batch": "max-comparable-final"
+        },
+        "WemuaStoreTests.WemuaStoreTests testMomentDecorationDoesNotDetermineContentHeight": {
+          "result": "passed",
+          "batch": "max-comparable-final"
+        },
+        "WemuaStoreTests.WemuaStoreTests testMomentFollowingUsesPersistedRelationshipsAndFirstMoodIsImmutable": {
+          "result": "passed",
+          "batch": "max-comparable-final"
+        },
+        "WemuaStoreTests.WemuaStoreTests testMomentLikeTogglePersistsAndAccountIsolation": {
+          "result": "passed",
+          "batch": "max-comparable-final"
+        },
+        "WemuaStoreTests.WemuaStoreTests testMomentPollZeroVoteDuplicateExpiryAndRounding": {
+          "result": "passed",
+          "batch": "max-comparable-final"
+        },
+        "WemuaStoreTests.WemuaStoreTests testMomentReplyDraftAndIdempotentSubmission": {
+          "result": "passed",
+          "batch": "max-comparable-final"
+        },
+        "WemuaStoreTests.WemuaStoreTests testMomentReplyDraftsRemainPrivateAcrossAccounts": {
+          "result": "passed",
+          "batch": "max-comparable-final"
+        },
+        "WemuaStoreTests.WemuaStoreTests testMomentsSeedOnceAndPreserveExistingAccount": {
+          "result": "passed",
+          "batch": "max-comparable-final"
+        },
+        "WemuaStoreTests.WemuaStoreTests testMomentWriteFailureKeepsDraftAndAllowsExactlyOneRetry": {
+          "result": "passed",
+          "batch": "max-comparable-final"
+        },
+        "WemuaStoreTests.WemuaStoreTests testRegistrationCompletionAndAccountIsolation": {
+          "result": "passed",
+          "batch": "max-comparable-final"
+        },
+        "WemuaStoreTests.WemuaStoreTests testRegistrationValidationAndPersistedDeadlines": {
+          "result": "passed",
+          "batch": "max-comparable-final"
+        },
+        "WemuaStoreTests.WemuaStoreTests testRegistrationWriteFailuresKeepPreviousData": {
+          "result": "passed",
+          "batch": "max-comparable-final"
+        },
+        "WemuaStoreTests.WemuaStoreTests testSeedIsNotRecreatedAndCorruptionIsNotOverwritten": {
+          "result": "passed",
+          "batch": "max-comparable-final"
+        },
+        "WemuaStoreTests.WemuaStoreTests testUnfinishedRegistrationDraftsRemainAccountIsolated": {
+          "result": "passed",
+          "batch": "max-comparable-final"
+        },
+        "WemuaStoreTests.WemuaStoreTests testWriteFailureNeverPublishesSuccess": {
+          "result": "passed",
+          "batch": "max-comparable-final"
+        },
+        "WemuaAuthUITests.WemuaMomentsUITests test00AuthenticationRegression": {
+          "result": "passed",
+          "batch": "max-verified"
+        },
+        "WemuaAuthUITests.WemuaMomentsUITests test01BrowseReplyFailureDraftAndColdRecovery": {
+          "result": "passed",
+          "batch": "max-verified"
+        },
+        "WemuaAuthUITests.WemuaMomentsUITests test02PollVoteExpiredAndRestored": {
+          "result": "passed",
+          "batch": "max-verified"
+        },
+        "WemuaAuthUITests.WemuaMomentsUITests test03ThaiNewAccountIsolationAndWeatherRegression": {
+          "result": "passed",
+          "batch": "max-verified"
+        },
+        "WemuaAuthUITests.WemuaMomentsUITests test04FinalVisualNavigationAndLongInput": {
+          "result": "passed",
+          "batch": "max-delivery"
+        },
+        "WemuaAuthUITests.WemuaMomentsUITests test05ComparableFinalDetailStates": {
+          "result": "passed",
+          "batch": "max-comparable-final"
+        }
+      },
+      "uniqueCaseCount": 30,
+      "modelControllerResourceCases": 24,
+      "uiScenarios": 6,
+      "screenshots": 44
+    }
+  ],
+  "wholeP1Complete": false,
+  "wholeP2Complete": false
+}

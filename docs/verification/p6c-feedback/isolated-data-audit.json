@@ -1,0 +1,80 @@
+{
+  "se": {
+    "changedDomains": [
+      "accounts",
+      "h5NavigationByAccount",
+      "session"
+    ],
+    "canonicalEncoding": "json.dumps sort_keys=True separators=comma-colon ensure_ascii=True; same as baseline",
+    "allOtherDomainsCanonicalSHA256Unchanged": true,
+    "fiveFinancialAndSkyDomainsUnchanged": true,
+    "financialSHA256": {
+      "coinCreditsByAccount": "3ba2374a277e86d0c9243ca0f2d95fb54aab9c47868adfe2e95b8459051cec8b",
+      "nativePurchaseClaims": "477588d1077ac8a6536bdc510fff4ce37ac6a5223d9b9ff3fd62182255abbf5e",
+      "nativePurchaseProtection": "0bab39d98e1ad4cd70e084538a2f114d36594a285968f6241fad14dd79ab5a8a",
+      "purchaseIntentsByAccount": "4fa4954f994c6e8fc29c39e2ce4d591a6f7e2e3fe49843c6afcf35c3154706cc",
+      "skySecretsByAccount": "b8ccd2f3b4670047f98f23d073b1e0318cadfe4698c5a72058a1c16445748d4f"
+    },
+    "accounts": {
+      "4C35A53B-6D21-49B6-ACAF-659F58327D88": {
+        "allPriorAccountFieldsCanonicalSHA256Unchanged": true,
+        "wholeAccountUnchanged": true,
+        "feedbackReceiptCount": 0,
+        "hasDraft": false,
+        "hasUnacknowledgedReceipt": false
+      },
+      "8052516C-9D6D-453E-9646-91D417D17D9F": {
+        "allPriorAccountFieldsCanonicalSHA256Unchanged": true,
+        "wholeAccountUnchanged": false,
+        "feedbackReceiptCount": 1,
+        "hasDraft": false,
+        "hasUnacknowledgedReceipt": false
+      }
+    },
+    "nonMainProtectedFilesByteIdentical": true,
+    "protectedFileCount": 2,
+    "currentOwnerIsDedicatedB": true,
+    "finalLanguage": "en",
+    "ordinaryIsolatedAppNoTestBundles": true,
+    "noNewDrawCreditOrSpend": true
+  },
+  "max17": {
+    "changedDomains": [
+      "accounts",
+      "h5NavigationByAccount",
+      "session"
+    ],
+    "canonicalEncoding": "json.dumps sort_keys=True separators=comma-colon ensure_ascii=True; same as baseline",
+    "allOtherDomainsCanonicalSHA256Unchanged": true,
+    "fiveFinancialAndSkyDomainsUnchanged": true,
+    "financialSHA256": {
+      "coinCreditsByAccount": "db04dc60db43baf76fb2ca6a53d670d054498982f91d6036b4438ec4ad093ceb",
+      "nativePurchaseClaims": "e989906904596e63697028d4c7a58920c3b3031c1713861e83af8fda4e2f4861",
+      "nativePurchaseProtection": "b666133e5637c9ff34c165f18638ab98e4daaf19a0e88816d3a0f12a0d5ade15",
+      "purchaseIntentsByAccount": "1df8af0945db9ebb08bb8ce86178234f10f9e4421a9c04e07bebd22657dc7922",
+      "skySecretsByAccount": "d460cbed77a82ffaa8b6f438dddd8e7a0e35d6a6bc7d4f5af92d41ea21a526ff"
+    },
+    "accounts": {
+      "4C35A53B-6D21-49B6-ACAF-659F58327D88": {
+        "allPriorAccountFieldsCanonicalSHA256Unchanged": true,
+        "wholeAccountUnchanged": true,
+        "feedbackReceiptCount": 0,
+        "hasDraft": false,
+        "hasUnacknowledgedReceipt": false
+      },
+      "6BA76288-12DC-4FE9-A8E7-65F17A4DB3AD": {
+        "allPriorAccountFieldsCanonicalSHA256Unchanged": true,
+        "wholeAccountUnchanged": false,
+        "feedbackReceiptCount": 1,
+        "hasDraft": false,
+        "hasUnacknowledgedReceipt": false
+      }
+    },
+    "nonMainProtectedFilesByteIdentical": true,
+    "protectedFileCount": 2,
+    "currentOwnerIsDedicatedB": true,
+    "finalLanguage": "en",
+    "ordinaryIsolatedAppNoTestBundles": true,
+    "noNewDrawCreditOrSpend": true
+  }
+}

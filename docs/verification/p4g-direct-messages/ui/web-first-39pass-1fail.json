@@ -1,0 +1,1514 @@
+{
+  "config": {
+    "argv": [
+      "/usr/local/bin/node",
+      "/Users/linqian/Documents/wemua/h5/node_modules/.bin/playwright",
+      "test",
+      "direct-ui.spec.ts",
+      "profile-ui.spec.ts",
+      "--reporter=json"
+    ],
+    "configFile": "/Users/linqian/Documents/wemua/h5/playwright.config.ts",
+    "rootDir": "/Users/linqian/Documents/wemua/h5/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 2
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/Users/linqian/Documents/wemua/h5/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 2
+        },
+        "id": "",
+        "name": "",
+        "testDir": "/Users/linqian/Documents/wemua/h5/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/Users/linqian/Documents/wemua/h5/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 2
+        },
+        "name": "",
+        "testDir": "/Users/linqian/Documents/wemua/h5/tests",
+        "snapshotDir": "/Users/linqian/Documents/wemua/h5/tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "browserName": "webkit",
+          "baseURL": "http://127.0.0.1:4173",
+          "trace": "retain-on-failure"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.0",
+    "workers": 2,
+    "webServer": {
+      "command": "npm run preview",
+      "url": "http://127.0.0.1:4173",
+      "reuseExistingServer": false
+    }
+  },
+  "suites": [
+    {
+      "title": "direct-ui.spec.ts",
+      "file": "direct-ui.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "direct 320 en: real history, local assets, mutual guard, draft and saved send",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1221,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T13:10:41.044Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d6a8f594f51946886762-6e1697fd95a9ea771d50",
+          "file": "direct-ui.spec.ts",
+          "line": 17,
+          "column": 72
+        },
+        {
+          "title": "direct 320 th: real history, local assets, mutual guard, draft and saved send",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 689,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T13:10:42.466Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d6a8f594f51946886762-14bb4d2c6886c216cb3a",
+          "file": "direct-ui.spec.ts",
+          "line": 17,
+          "column": 72
+        },
+        {
+          "title": "direct 375 en: real history, local assets, mutual guard, draft and saved send",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 641,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T13:10:43.164Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d6a8f594f51946886762-91a7270969dc7cc3c9e3",
+          "file": "direct-ui.spec.ts",
+          "line": 17,
+          "column": 72
+        },
+        {
+          "title": "direct 375 th: real history, local assets, mutual guard, draft and saved send",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 644,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T13:10:43.809Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d6a8f594f51946886762-52ac1a0b72037e88b0da",
+          "file": "direct-ui.spec.ts",
+          "line": 17,
+          "column": 72
+        },
+        {
+          "title": "direct 390 en: real history, local assets, mutual guard, draft and saved send",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 615,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T13:10:44.459Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d6a8f594f51946886762-260672aa19e3a9fa3606",
+          "file": "direct-ui.spec.ts",
+          "line": 17,
+          "column": 72
+        },
+        {
+          "title": "direct 390 th: real history, local assets, mutual guard, draft and saved send",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 631,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T13:10:45.078Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d6a8f594f51946886762-c83c96a48b024cae8a28",
+          "file": "direct-ui.spec.ts",
+          "line": 17,
+          "column": 72
+        },
+        {
+          "title": "direct 430 en: real history, local assets, mutual guard, draft and saved send",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 608,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T13:10:45.715Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d6a8f594f51946886762-34bd7e0e8c0ff1b4ef75",
+          "file": "direct-ui.spec.ts",
+          "line": 17,
+          "column": 72
+        },
+        {
+          "title": "direct 430 th: real history, local assets, mutual guard, draft and saved send",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 612,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T13:10:46.327Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d6a8f594f51946886762-4bf603e161a9fade2416",
+          "file": "direct-ui.spec.ts",
+          "line": 17,
+          "column": 72
+        },
+        {
+          "title": "send failure keeps input and saved draft; real retry sends once, then inbox contains actual last body",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 5461,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('conversation.E7100000-0000-4000-8000-000000000001')\nTimeout: 5000ms\n\u001b[32m- Expected substring  - 1\u001b[39m\n\u001b[31m+ Received string     + 2\u001b[39m\n\n\u001b[32m- A private draft, never exported to B or C\u001b[39m\n\u001b[31m+ Sunny SideI finally went outside for a walk.\u001b[39m\n\u001b[31m+ Just ten minutes, but it helped.01:46\u001b[39m\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" getByTestId('conversation.E7100000-0000-4000-8000-000000000001') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('conversation.E7100000-0000-4000-8000-000000000001')\u001b[22m\n\u001b[2m    14 × locator resolved to <button type=\"button\" aria-busy=\"false\" class=\"touch-button plain conversation-row\" id=\"conversation.E7100000-0000-4000-8000-000000000001\" data-testid=\"conversation.E7100000-0000-4000-8000-000000000001\">…</button>\u001b[22m\n\u001b[2m       - unexpected value \"Sunny SideI finally went outside for a walk.\u001b[22m\n\u001b[2mJust ten minutes, but it helped.01:46\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('conversation.E7100000-0000-4000-8000-000000000001')\nTimeout: 5000ms\n\u001b[32m- Expected substring  - 1\u001b[39m\n\u001b[31m+ Received string     + 2\u001b[39m\n\n\u001b[32m- A private draft, never exported to B or C\u001b[39m\n\u001b[31m+ Sunny SideI finally went outside for a walk.\u001b[39m\n\u001b[31m+ Just ten minutes, but it helped.01:46\u001b[39m\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" getByTestId('conversation.E7100000-0000-4000-8000-000000000001') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('conversation.E7100000-0000-4000-8000-000000000001')\u001b[22m\n\u001b[2m    14 × locator resolved to <button type=\"button\" aria-busy=\"false\" class=\"touch-button plain conversation-row\" id=\"conversation.E7100000-0000-4000-8000-000000000001\" data-testid=\"conversation.E7100000-0000-4000-8000-000000000001\">…</button>\u001b[22m\n\u001b[2m       - unexpected value \"Sunny SideI finally went outside for a walk.\u001b[22m\n\u001b[2mJust ten minutes, but it helped.01:46\"\u001b[22m\n\n    at /Users/linqian/Documents/wemua/h5/tests/direct-ui.spec.ts:34:255",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/direct-ui.spec.ts",
+                      "column": 255,
+                      "line": 34
+                    },
+                    "snippet": " \u001b[90m 32 |\u001b[39m  \u001b[36mawait\u001b[39m setup(page)\u001b[33m;\u001b[39m\u001b[36mconst\u001b[39m input\u001b[33m=\u001b[39mpage\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'direct.input'\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m input\u001b[33m.\u001b[39mfill(f\u001b[33m.\u001b[39mprivateA)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39mpoll(\u001b[36masync\u001b[39m()\u001b[33m=>\u001b[39m(\u001b[36mawait\u001b[39m state(page))\u001b[33m.\u001b[39mdirectByAccount\u001b[33m?.\u001b[39m[seed\u001b[33m.\u001b[39maccounts[\u001b[35m0\u001b[39m]\u001b[33m!\u001b[39m\u001b[33m.\u001b[39mid]\u001b[33m?.\u001b[39mdrafts[f\u001b[33m.\u001b[39mconversationAB]\u001b[33m?.\u001b[39mtext)\u001b[33m.\u001b[39mtoBe(f\u001b[33m.\u001b[39mprivateA)\u001b[33m;\u001b[39m\n \u001b[90m 33 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39m(window \u001b[36mas\u001b[39m any)\u001b[33m.\u001b[39mchatFail\u001b[33m=\u001b[39m\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'direct.send'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'alert'\u001b[39m))\u001b[33m.\u001b[39mtoContainText(en[\u001b[32m'save.failed'\u001b[39m])\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(input)\u001b[33m.\u001b[39mtoHaveValue(f\u001b[33m.\u001b[39mprivateA)\u001b[33m;\u001b[39mexpect((\u001b[36mawait\u001b[39m state(page))\u001b[33m.\u001b[39mdirectMessages\u001b[33m.\u001b[39mmessages)\u001b[33m.\u001b[39mtoHaveLength(\u001b[35m2\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 34 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39m(window \u001b[36mas\u001b[39m any)\u001b[33m.\u001b[39mchatFail\u001b[33m=\u001b[39m\u001b[36mfalse\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'direct.send'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(input)\u001b[33m.\u001b[39mtoHaveValue(\u001b[32m''\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'navigation.back'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'conversation.'\u001b[39m\u001b[33m+\u001b[39mf\u001b[33m.\u001b[39mconversationAB))\u001b[33m.\u001b[39mtoContainText(f\u001b[33m.\u001b[39mprivateA)\u001b[33m;\u001b[39mexpect((\u001b[36mawait\u001b[39m state(page))\u001b[33m.\u001b[39mdirectMessages\u001b[33m.\u001b[39mmessages)\u001b[33m.\u001b[39mtoHaveLength(\u001b[35m3\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                                                                                                                                                                               \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 35 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 36 |\u001b[39m test(\u001b[32m'draft save failure prevents leaving, explicit retry keeps content and then restores source'\u001b[39m\u001b[33m,\u001b[39m\u001b[36masync\u001b[39m({page})\u001b[33m=>\u001b[39m{\n \u001b[90m 37 |\u001b[39m  \u001b[36mawait\u001b[39m setup(page)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39m(window \u001b[36mas\u001b[39m any)\u001b[33m.\u001b[39mchatFail\u001b[33m=\u001b[39m\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'direct.input'\u001b[39m)\u001b[33m.\u001b[39mfill(f\u001b[33m.\u001b[39mprivateA)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'direct.draft.retry'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'navigation.back'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'direct.page'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/direct-ui.spec.ts",
+                        "column": 255,
+                        "line": 34
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('conversation.E7100000-0000-4000-8000-000000000001')\nTimeout: 5000ms\n\u001b[32m- Expected substring  - 1\u001b[39m\n\u001b[31m+ Received string     + 2\u001b[39m\n\n\u001b[32m- A private draft, never exported to B or C\u001b[39m\n\u001b[31m+ Sunny SideI finally went outside for a walk.\u001b[39m\n\u001b[31m+ Just ten minutes, but it helped.01:46\u001b[39m\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" getByTestId('conversation.E7100000-0000-4000-8000-000000000001') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('conversation.E7100000-0000-4000-8000-000000000001')\u001b[22m\n\u001b[2m    14 × locator resolved to <button type=\"button\" aria-busy=\"false\" class=\"touch-button plain conversation-row\" id=\"conversation.E7100000-0000-4000-8000-000000000001\" data-testid=\"conversation.E7100000-0000-4000-8000-000000000001\">…</button>\u001b[22m\n\u001b[2m       - unexpected value \"Sunny SideI finally went outside for a walk.\u001b[22m\n\u001b[2mJust ten minutes, but it helped.01:46\"\u001b[22m\n\n\n  32 |  await setup(page);const input=page.getByTestId('direct.input');await input.fill(f.privateA);await expect.poll(async()=>(await state(page)).directByAccount?.[seed.accounts[0]!.id]?.drafts[f.conversationAB]?.text).toBe(f.privateA);\n  33 |  await page.evaluate(()=>(window as any).chatFail=true);await page.getByTestId('direct.send').click();await expect(page.getByRole('alert')).toContainText(en['save.failed']);await expect(input).toHaveValue(f.privateA);expect((await state(page)).directMessages.messages).toHaveLength(2);\n> 34 |  await page.evaluate(()=>(window as any).chatFail=false);await page.getByTestId('direct.send').click();await expect(input).toHaveValue('');await page.getByTestId('navigation.back').click();await expect(page.getByTestId('conversation.'+f.conversationAB)).toContainText(f.privateA);expect((await state(page)).directMessages.messages).toHaveLength(3);\n     |                                                                                                                                                                                                                                                               ^\n  35 | });\n  36 | test('draft save failure prevents leaving, explicit retry keeps content and then restores source',async({page})=>{\n  37 |  await setup(page);await page.evaluate(()=>(window as any).chatFail=true);await page.getByTestId('direct.input').fill(f.privateA);await expect(page.getByTestId('direct.draft.retry')).toBeVisible();await page.getByTestId('navigation.back').click();await expect(page.getByTestId('direct.page')).toBeVisible();\n    at /Users/linqian/Documents/wemua/h5/tests/direct-ui.spec.ts:34:255"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T13:10:46.943Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/direct-ui-send-failure-kee-13d44-x-contains-actual-last-body/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/direct-ui-send-failure-kee-13d44-x-contains-actual-last-body/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/direct-ui.spec.ts",
+                    "column": 255,
+                    "line": 34
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "d6a8f594f51946886762-586cfcbf2dc2c27f0a3f",
+          "file": "direct-ui.spec.ts",
+          "line": 31,
+          "column": 1
+        },
+        {
+          "title": "draft save failure prevents leaving, explicit retry keeps content and then restores source",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 530,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T13:10:52.703Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d6a8f594f51946886762-ca86e03e68048015e806",
+          "file": "direct-ui.spec.ts",
+          "line": 36,
+          "column": 1
+        },
+        {
+          "title": "visible incoming IDs are read without changing offscreen unread messages",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1024,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T13:10:53.384Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d6a8f594f51946886762-aa9c310b33a78e2666fb",
+          "file": "direct-ui.spec.ts",
+          "line": 40,
+          "column": 1
+        },
+        {
+          "title": "blocked/deleted peer history remains readable with neutral identity and no editable input",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 208,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T13:10:54.414Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d6a8f594f51946886762-727745d8246972e9f12f",
+          "file": "direct-ui.spec.ts",
+          "line": 45,
+          "column": 1
+        },
+        {
+          "title": "prompt dismiss is saved, media feedback never changes text or messages, long Thai remains scrollable",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 365,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T13:10:54.627Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d6a8f594f51946886762-b904ed63c6377f5bad97",
+          "file": "direct-ui.spec.ts",
+          "line": 49,
+          "column": 1
+        },
+        {
+          "title": "native fixture cannot authorize invalid conversation routes; corrupt optional table has retry and source back",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 242,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T13:10:54.996Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d6a8f594f51946886762-b2eb7f4990c32e21d45f",
+          "file": "direct-ui.spec.ts",
+          "line": 53,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "profile-ui.spec.ts",
+      "file": "profile-ui.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "profile 320 en: local hero, actual one-way follow, mutual guard and source return",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 1392,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T13:10:41.045Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "55de8dcc693e04704b96-db3311016fd5158097ef",
+          "file": "profile-ui.spec.ts",
+          "line": 15,
+          "column": 72
+        },
+        {
+          "title": "profile 320 th: local hero, actual one-way follow, mutual guard and source return",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 741,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T13:10:42.637Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "55de8dcc693e04704b96-590ad9813c79d601ef1a",
+          "file": "profile-ui.spec.ts",
+          "line": 15,
+          "column": 72
+        },
+        {
+          "title": "profile 375 en: local hero, actual one-way follow, mutual guard and source return",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 712,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T13:10:43.385Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "55de8dcc693e04704b96-b5fbff84a1aff77a80e0",
+          "file": "profile-ui.spec.ts",
+          "line": 15,
+          "column": 72
+        },
+        {
+          "title": "profile 375 th: local hero, actual one-way follow, mutual guard and source return",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 735,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T13:10:44.109Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "55de8dcc693e04704b96-bb1842d2648ebb17644c",
+          "file": "profile-ui.spec.ts",
+          "line": 15,
+          "column": 72
+        },
+        {
+          "title": "profile 390 en: local hero, actual one-way follow, mutual guard and source return",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 711,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T13:10:44.849Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "55de8dcc693e04704b96-4e808d6ac9a5e51c6b71",
+          "file": "profile-ui.spec.ts",
+          "line": 15,
+          "column": 72
+        },
+        {
+          "title": "profile 390 th: local hero, actual one-way follow, mutual guard and source return",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 709,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T13:10:45.563Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "55de8dcc693e04704b96-d9ae462ad5df140204b2",
+          "file": "profile-ui.spec.ts",
+          "line": 15,
+          "column": 72
+        },
+        {
+          "title": "profile 430 en: local hero, actual one-way follow, mutual guard and source return",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 712,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T13:10:46.278Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "55de8dcc693e04704b96-609e57d718622facb160",
+          "file": "profile-ui.spec.ts",
+          "line": 15,
+          "column": 72
+        },
+        {
+          "title": "profile 430 th: local hero, actual one-way follow, mutual guard and source return",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 716,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T13:10:46.994Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "55de8dcc693e04704b96-e0df80d8fe3a32ed498b",
+          "file": "profile-ui.spec.ts",
+          "line": 15,
+          "column": 72
+        },
+        {
+          "title": "failed follow retains public state and retries once without duplicating the edge",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 265,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T13:10:47.713Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "55de8dcc693e04704b96-980ea4d68cd2ef319fd1",
+          "file": "profile-ui.spec.ts",
+          "line": 28,
+          "column": 1
+        },
+        {
+          "title": "actual account profile never borrows demo bio, interests or private weather; self controls are disabled",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 211,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T13:10:47.983Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "55de8dcc693e04704b96-d114c11da8239809b975",
+          "file": "profile-ui.spec.ts",
+          "line": 33,
+          "column": 1
+        },
+        {
+          "title": "blocked profile does not leak identity and can return to its source",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 263,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T13:10:48.197Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "55de8dcc693e04704b96-13f22983d1e9f27b7237",
+          "file": "profile-ui.spec.ts",
+          "line": 37,
+          "column": 1
+        },
+        {
+          "title": "Thai long actual nickname wraps inside the hero with every control reachable and no distorted image",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 259,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T13:10:48.464Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "55de8dcc693e04704b96-f0c61b83982772e5a48b",
+          "file": "profile-ui.spec.ts",
+          "line": 40,
+          "column": 1
+        },
+        {
+          "title": "profile report and block bind the real author and remove visible identity after saved block",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 355,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T13:10:48.729Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "55de8dcc693e04704b96-79f156066c47fa4482d3",
+          "file": "profile-ui.spec.ts",
+          "line": 44,
+          "column": 1
+        },
+        {
+          "title": "missing and damaged profiles expose return/retry without resetting data or opening another user",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 397,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T13:10:49.087Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "55de8dcc693e04704b96-0cdb937414c0128befd1",
+          "file": "profile-ui.spec.ts",
+          "line": 47,
+          "column": 1
+        },
+        {
+          "title": "private follow state and profile route survive a fresh WebView without creating a reverse edge",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 469,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T13:10:49.489Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "55de8dcc693e04704b96-4a2bc48d72370469915a",
+          "file": "profile-ui.spec.ts",
+          "line": 51,
+          "column": 1
+        },
+        {
+          "title": "cancelled pending follow is uncertain, then reconciles a late commit without reversing the intended edge",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 322,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T13:10:49.964Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "55de8dcc693e04704b96-ab5951c8d8ac14a4047b",
+          "file": "profile-ui.spec.ts",
+          "line": 55,
+          "column": 1
+        },
+        {
+          "title": "original Sunny hero 375 en: full portrait, source SVG plate and safe header anchors",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 237,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T13:10:50.290Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "55de8dcc693e04704b96-ab6f1f03c8e5372bb5b1",
+          "file": "profile-ui.spec.ts",
+          "line": 60,
+          "column": 101
+        },
+        {
+          "title": "original Sunny hero 320 th: full portrait, source SVG plate and safe header anchors",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 230,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T13:10:50.532Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "55de8dcc693e04704b96-efd0c2da91ecd1f89cd2",
+          "file": "profile-ui.spec.ts",
+          "line": 60,
+          "column": 101
+        },
+        {
+          "title": "original Rain hero 375 en: full portrait, source SVG plate and safe header anchors",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 256,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T13:10:50.765Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "55de8dcc693e04704b96-8fdcff48c9fed670ac1e",
+          "file": "profile-ui.spec.ts",
+          "line": 60,
+          "column": 101
+        },
+        {
+          "title": "original Rain hero 320 th: full portrait, source SVG plate and safe header anchors",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 240,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T13:10:51.025Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "55de8dcc693e04704b96-510cc19585ca07488f9c",
+          "file": "profile-ui.spec.ts",
+          "line": 60,
+          "column": 101
+        },
+        {
+          "title": "original Moon hero 375 en: full portrait, source SVG plate and safe header anchors",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 243,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T13:10:51.269Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "55de8dcc693e04704b96-160806f6ca249002c38e",
+          "file": "profile-ui.spec.ts",
+          "line": 60,
+          "column": 101
+        },
+        {
+          "title": "original Moon hero 320 th: full portrait, source SVG plate and safe header anchors",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 264,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T13:10:51.516Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "55de8dcc693e04704b96-b0d9276830a9be4f5d59",
+          "file": "profile-ui.spec.ts",
+          "line": 60,
+          "column": 101
+        },
+        {
+          "title": "original Cloud hero 375 en: full portrait, source SVG plate and safe header anchors",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 235,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T13:10:51.783Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "55de8dcc693e04704b96-6a2daea901de3e4de5f5",
+          "file": "profile-ui.spec.ts",
+          "line": 60,
+          "column": 101
+        },
+        {
+          "title": "original Cloud hero 320 th: full portrait, source SVG plate and safe header anchors",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 243,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T13:10:52.022Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "55de8dcc693e04704b96-3e2879e570305d24c8e9",
+          "file": "profile-ui.spec.ts",
+          "line": 60,
+          "column": 101
+        },
+        {
+          "title": "failed relationship data is shown as unknown on Me rather than fabricated zero counts",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 337,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T13:10:52.268Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "55de8dcc693e04704b96-2200ee200400113101bb",
+          "file": "profile-ui.spec.ts",
+          "line": 72,
+          "column": 1
+        },
+        {
+          "title": "profile modal keeps a visible purple focus indicator instead of the system blue frame",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 365,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T13:10:52.609Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "55de8dcc693e04704b96-bb935486dc75824a4bbb",
+          "file": "profile-ui.spec.ts",
+          "line": 76,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-11-13T13:10:40.393Z",
+    "duration": 14880.402,
+    "expected": 39,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}

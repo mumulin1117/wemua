@@ -1,0 +1,2283 @@
+{
+  "config": {
+    "argv": [
+      "/usr/local/bin/node",
+      "/Users/linqian/Documents/wemua/h5/node_modules/.bin/playwright",
+      "test",
+      "tests/direct-ui.spec.ts",
+      "tests/direct-voice-ui.spec.ts",
+      "tests/direct-voice-fallback.spec.ts",
+      "tests/room-voice-ui.spec.ts",
+      "tests/voice-ui.spec.ts",
+      "tests/direct-photo-ui.spec.ts",
+      "tests/voice-session.spec.ts",
+      "--reporter=json"
+    ],
+    "configFile": "/Users/linqian/Documents/wemua/h5/playwright.config.ts",
+    "rootDir": "/Users/linqian/Documents/wemua/h5/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 2
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/Users/linqian/Documents/wemua/h5/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 2
+        },
+        "id": "",
+        "name": "",
+        "testDir": "/Users/linqian/Documents/wemua/h5/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/Users/linqian/Documents/wemua/h5/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 2
+        },
+        "name": "",
+        "testDir": "/Users/linqian/Documents/wemua/h5/tests",
+        "snapshotDir": "/Users/linqian/Documents/wemua/h5/tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "browserName": "webkit",
+          "baseURL": "http://127.0.0.1:4173",
+          "trace": "retain-on-failure"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.0",
+    "workers": 2,
+    "webServer": {
+      "command": "npm run preview",
+      "url": "http://127.0.0.1:4173",
+      "reuseExistingServer": false
+    }
+  },
+  "suites": [
+    {
+      "title": "direct-ui.spec.ts",
+      "file": "direct-ui.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "direct 320 en: real history, local assets, mutual guard, draft and saved send",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 7656,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('Voice messages in private conversations are not available yet. Your text draft is kept.', { exact: true })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByText('Voice messages in private conversations are not available yet. Your text draft is kept.', { exact: true }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('Voice messages in private conversations are not available yet. Your text draft is kept.', { exact: true })\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('Voice messages in private conversations are not available yet. Your text draft is kept.', { exact: true })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByText('Voice messages in private conversations are not available yet. Your text draft is kept.', { exact: true }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('Voice messages in private conversations are not available yet. Your text draft is kept.', { exact: true })\u001b[22m\n\n    at /Users/linqian/Documents/wemua/h5/tests/direct-ui.spec.ts:29:121",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/direct-ui.spec.ts",
+                      "column": 121,
+                      "line": 29
+                    },
+                    "snippet": " \u001b[90m 27 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'direct.title'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(input)\u001b[33m.\u001b[39mnot\u001b[33m.\u001b[39mtoBeFocused()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m input\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(input)\u001b[33m.\u001b[39mtoBeFocused()\u001b[33m;\u001b[39m\u001b[36mconst\u001b[39m text\u001b[33m=\u001b[39m\u001b[36mawait\u001b[39m input\u001b[33m.\u001b[39minputValue()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'direct.send'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(input)\u001b[33m.\u001b[39mtoHaveValue(\u001b[32m''\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 28 |\u001b[39m  \u001b[36mconst\u001b[39m d\u001b[33m=\u001b[39m\u001b[36mawait\u001b[39m state(page)\u001b[33m;\u001b[39mexpect(d\u001b[33m.\u001b[39mdirectMessages\u001b[33m.\u001b[39mmessages\u001b[33m.\u001b[39mfilter((m\u001b[33m:\u001b[39many)\u001b[33m=>\u001b[39mm\u001b[33m.\u001b[39mbody\u001b[33m===\u001b[39mtext))\u001b[33m.\u001b[39mtoHaveLength(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39mexpect(d\u001b[33m.\u001b[39mdirectMessages\u001b[33m.\u001b[39mmessages)\u001b[33m.\u001b[39mtoHaveLength(\u001b[35m3\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 29 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'direct.voice'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByText(dict[\u001b[32m'direct.voice.pending'\u001b[39m]\u001b[33m,\u001b[39m{exact\u001b[33m:\u001b[39m\u001b[36mtrue\u001b[39m}))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'notice.close'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'direct.attachments'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'direct.tray'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'direct.expression'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByText(dict[\u001b[32m'direct.attachment.pending'\u001b[39m]\u001b[33m,\u001b[39m{exact\u001b[33m:\u001b[39m\u001b[36mtrue\u001b[39m}))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'notice.close'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'direct.attachments'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                                         \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 30 |\u001b[39m  expect(\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39mdocument\u001b[33m.\u001b[39mdocumentElement\u001b[33m.\u001b[39mscrollWidth\u001b[33m<=\u001b[39minnerWidth))\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 31 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 32 |\u001b[39m test(\u001b[32m'send failure keeps input and saved draft; real retry sends once, then inbox contains actual last body'\u001b[39m\u001b[33m,\u001b[39m\u001b[36masync\u001b[39m({page})\u001b[33m=>\u001b[39m{"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/direct-ui.spec.ts",
+                        "column": 121,
+                        "line": 29
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('Voice messages in private conversations are not available yet. Your text draft is kept.', { exact: true })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByText('Voice messages in private conversations are not available yet. Your text draft is kept.', { exact: true }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('Voice messages in private conversations are not available yet. Your text draft is kept.', { exact: true })\u001b[22m\n\n\n  27 |  await page.getByTestId('direct.title').click();await expect(input).not.toBeFocused();await input.click();await expect(input).toBeFocused();const text=await input.inputValue();await page.getByTestId('direct.send').click();await expect(input).toHaveValue('');\n  28 |  const d=await state(page);expect(d.directMessages.messages.filter((m:any)=>m.body===text)).toHaveLength(1);expect(d.directMessages.messages).toHaveLength(3);\n> 29 |  await page.getByTestId('direct.voice').click();await expect(page.getByText(dict['direct.voice.pending'],{exact:true})).toBeVisible();await page.getByTestId('notice.close').click();await page.getByTestId('direct.attachments').click();await expect(page.getByTestId('direct.tray')).toBeVisible();await page.getByTestId('direct.expression').click();await expect(page.getByText(dict['direct.attachment.pending'],{exact:true})).toBeVisible();await page.getByTestId('notice.close').click();await page.getByTestId('direct.attachments').click();\n     |                                                                                                                         ^\n  30 |  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);\n  31 | });\n  32 | test('send failure keeps input and saved draft; real retry sends once, then inbox contains actual last body',async({page})=>{\n    at /Users/linqian/Documents/wemua/h5/tests/direct-ui.spec.ts:29:121"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T09:21:35.158Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/direct-ui-direct-320-en-re-d9f5c--guard-draft-and-saved-send/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/direct-ui-direct-320-en-re-d9f5c--guard-draft-and-saved-send/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/direct-ui.spec.ts",
+                    "column": 121,
+                    "line": 29
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "d6a8f594f51946886762-6e1697fd95a9ea771d50",
+          "file": "direct-ui.spec.ts",
+          "line": 18,
+          "column": 72
+        },
+        {
+          "title": "direct 320 th: real history, local assets, mutual guard, draft and saved send",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 7088,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('ยังไม่เปิดใช้ข้อความเสียงในการสนทนาส่วนตัว แบบร่างข้อความของคุณยังอยู่', { exact: true })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByText('ยังไม่เปิดใช้ข้อความเสียงในการสนทนาส่วนตัว แบบร่างข้อความของคุณยังอยู่', { exact: true }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('ยังไม่เปิดใช้ข้อความเสียงในการสนทนาส่วนตัว แบบร่างข้อความของคุณยังอยู่', { exact: true })\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('ยังไม่เปิดใช้ข้อความเสียงในการสนทนาส่วนตัว แบบร่างข้อความของคุณยังอยู่', { exact: true })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByText('ยังไม่เปิดใช้ข้อความเสียงในการสนทนาส่วนตัว แบบร่างข้อความของคุณยังอยู่', { exact: true }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('ยังไม่เปิดใช้ข้อความเสียงในการสนทนาส่วนตัว แบบร่างข้อความของคุณยังอยู่', { exact: true })\u001b[22m\n\n    at /Users/linqian/Documents/wemua/h5/tests/direct-ui.spec.ts:29:121",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/direct-ui.spec.ts",
+                      "column": 121,
+                      "line": 29
+                    },
+                    "snippet": " \u001b[90m 27 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'direct.title'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(input)\u001b[33m.\u001b[39mnot\u001b[33m.\u001b[39mtoBeFocused()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m input\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(input)\u001b[33m.\u001b[39mtoBeFocused()\u001b[33m;\u001b[39m\u001b[36mconst\u001b[39m text\u001b[33m=\u001b[39m\u001b[36mawait\u001b[39m input\u001b[33m.\u001b[39minputValue()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'direct.send'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(input)\u001b[33m.\u001b[39mtoHaveValue(\u001b[32m''\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 28 |\u001b[39m  \u001b[36mconst\u001b[39m d\u001b[33m=\u001b[39m\u001b[36mawait\u001b[39m state(page)\u001b[33m;\u001b[39mexpect(d\u001b[33m.\u001b[39mdirectMessages\u001b[33m.\u001b[39mmessages\u001b[33m.\u001b[39mfilter((m\u001b[33m:\u001b[39many)\u001b[33m=>\u001b[39mm\u001b[33m.\u001b[39mbody\u001b[33m===\u001b[39mtext))\u001b[33m.\u001b[39mtoHaveLength(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39mexpect(d\u001b[33m.\u001b[39mdirectMessages\u001b[33m.\u001b[39mmessages)\u001b[33m.\u001b[39mtoHaveLength(\u001b[35m3\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 29 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'direct.voice'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByText(dict[\u001b[32m'direct.voice.pending'\u001b[39m]\u001b[33m,\u001b[39m{exact\u001b[33m:\u001b[39m\u001b[36mtrue\u001b[39m}))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'notice.close'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'direct.attachments'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'direct.tray'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'direct.expression'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByText(dict[\u001b[32m'direct.attachment.pending'\u001b[39m]\u001b[33m,\u001b[39m{exact\u001b[33m:\u001b[39m\u001b[36mtrue\u001b[39m}))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'notice.close'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'direct.attachments'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                                         \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 30 |\u001b[39m  expect(\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39mdocument\u001b[33m.\u001b[39mdocumentElement\u001b[33m.\u001b[39mscrollWidth\u001b[33m<=\u001b[39minnerWidth))\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 31 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 32 |\u001b[39m test(\u001b[32m'send failure keeps input and saved draft; real retry sends once, then inbox contains actual last body'\u001b[39m\u001b[33m,\u001b[39m\u001b[36masync\u001b[39m({page})\u001b[33m=>\u001b[39m{"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/direct-ui.spec.ts",
+                        "column": 121,
+                        "line": 29
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('ยังไม่เปิดใช้ข้อความเสียงในการสนทนาส่วนตัว แบบร่างข้อความของคุณยังอยู่', { exact: true })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByText('ยังไม่เปิดใช้ข้อความเสียงในการสนทนาส่วนตัว แบบร่างข้อความของคุณยังอยู่', { exact: true }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('ยังไม่เปิดใช้ข้อความเสียงในการสนทนาส่วนตัว แบบร่างข้อความของคุณยังอยู่', { exact: true })\u001b[22m\n\n\n  27 |  await page.getByTestId('direct.title').click();await expect(input).not.toBeFocused();await input.click();await expect(input).toBeFocused();const text=await input.inputValue();await page.getByTestId('direct.send').click();await expect(input).toHaveValue('');\n  28 |  const d=await state(page);expect(d.directMessages.messages.filter((m:any)=>m.body===text)).toHaveLength(1);expect(d.directMessages.messages).toHaveLength(3);\n> 29 |  await page.getByTestId('direct.voice').click();await expect(page.getByText(dict['direct.voice.pending'],{exact:true})).toBeVisible();await page.getByTestId('notice.close').click();await page.getByTestId('direct.attachments').click();await expect(page.getByTestId('direct.tray')).toBeVisible();await page.getByTestId('direct.expression').click();await expect(page.getByText(dict['direct.attachment.pending'],{exact:true})).toBeVisible();await page.getByTestId('notice.close').click();await page.getByTestId('direct.attachments').click();\n     |                                                                                                                         ^\n  30 |  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);\n  31 | });\n  32 | test('send failure keeps input and saved draft; real retry sends once, then inbox contains actual last body',async({page})=>{\n    at /Users/linqian/Documents/wemua/h5/tests/direct-ui.spec.ts:29:121"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T09:21:45.628Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/direct-ui-direct-320-th-re-4fbd8--guard-draft-and-saved-send/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/direct-ui-direct-320-th-re-4fbd8--guard-draft-and-saved-send/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/direct-ui.spec.ts",
+                    "column": 121,
+                    "line": 29
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "d6a8f594f51946886762-14bb4d2c6886c216cb3a",
+          "file": "direct-ui.spec.ts",
+          "line": 18,
+          "column": 72
+        },
+        {
+          "title": "direct 375 en: real history, local assets, mutual guard, draft and saved send",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 7631,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('Voice messages in private conversations are not available yet. Your text draft is kept.', { exact: true })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByText('Voice messages in private conversations are not available yet. Your text draft is kept.', { exact: true }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('Voice messages in private conversations are not available yet. Your text draft is kept.', { exact: true })\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('Voice messages in private conversations are not available yet. Your text draft is kept.', { exact: true })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByText('Voice messages in private conversations are not available yet. Your text draft is kept.', { exact: true }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('Voice messages in private conversations are not available yet. Your text draft is kept.', { exact: true })\u001b[22m\n\n    at /Users/linqian/Documents/wemua/h5/tests/direct-ui.spec.ts:29:121",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/direct-ui.spec.ts",
+                      "column": 121,
+                      "line": 29
+                    },
+                    "snippet": " \u001b[90m 27 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'direct.title'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(input)\u001b[33m.\u001b[39mnot\u001b[33m.\u001b[39mtoBeFocused()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m input\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(input)\u001b[33m.\u001b[39mtoBeFocused()\u001b[33m;\u001b[39m\u001b[36mconst\u001b[39m text\u001b[33m=\u001b[39m\u001b[36mawait\u001b[39m input\u001b[33m.\u001b[39minputValue()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'direct.send'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(input)\u001b[33m.\u001b[39mtoHaveValue(\u001b[32m''\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 28 |\u001b[39m  \u001b[36mconst\u001b[39m d\u001b[33m=\u001b[39m\u001b[36mawait\u001b[39m state(page)\u001b[33m;\u001b[39mexpect(d\u001b[33m.\u001b[39mdirectMessages\u001b[33m.\u001b[39mmessages\u001b[33m.\u001b[39mfilter((m\u001b[33m:\u001b[39many)\u001b[33m=>\u001b[39mm\u001b[33m.\u001b[39mbody\u001b[33m===\u001b[39mtext))\u001b[33m.\u001b[39mtoHaveLength(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39mexpect(d\u001b[33m.\u001b[39mdirectMessages\u001b[33m.\u001b[39mmessages)\u001b[33m.\u001b[39mtoHaveLength(\u001b[35m3\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 29 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'direct.voice'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByText(dict[\u001b[32m'direct.voice.pending'\u001b[39m]\u001b[33m,\u001b[39m{exact\u001b[33m:\u001b[39m\u001b[36mtrue\u001b[39m}))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'notice.close'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'direct.attachments'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'direct.tray'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'direct.expression'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByText(dict[\u001b[32m'direct.attachment.pending'\u001b[39m]\u001b[33m,\u001b[39m{exact\u001b[33m:\u001b[39m\u001b[36mtrue\u001b[39m}))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'notice.close'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'direct.attachments'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                                         \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 30 |\u001b[39m  expect(\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39mdocument\u001b[33m.\u001b[39mdocumentElement\u001b[33m.\u001b[39mscrollWidth\u001b[33m<=\u001b[39minnerWidth))\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 31 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 32 |\u001b[39m test(\u001b[32m'send failure keeps input and saved draft; real retry sends once, then inbox contains actual last body'\u001b[39m\u001b[33m,\u001b[39m\u001b[36masync\u001b[39m({page})\u001b[33m=>\u001b[39m{"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/direct-ui.spec.ts",
+                        "column": 121,
+                        "line": 29
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('Voice messages in private conversations are not available yet. Your text draft is kept.', { exact: true })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByText('Voice messages in private conversations are not available yet. Your text draft is kept.', { exact: true }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('Voice messages in private conversations are not available yet. Your text draft is kept.', { exact: true })\u001b[22m\n\n\n  27 |  await page.getByTestId('direct.title').click();await expect(input).not.toBeFocused();await input.click();await expect(input).toBeFocused();const text=await input.inputValue();await page.getByTestId('direct.send').click();await expect(input).toHaveValue('');\n  28 |  const d=await state(page);expect(d.directMessages.messages.filter((m:any)=>m.body===text)).toHaveLength(1);expect(d.directMessages.messages).toHaveLength(3);\n> 29 |  await page.getByTestId('direct.voice').click();await expect(page.getByText(dict['direct.voice.pending'],{exact:true})).toBeVisible();await page.getByTestId('notice.close').click();await page.getByTestId('direct.attachments').click();await expect(page.getByTestId('direct.tray')).toBeVisible();await page.getByTestId('direct.expression').click();await expect(page.getByText(dict['direct.attachment.pending'],{exact:true})).toBeVisible();await page.getByTestId('notice.close').click();await page.getByTestId('direct.attachments').click();\n     |                                                                                                                         ^\n  30 |  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);\n  31 | });\n  32 | test('send failure keeps input and saved draft; real retry sends once, then inbox contains actual last body',async({page})=>{\n    at /Users/linqian/Documents/wemua/h5/tests/direct-ui.spec.ts:29:121"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T09:21:54.452Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/direct-ui-direct-375-en-re-27bbe--guard-draft-and-saved-send/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/direct-ui-direct-375-en-re-27bbe--guard-draft-and-saved-send/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/direct-ui.spec.ts",
+                    "column": 121,
+                    "line": 29
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "d6a8f594f51946886762-91a7270969dc7cc3c9e3",
+          "file": "direct-ui.spec.ts",
+          "line": 18,
+          "column": 72
+        },
+        {
+          "title": "direct 375 th: real history, local assets, mutual guard, draft and saved send",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 5972,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('ยังไม่เปิดใช้ข้อความเสียงในการสนทนาส่วนตัว แบบร่างข้อความของคุณยังอยู่', { exact: true })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByText('ยังไม่เปิดใช้ข้อความเสียงในการสนทนาส่วนตัว แบบร่างข้อความของคุณยังอยู่', { exact: true }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('ยังไม่เปิดใช้ข้อความเสียงในการสนทนาส่วนตัว แบบร่างข้อความของคุณยังอยู่', { exact: true })\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('ยังไม่เปิดใช้ข้อความเสียงในการสนทนาส่วนตัว แบบร่างข้อความของคุณยังอยู่', { exact: true })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByText('ยังไม่เปิดใช้ข้อความเสียงในการสนทนาส่วนตัว แบบร่างข้อความของคุณยังอยู่', { exact: true }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('ยังไม่เปิดใช้ข้อความเสียงในการสนทนาส่วนตัว แบบร่างข้อความของคุณยังอยู่', { exact: true })\u001b[22m\n\n    at /Users/linqian/Documents/wemua/h5/tests/direct-ui.spec.ts:29:121",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/direct-ui.spec.ts",
+                      "column": 121,
+                      "line": 29
+                    },
+                    "snippet": " \u001b[90m 27 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'direct.title'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(input)\u001b[33m.\u001b[39mnot\u001b[33m.\u001b[39mtoBeFocused()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m input\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(input)\u001b[33m.\u001b[39mtoBeFocused()\u001b[33m;\u001b[39m\u001b[36mconst\u001b[39m text\u001b[33m=\u001b[39m\u001b[36mawait\u001b[39m input\u001b[33m.\u001b[39minputValue()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'direct.send'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(input)\u001b[33m.\u001b[39mtoHaveValue(\u001b[32m''\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 28 |\u001b[39m  \u001b[36mconst\u001b[39m d\u001b[33m=\u001b[39m\u001b[36mawait\u001b[39m state(page)\u001b[33m;\u001b[39mexpect(d\u001b[33m.\u001b[39mdirectMessages\u001b[33m.\u001b[39mmessages\u001b[33m.\u001b[39mfilter((m\u001b[33m:\u001b[39many)\u001b[33m=>\u001b[39mm\u001b[33m.\u001b[39mbody\u001b[33m===\u001b[39mtext))\u001b[33m.\u001b[39mtoHaveLength(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39mexpect(d\u001b[33m.\u001b[39mdirectMessages\u001b[33m.\u001b[39mmessages)\u001b[33m.\u001b[39mtoHaveLength(\u001b[35m3\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 29 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'direct.voice'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByText(dict[\u001b[32m'direct.voice.pending'\u001b[39m]\u001b[33m,\u001b[39m{exact\u001b[33m:\u001b[39m\u001b[36mtrue\u001b[39m}))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'notice.close'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'direct.attachments'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'direct.tray'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'direct.expression'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByText(dict[\u001b[32m'direct.attachment.pending'\u001b[39m]\u001b[33m,\u001b[39m{exact\u001b[33m:\u001b[39m\u001b[36mtrue\u001b[39m}))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'notice.close'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'direct.attachments'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                                         \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 30 |\u001b[39m  expect(\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39mdocument\u001b[33m.\u001b[39mdocumentElement\u001b[33m.\u001b[39mscrollWidth\u001b[33m<=\u001b[39minnerWidth))\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 31 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 32 |\u001b[39m test(\u001b[32m'send failure keeps input and saved draft; real retry sends once, then inbox contains actual last body'\u001b[39m\u001b[33m,\u001b[39m\u001b[36masync\u001b[39m({page})\u001b[33m=>\u001b[39m{"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/direct-ui.spec.ts",
+                        "column": 121,
+                        "line": 29
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('ยังไม่เปิดใช้ข้อความเสียงในการสนทนาส่วนตัว แบบร่างข้อความของคุณยังอยู่', { exact: true })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByText('ยังไม่เปิดใช้ข้อความเสียงในการสนทนาส่วนตัว แบบร่างข้อความของคุณยังอยู่', { exact: true }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('ยังไม่เปิดใช้ข้อความเสียงในการสนทนาส่วนตัว แบบร่างข้อความของคุณยังอยู่', { exact: true })\u001b[22m\n\n\n  27 |  await page.getByTestId('direct.title').click();await expect(input).not.toBeFocused();await input.click();await expect(input).toBeFocused();const text=await input.inputValue();await page.getByTestId('direct.send').click();await expect(input).toHaveValue('');\n  28 |  const d=await state(page);expect(d.directMessages.messages.filter((m:any)=>m.body===text)).toHaveLength(1);expect(d.directMessages.messages).toHaveLength(3);\n> 29 |  await page.getByTestId('direct.voice').click();await expect(page.getByText(dict['direct.voice.pending'],{exact:true})).toBeVisible();await page.getByTestId('notice.close').click();await page.getByTestId('direct.attachments').click();await expect(page.getByTestId('direct.tray')).toBeVisible();await page.getByTestId('direct.expression').click();await expect(page.getByText(dict['direct.attachment.pending'],{exact:true})).toBeVisible();await page.getByTestId('notice.close').click();await page.getByTestId('direct.attachments').click();\n     |                                                                                                                         ^\n  30 |  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);\n  31 | });\n  32 | test('send failure keeps input and saved draft; real retry sends once, then inbox contains actual last body',async({page})=>{\n    at /Users/linqian/Documents/wemua/h5/tests/direct-ui.spec.ts:29:121"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T09:22:04.108Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/direct-ui-direct-375-th-re-f1610--guard-draft-and-saved-send/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/direct-ui-direct-375-th-re-f1610--guard-draft-and-saved-send/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/direct-ui.spec.ts",
+                    "column": 121,
+                    "line": 29
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "d6a8f594f51946886762-52ac1a0b72037e88b0da",
+          "file": "direct-ui.spec.ts",
+          "line": 18,
+          "column": 72
+        },
+        {
+          "title": "direct 390 en: real history, local assets, mutual guard, draft and saved send",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 0,
+                  "status": "interrupted",
+                  "duration": 1394,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('Voice messages in private conversations are not available yet. Your text draft is kept.', { exact: true })\nExpected: visible\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByText('Voice messages in private conversations are not available yet. Your text draft is kept.', { exact: true }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('Voice messages in private conversations are not available yet. Your text draft is kept.', { exact: true })\u001b[22m\n\u001b[2m  - Test ended.\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('Voice messages in private conversations are not available yet. Your text draft is kept.', { exact: true })\nExpected: visible\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByText('Voice messages in private conversations are not available yet. Your text draft is kept.', { exact: true }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('Voice messages in private conversations are not available yet. Your text draft is kept.', { exact: true })\u001b[22m\n\u001b[2m  - Test ended.\u001b[22m\n\n    at /Users/linqian/Documents/wemua/h5/tests/direct-ui.spec.ts:29:121",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/direct-ui.spec.ts",
+                      "column": 121,
+                      "line": 29
+                    },
+                    "snippet": " \u001b[90m 27 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'direct.title'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(input)\u001b[33m.\u001b[39mnot\u001b[33m.\u001b[39mtoBeFocused()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m input\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(input)\u001b[33m.\u001b[39mtoBeFocused()\u001b[33m;\u001b[39m\u001b[36mconst\u001b[39m text\u001b[33m=\u001b[39m\u001b[36mawait\u001b[39m input\u001b[33m.\u001b[39minputValue()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'direct.send'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(input)\u001b[33m.\u001b[39mtoHaveValue(\u001b[32m''\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 28 |\u001b[39m  \u001b[36mconst\u001b[39m d\u001b[33m=\u001b[39m\u001b[36mawait\u001b[39m state(page)\u001b[33m;\u001b[39mexpect(d\u001b[33m.\u001b[39mdirectMessages\u001b[33m.\u001b[39mmessages\u001b[33m.\u001b[39mfilter((m\u001b[33m:\u001b[39many)\u001b[33m=>\u001b[39mm\u001b[33m.\u001b[39mbody\u001b[33m===\u001b[39mtext))\u001b[33m.\u001b[39mtoHaveLength(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39mexpect(d\u001b[33m.\u001b[39mdirectMessages\u001b[33m.\u001b[39mmessages)\u001b[33m.\u001b[39mtoHaveLength(\u001b[35m3\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 29 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'direct.voice'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByText(dict[\u001b[32m'direct.voice.pending'\u001b[39m]\u001b[33m,\u001b[39m{exact\u001b[33m:\u001b[39m\u001b[36mtrue\u001b[39m}))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'notice.close'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'direct.attachments'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'direct.tray'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'direct.expression'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByText(dict[\u001b[32m'direct.attachment.pending'\u001b[39m]\u001b[33m,\u001b[39m{exact\u001b[33m:\u001b[39m\u001b[36mtrue\u001b[39m}))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'notice.close'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'direct.attachments'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                                         \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 30 |\u001b[39m  expect(\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39mdocument\u001b[33m.\u001b[39mdocumentElement\u001b[33m.\u001b[39mscrollWidth\u001b[33m<=\u001b[39minnerWidth))\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 31 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 32 |\u001b[39m test(\u001b[32m'send failure keeps input and saved draft; real retry sends once, then inbox contains actual last body'\u001b[39m\u001b[33m,\u001b[39m\u001b[36masync\u001b[39m({page})\u001b[33m=>\u001b[39m{"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/direct-ui.spec.ts",
+                        "column": 121,
+                        "line": 29
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('Voice messages in private conversations are not available yet. Your text draft is kept.', { exact: true })\nExpected: visible\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByText('Voice messages in private conversations are not available yet. Your text draft is kept.', { exact: true }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('Voice messages in private conversations are not available yet. Your text draft is kept.', { exact: true })\u001b[22m\n\u001b[2m  - Test ended.\u001b[22m\n\n\n  27 |  await page.getByTestId('direct.title').click();await expect(input).not.toBeFocused();await input.click();await expect(input).toBeFocused();const text=await input.inputValue();await page.getByTestId('direct.send').click();await expect(input).toHaveValue('');\n  28 |  const d=await state(page);expect(d.directMessages.messages.filter((m:any)=>m.body===text)).toHaveLength(1);expect(d.directMessages.messages).toHaveLength(3);\n> 29 |  await page.getByTestId('direct.voice').click();await expect(page.getByText(dict['direct.voice.pending'],{exact:true})).toBeVisible();await page.getByTestId('notice.close').click();await page.getByTestId('direct.attachments').click();await expect(page.getByTestId('direct.tray')).toBeVisible();await page.getByTestId('direct.expression').click();await expect(page.getByText(dict['direct.attachment.pending'],{exact:true})).toBeVisible();await page.getByTestId('notice.close').click();await page.getByTestId('direct.attachments').click();\n     |                                                                                                                         ^\n  30 |  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);\n  31 | });\n  32 | test('send failure keeps input and saved draft; real retry sends once, then inbox contains actual last body',async({page})=>{\n    at /Users/linqian/Documents/wemua/h5/tests/direct-ui.spec.ts:29:121"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T09:22:11.279Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/direct-ui-direct-390-en-re-5768d--guard-draft-and-saved-send/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/direct-ui-direct-390-en-re-5768d--guard-draft-and-saved-send/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/direct-ui.spec.ts",
+                    "column": 121,
+                    "line": 29
+                  }
+                }
+              ],
+              "status": "skipped"
+            }
+          ],
+          "id": "d6a8f594f51946886762-260672aa19e3a9fa3606",
+          "file": "direct-ui.spec.ts",
+          "line": 18,
+          "column": 72
+        },
+        {
+          "title": "direct 390 th: real history, local assets, mutual guard, draft and saved send",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "d6a8f594f51946886762-c83c96a48b024cae8a28",
+          "file": "direct-ui.spec.ts",
+          "line": 18,
+          "column": 72
+        },
+        {
+          "title": "direct 430 en: real history, local assets, mutual guard, draft and saved send",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "d6a8f594f51946886762-34bd7e0e8c0ff1b4ef75",
+          "file": "direct-ui.spec.ts",
+          "line": 18,
+          "column": 72
+        },
+        {
+          "title": "direct 430 th: real history, local assets, mutual guard, draft and saved send",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "d6a8f594f51946886762-4bf603e161a9fade2416",
+          "file": "direct-ui.spec.ts",
+          "line": 18,
+          "column": 72
+        },
+        {
+          "title": "send failure keeps input and saved draft; real retry sends once, then inbox contains actual last body",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "d6a8f594f51946886762-586cfcbf2dc2c27f0a3f",
+          "file": "direct-ui.spec.ts",
+          "line": 32,
+          "column": 1
+        },
+        {
+          "title": "draft save failure prevents leaving, explicit retry keeps content and then restores source",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "d6a8f594f51946886762-ca86e03e68048015e806",
+          "file": "direct-ui.spec.ts",
+          "line": 37,
+          "column": 1
+        },
+        {
+          "title": "visible incoming IDs are read without changing offscreen unread messages",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "d6a8f594f51946886762-aa9c310b33a78e2666fb",
+          "file": "direct-ui.spec.ts",
+          "line": 41,
+          "column": 1
+        },
+        {
+          "title": "blocked/deleted peer history remains readable with neutral identity and no editable input",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "d6a8f594f51946886762-727745d8246972e9f12f",
+          "file": "direct-ui.spec.ts",
+          "line": 46,
+          "column": 1
+        },
+        {
+          "title": "prompt dismiss is saved, media feedback never changes text or messages, long Thai remains scrollable",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "d6a8f594f51946886762-b904ed63c6377f5bad97",
+          "file": "direct-ui.spec.ts",
+          "line": 50,
+          "column": 1
+        },
+        {
+          "title": "invalid conversation routes show a usable source return without authorizing another pair",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "d6a8f594f51946886762-d98d9ae83f4ce38f2486",
+          "file": "direct-ui.spec.ts",
+          "line": 54,
+          "column": 1
+        },
+        {
+          "title": "a fresh view restores saved conversation, draft and prompt without duplicate messages",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "d6a8f594f51946886762-0af59de59a1a34172b7c",
+          "file": "direct-ui.spec.ts",
+          "line": 57,
+          "column": 1
+        },
+        {
+          "title": "cancelled send reconciles a late saved message and cannot submit it twice",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "d6a8f594f51946886762-97805324c2a6d033486a",
+          "file": "direct-ui.spec.ts",
+          "line": 61,
+          "column": 1
+        },
+        {
+          "title": "corrupt private feature retries without reset and inbox reports failure instead of a fabricated empty state",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "d6a8f594f51946886762-519975345c8b8e7157b5",
+          "file": "direct-ui.spec.ts",
+          "line": 66,
+          "column": 1
+        },
+        {
+          "title": "375 original anchors and font properties preserve L26 geometry at common content",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "d6a8f594f51946886762-d45ff16bb679f95e7387",
+          "file": "direct-ui.spec.ts",
+          "line": 69,
+          "column": 1
+        },
+        {
+          "title": "direct safety report can navigate from the isolated menu and return with its draft and stable partner",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "d6a8f594f51946886762-f13222149dc9eb0b3c13",
+          "file": "direct-ui.spec.ts",
+          "line": 74,
+          "column": 1
+        },
+        {
+          "title": "long Thai nickname and over-limit save failure keep header, input and primary control reachable at compact height",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "d6a8f594f51946886762-d12ecc21e6c2e380eae9",
+          "file": "direct-ui.spec.ts",
+          "line": 78,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "direct-voice-fallback.spec.ts",
+      "file": "direct-voice-fallback.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "private voice en: saved typed voice uses the actual shared player and real inbox preview",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 1654,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T09:21:35.141Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "dab71b8c529a06680015-3e5cd9d8903183c0ae64",
+          "file": "direct-voice-fallback.spec.ts",
+          "line": 9,
+          "column": 35
+        },
+        {
+          "title": "private voice th: saved typed voice uses the actual shared player and real inbox preview",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 509,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T09:21:38.307Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "dab71b8c529a06680015-1fafb5e2d6b7b2aeacfa",
+          "file": "direct-voice-fallback.spec.ts",
+          "line": 9,
+          "column": 35
+        }
+      ]
+    },
+    {
+      "title": "direct-voice-ui.spec.ts",
+      "file": "direct-voice-ui.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "direct voice 320 en: shared recorder, selected-only send, preserved text, player and inbox",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 1670,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T09:21:38.852Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0b3f7c701ad4d756a9d4-2f5289e6bbcc315758bd",
+          "file": "direct-voice-ui.spec.ts",
+          "line": 17,
+          "column": 72
+        },
+        {
+          "title": "direct voice 320 th: shared recorder, selected-only send, preserved text, player and inbox",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 1516,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T09:21:40.536Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0b3f7c701ad4d756a9d4-6b0d3ca6d60c802a8e54",
+          "file": "direct-voice-ui.spec.ts",
+          "line": 17,
+          "column": 72
+        },
+        {
+          "title": "direct voice 375 en: shared recorder, selected-only send, preserved text, player and inbox",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 2058,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T09:21:42.070Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0b3f7c701ad4d756a9d4-7efe1ebad537eb21b3a1",
+          "file": "direct-voice-ui.spec.ts",
+          "line": 17,
+          "column": 72
+        },
+        {
+          "title": "direct voice 375 th: shared recorder, selected-only send, preserved text, player and inbox",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 2181,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T09:21:44.141Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0b3f7c701ad4d756a9d4-5071527773c4b91e1a4e",
+          "file": "direct-voice-ui.spec.ts",
+          "line": 17,
+          "column": 72
+        },
+        {
+          "title": "direct voice 390 en: shared recorder, selected-only send, preserved text, player and inbox",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 2504,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T09:21:46.387Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0b3f7c701ad4d756a9d4-1c03219df310c3b88513",
+          "file": "direct-voice-ui.spec.ts",
+          "line": 17,
+          "column": 72
+        },
+        {
+          "title": "direct voice 390 th: shared recorder, selected-only send, preserved text, player and inbox",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 1712,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T09:21:48.915Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0b3f7c701ad4d756a9d4-572bc77d90d5112a9ca8",
+          "file": "direct-voice-ui.spec.ts",
+          "line": 17,
+          "column": 72
+        },
+        {
+          "title": "direct voice 430 en: shared recorder, selected-only send, preserved text, player and inbox",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 1548,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T09:21:50.645Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0b3f7c701ad4d756a9d4-b664671895f07b38513f",
+          "file": "direct-voice-ui.spec.ts",
+          "line": 17,
+          "column": 72
+        },
+        {
+          "title": "direct voice 430 th: shared recorder, selected-only send, preserved text, player and inbox",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 1531,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T09:21:52.205Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0b3f7c701ad4d756a9d4-0ade424f2cbd2ee0800c",
+          "file": "direct-voice-ui.spec.ts",
+          "line": 17,
+          "column": 72
+        },
+        {
+          "title": "private voice save/use/send failures retain input and the exact attachment until retry succeeds",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 949,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T09:21:53.743Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0b3f7c701ad4d756a9d4-a79d50a27e376accb2f6",
+          "file": "direct-voice-ui.spec.ts",
+          "line": 28,
+          "column": 1
+        },
+        {
+          "title": "cold private editor/candidate resumes without recording again, discard preserves text and prior selected clip",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 3452,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T09:21:54.719Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0b3f7c701ad4d756a9d4-ec29cfa92f5773deaf69",
+          "file": "direct-voice-ui.spec.ts",
+          "line": 32,
+          "column": 1
+        },
+        {
+          "title": "cancel pending text save prevents a late recorder and cancel pending capture-start prevents native acquisition",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 990,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T09:21:58.209Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0b3f7c701ad4d756a9d4-889afe03df1363e34f6e",
+          "file": "direct-voice-ui.spec.ts",
+          "line": 36,
+          "column": 1
+        },
+        {
+          "title": "blocked history still plays while new recording/send is disabled and own unfinished candidate can be discarded",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 1836,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T09:21:59.224Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0b3f7c701ad4d756a9d4-67301e2e2b2211e3aa74",
+          "file": "direct-voice-ui.spec.ts",
+          "line": 39,
+          "column": 1
+        },
+        {
+          "title": "private note failure retries a fresh scoped native URL without changing the saved message",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 795,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T09:22:01.069Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0b3f7c701ad4d756a9d4-8ba1498b10782d9d6fcb",
+          "file": "direct-voice-ui.spec.ts",
+          "line": 43,
+          "column": 1
+        },
+        {
+          "title": "cancelled/lost touch capture never opens a private recorder or asks native permission",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 391,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T09:22:01.879Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0b3f7c701ad4d756a9d4-cde7b36ddd86f8a4523c",
+          "file": "direct-voice-ui.spec.ts",
+          "line": 50,
+          "column": 1
+        },
+        {
+          "title": "loading a private note can be cancelled and a late AAC response cannot resume playback",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 644,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T09:22:02.276Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0b3f7c701ad4d756a9d4-4557eb9e5a7d6d28cd55",
+          "file": "direct-voice-ui.spec.ts",
+          "line": 59,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "room-voice-ui.spec.ts",
+      "file": "room-voice-ui.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "room voice 320 en: local recorder, preview, explicit send, own bubble and real summary",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 1604,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T09:22:02.937Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "823b4dacb920a77a08f4-dc0112071e7f3d20b901",
+          "file": "room-voice-ui.spec.ts",
+          "line": 10,
+          "column": 72
+        },
+        {
+          "title": "room voice 320 th: local recorder, preview, explicit send, own bubble and real summary",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 1422,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T09:22:04.547Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "823b4dacb920a77a08f4-a81cb07734d120ef5938",
+          "file": "room-voice-ui.spec.ts",
+          "line": 10,
+          "column": 72
+        },
+        {
+          "title": "room voice 375 en: local recorder, preview, explicit send, own bubble and real summary",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 1286,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T09:22:05.979Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "823b4dacb920a77a08f4-bb0eb1b9d0ce69926c2b",
+          "file": "room-voice-ui.spec.ts",
+          "line": 10,
+          "column": 72
+        },
+        {
+          "title": "room voice 375 th: local recorder, preview, explicit send, own bubble and real summary",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 1318,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T09:22:07.270Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "823b4dacb920a77a08f4-46437c0053dcd568ab73",
+          "file": "room-voice-ui.spec.ts",
+          "line": 10,
+          "column": 72
+        },
+        {
+          "title": "room voice 390 en: local recorder, preview, explicit send, own bubble and real summary",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 1346,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T09:22:08.592Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "823b4dacb920a77a08f4-2248046fa817eca4ffd4",
+          "file": "room-voice-ui.spec.ts",
+          "line": 10,
+          "column": 72
+        },
+        {
+          "title": "room voice 390 th: local recorder, preview, explicit send, own bubble and real summary",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 1370,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T09:22:09.943Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "823b4dacb920a77a08f4-48c32822322ed799a52d",
+          "file": "room-voice-ui.spec.ts",
+          "line": 10,
+          "column": 72
+        },
+        {
+          "title": "room voice 430 en: local recorder, preview, explicit send, own bubble and real summary",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "interrupted",
+                  "duration": 1648,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T09:22:11.320Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/room-voice-ui-room-voice-4-5964c-own-bubble-and-real-summary/trace.zip"
+                    }
+                  ]
+                }
+              ],
+              "status": "skipped"
+            }
+          ],
+          "id": "823b4dacb920a77a08f4-4df0f31e9caa374d7563",
+          "file": "room-voice-ui.spec.ts",
+          "line": 10,
+          "column": 72
+        },
+        {
+          "title": "room voice 430 th: local recorder, preview, explicit send, own bubble and real summary",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "823b4dacb920a77a08f4-aaf26bfaefc7e29879e4",
+          "file": "room-voice-ui.spec.ts",
+          "line": 10,
+          "column": 72
+        },
+        {
+          "title": "room voice ready save failure recovers same capture, selection failure keeps editor, and send failure preserves attachment",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "823b4dacb920a77a08f4-1ca95c86e08cecaa3a46",
+          "file": "room-voice-ui.spec.ts",
+          "line": 28,
+          "column": 1
+        },
+        {
+          "title": "room permission refusal and explicit editor discard retain original attachment and independent text",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "823b4dacb920a77a08f4-c0e7cc6ab9f7135ece66",
+          "file": "room-voice-ui.spec.ts",
+          "line": 36,
+          "column": 1
+        },
+        {
+          "title": "confirmed private attachment survives cold-view data reload without re-recording or joining",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "823b4dacb920a77a08f4-3c78d492cd56e333453c",
+          "file": "room-voice-ui.spec.ts",
+          "line": 42,
+          "column": 1
+        },
+        {
+          "title": "cancel during the persisted-start response waits for serialized editor writes and never starts native capture",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "823b4dacb920a77a08f4-71c39bdbaf47faaabfec",
+          "file": "room-voice-ui.spec.ts",
+          "line": 49,
+          "column": 1
+        },
+        {
+          "title": "SE Thai microphone refusal is geometrically visible inside the recorder while header and main action remain reachable",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "823b4dacb920a77a08f4-574a88df5c1e474cbd52",
+          "file": "room-voice-ui.spec.ts",
+          "line": 58,
+          "column": 1
+        },
+        {
+          "title": "cancel while the independent text draft is saving prevents a late recorder from opening and retains the text",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "823b4dacb920a77a08f4-b5f8136beb343985b4da",
+          "file": "room-voice-ui.spec.ts",
+          "line": 66,
+          "column": 1
+        },
+        {
+          "title": "a recoverable native-safety-length clip above the product limit explains why it cannot be used",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "823b4dacb920a77a08f4-5e570dd7848171a85680",
+          "file": "room-voice-ui.spec.ts",
+          "line": 75,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "voice-session.spec.ts",
+      "file": "voice-session.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "native completion is saved before ack, with no invented clock or selected attachment",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "4d12d00bfa69f4757d1b-9c2621f32c5aa0316d0c",
+          "file": "voice-session.spec.ts",
+          "line": 35,
+          "column": 1
+        },
+        {
+          "title": "failed ready-file save keeps receipt and retries without recording or acknowledging twice",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "4d12d00bfa69f4757d1b-54ca73b9b1d4850400a4",
+          "file": "voice-session.spec.ts",
+          "line": 39,
+          "column": 1
+        },
+        {
+          "title": "requested disguise selects a real processed descriptor only after saving and acknowledgement",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "4d12d00bfa69f4757d1b-a57fd6964002dd959afb",
+          "file": "voice-session.spec.ts",
+          "line": 43,
+          "column": 1
+        },
+        {
+          "title": "late permission response after cancellation never revives capture or changes the prior candidate",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "4d12d00bfa69f4757d1b-2cc3add0ff3ff47400fe",
+          "file": "voice-session.spec.ts",
+          "line": 46,
+          "column": 1
+        },
+        {
+          "title": "processing failure retains the source and can return to the previous raw choice",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "4d12d00bfa69f4757d1b-9a2522e389b06cafbb66",
+          "file": "voice-session.spec.ts",
+          "line": 51,
+          "column": 1
+        },
+        {
+          "title": "receipts from a different draft are ignored and do not auto-import private files",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "4d12d00bfa69f4757d1b-895496bbbdb1a5acb8b7",
+          "file": "voice-session.spec.ts",
+          "line": 54,
+          "column": 1
+        },
+        {
+          "title": "audio.inputUnavailable retries acquisition rather than recovering a nonexistent audio file",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "4d12d00bfa69f4757d1b-b88cf651f38aedc4f61f",
+          "file": "voice-session.spec.ts",
+          "line": 57,
+          "column": 65
+        },
+        {
+          "title": "audio.startFailed retries acquisition rather than recovering a nonexistent audio file",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "4d12d00bfa69f4757d1b-3935ebe6687d9f2616f8",
+          "file": "voice-session.spec.ts",
+          "line": 57,
+          "column": 65
+        },
+        {
+          "title": "re-record persists pending before native start, cannot select old audio, and explicit cancellation restores it",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "4d12d00bfa69f4757d1b-6c3de2f5d0a2c65b42a2",
+          "file": "voice-session.spec.ts",
+          "line": 61,
+          "column": 1
+        },
+        {
+          "title": "a saved pending re-record with no native receipt is interrupted and starts fresh on retry",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "4d12d00bfa69f4757d1b-7bae44d79cdac023489c",
+          "file": "voice-session.spec.ts",
+          "line": 68,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "voice-ui.spec.ts",
+      "file": "voice-ui.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "320 en real-slice recorder states and selected voice publishing",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "869ca9dd7bdac2c6dac1-4f9997d56e3aa69c3863",
+          "file": "voice-ui.spec.ts",
+          "line": 6,
+          "column": 72
+        },
+        {
+          "title": "320 th real-slice recorder states and selected voice publishing",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "869ca9dd7bdac2c6dac1-1ba662e6e98de8543cc3",
+          "file": "voice-ui.spec.ts",
+          "line": 6,
+          "column": 72
+        },
+        {
+          "title": "375 en real-slice recorder states and selected voice publishing",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "869ca9dd7bdac2c6dac1-6e96e73f8f44dbd04d0f",
+          "file": "voice-ui.spec.ts",
+          "line": 6,
+          "column": 72
+        },
+        {
+          "title": "375 th real-slice recorder states and selected voice publishing",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "869ca9dd7bdac2c6dac1-28c5c2e944f25b1055f1",
+          "file": "voice-ui.spec.ts",
+          "line": 6,
+          "column": 72
+        },
+        {
+          "title": "390 en real-slice recorder states and selected voice publishing",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "869ca9dd7bdac2c6dac1-cfaeef3deebeb6716ba4",
+          "file": "voice-ui.spec.ts",
+          "line": 6,
+          "column": 72
+        },
+        {
+          "title": "390 th real-slice recorder states and selected voice publishing",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "869ca9dd7bdac2c6dac1-f447763283a384f0b35c",
+          "file": "voice-ui.spec.ts",
+          "line": 6,
+          "column": 72
+        },
+        {
+          "title": "430 en real-slice recorder states and selected voice publishing",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "869ca9dd7bdac2c6dac1-209ed8e1c4430a6ba7c9",
+          "file": "voice-ui.spec.ts",
+          "line": 6,
+          "column": 72
+        },
+        {
+          "title": "430 th real-slice recorder states and selected voice publishing",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "869ca9dd7bdac2c6dac1-fd1294a1d3cf61c33a49",
+          "file": "voice-ui.spec.ts",
+          "line": 6,
+          "column": 72
+        },
+        {
+          "title": "ready-file write failure retains completion for retry and acknowledges only after saving",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "869ca9dd7bdac2c6dac1-4155d3e9159ef88da92b",
+          "file": "voice-ui.spec.ts",
+          "line": 18,
+          "column": 1
+        },
+        {
+          "title": "permission refusal is actionable and returns without losing the original moment",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "869ca9dd7bdac2c6dac1-5cee7bbeb4951df6abfe",
+          "file": "voice-ui.spec.ts",
+          "line": 22,
+          "column": 1
+        },
+        {
+          "title": "375×812 original-design anchors use genuine cuts with expanded touch targets",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "869ca9dd7bdac2c6dac1-e33ea3c77879bf57ead5",
+          "file": "voice-ui.spec.ts",
+          "line": 25,
+          "column": 1
+        },
+        {
+          "title": "failed attachment selection shows feedback in recorder and retains the saved private clip",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "869ca9dd7bdac2c6dac1-347c3929f696cdb49a22",
+          "file": "voice-ui.spec.ts",
+          "line": 34,
+          "column": 1
+        },
+        {
+          "title": "replacing a poll with voice can cancel without altering the poll, then confirm atomically",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "869ca9dd7bdac2c6dac1-ff113da4ff7959bd47e4",
+          "file": "voice-ui.spec.ts",
+          "line": 38,
+          "column": 1
+        },
+        {
+          "title": "failed disguise retains original selection and can be turned off without recording again",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "869ca9dd7bdac2c6dac1-7d97acb3d7d1e64b981f",
+          "file": "voice-ui.spec.ts",
+          "line": 43,
+          "column": 1
+        },
+        {
+          "title": "dragging off the start control cancels the touch rather than asking for microphone access",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "869ca9dd7bdac2c6dac1-805e400c13f771044f27",
+          "file": "voice-ui.spec.ts",
+          "line": 47,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-11-16T09:21:33.739Z",
+    "duration": 39417.558999999994,
+    "expected": 23,
+    "skipped": 50,
+    "unexpected": 4,
+    "flaky": 0
+  }
+}

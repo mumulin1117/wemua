@@ -1,0 +1,103 @@
+{
+  "checkedAt": "2026-11-16T13:21:23.257522+00:00",
+  "sourceSHA256": {
+    "h5/src/components/VideoPreviewPage.vue": "91d50285ce067106dce9eb28438e86f6f145bb8e0deae562049bf2fb9dd9d3ae",
+    "h5/src/components/ProfilePage.vue": "79200b107e3499b8537c4175fc81e55dc7a05c264f03261d634832fc0fadb8be",
+    "h5/src/components/DirectChatPage.vue": "015cb2436a5972aa08d7b00ab5c1dff43c5aa3694195788670e038faf81e53b1",
+    "h5/src/components/MainApp.vue": "0996b57e6b11287467bcea7125f286c5366669e32f8734d444f460aabcdf6415",
+    "h5/src/business/connections.ts": "b2c2ce96e5874e33ab2873195b01f71fa4fe46a4b90c9ddeee8436126c4a60ec",
+    "h5/src/business/rules.ts": "85077c6032eb6c7ca09559102b04090688e75db39d7108e09c8132d584ae5650",
+    "h5/src/services/video.ts": "31241e93870e9763168cd65510fa72a203cdaf02e0de125564640df9ee433831",
+    "h5/src/locales/en.json": "cea2a56438c9668c3c678130f40a07abe6727fa027e95c9e8ad08c02dcda7907",
+    "h5/src/locales/th.json": "30af5c53d9b7ff74843bf204b780a4d87e16078c662f72e86c8ed3d82119eee2",
+    "h5/src/styles/video.css": "f2b9f0c749922dc82c3dbb67bbd8e8f5e8ce2d87f3109ae2094e3f4cc006c10b",
+    "h5/src/main.ts": "6a7e9d5b789582727fa91343531ad0e3a862860f0a0bdc5531b2d5e9e91ac183",
+    "h5/resources/local-images.json": "7bbc727084ba01be82a36f7263e46f14b140927bdb66d70cdd578051e62ae876",
+    "h5/src/generated/assets.json": "1ee064e5bf5b2c4d8f0733ef6b857b2154621bd5b57e2bf5b53272916845e9a4",
+    "h5/tests/video-ui.spec.ts": "beb8445e652970afd7481f333f7d62b7779699557d5e38c59f1f3b7436b3a750",
+    "h5/tests/video-client.spec.ts": "37b6147ef6fe4071731224bf8f2c05172a95c31d07bc4c0f8e79f6e793427a2b",
+    "h5/tests/connections-business.spec.ts": "00e1dbe2788d704053940c96c1929951dbe10bdde68c5456e15787e6c7543277",
+    "h5/tests/fixtures/generate-video-ui.mjs": "81e131dcbc99b1728dd5f76ddb9533d648730d83516edd598544873927b65f3b",
+    "h5/tests/fixtures/generate-video-probe.mjs": "e2dc049da6f564dbf3ccc6e44892bf8478b46aba397d21918aa17839e6c213f7",
+    "h5/tests/fixtures/generate-connections-probe.mjs": "0664b9b9d9f61630ac8a8cfc2017febf3fc7eccfda3bd66ebee314052feb0d0f",
+    "h5/tests/fixtures/platform.json": "d17f4c1e027807f77a608799dbac779889124013b4cd69aaf9e1fcf1088943fd",
+    "h5/scripts/verify-video-ui-qa.py": "8f709ca50b7fa1c3234ee9c9931e1372972e1f6a8ca2e155e25217aa1271bfda",
+    "h5/scripts/verify-video-ui-bundle.py": "7e83e41391efe96d0b7513da518a2e465d5bee31ebef649f15c394fb28f621f6",
+    "WemuanoneBed/WemuaStoreTests/WemuaStoreTests.swift": "55d1c34656067cea13039033727ff47a4b7a78edeb29275e75bb24455f523985",
+    "WemuanoneBed/WemuaAuthUITests/WemuaH5UITests.swift": "5afbdcbbff38eb1ab72cf00ecda2a3ef7d7143dd6ef2df97840b14952fef72ce",
+    "WemuanoneBed/WemuanoneBed/NativeVideoPreviewCoordinator.swift": "93b62b46ba01642c2b2817eacb72d01077e2372ab7eb04261237545833e38f76",
+    "WemuanoneBed/WemuanoneBed/H5ContainerController.swift": "d6e72c4757cb1f9b43b150e4d95fae819b1c65e700c57c3b10e97c7727f0a5c9",
+    "WemuanoneBed/WemuanoneBed/NativeStore.swift": "055519a0020699a4a9222a9d81ed48f13763600e9440854172188de4a76d598f",
+    "docs/h5-migration/contracts.json": "e455fd1e41471cd106748686b8780be3d64d5a2fc7007193fc3eebccb917f358",
+    "docs/lanhu-design-inventory.json": "50a8e959a5801dd92fd1ed17fcb820e2f806c1cd251ed317b1270dfaefcc7839"
+  },
+  "productionSwiftCoordinatorContainerAndStoreUnchangedFromFoundation": true,
+  "fullWeb": {
+    "passed": 881,
+    "failed": 0,
+    "skipped": 0,
+    "flaky": 0,
+    "scope": "Final production source; full raw JSON and stdout saved"
+  },
+  "relatedWeb": {
+    "passed": 70,
+    "scope": "Final production source before final full881"
+  },
+  "selectedNativeCorePerDevice": {
+    "passed": 166,
+    "scope": "Before final Vue heartbeat/Direct fix",
+    "excludedExistingLocationGates": [
+      "testLocationSystemMapSearchReverseUseActualProviderAndLeaveBusinessUntouched",
+      "testLocationActualSimulatorOneShotWithExplicitSetup"
+    ]
+  },
+  "finalPreviewNativePerDevice": {
+    "passed": 14,
+    "scope": "Final production H5; later changes only to UITest scenario selectors/cleanup/logging"
+  },
+  "actualTouch": {
+    "test": "test63VideoLocalPreviewRealMutualEntriesUnavailableCameraColdEnglishThaiAndUndoQAFollows",
+    "se": {
+      "passed": 1,
+      "total": 1
+    },
+    "max": {
+      "passed": 1,
+      "total": 1
+    },
+    "priorFailedVersionsRetained": [
+      "touch-first",
+      "touch-current"
+    ],
+    "systemReduceMotion": true,
+    "actualSDKCameraAvailable": false,
+    "realCameraOrMicrophonePositiveVerified": false
+  },
+  "rawResultPaths": {
+    "se": {
+      "core": "/tmp/wemua-video-ui-se-core.xcresult",
+      "final": "/tmp/wemua-video-ui-se-final.xcresult",
+      "direct-final": "/tmp/wemua-video-ui-se-direct-final.xcresult",
+      "touch-first": "/tmp/wemua-video-ui-se-touch-first.xcresult",
+      "touch-current": "/tmp/wemua-video-ui-se-touch-current.xcresult",
+      "touch-final": "/tmp/wemua-video-ui-se-touch-final.xcresult"
+    },
+    "max": {
+      "core": "/tmp/wemua-video-ui-max-core.xcresult",
+      "final": "/tmp/wemua-video-ui-max-final.xcresult",
+      "direct-final": "/tmp/wemua-video-ui-max-direct-final.xcresult",
+      "touch-first": "/tmp/wemua-video-ui-max-touch-first.xcresult",
+      "touch-current": "/tmp/wemua-video-ui-max-touch-current.xcresult",
+      "touch-final": "/tmp/wemua-video-ui-max-touch-final.xcresult"
+    }
+  },
+  "currentProductPlatformProofUsesFixtureDriver": true,
+  "ordinaryInstallAudit": "ordinary-release/final-audit.json",
+  "productionFiles": 215,
+  "bridgeMethods": 20,
+  "schemaVersion": 1,
+  "allProtectedFilesEqualOriginalBaseline": true,
+  "noDataRestorePerformed": true,
+  "privateBaselinePath": "/tmp/wemua-video-ui-before",
+  "completePhase": false
+}

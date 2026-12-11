@@ -1,0 +1,7 @@
+{
+  "cause": "Verified ENOSPC in Playwright artifact creation; Xcode install promise failed on Max and SE navigation failed before candidate creation",
+  "firstNativeRuns": "Both test suites reported failures. Processes remained live in result finalization after disk exhausted; SIGINT then SIGTERM applied only to the revalidated PIDs 73733/73734. These runs are not accepted.",
+  "protectedStateCheck": "After freeing old caches: accounts4/6 and original4 private messages preserved; SE only login session/A-B navigation changed, Max whole state unchanged. No app data restored or cleared.",
+  "buildCacheCleanup": "build-cache-cleanup.json",
+  "next": "Reacquire actual app data container during test observations and retry after storage/install recovery; do not claim a software keyboard fix."
+}

@@ -1,0 +1,81 @@
+{
+  "devicesAndConfigurations" : [
+    {
+      "device" : {
+        "architecture" : "arm64",
+        "deviceId" : "EC708BDF-A121-4D8E-AF7D-937311090337",
+        "deviceName" : "Wemua Vue Business Fresh QA SE",
+        "modelName" : "iPhone SE (3rd generation)",
+        "osBuildNumber" : "21F79",
+        "osVersion" : "17.5",
+        "platform" : "iOS Simulator"
+      },
+      "expectedFailures" : 0,
+      "failedTests" : 5,
+      "passedTests" : 7,
+      "skippedTests" : 0,
+      "testPlanConfiguration" : {
+        "configurationId" : "1",
+        "configurationName" : "Test Scheme Action"
+      }
+    }
+  ],
+  "environmentDescription" : "WemuaAuthQA · Built with macOS 26.5.1",
+  "expectedFailures" : 0,
+  "failedTests" : 5,
+  "finishTime" : 1794379457.299,
+  "passedTests" : 7,
+  "result" : "Failed",
+  "skippedTests" : 0,
+  "startTime" : 1794379178.689,
+  "statistics" : [
+
+  ],
+  "testFailures" : [
+    {
+      "failureText" : "XCTAssertEqual failed: (\"XCTWaiterResult(rawValue: 2)\") is not equal to (\"XCTWaiterResult(rawValue: 1)\")",
+      "targetName" : "WemuaAuthUITests",
+      "testIdentifier" : 8,
+      "testIdentifierString" : "WemuaH5UITests/test00AEnableSystemReduceMotion()",
+      "testIdentifierURL" : "test://com.apple.xcode/WemuanoneBed/WemuaAuthUITests/WemuaH5UITests/test00AEnableSystemReduceMotion",
+      "testName" : "test00AEnableSystemReduceMotion()"
+    },
+    {
+      "failureText" : "XCTAssertTrue failed - eula.cancel",
+      "targetName" : "WemuaAuthUITests",
+      "testIdentifier" : 9,
+      "testIdentifierString" : "WemuaH5UITests/test00BundledH5ConsentLoginWeatherMindAndColdRestore()",
+      "testIdentifierURL" : "test://com.apple.xcode/WemuanoneBed/WemuaAuthUITests/WemuaH5UITests/test00BundledH5ConsentLoginWeatherMindAndColdRestore",
+      "testName" : "test00BundledH5ConsentLoginWeatherMindAndColdRestore()"
+    },
+    {
+      "failureText" : "XCTAssertEqual failed: (\"XCTWaiterResult(rawValue: 2)\") is not equal to (\"XCTWaiterResult(rawValue: 1)\") - welcome.create",
+      "targetName" : "WemuaAuthUITests",
+      "testIdentifier" : 10,
+      "testIdentifierString" : "WemuaH5UITests/test01RegistrationAndEnglishThaiKeyboard()",
+      "testIdentifierURL" : "test://com.apple.xcode/WemuanoneBed/WemuaAuthUITests/WemuaH5UITests/test01RegistrationAndEnglishThaiKeyboard",
+      "testName" : "test01RegistrationAndEnglishThaiKeyboard()"
+    },
+    {
+      "failureText" : "XCTAssertEqual failed: (\"XCTWaiterResult(rawValue: 2)\") is not equal to (\"XCTWaiterResult(rawValue: 1)\") - welcome.login",
+      "targetName" : "WemuaAuthUITests",
+      "testIdentifier" : 11,
+      "testIdentifierString" : "WemuaH5UITests/test02VueRoomSearchThaiEmptyColdRestoreAndAccountIsolation()",
+      "testIdentifierURL" : "test://com.apple.xcode/WemuanoneBed/WemuaAuthUITests/WemuaH5UITests/test02VueRoomSearchThaiEmptyColdRestoreAndAccountIsolation",
+      "testName" : "test02VueRoomSearchThaiEmptyColdRestoreAndAccountIsolation()"
+    },
+    {
+      "failureText" : "XCTAssertTrue failed",
+      "targetName" : "WemuaAuthUITests",
+      "testIdentifier" : 12,
+      "testIdentifierString" : "WemuaH5UITests/test03ThaiRoomKeyboardAndSettingsRoundTrip()",
+      "testIdentifierURL" : "test://com.apple.xcode/WemuanoneBed/WemuaAuthUITests/WemuaH5UITests/test03ThaiRoomKeyboardAndSettingsRoundTrip",
+      "testName" : "test03ThaiRoomKeyboardAndSettingsRoundTrip()"
+    }
+  ],
+  "title" : "Test - WemuaAuthQA",
+  "topInsights" : [
+
+  ],
+  "totalTestCount" : 12
+}

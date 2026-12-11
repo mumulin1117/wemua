@@ -1,0 +1,46 @@
+{
+  "date": "2026-11-17",
+  "shippingProductionCodeUnchanged": true,
+  "productionExecutableAnd328H5FilesEqualD3F": true,
+  "schema": 1,
+  "bridgeHandler": "wemua",
+  "bridgeMethods": 26,
+  "productionEnabled": false,
+  "relatedWebPassed": 43,
+  "notFullWebSuite": true,
+  "SDKDialogsEnabled": true,
+  "systemTouchesNotDOMDriver": true,
+  "SDKApprovalUsesActualNativeBuyButton": true,
+  "actualNativeSuccessOKAcknowledged": true,
+  "finalProductUICases": {
+    "SE17.5": "v5 2/2",
+    "430Max17.5": "v7 2/2"
+  },
+  "earlierSetupAndCancelEachDevice": "v2 2/2, not added to final independent case count",
+  "readOnlyMaxDiagnostic": "v6 1/1, Continue true,true,true, no new intent/transaction",
+  "testSourceBoundary": "SE v5 before new diagnostic-only test and failed-readiness AX logging in v6/v7; SDK cancellation/confirmation functions unchanged. Production unchanged throughout.",
+  "unresolvedFailuresRetained": [
+    "SE v1 wrong Alert lookup; real sheet was SpringBoard window; host ended before cancellation callback",
+    "v4 green SDK cases still had native success alert covering wallet; not accepted as final unobstructed visual proof",
+    "Max v5 both Continue readiness failures; v6 diagnostic and v7 rerun passed; cause not closed"
+  ],
+  "finalIsolatedAccountsPerDevice": 2,
+  "firstQAAccountCoins": 1500,
+  "secondQAAccountCoins": 1000,
+  "newLocalVerifiedCreditRowsPerDevice": 2,
+  "noRealMoneyOrOriginalAppCredits": true,
+  "SEUnresolvedPreconfirmationClaimStillRetained": true,
+  "allOriginalProtectedFilesByteIdentical": true,
+  "physicalDevicesNotUsed": true,
+  "sourceSHA256": {
+    "WemuanoneBed/WemuaAuthUITests/WemuaH5UITests.swift": "2c640a477d48f26c9d962eb5bbbfaa8c5d58bf862a6f34aa651f51302d60ea10",
+    "h5/scripts/prepare-purchase-touch-run.py": "8a40003be519eac942741c58d3b47cc6308eded462e416a0ff973d3a26b36501",
+    "h5/scripts/verify-purchase-dialog-qa.py": "e98d3cafa0e0dbc238568a0def672c11ec440c042eb3730993303e143b61ee01",
+    "h5/tests/fixtures/generate-purchase-touch-ui.mjs": "614dc27103b5c4481d4ed8bfe2263983b24c02d53fff56272b20f58194776748",
+    "h5/tests/fixtures/platform.json": "da643f85fb96bf9258395bbe2d73b2c17d2f26266f1f163df330248fefa7d0b5"
+  },
+  "screenshots": {
+    "se": 26,
+    "max17": 25
+  }
+}

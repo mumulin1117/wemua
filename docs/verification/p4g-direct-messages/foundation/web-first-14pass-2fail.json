@@ -1,0 +1,724 @@
+{
+  "config": {
+    "argv": [
+      "/usr/local/bin/node",
+      "/Users/linqian/Documents/wemua/h5/node_modules/.bin/playwright",
+      "test",
+      "direct-messages-business.spec.ts",
+      "--reporter=json"
+    ],
+    "configFile": "/Users/linqian/Documents/wemua/h5/playwright.config.ts",
+    "rootDir": "/Users/linqian/Documents/wemua/h5/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/Users/linqian/Documents/wemua/h5/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "/Users/linqian/Documents/wemua/h5/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/Users/linqian/Documents/wemua/h5/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "",
+        "testDir": "/Users/linqian/Documents/wemua/h5/tests",
+        "snapshotDir": "/Users/linqian/Documents/wemua/h5/tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "browserName": "webkit",
+          "baseURL": "http://127.0.0.1:4173",
+          "trace": "retain-on-failure"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.0",
+    "workers": 2,
+    "webServer": {
+      "command": "npm run preview",
+      "url": "http://127.0.0.1:4173",
+      "reuseExistingServer": false
+    }
+  },
+  "suites": [
+    {
+      "title": "direct-messages-business.spec.ts",
+      "file": "direct-messages-business.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "bootstrap does not seed private messages; explicit opening creates one empty pair without interactions",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 44,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T12:46:33.143Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "1d26318204ac92dde7be-951b1c550bd83afc1221",
+          "file": "direct-messages-business.spec.ts",
+          "line": 21,
+          "column": 1
+        },
+        {
+          "title": "the same pair shares its stable conversation ID from either account, duplicate opens do not write",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 13,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T12:46:33.202Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "1d26318204ac92dde7be-9d58d1773ac5707fa4e6",
+          "file": "direct-messages-business.spec.ts",
+          "line": 26,
+          "column": 1
+        },
+        {
+          "title": "drafts are per participant and conversation, persisted without creating messages or unread",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 14,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T12:46:33.220Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "1d26318204ac92dde7be-de6405280bfe8fbc704b",
+          "file": "direct-messages-business.spec.ts",
+          "line": 30,
+          "column": 1
+        },
+        {
+          "title": "saved message keeps original input, clears matching draft and updates only recipient unread",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 10,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T12:46:33.238Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "1d26318204ac92dde7be-fa056c6c9e4c4349ddd3",
+          "file": "direct-messages-business.spec.ts",
+          "line": 35,
+          "column": 1
+        },
+        {
+          "title": "only supplied visible message IDs are read; repeats and empty/own ranges do not write",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 18,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T12:46:33.252Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "1d26318204ac92dde7be-b1e49bb2a0a805607052",
+          "file": "direct-messages-business.spec.ts",
+          "line": 40,
+          "column": 1
+        },
+        {
+          "title": "C never sees AB bodies, IDs, drafts or unread and cannot address that conversation",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 11,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T12:46:33.275Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "1d26318204ac92dde7be-9fb053c3793c69ee7142",
+          "file": "direct-messages-business.spec.ts",
+          "line": 46,
+          "column": 1
+        },
+        {
+          "title": "different conversation saves preserve hidden pair and unrelated private state",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 10,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T12:46:33.289Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "1d26318204ac92dde7be-43a488b084ae2be620a6",
+          "file": "direct-messages-business.spec.ts",
+          "line": 52,
+          "column": 1
+        },
+        {
+          "title": "failed write keeps old state and persisted draft; retry/concurrent replay commits one message",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 14,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T12:46:33.302Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "1d26318204ac92dde7be-df17b85aa3524fe8a0b5",
+          "file": "direct-messages-business.spec.ts",
+          "line": 57,
+          "column": 1
+        },
+        {
+          "title": "unknown outcome after actual commit is reconciled by cold runtime and same submission ID",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 9,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T12:46:33.329Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "1d26318204ac92dde7be-7af2eae8ae4c957c3f35",
+          "file": "direct-messages-business.spec.ts",
+          "line": 62,
+          "column": 1
+        },
+        {
+          "title": "same ID cannot change saved author, target or text, and old draft replay cannot replace next draft",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 11,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T12:46:33.344Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "1d26318204ac92dde7be-9b1f7ec4d8d121df0ce3",
+          "file": "direct-messages-business.spec.ts",
+          "line": 68,
+          "column": 1
+        },
+        {
+          "title": "either block preserves history/draft but disallows new send and unread; unblock restores capability without follow",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 15,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T12:46:33.358Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "1d26318204ac92dde7be-60bb6543ec5de7c03fe4",
+          "file": "direct-messages-business.spec.ts",
+          "line": 74,
+          "column": 1
+        },
+        {
+          "title": "self, nonexistent, extra fields, wrong input, invalid IDs and stale account are rejected atomically",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 10,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mrejects\u001b[2m.\u001b[22mtoThrow\u001b[2m()\u001b[22m\n\nReceived promise resolved instead of rejected\nResolved to value: \u001b[31m{\"account\": {\"avatar\": \"AvatarCloud\", \"avatarID\": \"cloud_friend\", \"collectedCharacters\": [Object], \"email\": \"wemua@gmail.com\", \"id\": \"4C35A53B-6D21-49B6-ACAF-659F58327D88\", \"interestIDs\": [Array], \"nickname\": \"Little Cloud\", \"starterCharacterIDs\": [Array], \"timeZoneID\": \"Asia/Bangkok\"}, \"consent\": true, \"dimensions\": {\"L\": [Object], \"P\": [Object], \"Q\": [Object], \"S\": [Object]}, \"direct\": {\"conversations\": [Array], \"unread\": 0}, \"emailDraft\": \"\", \"language\": \"en\", \"mindRecords\": {}, \"navigation\": {\"directory\": \"room\", \"feed\": \"forYou\", \"offsets\": [Object], \"search\": [Object], \"selectedTab\": \"home\", \"stacks\": [Object]}, \"now\": 1800000000000, \"pending\": null, \"posts\": [[Object], [Object], [Object], [Object]], \"profiles\": [[Object], [Object], [Object], [Object], [Object], [Object]], \"publishing\": {}, \"recommendationMetadata\": {\"tagsByRoomID\": [Object], \"version\": 1}, \"roomChat\": {\"conversations\": [Array], \"dismissedPrompts\": [Array], \"drafts\": [Object], \"expressionSelections\": [Object], \"locationSelections\": [Object], \"messages\": [Array], \"photoSelections\": [Object], \"voiceEditors\": [Object], \"voiceSelections\": [Object]}, \"roomChatError\": false, \"roomError\": false, \"rooms\": [[Object], [Object], [Object], [Object], [Object], [Object], [Object]], \"route\": \"account\", \"safety\": {\"blockedUsers\": [Array], \"reports\": [Array]}, \"tests\": [[Object], [Object], [Object]], \"todayMood\": null, \"topics\": [[Object], [Object], [Object]]}\u001b[39m",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mrejects\u001b[2m.\u001b[22mtoThrow\u001b[2m()\u001b[22m\n\nReceived promise resolved instead of rejected\nResolved to value: \u001b[31m{\"account\": {\"avatar\": \"AvatarCloud\", \"avatarID\": \"cloud_friend\", \"collectedCharacters\": [Object], \"email\": \"wemua@gmail.com\", \"id\": \"4C35A53B-6D21-49B6-ACAF-659F58327D88\", \"interestIDs\": [Array], \"nickname\": \"Little Cloud\", \"starterCharacterIDs\": [Array], \"timeZoneID\": \"Asia/Bangkok\"}, \"consent\": true, \"dimensions\": {\"L\": [Object], \"P\": [Object], \"Q\": [Object], \"S\": [Object]}, \"direct\": {\"conversations\": [Array], \"unread\": 0}, \"emailDraft\": \"\", \"language\": \"en\", \"mindRecords\": {}, \"navigation\": {\"directory\": \"room\", \"feed\": \"forYou\", \"offsets\": [Object], \"search\": [Object], \"selectedTab\": \"home\", \"stacks\": [Object]}, \"now\": 1800000000000, \"pending\": null, \"posts\": [[Object], [Object], [Object], [Object]], \"profiles\": [[Object], [Object], [Object], [Object], [Object], [Object]], \"publishing\": {}, \"recommendationMetadata\": {\"tagsByRoomID\": [Object], \"version\": 1}, \"roomChat\": {\"conversations\": [Array], \"dismissedPrompts\": [Array], \"drafts\": [Object], \"expressionSelections\": [Object], \"locationSelections\": [Object], \"messages\": [Array], \"photoSelections\": [Object], \"voiceEditors\": [Object], \"voiceSelections\": [Object]}, \"roomChatError\": false, \"roomError\": false, \"rooms\": [[Object], [Object], [Object], [Object], [Object], [Object], [Object]], \"route\": \"account\", \"safety\": {\"blockedUsers\": [Array], \"reports\": [Array]}, \"tests\": [[Object], [Object], [Object]], \"todayMood\": null, \"topics\": [[Object], [Object], [Object]]}\u001b[39m\n    at /Users/linqian/Documents/wemua/h5/tests/direct-messages-business.spec.ts:83:254",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/direct-messages-business.spec.ts",
+                      "column": 254,
+                      "line": 83
+                    },
+                    "snippet": " \u001b[90m 81 |\u001b[39m test(\u001b[32m'self, nonexistent, extra fields, wrong input, invalid IDs and stale account are rejected atomically'\u001b[39m\u001b[33m,\u001b[39m\u001b[36masync\u001b[39m()\u001b[33m=>\u001b[39m{\n \u001b[90m 82 |\u001b[39m  \u001b[36mconst\u001b[39m s\u001b[33m=\u001b[39m\u001b[36mawait\u001b[39m setup()\u001b[33m,\u001b[39mbefore\u001b[33m=\u001b[39mstructuredClone(s\u001b[33m.\u001b[39mplatform\u001b[33m.\u001b[39mdocument)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 83 |\u001b[39m  \u001b[36mfor\u001b[39m(\u001b[36mconst\u001b[39m p \u001b[36mof\u001b[39m [{userID\u001b[33m:\u001b[39ms\u001b[33m.\u001b[39ma\u001b[33m,\u001b[39mconversationID\u001b[33m:\u001b[39mf\u001b[33m.\u001b[39mconversationAB}\u001b[33m,\u001b[39m{userID\u001b[33m:\u001b[39mf\u001b[33m.\u001b[39mmessageC\u001b[33m,\u001b[39mconversationID\u001b[33m:\u001b[39mf\u001b[33m.\u001b[39mconversationAB}\u001b[33m,\u001b[39m{userID\u001b[33m:\u001b[39ms\u001b[33m.\u001b[39mb\u001b[33m,\u001b[39mconversationID\u001b[33m:\u001b[39m\u001b[32m'bad'\u001b[39m}\u001b[33m,\u001b[39m{userID\u001b[33m:\u001b[39ms\u001b[33m.\u001b[39mb\u001b[33m,\u001b[39mconversationID\u001b[33m:\u001b[39mf\u001b[33m.\u001b[39mconversationAB\u001b[33m,\u001b[39mauthorID\u001b[33m:\u001b[39ms\u001b[33m.\u001b[39ma}])\u001b[36mawait\u001b[39m expect(s\u001b[33m.\u001b[39mcall(\u001b[32m'direct.open'\u001b[39m\u001b[33m,\u001b[39mp))\u001b[33m.\u001b[39mrejects\u001b[33m.\u001b[39mtoThrow()\u001b[33m;\u001b[39mexpect(s\u001b[33m.\u001b[39mplatform\u001b[33m.\u001b[39mdocument)\u001b[33m.\u001b[39mtoEqual(before)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                                                                                                                                                                              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 84 |\u001b[39m  \u001b[36mawait\u001b[39m s\u001b[33m.\u001b[39mopen(s\u001b[33m.\u001b[39mb)\u001b[33m;\u001b[39m\u001b[36mfor\u001b[39m(\u001b[36mconst\u001b[39m p \u001b[36mof\u001b[39m [{text\u001b[33m:\u001b[39m\u001b[32m''\u001b[39m\u001b[33m,\u001b[39msubmissionID\u001b[33m:\u001b[39mf\u001b[33m.\u001b[39mmessageA}\u001b[33m,\u001b[39m{text\u001b[33m:\u001b[39m\u001b[32m'x'\u001b[39m\u001b[33m.\u001b[39mrepeat(\u001b[35m501\u001b[39m)\u001b[33m,\u001b[39msubmissionID\u001b[33m:\u001b[39mf\u001b[33m.\u001b[39mmessageA}\u001b[33m,\u001b[39m{text\u001b[33m:\u001b[39m\u001b[35m23\u001b[39m\u001b[33m,\u001b[39msubmissionID\u001b[33m:\u001b[39mf\u001b[33m.\u001b[39mmessageA}\u001b[33m,\u001b[39m{text\u001b[33m:\u001b[39m\u001b[32m'hello'\u001b[39m\u001b[33m,\u001b[39msubmissionID\u001b[33m:\u001b[39m\u001b[32m'bad'\u001b[39m}\u001b[33m,\u001b[39m{text\u001b[33m:\u001b[39m\u001b[32m'hello'\u001b[39m\u001b[33m,\u001b[39msubmissionID\u001b[33m:\u001b[39mf\u001b[33m.\u001b[39mconversationAB}])\u001b[36mawait\u001b[39m expect(s\u001b[33m.\u001b[39mcall(\u001b[32m'direct.send'\u001b[39m\u001b[33m,\u001b[39m{conversationID\u001b[33m:\u001b[39mf\u001b[33m.\u001b[39mconversationAB\u001b[33m,\u001b[39m\u001b[33m...\u001b[39mp}))\u001b[33m.\u001b[39mrejects\u001b[33m.\u001b[39mtoThrow()\u001b[33m;\u001b[39m\n \u001b[90m 85 |\u001b[39m  \u001b[36mawait\u001b[39m expect(s\u001b[33m.\u001b[39mruntime\u001b[33m.\u001b[39mexecute(\u001b[32m'direct.send'\u001b[39m\u001b[33m,\u001b[39m{conversationID\u001b[33m:\u001b[39mf\u001b[33m.\u001b[39mconversationAB\u001b[33m,\u001b[39msubmissionID\u001b[33m:\u001b[39mf\u001b[33m.\u001b[39mmessageA\u001b[33m,\u001b[39mtext\u001b[33m:\u001b[39mf\u001b[33m.\u001b[39mmessageText}\u001b[33m,\u001b[39ms\u001b[33m.\u001b[39mb))\u001b[33m.\u001b[39mrejects\u001b[33m.\u001b[39mtoThrow(\u001b[32m'h5.staleAccount'\u001b[39m)\u001b[33m;\u001b[39mexpect(s\u001b[33m.\u001b[39mplatform\u001b[33m.\u001b[39mdocument\u001b[33m.\u001b[39mdirectMessages\u001b[33m!\u001b[39m\u001b[33m.\u001b[39mmessages)\u001b[33m.\u001b[39mtoEqual([])\u001b[33m;\u001b[39m\n \u001b[90m 86 |\u001b[39m })\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/direct-messages-business.spec.ts",
+                        "column": 254,
+                        "line": 83
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mrejects\u001b[2m.\u001b[22mtoThrow\u001b[2m()\u001b[22m\n\nReceived promise resolved instead of rejected\nResolved to value: \u001b[31m{\"account\": {\"avatar\": \"AvatarCloud\", \"avatarID\": \"cloud_friend\", \"collectedCharacters\": [Object], \"email\": \"wemua@gmail.com\", \"id\": \"4C35A53B-6D21-49B6-ACAF-659F58327D88\", \"interestIDs\": [Array], \"nickname\": \"Little Cloud\", \"starterCharacterIDs\": [Array], \"timeZoneID\": \"Asia/Bangkok\"}, \"consent\": true, \"dimensions\": {\"L\": [Object], \"P\": [Object], \"Q\": [Object], \"S\": [Object]}, \"direct\": {\"conversations\": [Array], \"unread\": 0}, \"emailDraft\": \"\", \"language\": \"en\", \"mindRecords\": {}, \"navigation\": {\"directory\": \"room\", \"feed\": \"forYou\", \"offsets\": [Object], \"search\": [Object], \"selectedTab\": \"home\", \"stacks\": [Object]}, \"now\": 1800000000000, \"pending\": null, \"posts\": [[Object], [Object], [Object], [Object]], \"profiles\": [[Object], [Object], [Object], [Object], [Object], [Object]], \"publishing\": {}, \"recommendationMetadata\": {\"tagsByRoomID\": [Object], \"version\": 1}, \"roomChat\": {\"conversations\": [Array], \"dismissedPrompts\": [Array], \"drafts\": [Object], \"expressionSelections\": [Object], \"locationSelections\": [Object], \"messages\": [Array], \"photoSelections\": [Object], \"voiceEditors\": [Object], \"voiceSelections\": [Object]}, \"roomChatError\": false, \"roomError\": false, \"rooms\": [[Object], [Object], [Object], [Object], [Object], [Object], [Object]], \"route\": \"account\", \"safety\": {\"blockedUsers\": [Array], \"reports\": [Array]}, \"tests\": [[Object], [Object], [Object]], \"todayMood\": null, \"topics\": [[Object], [Object], [Object]]}\u001b[39m\n\n  81 | test('self, nonexistent, extra fields, wrong input, invalid IDs and stale account are rejected atomically',async()=>{\n  82 |  const s=await setup(),before=structuredClone(s.platform.document);\n> 83 |  for(const p of [{userID:s.a,conversationID:f.conversationAB},{userID:f.messageC,conversationID:f.conversationAB},{userID:s.b,conversationID:'bad'},{userID:s.b,conversationID:f.conversationAB,authorID:s.a}])await expect(s.call('direct.open',p)).rejects.toThrow();expect(s.platform.document).toEqual(before);\n     |                                                                                                                                                                                                                                                              ^\n  84 |  await s.open(s.b);for(const p of [{text:'',submissionID:f.messageA},{text:'x'.repeat(501),submissionID:f.messageA},{text:23,submissionID:f.messageA},{text:'hello',submissionID:'bad'},{text:'hello',submissionID:f.conversationAB}])await expect(s.call('direct.send',{conversationID:f.conversationAB,...p})).rejects.toThrow();\n  85 |  await expect(s.runtime.execute('direct.send',{conversationID:f.conversationAB,submissionID:f.messageA,text:f.messageText},s.b)).rejects.toThrow('h5.staleAccount');expect(s.platform.document.directMessages!.messages).toEqual([]);\n  86 | });\n    at /Users/linqian/Documents/wemua/h5/tests/direct-messages-business.spec.ts:83:254"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T12:46:33.378Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/direct-messages-business-s-95751-unt-are-rejected-atomically/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/direct-messages-business-s-95751-unt-are-rejected-atomically/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/direct-messages-business.spec.ts",
+                    "column": 254,
+                    "line": 83
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "1d26318204ac92dde7be-eaab506cc210e79fe9f2",
+          "file": "direct-messages-business.spec.ts",
+          "line": 81,
+          "column": 1
+        },
+        {
+          "title": "500 visible graphemes are accepted; 5000 draft limit does not change delivery limit",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 29,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T12:46:33.581Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "1d26318204ac92dde7be-f651ce4ad87adb35779a",
+          "file": "direct-messages-business.spec.ts",
+          "line": 87,
+          "column": 1
+        },
+        {
+          "title": "cold runtime preserves draft, prompt state, read ranges, original text and language-independent IDs",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 11,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T12:46:33.625Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "1d26318204ac92dde7be-5d001fa905b7c2291acd",
+          "file": "direct-messages-business.spec.ts",
+          "line": 91,
+          "column": 1
+        },
+        {
+          "title": "corrupt optional table/private state fails locally, cannot be silently replaced and preserves authentication",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 10,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T12:46:33.641Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "1d26318204ac92dde7be-17e09748790c0f080cbf",
+          "file": "direct-messages-business.spec.ts",
+          "line": 95,
+          "column": 1
+        },
+        {
+          "title": "deletion removes own messages and unsafe drafts, retains peer-authored archive and unrelated pair",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 12,
+                  "error": {
+                    "message": "Error: h5.staleAccount",
+                    "stack": "Error: h5.staleAccount\n    at requireRule (/Users/linqian/Documents/wemua/h5/src/business/rules.ts:14:18)\n    at /Users/linqian/Documents/wemua/h5/src/business/runtime.ts:316:9\n    at call (/Users/linqian/Documents/wemua/h5/tests/direct-messages-business.spec.ts:11:50)\n    at Object.login (/Users/linqian/Documents/wemua/h5/tests/direct-messages-business.spec.ts:15:36)\n    at /Users/linqian/Documents/wemua/h5/tests/direct-messages-business.spec.ts:104:2",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/src/business/rules.ts",
+                      "column": 18,
+                      "line": 14
+                    },
+                    "snippet": "\u001b[90m   at \u001b[39m../src/business/rules.ts:14\n\n \u001b[90m 12 |\u001b[39m     \u001b[33m.\u001b[39mlength\u001b[33m;\u001b[39m\n \u001b[90m 13 |\u001b[39m \u001b[36mexport\u001b[39m \u001b[36mfunction\u001b[39m requireRule(ok\u001b[33m:\u001b[39m unknown\u001b[33m,\u001b[39m key \u001b[33m=\u001b[39m \u001b[32m\"save.failed\"\u001b[39m)\u001b[33m:\u001b[39m asserts ok {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 14 |\u001b[39m   \u001b[36mif\u001b[39m (\u001b[33m!\u001b[39mok) \u001b[36mthrow\u001b[39m \u001b[36mnew\u001b[39m \u001b[33mBridgeError\u001b[39m(key)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                  \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 15 |\u001b[39m }\n \u001b[90m 16 |\u001b[39m \u001b[90m// Preserve Foundation whitespacesAndNewlines, including NEL / ZERO WIDTH SPACE.\u001b[39m\n \u001b[90m 17 |\u001b[39m \u001b[36mexport\u001b[39m \u001b[36mconst\u001b[39m trimInput \u001b[33m=\u001b[39m (value\u001b[33m:\u001b[39m string) \u001b[33m=>\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/src/business/rules.ts",
+                        "column": 18,
+                        "line": 14
+                      },
+                      "message": "Error: h5.staleAccount\n\n   at ../src/business/rules.ts:14\n\n  12 |     .length;\n  13 | export function requireRule(ok: unknown, key = \"save.failed\"): asserts ok {\n> 14 |   if (!ok) throw new BridgeError(key);\n     |                  ^\n  15 | }\n  16 | // Preserve Foundation whitespacesAndNewlines, including NEL / ZERO WIDTH SPACE.\n  17 | export const trimInput = (value: string) =>\n    at requireRule (/Users/linqian/Documents/wemua/h5/src/business/rules.ts:14:18)\n    at /Users/linqian/Documents/wemua/h5/src/business/runtime.ts:316:9\n    at call (/Users/linqian/Documents/wemua/h5/tests/direct-messages-business.spec.ts:11:50)\n    at Object.login (/Users/linqian/Documents/wemua/h5/tests/direct-messages-business.spec.ts:15:36)\n    at /Users/linqian/Documents/wemua/h5/tests/direct-messages-business.spec.ts:104:2"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T12:46:33.654Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/direct-messages-business-d-24330--archive-and-unrelated-pair/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/direct-messages-business-d-24330--archive-and-unrelated-pair/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/src/business/rules.ts",
+                    "column": 18,
+                    "line": 14
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "1d26318204ac92dde7be-fc28c63c364a3d91d292",
+          "file": "direct-messages-business.spec.ts",
+          "line": 99,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-11-13T12:46:32.371Z",
+    "duration": 1313.226,
+    "expected": 14,
+    "skipped": 0,
+    "unexpected": 2,
+    "flaky": 0
+  }
+}

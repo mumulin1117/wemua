@@ -1,0 +1,53 @@
+Attributes: Button, 0x1048cd3a0, {{128.0, 547.0}, {102.0, 82.0}}, label: 'Voice'
+Element subtree:
+ →Button, 0x1048cd3a0, {{128.0, 547.0}, {102.0, 82.0}}, label: 'Voice'
+Path to element:
+ →Application, 0x104736dd0, pid: 94453, label: 'Wemua'
+  ↳Window, 0x104704760, {{0.0, 0.0}, {375.0, 667.0}}
+   ↳Other, 0x1047a96f0, {{0.0, 0.0}, {375.0, 667.0}}
+    ↳Other, 0x10478c230, {{0.0, 0.0}, {375.0, 667.0}}
+     ↳Other, 0x1047a6080, {{0.0, 0.0}, {375.0, 667.0}}, identifier: 'h5.container'
+      ↳WebView, 0x10474eee0, {{0.0, 0.0}, {375.0, 363.0}}
+       ↳WebView, 0x10474ffc0, {{0.0, 0.0}, {375.0, 363.0}}
+        ↳WebView, 0x1047c75e0, {{0.0, 0.0}, {375.0, 363.0}}
+         ↳Other, 0x1048c6cf0, {{0.0, 0.0}, {375.0, 363.0}}
+          ↳Other, 0x1048c82a0, {{0.0, 0.0}, {375.0, 363.0}}
+           ↳Other, 0x1048c83c0, {{0.0, 0.0}, {375.0, 363.0}}
+            ↳Other, 0x1048c84e0, {{0.0, 0.0}, {375.0, 363.0}}, label: 'Wemua'
+             ↳Other, 0x1048c88a0, {{0.0, 0.0}, {375.0, 363.0}}, label: 'main'
+              ↳Button, 0x1048cd3a0, {{128.0, 547.0}, {102.0, 82.0}}, label: 'Voice'
+Query chain:
+ →Find: Target Application 'com.lisBuatoia.WemuanoneBed'
+  Output: {
+    Application, 0x10cb1e930, pid: 94453, label: 'Wemua'
+  }
+  ↪︎Find: Descendants matching type WebView
+    Output: {
+      WebView, 0x10cc0ae60, {{0.0, 0.0}, {375.0, 363.0}}
+      WebView, 0x10cc0b220, {{0.0, 0.0}, {375.0, 363.0}}
+      WebView, 0x10cc0b340, {{0.0, 0.0}, {375.0, 363.0}}
+    }
+    ↪︎Find: First Match
+      Output: {
+        WebView, 0x10cb1b880, {{0.0, 0.0}, {375.0, 363.0}}
+      }
+      ↪︎Find: Descendants matching type Button
+        Output: {
+          Button, 0x1048ebde0, {{15.0, 24.0}, {44.0, 44.0}}, label: 'Back'
+          Button, 0x1048ece40, {{20.0, 451.0}, {140.0, 34.0}}, label: 'Choose a feeling'
+          Button, 0x1048ecf60, {{169.0, 451.0}, {120.0, 34.0}}, label: 'Add a topic'
+          Button, 0x1048ed2c0, {{15.0, 547.0}, {102.0, 82.0}}, label: 'Photo'
+          Button, 0x1048ed3e0, {{128.0, 547.0}, {102.0, 82.0}}, label: 'Voice'
+          Button, 0x1048ed500, {{241.0, 547.0}, {102.0, 82.0}}, label: 'Poll'
+          Button, 0x1048ed860, {{32.0, 693.0}, {100.0, 44.0}}, label: 'Continue editing'
+          Button, 0x1048ed980, {{131.0, 693.0}, {174.0, 44.0}}, label: 'Discard unfinished recording'
+          Button, 0x1048edaa0, {{22.0, 301.0}, {331.0, 54.0}}, label: 'Share moment', Disabled
+        }
+        ↪︎Find: Elements matching predicate '"Voice" IN identifiers'
+          Output: {
+            Button, 0x10cc07c30, {{128.0, 547.0}, {102.0, 82.0}}, label: 'Voice'
+          }
+          ↪︎Find: First Match
+            Output: {
+              Button, 0x1047f0280, {{128.0, 547.0}, {102.0, 82.0}}, label: 'Voice'
+            }

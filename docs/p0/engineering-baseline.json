@@ -1,0 +1,79 @@
+{
+  "checkedAt": "2026-11-02",
+  "project": "WemuanoneBed/WemuanoneBed.xcodeproj",
+  "scheme": "WemuanoneBed",
+  "framework": "UIKit",
+  "swiftLanguageVersion": "5.0",
+  "defaultActorIsolation": "MainActor",
+  "bundleIdentifier": "com.lisBuatoia.WemuanoneBed",
+  "deploymentCurrent": "26.5",
+  "deploymentPlanned": "17.0",
+  "deviceFamily": "iPhone",
+  "orientation": "portrait",
+  "developmentRegion": "en",
+  "knownRegions": [
+    "en",
+    "Base"
+  ],
+  "localizationsPresent": [],
+  "fontFilesPresent": [],
+  "businessImageFilesPresent": [],
+  "mediaPermissionDescriptionsPresent": [],
+  "urlSchemes": [
+    "wemua"
+  ],
+  "sceneStoryboard": "Main",
+  "launchStoryboard": "LaunchScreen",
+  "xcode": "26.6 (17F113)",
+  "runtimes": [
+    "iOS 17.5",
+    "iOS 26.5"
+  ],
+  "build": {
+    "scope": "现有空模板；非业务功能验收",
+    "command": "xcodebuild -project WemuanoneBed/WemuanoneBed.xcodeproj -scheme WemuanoneBed -destination 'generic/platform=iOS Simulator' -derivedDataPath /tmp/wemua-p0-baseline-build CODE_SIGNING_ALLOWED=NO build",
+    "exitCode": 0,
+    "result": "BUILD SUCCEEDED",
+    "warning": "Metadata extraction skipped. No AppIntents.framework dependency found.",
+    "log": "/tmp/wemua-p0-baseline-build.log"
+  },
+  "devices": [
+    {
+      "name": "iPhone SE (3rd generation)",
+      "os": "17.5",
+      "id": "180F6BF7-FFB0-4284-BEF6-A5514A3C01AD",
+      "installed": true,
+      "currentSchemeEligible": false,
+      "reason": "部署目标 26.5 高于运行时 17.5"
+    },
+    {
+      "name": "iPhone 15 Pro",
+      "os": "17.5",
+      "id": "D91405CF-BC75-4FBA-A80B-995C7FB5E6E6",
+      "installed": true,
+      "currentSchemeEligible": false,
+      "reason": "部署目标 26.5 高于运行时 17.5"
+    },
+    {
+      "name": "iPhone 17 Pro Max",
+      "os": "26.5",
+      "id": "858FDE13-7E2F-4F73-883E-56B92CC32ED0",
+      "installed": true,
+      "currentSchemeEligible": true
+    }
+  ],
+  "runtimeInteractionVerification": "未执行；P0 未安装或启动业务 App",
+  "sourceHashesBefore": {
+    "WemuanoneBed/WemuanoneBed/AppDelegate.swift": "4644cd5b250830977f2c777d1c9af7ab07dc27a6550a683d6af3eea7c31e3574",
+    "WemuanoneBed/WemuanoneBed/Assets.xcassets/AccentColor.colorset/Contents.json": "9af65086fa30b49252fae1a1225731691de794f7775af74d71befeb507d12b7c",
+    "WemuanoneBed/WemuanoneBed/Assets.xcassets/AppIcon.appiconset/Contents.json": "d776cfae1b33325f70befa1b0fc5e5420c660655603409e8588d94fd8fc6e112",
+    "WemuanoneBed/WemuanoneBed/Assets.xcassets/Contents.json": "0fd49ba3c3585c709678e0046a821c3c60685ec7063720d30d3a3448be3a208b",
+    "WemuanoneBed/WemuanoneBed/Base.lproj/LaunchScreen.storyboard": "1c958c5c65f324959b05c02f170004f3f5aad29e9ca0c2545767efd5b6b15616",
+    "WemuanoneBed/WemuanoneBed/Base.lproj/Main.storyboard": "948f4a0591a467d32c21cdf18f15f01d40bcde31c4fffb4cb13b804e6b50b511",
+    "WemuanoneBed/WemuanoneBed/Info.plist": "74c291605b20ee53ca48babdf400f67b744c9d58f21e37295bd99211918cdd17",
+    "WemuanoneBed/WemuanoneBed/SceneDelegate.swift": "e8dea8981dcd4c750b21829f2d72a1233a1447d0f829dcbc8ed37f9ab127a24b",
+    "WemuanoneBed/WemuanoneBed/ViewController.swift": "c48823ab65801185777dd4bae5ff1a30014cd3d499aefb8c5b35d4f3aa37170c",
+    "WemuanoneBed/WemuanoneBed.xcodeproj/project.pbxproj": "5904455699fdd8b1a515ef6dd1d85a736b46c0cd6ca92cbfd1f3d97a42c84e8e",
+    "WemuanoneBed/WemuanoneBed.xcodeproj/project.xcworkspace/contents.xcworkspacedata": "7f3b00b5c3fdb45242d7b87e1e5c4e25d1fa8129a16c94295ecc4e8ea2235c5f"
+  }
+}

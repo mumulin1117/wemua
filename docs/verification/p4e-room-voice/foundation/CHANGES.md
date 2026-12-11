@@ -1,0 +1,28 @@
+# 本批修改文件
+
+- [h5/src/business/models.ts](../../../../h5/src/business/models.ts)
+- [h5/src/business/voicePolicy.ts](../../../../h5/src/business/voicePolicy.ts)
+- [h5/src/business/audioProof.ts](../../../../h5/src/business/audioProof.ts)
+- [h5/src/business/roomVoices.ts](../../../../h5/src/business/roomVoices.ts)
+- [h5/src/business/roomChat.ts](../../../../h5/src/business/roomChat.ts)
+- [h5/src/business/runtime.ts](../../../../h5/src/business/runtime.ts)
+- [h5/src/services/state.ts](../../../../h5/src/services/state.ts)
+- [h5/src/locales/en.json](../../../../h5/src/locales/en.json)
+- [h5/src/locales/th.json](../../../../h5/src/locales/th.json)
+- [WemuanoneBed/WemuanoneBed/NativeStore.swift](../../../../WemuanoneBed/WemuanoneBed/NativeStore.swift)
+- [h5/tests/room-voices-business.spec.ts](../../../../h5/tests/room-voices-business.spec.ts)
+- [h5/tests/fixtures/room-voice.json](../../../../h5/tests/fixtures/room-voice.json)
+- [h5/tests/fixtures/voice-room-runtime-probe.ts](../../../../h5/tests/fixtures/voice-room-runtime-probe.ts)
+- [h5/tests/fixtures/generate-room-voice-probe.mjs](../../../../h5/tests/fixtures/generate-room-voice-probe.mjs)
+- [h5/tests/fixtures/platform.json](../../../../h5/tests/fixtures/platform.json)
+- [WemuanoneBed/WemuaStoreTests/WemuaStoreTests.swift](../../../../WemuanoneBed/WemuaStoreTests/WemuaStoreTests.swift)
+- [AGENTS.md](../../../../AGENTS.md)
+- [docs/WEMUA_APP_FLOW.md](../../../../docs/WEMUA_APP_FLOW.md)
+- [docs/WEMUA_PRODUCT_RULES.md](../../../../docs/WEMUA_PRODUCT_RULES.md)
+- [docs/WEMUA_H5_MIGRATION_PLAN.md](../../../../docs/WEMUA_H5_MIGRATION_PLAN.md)
+- [docs/WEMUA_H5_MIGRATION_VERIFICATION.md](../../../../docs/WEMUA_H5_MIGRATION_VERIFICATION.md)
+- [docs/WEMUA_VUE_BUSINESS_MIGRATION.md](../../../../docs/WEMUA_VUE_BUSINESS_MIGRATION.md)
+- [docs/h5-migration/contracts.json](../../../../docs/h5-migration/contracts.json)
+- [docs/lanhu-design-inventory.json](../../../../docs/lanhu-design-inventory.json)
+
+另有本目录验收/截图/日志与生成H5 JavaScript/manifest。未修改生产CSS、录音页面、系统权限、Bridge方法或schema。

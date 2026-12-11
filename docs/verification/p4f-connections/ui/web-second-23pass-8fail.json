@@ -1,0 +1,1453 @@
+{
+  "config": {
+    "argv": [
+      "/usr/local/bin/node",
+      "/Users/linqian/Documents/wemua/h5/node_modules/.bin/playwright",
+      "test",
+      "tests/profile-ui.spec.ts",
+      "tests/connections-business.spec.ts",
+      "--reporter=json"
+    ],
+    "configFile": "/Users/linqian/Documents/wemua/h5/playwright.config.ts",
+    "rootDir": "/Users/linqian/Documents/wemua/h5/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 2
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/Users/linqian/Documents/wemua/h5/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 2
+        },
+        "id": "",
+        "name": "",
+        "testDir": "/Users/linqian/Documents/wemua/h5/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/Users/linqian/Documents/wemua/h5/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 2
+        },
+        "name": "",
+        "testDir": "/Users/linqian/Documents/wemua/h5/tests",
+        "snapshotDir": "/Users/linqian/Documents/wemua/h5/tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "browserName": "webkit",
+          "baseURL": "http://127.0.0.1:4173",
+          "trace": "retain-on-failure"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.0",
+    "workers": 2,
+    "webServer": {
+      "command": "npm run preview",
+      "url": "http://127.0.0.1:4173",
+      "reuseExistingServer": false
+    }
+  },
+  "suites": [
+    {
+      "title": "connections-business.spec.ts",
+      "file": "connections-business.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "desired follow is one-way, concurrent retries do not toggle, no-op does not write, and Following reads same relation",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 21,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T11:41:52.207Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2277055924498bef3ba5-7dad955a1c5412d8f222",
+          "file": "connections-business.spec.ts",
+          "line": 19,
+          "column": 1
+        },
+        {
+          "title": "real A/B mutual is derived from two actual edges; unfollow removes only current direction",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 9,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T11:41:52.246Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2277055924498bef3ba5-30e63a3094e403198a03",
+          "file": "connections-business.spec.ts",
+          "line": 27,
+          "column": 1
+        },
+        {
+          "title": "cold runtime and language changes preserve edges and stable profile IDs without creating other data",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 6,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T11:41:52.261Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2277055924498bef3ba5-f57330f43f92dc06a734",
+          "file": "connections-business.spec.ts",
+          "line": 33,
+          "column": 1
+        },
+        {
+          "title": "commit failure retains relation and counters; same desired retry saves once",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 13,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T11:41:52.271Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2277055924498bef3ba5-10ce65027e62bf67c57a",
+          "file": "connections-business.spec.ts",
+          "line": 40,
+          "column": 1
+        },
+        {
+          "title": "self, absent users, nonboolean or extra fields and stale account cannot create follows",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 10,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T11:41:52.289Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2277055924498bef3ba5-e2cd3ae709c62b2882dc",
+          "file": "connections-business.spec.ts",
+          "line": 46,
+          "column": 1
+        },
+        {
+          "title": "either block direction hides profile and rejects follow; unblock does not restore follows",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 9,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T11:41:52.304Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2277055924498bef3ba5-08817d09d518d67db07e",
+          "file": "connections-business.spec.ts",
+          "line": 51,
+          "column": 1
+        },
+        {
+          "title": "public connection DTO cannot export account secrets, private weather/test answers, draft or demo extras",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T11:41:52.316Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2277055924498bef3ba5-1251ed41fedcd2dc3648",
+          "file": "connections-business.spec.ts",
+          "line": 58,
+          "column": 1
+        },
+        {
+          "title": "same nickname never collapses stable identities, actual account overrides matching demo identity",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 6,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T11:41:52.332Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2277055924498bef3ba5-8ac3db86f904d25115e1",
+          "file": "connections-business.spec.ts",
+          "line": 64,
+          "column": 1
+        },
+        {
+          "title": "duplicate legacy edges count once; foreign, deleted and self edges do not fabricate visible profile statistics",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T11:41:52.340Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2277055924498bef3ba5-505813b080aec1f38321",
+          "file": "connections-business.spec.ts",
+          "line": 70,
+          "column": 1
+        },
+        {
+          "title": "malformed relation fails feature locally, remains intact and cannot be silently reseeded",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 6,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T11:41:52.349Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2277055924498bef3ba5-eb8cc8cf5415c8913d94",
+          "file": "connections-business.spec.ts",
+          "line": 74,
+          "column": 1
+        },
+        {
+          "title": "account removal clears both relationship directions and retains unrelated edges",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 6,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T11:41:52.358Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2277055924498bef3ba5-0698f97e8bb66427dc75",
+          "file": "connections-business.spec.ts",
+          "line": 79,
+          "column": 1
+        },
+        {
+          "title": "legacy identity catalogue missing demo speakers cannot seed phantom room messages or reset existing authors",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T11:41:52.371Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2277055924498bef3ba5-7713f7dec5629d7f3d91",
+          "file": "connections-business.spec.ts",
+          "line": 85,
+          "column": 1
+        },
+        {
+          "title": "legacy demo speaker colliding with a real account never seeds a message impersonating that account",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T11:41:52.379Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2277055924498bef3ba5-35a5c2f08e4878a67ed9",
+          "file": "connections-business.spec.ts",
+          "line": 90,
+          "column": 1
+        },
+        {
+          "title": "video entry rechecks actual two-way edges and never creates a local or remote call result",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 9,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T11:41:52.388Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2277055924498bef3ba5-25088b8fc355dba2f16e",
+          "file": "connections-business.spec.ts",
+          "line": 96,
+          "column": 1
+        },
+        {
+          "title": "demo public biography is independent of private account interests, mood and test records",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T11:41:52.400Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2277055924498bef3ba5-9f6f7687520d9e98a4e4",
+          "file": "connections-business.spec.ts",
+          "line": 104,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "profile-ui.spec.ts",
+      "file": "profile-ui.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "profile 320 en: local hero, actual one-way follow, mutual guard and source return",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "failed",
+                  "duration": 1031,
+                  "error": {
+                    "message": "TypeError: Cannot read properties of undefined (reading 'id')",
+                    "stack": "TypeError: Cannot read properties of undefined (reading 'id')\n    at /Users/linqian/Documents/wemua/h5/tests/profile-ui.spec.ts:24:109",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/profile-ui.spec.ts",
+                      "column": 109,
+                      "line": 24
+                    },
+                    "snippet": " \u001b[90m 22 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'profile.chat'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByText(language\u001b[33m===\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m?\u001b[39men[\u001b[32m'profile.chat.pending'\u001b[39m]\u001b[33m:\u001b[39mth[\u001b[32m'profile.chat.pending'\u001b[39m]\u001b[33m,\u001b[39m{exact\u001b[33m:\u001b[39m\u001b[36mtrue\u001b[39m}))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m{name\u001b[33m:\u001b[39mlanguage\u001b[33m===\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m?\u001b[39men\u001b[33m.\u001b[39mok\u001b[33m:\u001b[39mth\u001b[33m.\u001b[39mok\u001b[33m,\u001b[39mexact\u001b[33m:\u001b[39m\u001b[36mtrue\u001b[39m})\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 23 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'navigation.back'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'.tabbar'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'tab.plaza'\u001b[39m))\u001b[33m.\u001b[39mtoHaveAttribute(\u001b[32m'aria-current'\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'page'\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 24 |\u001b[39m  \u001b[36mconst\u001b[39m post\u001b[33m=\u001b[39mdemo\u001b[33m.\u001b[39mcommunity\u001b[33m.\u001b[39mposts\u001b[33m.\u001b[39mfind(p\u001b[33m=>\u001b[39mp\u001b[33m.\u001b[39mauthorID\u001b[33m===\u001b[39mtarget)\u001b[33m!\u001b[39m\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'moment.author.'\u001b[39m\u001b[33m+\u001b[39mpost\u001b[33m.\u001b[39mid)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'profile.follow'\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(language\u001b[33m===\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m?\u001b[39men[\u001b[32m'profile.public.followed'\u001b[39m]\u001b[33m:\u001b[39mth[\u001b[32m'profile.public.followed'\u001b[39m])\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'profile.follow'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'profile.follow'\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(language\u001b[33m===\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m?\u001b[39men[\u001b[32m'moment.follow'\u001b[39m]\u001b[33m:\u001b[39mth[\u001b[32m'moment.follow'\u001b[39m])\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 25 |\u001b[39m  expect(\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39mdocument\u001b[33m.\u001b[39mdocumentElement\u001b[33m.\u001b[39mscrollWidth\u001b[33m<=\u001b[39minnerWidth))\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 26 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 27 |\u001b[39m test(\u001b[32m'failed follow retains public state and retries once without duplicating the edge'\u001b[39m\u001b[33m,\u001b[39m\u001b[36masync\u001b[39m({page})\u001b[33m=>\u001b[39m{"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/profile-ui.spec.ts",
+                        "column": 109,
+                        "line": 24
+                      },
+                      "message": "TypeError: Cannot read properties of undefined (reading 'id')\n\n  22 |  await page.getByTestId('profile.chat').click();await expect(page.getByText(language==='en'?en['profile.chat.pending']:th['profile.chat.pending'],{exact:true})).toBeVisible();await page.getByRole('button',{name:language==='en'?en.ok:th.ok,exact:true}).click();\n  23 |  await page.getByTestId('navigation.back').click();await expect(page.locator('.tabbar')).toBeVisible();await expect(page.getByTestId('tab.plaza')).toHaveAttribute('aria-current','page');\n> 24 |  const post=demo.community.posts.find(p=>p.authorID===target)!;await page.getByTestId('moment.author.'+post.id).click();await expect(page.getByTestId('profile.follow')).toHaveText(language==='en'?en['profile.public.followed']:th['profile.public.followed']);await page.getByTestId('profile.follow').click();await expect(page.getByTestId('profile.follow')).toHaveText(language==='en'?en['moment.follow']:th['moment.follow']);\n     |                                                                                                             ^\n  25 |  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);\n  26 | });\n  27 | test('failed follow retains public state and retries once without duplicating the edge',async({page})=>{\n    at /Users/linqian/Documents/wemua/h5/tests/profile-ui.spec.ts:24:109"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T11:41:52.193Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/profile-ui-profile-320-en--2084c-ual-guard-and-source-return/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/profile-ui-profile-320-en--2084c-ual-guard-and-source-return/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/profile-ui.spec.ts",
+                    "column": 109,
+                    "line": 24
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "55de8dcc693e04704b96-db3311016fd5158097ef",
+          "file": "profile-ui.spec.ts",
+          "line": 14,
+          "column": 72
+        },
+        {
+          "title": "profile 320 th: local hero, actual one-way follow, mutual guard and source return",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 783,
+                  "error": {
+                    "message": "TypeError: Cannot read properties of undefined (reading 'id')",
+                    "stack": "TypeError: Cannot read properties of undefined (reading 'id')\n    at /Users/linqian/Documents/wemua/h5/tests/profile-ui.spec.ts:24:109",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/profile-ui.spec.ts",
+                      "column": 109,
+                      "line": 24
+                    },
+                    "snippet": " \u001b[90m 22 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'profile.chat'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByText(language\u001b[33m===\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m?\u001b[39men[\u001b[32m'profile.chat.pending'\u001b[39m]\u001b[33m:\u001b[39mth[\u001b[32m'profile.chat.pending'\u001b[39m]\u001b[33m,\u001b[39m{exact\u001b[33m:\u001b[39m\u001b[36mtrue\u001b[39m}))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m{name\u001b[33m:\u001b[39mlanguage\u001b[33m===\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m?\u001b[39men\u001b[33m.\u001b[39mok\u001b[33m:\u001b[39mth\u001b[33m.\u001b[39mok\u001b[33m,\u001b[39mexact\u001b[33m:\u001b[39m\u001b[36mtrue\u001b[39m})\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 23 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'navigation.back'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'.tabbar'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'tab.plaza'\u001b[39m))\u001b[33m.\u001b[39mtoHaveAttribute(\u001b[32m'aria-current'\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'page'\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 24 |\u001b[39m  \u001b[36mconst\u001b[39m post\u001b[33m=\u001b[39mdemo\u001b[33m.\u001b[39mcommunity\u001b[33m.\u001b[39mposts\u001b[33m.\u001b[39mfind(p\u001b[33m=>\u001b[39mp\u001b[33m.\u001b[39mauthorID\u001b[33m===\u001b[39mtarget)\u001b[33m!\u001b[39m\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'moment.author.'\u001b[39m\u001b[33m+\u001b[39mpost\u001b[33m.\u001b[39mid)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'profile.follow'\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(language\u001b[33m===\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m?\u001b[39men[\u001b[32m'profile.public.followed'\u001b[39m]\u001b[33m:\u001b[39mth[\u001b[32m'profile.public.followed'\u001b[39m])\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'profile.follow'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'profile.follow'\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(language\u001b[33m===\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m?\u001b[39men[\u001b[32m'moment.follow'\u001b[39m]\u001b[33m:\u001b[39mth[\u001b[32m'moment.follow'\u001b[39m])\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 25 |\u001b[39m  expect(\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39mdocument\u001b[33m.\u001b[39mdocumentElement\u001b[33m.\u001b[39mscrollWidth\u001b[33m<=\u001b[39minnerWidth))\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 26 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 27 |\u001b[39m test(\u001b[32m'failed follow retains public state and retries once without duplicating the edge'\u001b[39m\u001b[33m,\u001b[39m\u001b[36masync\u001b[39m({page})\u001b[33m=>\u001b[39m{"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/profile-ui.spec.ts",
+                        "column": 109,
+                        "line": 24
+                      },
+                      "message": "TypeError: Cannot read properties of undefined (reading 'id')\n\n  22 |  await page.getByTestId('profile.chat').click();await expect(page.getByText(language==='en'?en['profile.chat.pending']:th['profile.chat.pending'],{exact:true})).toBeVisible();await page.getByRole('button',{name:language==='en'?en.ok:th.ok,exact:true}).click();\n  23 |  await page.getByTestId('navigation.back').click();await expect(page.locator('.tabbar')).toBeVisible();await expect(page.getByTestId('tab.plaza')).toHaveAttribute('aria-current','page');\n> 24 |  const post=demo.community.posts.find(p=>p.authorID===target)!;await page.getByTestId('moment.author.'+post.id).click();await expect(page.getByTestId('profile.follow')).toHaveText(language==='en'?en['profile.public.followed']:th['profile.public.followed']);await page.getByTestId('profile.follow').click();await expect(page.getByTestId('profile.follow')).toHaveText(language==='en'?en['moment.follow']:th['moment.follow']);\n     |                                                                                                             ^\n  25 |  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);\n  26 | });\n  27 | test('failed follow retains public state and retries once without duplicating the edge',async({page})=>{\n    at /Users/linqian/Documents/wemua/h5/tests/profile-ui.spec.ts:24:109"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T11:41:53.712Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/profile-ui-profile-320-th--741a3-ual-guard-and-source-return/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/profile-ui-profile-320-th--741a3-ual-guard-and-source-return/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/profile-ui.spec.ts",
+                    "column": 109,
+                    "line": 24
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "55de8dcc693e04704b96-590ad9813c79d601ef1a",
+          "file": "profile-ui.spec.ts",
+          "line": 14,
+          "column": 72
+        },
+        {
+          "title": "profile 375 en: local hero, actual one-way follow, mutual guard and source return",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 1037,
+                  "error": {
+                    "message": "TypeError: Cannot read properties of undefined (reading 'id')",
+                    "stack": "TypeError: Cannot read properties of undefined (reading 'id')\n    at /Users/linqian/Documents/wemua/h5/tests/profile-ui.spec.ts:24:109",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/profile-ui.spec.ts",
+                      "column": 109,
+                      "line": 24
+                    },
+                    "snippet": " \u001b[90m 22 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'profile.chat'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByText(language\u001b[33m===\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m?\u001b[39men[\u001b[32m'profile.chat.pending'\u001b[39m]\u001b[33m:\u001b[39mth[\u001b[32m'profile.chat.pending'\u001b[39m]\u001b[33m,\u001b[39m{exact\u001b[33m:\u001b[39m\u001b[36mtrue\u001b[39m}))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m{name\u001b[33m:\u001b[39mlanguage\u001b[33m===\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m?\u001b[39men\u001b[33m.\u001b[39mok\u001b[33m:\u001b[39mth\u001b[33m.\u001b[39mok\u001b[33m,\u001b[39mexact\u001b[33m:\u001b[39m\u001b[36mtrue\u001b[39m})\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 23 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'navigation.back'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'.tabbar'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'tab.plaza'\u001b[39m))\u001b[33m.\u001b[39mtoHaveAttribute(\u001b[32m'aria-current'\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'page'\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 24 |\u001b[39m  \u001b[36mconst\u001b[39m post\u001b[33m=\u001b[39mdemo\u001b[33m.\u001b[39mcommunity\u001b[33m.\u001b[39mposts\u001b[33m.\u001b[39mfind(p\u001b[33m=>\u001b[39mp\u001b[33m.\u001b[39mauthorID\u001b[33m===\u001b[39mtarget)\u001b[33m!\u001b[39m\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'moment.author.'\u001b[39m\u001b[33m+\u001b[39mpost\u001b[33m.\u001b[39mid)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'profile.follow'\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(language\u001b[33m===\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m?\u001b[39men[\u001b[32m'profile.public.followed'\u001b[39m]\u001b[33m:\u001b[39mth[\u001b[32m'profile.public.followed'\u001b[39m])\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'profile.follow'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'profile.follow'\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(language\u001b[33m===\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m?\u001b[39men[\u001b[32m'moment.follow'\u001b[39m]\u001b[33m:\u001b[39mth[\u001b[32m'moment.follow'\u001b[39m])\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 25 |\u001b[39m  expect(\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39mdocument\u001b[33m.\u001b[39mdocumentElement\u001b[33m.\u001b[39mscrollWidth\u001b[33m<=\u001b[39minnerWidth))\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 26 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 27 |\u001b[39m test(\u001b[32m'failed follow retains public state and retries once without duplicating the edge'\u001b[39m\u001b[33m,\u001b[39m\u001b[36masync\u001b[39m({page})\u001b[33m=>\u001b[39m{"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/profile-ui.spec.ts",
+                        "column": 109,
+                        "line": 24
+                      },
+                      "message": "TypeError: Cannot read properties of undefined (reading 'id')\n\n  22 |  await page.getByTestId('profile.chat').click();await expect(page.getByText(language==='en'?en['profile.chat.pending']:th['profile.chat.pending'],{exact:true})).toBeVisible();await page.getByRole('button',{name:language==='en'?en.ok:th.ok,exact:true}).click();\n  23 |  await page.getByTestId('navigation.back').click();await expect(page.locator('.tabbar')).toBeVisible();await expect(page.getByTestId('tab.plaza')).toHaveAttribute('aria-current','page');\n> 24 |  const post=demo.community.posts.find(p=>p.authorID===target)!;await page.getByTestId('moment.author.'+post.id).click();await expect(page.getByTestId('profile.follow')).toHaveText(language==='en'?en['profile.public.followed']:th['profile.public.followed']);await page.getByTestId('profile.follow').click();await expect(page.getByTestId('profile.follow')).toHaveText(language==='en'?en['moment.follow']:th['moment.follow']);\n     |                                                                                                             ^\n  25 |  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);\n  26 | });\n  27 | test('failed follow retains public state and retries once without duplicating the edge',async({page})=>{\n    at /Users/linqian/Documents/wemua/h5/tests/profile-ui.spec.ts:24:109"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T11:41:54.894Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/profile-ui-profile-375-en--2b3f6-ual-guard-and-source-return/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/profile-ui-profile-375-en--2b3f6-ual-guard-and-source-return/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/profile-ui.spec.ts",
+                    "column": 109,
+                    "line": 24
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "55de8dcc693e04704b96-b5fbff84a1aff77a80e0",
+          "file": "profile-ui.spec.ts",
+          "line": 14,
+          "column": 72
+        },
+        {
+          "title": "profile 375 th: local hero, actual one-way follow, mutual guard and source return",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 823,
+                  "error": {
+                    "message": "TypeError: Cannot read properties of undefined (reading 'id')",
+                    "stack": "TypeError: Cannot read properties of undefined (reading 'id')\n    at /Users/linqian/Documents/wemua/h5/tests/profile-ui.spec.ts:24:109",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/profile-ui.spec.ts",
+                      "column": 109,
+                      "line": 24
+                    },
+                    "snippet": " \u001b[90m 22 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'profile.chat'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByText(language\u001b[33m===\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m?\u001b[39men[\u001b[32m'profile.chat.pending'\u001b[39m]\u001b[33m:\u001b[39mth[\u001b[32m'profile.chat.pending'\u001b[39m]\u001b[33m,\u001b[39m{exact\u001b[33m:\u001b[39m\u001b[36mtrue\u001b[39m}))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m{name\u001b[33m:\u001b[39mlanguage\u001b[33m===\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m?\u001b[39men\u001b[33m.\u001b[39mok\u001b[33m:\u001b[39mth\u001b[33m.\u001b[39mok\u001b[33m,\u001b[39mexact\u001b[33m:\u001b[39m\u001b[36mtrue\u001b[39m})\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 23 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'navigation.back'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'.tabbar'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'tab.plaza'\u001b[39m))\u001b[33m.\u001b[39mtoHaveAttribute(\u001b[32m'aria-current'\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'page'\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 24 |\u001b[39m  \u001b[36mconst\u001b[39m post\u001b[33m=\u001b[39mdemo\u001b[33m.\u001b[39mcommunity\u001b[33m.\u001b[39mposts\u001b[33m.\u001b[39mfind(p\u001b[33m=>\u001b[39mp\u001b[33m.\u001b[39mauthorID\u001b[33m===\u001b[39mtarget)\u001b[33m!\u001b[39m\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'moment.author.'\u001b[39m\u001b[33m+\u001b[39mpost\u001b[33m.\u001b[39mid)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'profile.follow'\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(language\u001b[33m===\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m?\u001b[39men[\u001b[32m'profile.public.followed'\u001b[39m]\u001b[33m:\u001b[39mth[\u001b[32m'profile.public.followed'\u001b[39m])\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'profile.follow'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'profile.follow'\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(language\u001b[33m===\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m?\u001b[39men[\u001b[32m'moment.follow'\u001b[39m]\u001b[33m:\u001b[39mth[\u001b[32m'moment.follow'\u001b[39m])\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 25 |\u001b[39m  expect(\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39mdocument\u001b[33m.\u001b[39mdocumentElement\u001b[33m.\u001b[39mscrollWidth\u001b[33m<=\u001b[39minnerWidth))\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 26 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 27 |\u001b[39m test(\u001b[32m'failed follow retains public state and retries once without duplicating the edge'\u001b[39m\u001b[33m,\u001b[39m\u001b[36masync\u001b[39m({page})\u001b[33m=>\u001b[39m{"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/profile-ui.spec.ts",
+                        "column": 109,
+                        "line": 24
+                      },
+                      "message": "TypeError: Cannot read properties of undefined (reading 'id')\n\n  22 |  await page.getByTestId('profile.chat').click();await expect(page.getByText(language==='en'?en['profile.chat.pending']:th['profile.chat.pending'],{exact:true})).toBeVisible();await page.getByRole('button',{name:language==='en'?en.ok:th.ok,exact:true}).click();\n  23 |  await page.getByTestId('navigation.back').click();await expect(page.locator('.tabbar')).toBeVisible();await expect(page.getByTestId('tab.plaza')).toHaveAttribute('aria-current','page');\n> 24 |  const post=demo.community.posts.find(p=>p.authorID===target)!;await page.getByTestId('moment.author.'+post.id).click();await expect(page.getByTestId('profile.follow')).toHaveText(language==='en'?en['profile.public.followed']:th['profile.public.followed']);await page.getByTestId('profile.follow').click();await expect(page.getByTestId('profile.follow')).toHaveText(language==='en'?en['moment.follow']:th['moment.follow']);\n     |                                                                                                             ^\n  25 |  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);\n  26 | });\n  27 | test('failed follow retains public state and retries once without duplicating the edge',async({page})=>{\n    at /Users/linqian/Documents/wemua/h5/tests/profile-ui.spec.ts:24:109"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T11:41:56.386Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/profile-ui-profile-375-th--a78ed-ual-guard-and-source-return/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/profile-ui-profile-375-th--a78ed-ual-guard-and-source-return/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/profile-ui.spec.ts",
+                    "column": 109,
+                    "line": 24
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "55de8dcc693e04704b96-bb1842d2648ebb17644c",
+          "file": "profile-ui.spec.ts",
+          "line": 14,
+          "column": 72
+        },
+        {
+          "title": "profile 390 en: local hero, actual one-way follow, mutual guard and source return",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 747,
+                  "error": {
+                    "message": "TypeError: Cannot read properties of undefined (reading 'id')",
+                    "stack": "TypeError: Cannot read properties of undefined (reading 'id')\n    at /Users/linqian/Documents/wemua/h5/tests/profile-ui.spec.ts:24:109",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/profile-ui.spec.ts",
+                      "column": 109,
+                      "line": 24
+                    },
+                    "snippet": " \u001b[90m 22 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'profile.chat'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByText(language\u001b[33m===\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m?\u001b[39men[\u001b[32m'profile.chat.pending'\u001b[39m]\u001b[33m:\u001b[39mth[\u001b[32m'profile.chat.pending'\u001b[39m]\u001b[33m,\u001b[39m{exact\u001b[33m:\u001b[39m\u001b[36mtrue\u001b[39m}))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m{name\u001b[33m:\u001b[39mlanguage\u001b[33m===\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m?\u001b[39men\u001b[33m.\u001b[39mok\u001b[33m:\u001b[39mth\u001b[33m.\u001b[39mok\u001b[33m,\u001b[39mexact\u001b[33m:\u001b[39m\u001b[36mtrue\u001b[39m})\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 23 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'navigation.back'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'.tabbar'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'tab.plaza'\u001b[39m))\u001b[33m.\u001b[39mtoHaveAttribute(\u001b[32m'aria-current'\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'page'\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 24 |\u001b[39m  \u001b[36mconst\u001b[39m post\u001b[33m=\u001b[39mdemo\u001b[33m.\u001b[39mcommunity\u001b[33m.\u001b[39mposts\u001b[33m.\u001b[39mfind(p\u001b[33m=>\u001b[39mp\u001b[33m.\u001b[39mauthorID\u001b[33m===\u001b[39mtarget)\u001b[33m!\u001b[39m\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'moment.author.'\u001b[39m\u001b[33m+\u001b[39mpost\u001b[33m.\u001b[39mid)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'profile.follow'\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(language\u001b[33m===\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m?\u001b[39men[\u001b[32m'profile.public.followed'\u001b[39m]\u001b[33m:\u001b[39mth[\u001b[32m'profile.public.followed'\u001b[39m])\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'profile.follow'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'profile.follow'\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(language\u001b[33m===\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m?\u001b[39men[\u001b[32m'moment.follow'\u001b[39m]\u001b[33m:\u001b[39mth[\u001b[32m'moment.follow'\u001b[39m])\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 25 |\u001b[39m  expect(\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39mdocument\u001b[33m.\u001b[39mdocumentElement\u001b[33m.\u001b[39mscrollWidth\u001b[33m<=\u001b[39minnerWidth))\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 26 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 27 |\u001b[39m test(\u001b[32m'failed follow retains public state and retries once without duplicating the edge'\u001b[39m\u001b[33m,\u001b[39m\u001b[36masync\u001b[39m({page})\u001b[33m=>\u001b[39m{"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/profile-ui.spec.ts",
+                        "column": 109,
+                        "line": 24
+                      },
+                      "message": "TypeError: Cannot read properties of undefined (reading 'id')\n\n  22 |  await page.getByTestId('profile.chat').click();await expect(page.getByText(language==='en'?en['profile.chat.pending']:th['profile.chat.pending'],{exact:true})).toBeVisible();await page.getByRole('button',{name:language==='en'?en.ok:th.ok,exact:true}).click();\n  23 |  await page.getByTestId('navigation.back').click();await expect(page.locator('.tabbar')).toBeVisible();await expect(page.getByTestId('tab.plaza')).toHaveAttribute('aria-current','page');\n> 24 |  const post=demo.community.posts.find(p=>p.authorID===target)!;await page.getByTestId('moment.author.'+post.id).click();await expect(page.getByTestId('profile.follow')).toHaveText(language==='en'?en['profile.public.followed']:th['profile.public.followed']);await page.getByTestId('profile.follow').click();await expect(page.getByTestId('profile.follow')).toHaveText(language==='en'?en['moment.follow']:th['moment.follow']);\n     |                                                                                                             ^\n  25 |  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);\n  26 | });\n  27 | test('failed follow retains public state and retries once without duplicating the edge',async({page})=>{\n    at /Users/linqian/Documents/wemua/h5/tests/profile-ui.spec.ts:24:109"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T11:41:57.668Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/profile-ui-profile-390-en--d8706-ual-guard-and-source-return/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/profile-ui-profile-390-en--d8706-ual-guard-and-source-return/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/profile-ui.spec.ts",
+                    "column": 109,
+                    "line": 24
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "55de8dcc693e04704b96-4e808d6ac9a5e51c6b71",
+          "file": "profile-ui.spec.ts",
+          "line": 14,
+          "column": 72
+        },
+        {
+          "title": "profile 390 th: local hero, actual one-way follow, mutual guard and source return",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 6,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 748,
+                  "error": {
+                    "message": "TypeError: Cannot read properties of undefined (reading 'id')",
+                    "stack": "TypeError: Cannot read properties of undefined (reading 'id')\n    at /Users/linqian/Documents/wemua/h5/tests/profile-ui.spec.ts:24:109",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/profile-ui.spec.ts",
+                      "column": 109,
+                      "line": 24
+                    },
+                    "snippet": " \u001b[90m 22 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'profile.chat'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByText(language\u001b[33m===\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m?\u001b[39men[\u001b[32m'profile.chat.pending'\u001b[39m]\u001b[33m:\u001b[39mth[\u001b[32m'profile.chat.pending'\u001b[39m]\u001b[33m,\u001b[39m{exact\u001b[33m:\u001b[39m\u001b[36mtrue\u001b[39m}))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m{name\u001b[33m:\u001b[39mlanguage\u001b[33m===\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m?\u001b[39men\u001b[33m.\u001b[39mok\u001b[33m:\u001b[39mth\u001b[33m.\u001b[39mok\u001b[33m,\u001b[39mexact\u001b[33m:\u001b[39m\u001b[36mtrue\u001b[39m})\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 23 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'navigation.back'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'.tabbar'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'tab.plaza'\u001b[39m))\u001b[33m.\u001b[39mtoHaveAttribute(\u001b[32m'aria-current'\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'page'\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 24 |\u001b[39m  \u001b[36mconst\u001b[39m post\u001b[33m=\u001b[39mdemo\u001b[33m.\u001b[39mcommunity\u001b[33m.\u001b[39mposts\u001b[33m.\u001b[39mfind(p\u001b[33m=>\u001b[39mp\u001b[33m.\u001b[39mauthorID\u001b[33m===\u001b[39mtarget)\u001b[33m!\u001b[39m\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'moment.author.'\u001b[39m\u001b[33m+\u001b[39mpost\u001b[33m.\u001b[39mid)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'profile.follow'\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(language\u001b[33m===\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m?\u001b[39men[\u001b[32m'profile.public.followed'\u001b[39m]\u001b[33m:\u001b[39mth[\u001b[32m'profile.public.followed'\u001b[39m])\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'profile.follow'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'profile.follow'\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(language\u001b[33m===\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m?\u001b[39men[\u001b[32m'moment.follow'\u001b[39m]\u001b[33m:\u001b[39mth[\u001b[32m'moment.follow'\u001b[39m])\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 25 |\u001b[39m  expect(\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39mdocument\u001b[33m.\u001b[39mdocumentElement\u001b[33m.\u001b[39mscrollWidth\u001b[33m<=\u001b[39minnerWidth))\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 26 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 27 |\u001b[39m test(\u001b[32m'failed follow retains public state and retries once without duplicating the edge'\u001b[39m\u001b[33m,\u001b[39m\u001b[36masync\u001b[39m({page})\u001b[33m=>\u001b[39m{"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/profile-ui.spec.ts",
+                        "column": 109,
+                        "line": 24
+                      },
+                      "message": "TypeError: Cannot read properties of undefined (reading 'id')\n\n  22 |  await page.getByTestId('profile.chat').click();await expect(page.getByText(language==='en'?en['profile.chat.pending']:th['profile.chat.pending'],{exact:true})).toBeVisible();await page.getByRole('button',{name:language==='en'?en.ok:th.ok,exact:true}).click();\n  23 |  await page.getByTestId('navigation.back').click();await expect(page.locator('.tabbar')).toBeVisible();await expect(page.getByTestId('tab.plaza')).toHaveAttribute('aria-current','page');\n> 24 |  const post=demo.community.posts.find(p=>p.authorID===target)!;await page.getByTestId('moment.author.'+post.id).click();await expect(page.getByTestId('profile.follow')).toHaveText(language==='en'?en['profile.public.followed']:th['profile.public.followed']);await page.getByTestId('profile.follow').click();await expect(page.getByTestId('profile.follow')).toHaveText(language==='en'?en['moment.follow']:th['moment.follow']);\n     |                                                                                                             ^\n  25 |  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);\n  26 | });\n  27 | test('failed follow retains public state and retries once without duplicating the edge',async({page})=>{\n    at /Users/linqian/Documents/wemua/h5/tests/profile-ui.spec.ts:24:109"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T11:41:58.840Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/profile-ui-profile-390-th--db6c3-ual-guard-and-source-return/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/profile-ui-profile-390-th--db6c3-ual-guard-and-source-return/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/profile-ui.spec.ts",
+                    "column": 109,
+                    "line": 24
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "55de8dcc693e04704b96-d9ae462ad5df140204b2",
+          "file": "profile-ui.spec.ts",
+          "line": 14,
+          "column": 72
+        },
+        {
+          "title": "profile 430 en: local hero, actual one-way follow, mutual guard and source return",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 7,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 813,
+                  "error": {
+                    "message": "TypeError: Cannot read properties of undefined (reading 'id')",
+                    "stack": "TypeError: Cannot read properties of undefined (reading 'id')\n    at /Users/linqian/Documents/wemua/h5/tests/profile-ui.spec.ts:24:109",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/profile-ui.spec.ts",
+                      "column": 109,
+                      "line": 24
+                    },
+                    "snippet": " \u001b[90m 22 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'profile.chat'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByText(language\u001b[33m===\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m?\u001b[39men[\u001b[32m'profile.chat.pending'\u001b[39m]\u001b[33m:\u001b[39mth[\u001b[32m'profile.chat.pending'\u001b[39m]\u001b[33m,\u001b[39m{exact\u001b[33m:\u001b[39m\u001b[36mtrue\u001b[39m}))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m{name\u001b[33m:\u001b[39mlanguage\u001b[33m===\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m?\u001b[39men\u001b[33m.\u001b[39mok\u001b[33m:\u001b[39mth\u001b[33m.\u001b[39mok\u001b[33m,\u001b[39mexact\u001b[33m:\u001b[39m\u001b[36mtrue\u001b[39m})\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 23 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'navigation.back'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'.tabbar'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'tab.plaza'\u001b[39m))\u001b[33m.\u001b[39mtoHaveAttribute(\u001b[32m'aria-current'\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'page'\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 24 |\u001b[39m  \u001b[36mconst\u001b[39m post\u001b[33m=\u001b[39mdemo\u001b[33m.\u001b[39mcommunity\u001b[33m.\u001b[39mposts\u001b[33m.\u001b[39mfind(p\u001b[33m=>\u001b[39mp\u001b[33m.\u001b[39mauthorID\u001b[33m===\u001b[39mtarget)\u001b[33m!\u001b[39m\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'moment.author.'\u001b[39m\u001b[33m+\u001b[39mpost\u001b[33m.\u001b[39mid)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'profile.follow'\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(language\u001b[33m===\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m?\u001b[39men[\u001b[32m'profile.public.followed'\u001b[39m]\u001b[33m:\u001b[39mth[\u001b[32m'profile.public.followed'\u001b[39m])\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'profile.follow'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'profile.follow'\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(language\u001b[33m===\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m?\u001b[39men[\u001b[32m'moment.follow'\u001b[39m]\u001b[33m:\u001b[39mth[\u001b[32m'moment.follow'\u001b[39m])\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 25 |\u001b[39m  expect(\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39mdocument\u001b[33m.\u001b[39mdocumentElement\u001b[33m.\u001b[39mscrollWidth\u001b[33m<=\u001b[39minnerWidth))\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 26 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 27 |\u001b[39m test(\u001b[32m'failed follow retains public state and retries once without duplicating the edge'\u001b[39m\u001b[33m,\u001b[39m\u001b[36masync\u001b[39m({page})\u001b[33m=>\u001b[39m{"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/profile-ui.spec.ts",
+                        "column": 109,
+                        "line": 24
+                      },
+                      "message": "TypeError: Cannot read properties of undefined (reading 'id')\n\n  22 |  await page.getByTestId('profile.chat').click();await expect(page.getByText(language==='en'?en['profile.chat.pending']:th['profile.chat.pending'],{exact:true})).toBeVisible();await page.getByRole('button',{name:language==='en'?en.ok:th.ok,exact:true}).click();\n  23 |  await page.getByTestId('navigation.back').click();await expect(page.locator('.tabbar')).toBeVisible();await expect(page.getByTestId('tab.plaza')).toHaveAttribute('aria-current','page');\n> 24 |  const post=demo.community.posts.find(p=>p.authorID===target)!;await page.getByTestId('moment.author.'+post.id).click();await expect(page.getByTestId('profile.follow')).toHaveText(language==='en'?en['profile.public.followed']:th['profile.public.followed']);await page.getByTestId('profile.follow').click();await expect(page.getByTestId('profile.follow')).toHaveText(language==='en'?en['moment.follow']:th['moment.follow']);\n     |                                                                                                             ^\n  25 |  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);\n  26 | });\n  27 | test('failed follow retains public state and retries once without duplicating the edge',async({page})=>{\n    at /Users/linqian/Documents/wemua/h5/tests/profile-ui.spec.ts:24:109"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T11:41:59.981Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/profile-ui-profile-430-en--5aeb7-ual-guard-and-source-return/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/profile-ui-profile-430-en--5aeb7-ual-guard-and-source-return/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/profile-ui.spec.ts",
+                    "column": 109,
+                    "line": 24
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "55de8dcc693e04704b96-609e57d718622facb160",
+          "file": "profile-ui.spec.ts",
+          "line": 14,
+          "column": 72
+        },
+        {
+          "title": "profile 430 th: local hero, actual one-way follow, mutual guard and source return",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 8,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 739,
+                  "error": {
+                    "message": "TypeError: Cannot read properties of undefined (reading 'id')",
+                    "stack": "TypeError: Cannot read properties of undefined (reading 'id')\n    at /Users/linqian/Documents/wemua/h5/tests/profile-ui.spec.ts:24:109",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/profile-ui.spec.ts",
+                      "column": 109,
+                      "line": 24
+                    },
+                    "snippet": " \u001b[90m 22 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'profile.chat'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByText(language\u001b[33m===\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m?\u001b[39men[\u001b[32m'profile.chat.pending'\u001b[39m]\u001b[33m:\u001b[39mth[\u001b[32m'profile.chat.pending'\u001b[39m]\u001b[33m,\u001b[39m{exact\u001b[33m:\u001b[39m\u001b[36mtrue\u001b[39m}))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m{name\u001b[33m:\u001b[39mlanguage\u001b[33m===\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m?\u001b[39men\u001b[33m.\u001b[39mok\u001b[33m:\u001b[39mth\u001b[33m.\u001b[39mok\u001b[33m,\u001b[39mexact\u001b[33m:\u001b[39m\u001b[36mtrue\u001b[39m})\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 23 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'navigation.back'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'.tabbar'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'tab.plaza'\u001b[39m))\u001b[33m.\u001b[39mtoHaveAttribute(\u001b[32m'aria-current'\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'page'\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 24 |\u001b[39m  \u001b[36mconst\u001b[39m post\u001b[33m=\u001b[39mdemo\u001b[33m.\u001b[39mcommunity\u001b[33m.\u001b[39mposts\u001b[33m.\u001b[39mfind(p\u001b[33m=>\u001b[39mp\u001b[33m.\u001b[39mauthorID\u001b[33m===\u001b[39mtarget)\u001b[33m!\u001b[39m\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'moment.author.'\u001b[39m\u001b[33m+\u001b[39mpost\u001b[33m.\u001b[39mid)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'profile.follow'\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(language\u001b[33m===\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m?\u001b[39men[\u001b[32m'profile.public.followed'\u001b[39m]\u001b[33m:\u001b[39mth[\u001b[32m'profile.public.followed'\u001b[39m])\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'profile.follow'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'profile.follow'\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(language\u001b[33m===\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m?\u001b[39men[\u001b[32m'moment.follow'\u001b[39m]\u001b[33m:\u001b[39mth[\u001b[32m'moment.follow'\u001b[39m])\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 25 |\u001b[39m  expect(\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39mdocument\u001b[33m.\u001b[39mdocumentElement\u001b[33m.\u001b[39mscrollWidth\u001b[33m<=\u001b[39minnerWidth))\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 26 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 27 |\u001b[39m test(\u001b[32m'failed follow retains public state and retries once without duplicating the edge'\u001b[39m\u001b[33m,\u001b[39m\u001b[36masync\u001b[39m({page})\u001b[33m=>\u001b[39m{"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/profile-ui.spec.ts",
+                        "column": 109,
+                        "line": 24
+                      },
+                      "message": "TypeError: Cannot read properties of undefined (reading 'id')\n\n  22 |  await page.getByTestId('profile.chat').click();await expect(page.getByText(language==='en'?en['profile.chat.pending']:th['profile.chat.pending'],{exact:true})).toBeVisible();await page.getByRole('button',{name:language==='en'?en.ok:th.ok,exact:true}).click();\n  23 |  await page.getByTestId('navigation.back').click();await expect(page.locator('.tabbar')).toBeVisible();await expect(page.getByTestId('tab.plaza')).toHaveAttribute('aria-current','page');\n> 24 |  const post=demo.community.posts.find(p=>p.authorID===target)!;await page.getByTestId('moment.author.'+post.id).click();await expect(page.getByTestId('profile.follow')).toHaveText(language==='en'?en['profile.public.followed']:th['profile.public.followed']);await page.getByTestId('profile.follow').click();await expect(page.getByTestId('profile.follow')).toHaveText(language==='en'?en['moment.follow']:th['moment.follow']);\n     |                                                                                                             ^\n  25 |  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);\n  26 | });\n  27 | test('failed follow retains public state and retries once without duplicating the edge',async({page})=>{\n    at /Users/linqian/Documents/wemua/h5/tests/profile-ui.spec.ts:24:109"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T11:42:01.212Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/profile-ui-profile-430-th--2fcac-ual-guard-and-source-return/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/profile-ui-profile-430-th--2fcac-ual-guard-and-source-return/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/profile-ui.spec.ts",
+                    "column": 109,
+                    "line": 24
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "55de8dcc693e04704b96-e0df80d8fe3a32ed498b",
+          "file": "profile-ui.spec.ts",
+          "line": 14,
+          "column": 72
+        },
+        {
+          "title": "failed follow retains public state and retries once without duplicating the edge",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 9,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 357,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T11:42:02.348Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "55de8dcc693e04704b96-980ea4d68cd2ef319fd1",
+          "file": "profile-ui.spec.ts",
+          "line": 27,
+          "column": 1
+        },
+        {
+          "title": "actual account profile never borrows demo bio, interests or private weather; self controls are disabled",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 9,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 222,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T11:42:02.830Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "55de8dcc693e04704b96-d114c11da8239809b975",
+          "file": "profile-ui.spec.ts",
+          "line": 32,
+          "column": 1
+        },
+        {
+          "title": "blocked profile does not leak identity and can return to its source",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 9,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 278,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T11:42:03.057Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "55de8dcc693e04704b96-13f22983d1e9f27b7237",
+          "file": "profile-ui.spec.ts",
+          "line": 36,
+          "column": 1
+        },
+        {
+          "title": "Thai long actual nickname wraps inside the hero with every control reachable and no distorted image",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 9,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 284,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T11:42:03.343Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "55de8dcc693e04704b96-f0c61b83982772e5a48b",
+          "file": "profile-ui.spec.ts",
+          "line": 39,
+          "column": 1
+        },
+        {
+          "title": "profile report and block bind the real author and remove visible identity after saved block",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 9,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 362,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T11:42:03.636Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "55de8dcc693e04704b96-79f156066c47fa4482d3",
+          "file": "profile-ui.spec.ts",
+          "line": 43,
+          "column": 1
+        },
+        {
+          "title": "missing and damaged profiles expose return/retry without resetting data or opening another user",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 9,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 410,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T11:42:04.002Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "55de8dcc693e04704b96-0cdb937414c0128befd1",
+          "file": "profile-ui.spec.ts",
+          "line": 46,
+          "column": 1
+        },
+        {
+          "title": "private follow state and profile route survive a fresh WebView without creating a reverse edge",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 9,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 446,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T11:42:04.416Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "55de8dcc693e04704b96-4a2bc48d72370469915a",
+          "file": "profile-ui.spec.ts",
+          "line": 50,
+          "column": 1
+        },
+        {
+          "title": "cancelled pending follow is uncertain, then reconciles a late commit without reversing the intended edge",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 9,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 314,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T11:42:04.871Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "55de8dcc693e04704b96-ab5951c8d8ac14a4047b",
+          "file": "profile-ui.spec.ts",
+          "line": 54,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-11-13T11:41:51.548Z",
+    "duration": 13675.590999999999,
+    "expected": 23,
+    "skipped": 0,
+    "unexpected": 8,
+    "flaky": 0
+  }
+}

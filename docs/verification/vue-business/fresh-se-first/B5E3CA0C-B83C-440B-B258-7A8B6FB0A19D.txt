@@ -1,0 +1,30 @@
+Attributes: Switch, 0x105d1aa20, {{292.0, 88.0}, {51.0, 31.0}}, label: 'Reduce Motion', value: 0
+Element subtree:
+ →Switch, 0x105d1aa20, {{292.0, 88.0}, {51.0, 31.0}}, label: 'Reduce Motion', value: 0
+Path to element:
+ →Application, 0x107f0e710, pid: 50893, label: 'Settings'
+  ↳Window, 0x105f4b060, {{0.0, 0.0}, {375.0, 667.0}}
+   ↳Other, 0x105d3fdb0, {{0.0, 0.0}, {375.0, 667.0}}
+    ↳Other, 0x105d3fed0, {{0.0, 0.0}, {375.0, 667.0}}
+     ↳Other, 0x105d19df0, {{0.0, 0.0}, {375.0, 667.0}}
+      ↳Other, 0x105d19f10, {{0.0, 0.0}, {375.0, 667.0}}
+       ↳Other, 0x105d40d10, {{0.0, 0.0}, {375.0, 667.0}}
+        ↳Other, 0x105d40e30, {{0.0, 0.0}, {375.0, 667.0}}
+         ↳Other, 0x105d3f930, {{0.0, 0.0}, {375.0, 667.0}}
+          ↳Other, 0x105d1a480, {{0.0, 0.0}, {375.0, 667.0}}
+           ↳Other, 0x105d1a5a0, {{0.0, 0.0}, {375.0, 667.0}}
+            ↳Other, 0x105d1a6c0, {{0.0, 0.0}, {375.0, 667.0}}
+             ↳Table, 0x105d1a7e0, {{0.0, 0.0}, {375.0, 667.0}}
+              ↳Cell, 0x105d1a900, {{16.0, 81.5}, {343.0, 44.0}}, label: 'Reduce Motion', value: 0
+               ↳Switch, 0x105d1aa20, {{292.0, 88.0}, {51.0, 31.0}}, label: 'Reduce Motion', value: 0
+Query chain:
+ →Find: Application 'com.apple.Preferences'
+  ↪︎Find: Descendants matching type Switch
+    ↪︎Find: Elements matching predicate 'label CONTAINS[c] "Reduce Motion" OR label CONTAINS "减弱动态效果"'
+      Output: {
+        Switch, 0x107860640, {{292.0, 88.0}, {51.0, 31.0}}, label: 'Reduce Motion', value: 0
+      }
+      ↪︎Find: First Match
+        Output: {
+          Switch, 0x10785df00, {{292.0, 88.0}, {51.0, 31.0}}, label: 'Reduce Motion', value: 0
+        }

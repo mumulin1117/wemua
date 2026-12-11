@@ -1,0 +1,20 @@
+{
+  "firstStrictAuditFailed": true,
+  "reason": "skySecretsByAccount hash differs; retained rather than claiming unchanged",
+  "comparison": {
+    "se": {
+      "coinCreditsByAccount": true,
+      "nativePurchaseClaims": true,
+      "nativePurchaseProtection": true,
+      "purchaseIntentsByAccount": true,
+      "skySecretsByAccount": false
+    },
+    "max17": {
+      "coinCreditsByAccount": true,
+      "nativePurchaseClaims": true,
+      "nativePurchaseProtection": true,
+      "purchaseIntentsByAccount": true,
+      "skySecretsByAccount": false
+    }
+  }
+}

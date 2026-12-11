@@ -1,0 +1,259 @@
+{
+  "config": {
+    "argv": [
+      "/usr/local/bin/node",
+      "/Users/linqian/Documents/wemua/h5/node_modules/.bin/playwright",
+      "test",
+      "modal-ownership.spec.ts",
+      "--workers=1",
+      "--reporter=json"
+    ],
+    "configFile": "/Users/linqian/Documents/wemua/h5/playwright.config.ts",
+    "rootDir": "/Users/linqian/Documents/wemua/h5/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/Users/linqian/Documents/wemua/h5/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "/Users/linqian/Documents/wemua/h5/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/Users/linqian/Documents/wemua/h5/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "",
+        "testDir": "/Users/linqian/Documents/wemua/h5/tests",
+        "snapshotDir": "/Users/linqian/Documents/wemua/h5/tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "browserName": "webkit",
+          "baseURL": "http://127.0.0.1:4173",
+          "trace": "retain-on-failure"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.0",
+    "workers": 1,
+    "webServer": {
+      "command": "npm run preview",
+      "url": "http://127.0.0.1:4173",
+      "reuseExistingServer": false
+    }
+  },
+  "suites": [
+    {
+      "title": "modal-ownership.spec.ts",
+      "file": "modal-ownership.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "logout modal en owns its accessible action and cancel restores the page",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 6176,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByRole('button', { name: 'Log out', exact: true })\nExpected: \u001b[32m1\u001b[39m\nReceived: \u001b[31m2\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" getByRole('button', { name: 'Log out', exact: true }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('button', { name: 'Log out', exact: true })\u001b[22m\n\u001b[2m    14 × locator resolved to 2 elements\u001b[22m\n\u001b[2m       - unexpected value \"2\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByRole('button', { name: 'Log out', exact: true })\nExpected: \u001b[32m1\u001b[39m\nReceived: \u001b[31m2\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" getByRole('button', { name: 'Log out', exact: true }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('button', { name: 'Log out', exact: true })\u001b[22m\n\u001b[2m    14 × locator resolved to 2 elements\u001b[22m\n\u001b[2m       - unexpected value \"2\"\u001b[22m\n\n    at /Users/linqian/Documents/wemua/h5/tests/modal-ownership.spec.ts:5:434",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/modal-ownership.spec.ts",
+                      "column": 434,
+                      "line": 5
+                    },
+                    "snippet": " \u001b[90m 3 |\u001b[39m \u001b[36mfor\u001b[39m(\u001b[36mconst\u001b[39m [language\u001b[33m,\u001b[39mlabel\u001b[33m,\u001b[39mcancel] \u001b[36mof\u001b[39m [[\u001b[32m'en'\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'Log out'\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'Cancel'\u001b[39m]\u001b[33m,\u001b[39m[\u001b[32m'th'\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'ออกจากระบบ'\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'ยกเลิก'\u001b[39m]])test(\u001b[32m`logout modal ${language} owns its accessible action and cancel restores the page`\u001b[39m\u001b[33m,\u001b[39m\u001b[36masync\u001b[39m({page})\u001b[33m=>\u001b[39m{\n \u001b[90m 4 |\u001b[39m  \u001b[36mawait\u001b[39m photoFixture(page\u001b[33m,\u001b[39m\u001b[35m375\u001b[39m\u001b[33m,\u001b[39mlanguage)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'tab.me'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'account.settings'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'settings.logout'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 5 |\u001b[39m  \u001b[36mconst\u001b[39m dialog\u001b[33m=\u001b[39mpage\u001b[33m.\u001b[39mgetByRole(\u001b[32m'alertdialog'\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(dialog)\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m test\u001b[33m.\u001b[39minfo()\u001b[33m.\u001b[39mattach(\u001b[32m'logout-background'\u001b[39m\u001b[33m,\u001b[39m{body\u001b[33m:\u001b[39m\u001b[33mJSON\u001b[39m\u001b[33m.\u001b[39mstringify(\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'.main-page'\u001b[39m)\u001b[33m.\u001b[39mevaluate(e\u001b[33m=>\u001b[39m[\u001b[33m...\u001b[39me\u001b[33m.\u001b[39mchildren]\u001b[33m.\u001b[39mmap(child\u001b[33m=>\u001b[39m({tag\u001b[33m:\u001b[39mchild\u001b[33m.\u001b[39mtagName\u001b[33m,\u001b[39m\u001b[36mclass\u001b[39m\u001b[33m:\u001b[39mchild\u001b[33m.\u001b[39mclassName\u001b[33m,\u001b[39minert\u001b[33m:\u001b[39m(child \u001b[36mas\u001b[39m \u001b[33mHTMLElement\u001b[39m)\u001b[33m.\u001b[39minert\u001b[33m,\u001b[39mattribute\u001b[33m:\u001b[39mchild\u001b[33m.\u001b[39mgetAttribute(\u001b[32m'inert'\u001b[39m)}))))\u001b[33m,\u001b[39mcontentType\u001b[33m:\u001b[39m\u001b[32m'application/json'\u001b[39m})\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m{name\u001b[33m:\u001b[39mlabel\u001b[33m,\u001b[39mexact\u001b[33m:\u001b[39m\u001b[36mtrue\u001b[39m}))\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m{name\u001b[33m:\u001b[39m\u001b[35m/English/\u001b[39m}))\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m   |\u001b[39m                                                                                                                                                                                                                                                                                                                                                                                                                                                  \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 6 |\u001b[39m  \u001b[36mawait\u001b[39m dialog\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m{name\u001b[33m:\u001b[39mcancel\u001b[33m,\u001b[39mexact\u001b[33m:\u001b[39m\u001b[36mtrue\u001b[39m})\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(dialog)\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'settings.logout'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m{name\u001b[33m:\u001b[39m\u001b[35m/English/\u001b[39m}))\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 7 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'settings.logout'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m{name\u001b[33m:\u001b[39mlabel\u001b[33m,\u001b[39mexact\u001b[33m:\u001b[39m\u001b[36mtrue\u001b[39m})\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'welcome.login'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m 8 |\u001b[39m })\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/modal-ownership.spec.ts",
+                        "column": 434,
+                        "line": 5
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByRole('button', { name: 'Log out', exact: true })\nExpected: \u001b[32m1\u001b[39m\nReceived: \u001b[31m2\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" getByRole('button', { name: 'Log out', exact: true }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('button', { name: 'Log out', exact: true })\u001b[22m\n\u001b[2m    14 × locator resolved to 2 elements\u001b[22m\n\u001b[2m       - unexpected value \"2\"\u001b[22m\n\n\n  3 | for(const [language,label,cancel] of [['en','Log out','Cancel'],['th','ออกจากระบบ','ยกเลิก']])test(`logout modal ${language} owns its accessible action and cancel restores the page`,async({page})=>{\n  4 |  await photoFixture(page,375,language);await page.getByTestId('tab.me').click();await page.getByTestId('account.settings').click();await page.getByTestId('settings.logout').click();\n> 5 |  const dialog=page.getByRole('alertdialog');await expect(dialog).toBeVisible();await test.info().attach('logout-background',{body:JSON.stringify(await page.locator('.main-page').evaluate(e=>[...e.children].map(child=>({tag:child.tagName,class:child.className,inert:(child as HTMLElement).inert,attribute:child.getAttribute('inert')})))),contentType:'application/json'});await expect(page.getByRole('button',{name:label,exact:true})).toHaveCount(1);await expect(page.getByRole('button',{name:/English/})).toHaveCount(0);\n    |                                                                                                                                                                                                                                                                                                                                                                                                                                                  ^\n  6 |  await dialog.getByRole('button',{name:cancel,exact:true}).click();await expect(dialog).toHaveCount(0);await expect(page.getByTestId('settings.logout')).toBeVisible();await expect(page.getByRole('button',{name:/English/})).toHaveCount(1);\n  7 |  await page.getByTestId('settings.logout').click();await page.getByRole('button',{name:label,exact:true}).click();await expect(page.getByTestId('welcome.login')).toBeVisible();\n  8 | });\n    at /Users/linqian/Documents/wemua/h5/tests/modal-ownership.spec.ts:5:434"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-12T09:59:05.134Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "logout-background",
+                      "contentType": "application/json",
+                      "body": "W3sidGFnIjoiSEVBREVSIiwiY2xhc3MiOiJwYWdlLWhlYWRlciIsImluZXJ0Ijp0cnVlLCJhdHRyaWJ1dGUiOiIifSx7InRhZyI6IkRJViIsImNsYXNzIjoic2V0dGluZ3MtbGlzdCIsImluZXJ0Ijp0cnVlLCJhdHRyaWJ1dGUiOiIifSx7InRhZyI6IkRJViIsImNsYXNzIjoibW9kYWwtbWFzayBub3RpY2UtbWFzayIsImluZXJ0IjpmYWxzZSwiYXR0cmlidXRlIjpudWxsfV0="
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/modal-ownership-logout-mod-f052d-nd-cancel-restores-the-page/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/modal-ownership-logout-mod-f052d-nd-cancel-restores-the-page/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/modal-ownership.spec.ts",
+                    "column": 434,
+                    "line": 5
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "506b156e5215befb7285-b364f62116476ce58d05",
+          "file": "modal-ownership.spec.ts",
+          "line": 3,
+          "column": 95
+        },
+        {
+          "title": "logout modal th owns its accessible action and cancel restores the page",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 5818,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByRole('button', { name: 'ออกจากระบบ', exact: true })\nExpected: \u001b[32m1\u001b[39m\nReceived: \u001b[31m2\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" getByRole('button', { name: 'ออกจากระบบ', exact: true }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('button', { name: 'ออกจากระบบ', exact: true })\u001b[22m\n\u001b[2m    14 × locator resolved to 2 elements\u001b[22m\n\u001b[2m       - unexpected value \"2\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByRole('button', { name: 'ออกจากระบบ', exact: true })\nExpected: \u001b[32m1\u001b[39m\nReceived: \u001b[31m2\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" getByRole('button', { name: 'ออกจากระบบ', exact: true }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('button', { name: 'ออกจากระบบ', exact: true })\u001b[22m\n\u001b[2m    14 × locator resolved to 2 elements\u001b[22m\n\u001b[2m       - unexpected value \"2\"\u001b[22m\n\n    at /Users/linqian/Documents/wemua/h5/tests/modal-ownership.spec.ts:5:434",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/modal-ownership.spec.ts",
+                      "column": 434,
+                      "line": 5
+                    },
+                    "snippet": " \u001b[90m 3 |\u001b[39m \u001b[36mfor\u001b[39m(\u001b[36mconst\u001b[39m [language\u001b[33m,\u001b[39mlabel\u001b[33m,\u001b[39mcancel] \u001b[36mof\u001b[39m [[\u001b[32m'en'\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'Log out'\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'Cancel'\u001b[39m]\u001b[33m,\u001b[39m[\u001b[32m'th'\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'ออกจากระบบ'\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'ยกเลิก'\u001b[39m]])test(\u001b[32m`logout modal ${language} owns its accessible action and cancel restores the page`\u001b[39m\u001b[33m,\u001b[39m\u001b[36masync\u001b[39m({page})\u001b[33m=>\u001b[39m{\n \u001b[90m 4 |\u001b[39m  \u001b[36mawait\u001b[39m photoFixture(page\u001b[33m,\u001b[39m\u001b[35m375\u001b[39m\u001b[33m,\u001b[39mlanguage)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'tab.me'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'account.settings'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'settings.logout'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 5 |\u001b[39m  \u001b[36mconst\u001b[39m dialog\u001b[33m=\u001b[39mpage\u001b[33m.\u001b[39mgetByRole(\u001b[32m'alertdialog'\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(dialog)\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m test\u001b[33m.\u001b[39minfo()\u001b[33m.\u001b[39mattach(\u001b[32m'logout-background'\u001b[39m\u001b[33m,\u001b[39m{body\u001b[33m:\u001b[39m\u001b[33mJSON\u001b[39m\u001b[33m.\u001b[39mstringify(\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'.main-page'\u001b[39m)\u001b[33m.\u001b[39mevaluate(e\u001b[33m=>\u001b[39m[\u001b[33m...\u001b[39me\u001b[33m.\u001b[39mchildren]\u001b[33m.\u001b[39mmap(child\u001b[33m=>\u001b[39m({tag\u001b[33m:\u001b[39mchild\u001b[33m.\u001b[39mtagName\u001b[33m,\u001b[39m\u001b[36mclass\u001b[39m\u001b[33m:\u001b[39mchild\u001b[33m.\u001b[39mclassName\u001b[33m,\u001b[39minert\u001b[33m:\u001b[39m(child \u001b[36mas\u001b[39m \u001b[33mHTMLElement\u001b[39m)\u001b[33m.\u001b[39minert\u001b[33m,\u001b[39mattribute\u001b[33m:\u001b[39mchild\u001b[33m.\u001b[39mgetAttribute(\u001b[32m'inert'\u001b[39m)}))))\u001b[33m,\u001b[39mcontentType\u001b[33m:\u001b[39m\u001b[32m'application/json'\u001b[39m})\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m{name\u001b[33m:\u001b[39mlabel\u001b[33m,\u001b[39mexact\u001b[33m:\u001b[39m\u001b[36mtrue\u001b[39m}))\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m{name\u001b[33m:\u001b[39m\u001b[35m/English/\u001b[39m}))\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m   |\u001b[39m                                                                                                                                                                                                                                                                                                                                                                                                                                                  \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 6 |\u001b[39m  \u001b[36mawait\u001b[39m dialog\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m{name\u001b[33m:\u001b[39mcancel\u001b[33m,\u001b[39mexact\u001b[33m:\u001b[39m\u001b[36mtrue\u001b[39m})\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(dialog)\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'settings.logout'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m{name\u001b[33m:\u001b[39m\u001b[35m/English/\u001b[39m}))\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 7 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'settings.logout'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m{name\u001b[33m:\u001b[39mlabel\u001b[33m,\u001b[39mexact\u001b[33m:\u001b[39m\u001b[36mtrue\u001b[39m})\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'welcome.login'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m 8 |\u001b[39m })\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/modal-ownership.spec.ts",
+                        "column": 434,
+                        "line": 5
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByRole('button', { name: 'ออกจากระบบ', exact: true })\nExpected: \u001b[32m1\u001b[39m\nReceived: \u001b[31m2\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" getByRole('button', { name: 'ออกจากระบบ', exact: true }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('button', { name: 'ออกจากระบบ', exact: true })\u001b[22m\n\u001b[2m    14 × locator resolved to 2 elements\u001b[22m\n\u001b[2m       - unexpected value \"2\"\u001b[22m\n\n\n  3 | for(const [language,label,cancel] of [['en','Log out','Cancel'],['th','ออกจากระบบ','ยกเลิก']])test(`logout modal ${language} owns its accessible action and cancel restores the page`,async({page})=>{\n  4 |  await photoFixture(page,375,language);await page.getByTestId('tab.me').click();await page.getByTestId('account.settings').click();await page.getByTestId('settings.logout').click();\n> 5 |  const dialog=page.getByRole('alertdialog');await expect(dialog).toBeVisible();await test.info().attach('logout-background',{body:JSON.stringify(await page.locator('.main-page').evaluate(e=>[...e.children].map(child=>({tag:child.tagName,class:child.className,inert:(child as HTMLElement).inert,attribute:child.getAttribute('inert')})))),contentType:'application/json'});await expect(page.getByRole('button',{name:label,exact:true})).toHaveCount(1);await expect(page.getByRole('button',{name:/English/})).toHaveCount(0);\n    |                                                                                                                                                                                                                                                                                                                                                                                                                                                  ^\n  6 |  await dialog.getByRole('button',{name:cancel,exact:true}).click();await expect(dialog).toHaveCount(0);await expect(page.getByTestId('settings.logout')).toBeVisible();await expect(page.getByRole('button',{name:/English/})).toHaveCount(1);\n  7 |  await page.getByTestId('settings.logout').click();await page.getByRole('button',{name:label,exact:true}).click();await expect(page.getByTestId('welcome.login')).toBeVisible();\n  8 | });\n    at /Users/linqian/Documents/wemua/h5/tests/modal-ownership.spec.ts:5:434"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-12T09:59:12.495Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "logout-background",
+                      "contentType": "application/json",
+                      "body": "W3sidGFnIjoiSEVBREVSIiwiY2xhc3MiOiJwYWdlLWhlYWRlciIsImluZXJ0Ijp0cnVlLCJhdHRyaWJ1dGUiOiIifSx7InRhZyI6IkRJViIsImNsYXNzIjoic2V0dGluZ3MtbGlzdCIsImluZXJ0Ijp0cnVlLCJhdHRyaWJ1dGUiOiIifSx7InRhZyI6IkRJViIsImNsYXNzIjoibW9kYWwtbWFzayBub3RpY2UtbWFzayIsImluZXJ0IjpmYWxzZSwiYXR0cmlidXRlIjpudWxsfV0="
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/modal-ownership-logout-mod-bc268-nd-cancel-restores-the-page/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/modal-ownership-logout-mod-bc268-nd-cancel-restores-the-page/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/modal-ownership.spec.ts",
+                    "column": 434,
+                    "line": 5
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "506b156e5215befb7285-86cd30a97974fa2a0035",
+          "file": "modal-ownership.spec.ts",
+          "line": 3,
+          "column": 95
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-11-12T09:59:04.404Z",
+    "duration": 14226.639000000001,
+    "expected": 0,
+    "skipped": 0,
+    "unexpected": 2,
+    "flaky": 0
+  }
+}

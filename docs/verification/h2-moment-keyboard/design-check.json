@@ -1,0 +1,46 @@
+{
+  "L10": {
+    "sliceVersion": "版本3",
+    "slices": 7
+  },
+  "L17": {
+    "originalImageChecked": true,
+    "duplicateNameSliceLookupResolvesToL10": true,
+    "independentSlicesNotVerified": true
+  },
+  "L18": {
+    "sliceVersion": "版本2",
+    "slices": 9
+  },
+  "L10AndL17ImageBytesIdentical": false,
+  "schemaUnavailable": "store_schema_revise 登录权限校验失败",
+  "images": {
+    "L17.png": {
+      "size": [
+        750,
+        1624
+      ],
+      "sha256": "febe06a04909cfd024d389f2d1d73f7d98bb4abbb483a3ad67f9ed7e804dca19"
+    },
+    "L10.png": {
+      "size": [
+        750,
+        1624
+      ],
+      "sha256": "c243d121b68b31161ff2bf62cc4931dc0d4752d3aae17516696684d6f83cd397"
+    },
+    "L18.png": {
+      "size": [
+        750,
+        1624
+      ],
+      "sha256": "2dc762287a1850164c03b306f9163feed8ae6a1fde4409897bac47138501b97a"
+    }
+  },
+  "states": {
+    "L10": "照片动态详情",
+    "L17": "文字动态详情",
+    "L18": "投票动态详情"
+  },
+  "connectorPreviewWarning": "批量分析按同名稿返回了相同预览，不作为L10/L17无差异的证据；直接下载原图确认照片/文字差异。"
+}

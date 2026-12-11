@@ -1,0 +1,50 @@
+{
+  "driver" : "actual Vue BusinessRuntime + production wemua Bridge + temporary protected NativeStore",
+  "input" : "fixture AAC; not actual microphone or product UI",
+  "phases" : [
+    {
+      "count" : 3,
+      "joined" : false,
+      "phase" : "select",
+      "privateCandidate" : true,
+      "reloaded" : true
+    },
+    {
+      "newerPrivateCandidatePreserved" : true,
+      "phase" : "send",
+      "publicMessage" : {
+        "authorID" : "4C35A53B-6D21-49B6-ACAF-659F58327D88",
+        "avatar" : "AvatarCloud",
+        "createdAt" : 1794574491212,
+        "hidden" : false,
+        "id" : "D4D11111-0000-4000-8000-000000000001",
+        "kind" : "voice",
+        "name" : "Little Cloud",
+        "own" : true,
+        "roomID" : "D2B00000-0000-4000-8000-000000000007",
+        "voice" : {
+          "disguise" : true,
+          "duration" : 1.5,
+          "mediaID" : "D3460988-626A-4779-9EA8-4EAC6EC4A87F"
+        }
+      },
+      "refusal" : "chat.joinRequired"
+    },
+    {
+      "hidden" : {
+        "authorID" : "4C35A53B-6D21-49B6-ACAF-659F58327D88",
+        "createdAt" : 1794574491212,
+        "hidden" : true,
+        "id" : "D4D11111-0000-4000-8000-000000000001",
+        "kind" : "voice",
+        "own" : false,
+        "roomID" : "D2B00000-0000-4000-8000-000000000007"
+      },
+      "otherPrivateCandidates" : 0,
+      "phase" : "other",
+      "publicSelectedOnly" : true
+    }
+  ],
+  "rawPrivate" : true,
+  "selectedFileReadable" : true
+}

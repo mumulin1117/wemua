@@ -1,0 +1,118 @@
+[
+  {
+    "centerPoint" : [
+      187.50000000015029,
+      228
+    ],
+    "coordinate" : {
+      "latitude" : 37.334899999999998,
+      "longitude" : -122.009
+    },
+    "id" : "map-alpha",
+    "imageScale" : 2,
+    "mapRect" : {
+      "height" : 39845.887999999999,
+      "width" : 32768,
+      "x" : 43224839.691377781,
+      "y" : 104149853.24298163
+    },
+    "pixels" : {
+      "coloredSamples" : 23377,
+      "pixelHeight" : 912,
+      "pixelWidth" : 750,
+      "quantizedColors" : 975
+    },
+    "renderedPixels" : {
+      "coloredSamples" : 24196,
+      "pixelHeight" : 1334,
+      "pixelWidth" : 750,
+      "quantizedColors" : 986
+    },
+    "wk" : {
+      "dataImage" : false,
+      "documentWidth" : 375,
+      "expectedPoint" : {
+        "x" : 187.50000000015029,
+        "y" : 282
+      },
+      "loaded" : true,
+      "localImage" : true,
+      "markerError" : 1.5029399946797639e-10,
+      "naturalSize" : [
+        750,
+        912
+      ],
+      "origin" : "wemua-app:\/\/bundle",
+      "productionCSP" : "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; media-src 'self'; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'",
+      "renderedSize" : [
+        375,
+        456
+      ],
+      "sameOrigin" : true,
+      "viewportWidth" : 375
+    }
+  },
+  {
+    "centerPoint" : [
+      215.00000000079052,
+      228
+    ],
+    "coordinate" : {
+      "latitude" : 13.7563,
+      "longitude" : 100.5018
+    },
+    "id" : "map-beta",
+    "imageScale" : 2,
+    "mapRect" : {
+      "height" : 34749.320930232556,
+      "width" : 32768,
+      "x" : 209140917.64394668,
+      "y" : 123842920.66809353
+    },
+    "pixels" : {
+      "coloredSamples" : 54760,
+      "pixelHeight" : 912,
+      "pixelWidth" : 860,
+      "quantizedColors" : 621
+    },
+    "renderedPixels" : {
+      "coloredSamples" : 44396,
+      "pixelHeight" : 1334,
+      "pixelWidth" : 750,
+      "quantizedColors" : 808
+    },
+    "wk" : {
+      "dataImage" : true,
+      "documentWidth" : 375,
+      "expectedPoint" : {
+        "x" : 187.5000000006894,
+        "y" : 252.8359375
+      },
+      "loaded" : true,
+      "localImage" : true,
+      "markerError" : 0.0078125,
+      "naturalSize" : [
+        860,
+        912
+      ],
+      "origin" : "wemua-app:\/\/bundle",
+      "productionCSP" : "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; media-src 'self'; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'",
+      "renderedSize" : [
+        375,
+        397.671875
+      ],
+      "sameOrigin" : false,
+      "viewportWidth" : 375
+    }
+  },
+  {
+    "id" : "missing-map-resource",
+    "noInventedMapOrCoordinates" : true,
+    "result" : {
+      "expectedFailure" : true,
+      "markers" : 0,
+      "name" : "EncodingError",
+      "naturalWidth" : 0
+    }
+  }
+]

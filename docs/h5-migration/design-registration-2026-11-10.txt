@@ -1,0 +1,341 @@
+📊 Design Analysis Results
+📁 Project: wemua-天气匿名社交-刘颖
+✓ 7/7 images downloaded
+✓ 0/7 HTML codes generated
+✓ 5 design(s) using Sketch annotation fallback (标注模式)
+
+📋 Design List (display order from top to bottom):
+下方图片顺序与列表中「设计图 1」「设计图 2」… 一一对应，请按序号关联图片与代码。
+
+🚨 CRITICAL: 设计稿代码使用流程（必须按顺序执行）
+以下 HTML+CSS 是从设计稿 Schema 生成的【设计规格书】，是所有设计参数的权威来源。
+⚠️ 权威优先级: HTML+CSS 代码 > Design Tokens 标注 > 设计图图片
+⚠️ 核心原则: 直接复用 CSS 属性值，禁止修改/简化/美化任何 CSS 值
+
+STEP 1 - 探测用户项目环境：
+  读取项目配置文件（package.json / tsconfig.json / pubspec.yaml / build.gradle / Podfile 等）
+  识别框架: React/Vue/Angular/Svelte/Flutter/SwiftUI/Compose/纯HTML
+  识别样式方案: CSS Modules / Tailwind / SCSS / Styled Components / scoped style 等
+  识别项目目录结构和命名规范
+  如无法判断框架，默认输出纯 HTML 单文件
+
+STEP 2 - 下载图片资源到本地（必须在生成代码前完成）：
+  下方每个设计图的 HTML 代码中，图片已替换为本地路径（./assets/slices/xxx.png）
+  每个设计图下方附有「图片资源下载映射」，列出 本地路径 ← 远程下载地址
+  文件名已按 CSS 类名生成（如 thumbnail_54.png、group_1.png），具备初步语义。
+  ⚠️ 若文件名仍不够语义化，在下载时重命名为更清晰的英文名，并同步更新 HTML 中的路径引用。
+  必须按映射表下载所有图片到项目本地 assets 目录：
+    macOS/Linux → curl -o <path> "<url>"
+    Windows → PowerShell Invoke-WebRequest -Uri "<url>" -OutFile <path>
+  如需更多切图（图标、背景等），调用 lanhu_get_design_slices(url, design_name)
+
+STEP 3 - 生成框架适配代码（直接复用 CSS 值，禁止修改）：
+  从下方 HTML+CSS 直接复制所有 CSS 属性值（颜色/字号/间距/圆角/渐变等）
+  ⚠️ 必须原样使用 CSS 值，禁止做任何修改：
+    - rgba(255,115,10,1) 不要改成 #FF730A
+    - linear-gradient 不要简化成纯色
+    - margin/padding 数值不要四舍五入
+    - font-family 不要删减或重排
+  按目标框架生成组件代码：
+    React/Next.js  → JSX + CSS Modules 或跟随项目已有方案
+    Vue/Nuxt       → .vue SFC + <style scoped>
+    Angular        → .ts + .html + .css
+    Flutter        → Widget + EdgeInsets/BoxDecoration，px→逻辑像素
+    SwiftUI        → View + ViewModifier，px→pt
+    Android Compose → @Composable + Modifier，px→dp，font px→sp
+    纯 HTML         → 单个 .html 文件，内联 <style>（含 common.css 工具类）
+  图片路径按框架约定适配（代码中已是本地路径，只需调整路径格式）：
+    React/Vue → import img from '@/assets/slices/xxx.png'
+    Flutter   → AssetImage('assets/images/xxx.png')
+    纯 HTML   → <img src="./assets/slices/xxx.png">（已就绪）
+
+STEP 4 - 对照 Design Tokens 补充校验（如下方包含 Design Tokens）：
+  Design Tokens 来自原始 Sketch 设计数据，作为补充参考。
+  优先级: HTML+CSS > Design Tokens > 设计图
+  仅当 HTML+CSS 中明显缺失某属性时，用 Design Token 补充：
+    如渐变填充、复杂阴影、多边圆角等 CSS 未能完整表达的属性
+  Design Token 不能覆盖 HTML+CSS 中已有的值。
+
+STEP 5 - 代码完成后逐属性还原度核查（必须执行，不得跳过）：
+  适用于所有目标平台：HTML/CSS、React、Vue、Flutter、SwiftUI、Compose、Android XML 等。
+  将设计稿 HTML+CSS 中每个属性映射到目标平台等价写法，逐一核查值是否还原：
+  ① 尺寸约束：设计稿固定 height 的地方，目标平台不得变为自适应/wrap
+     HTML: height 不能改成 min-height | Flutter: SizedBox 不能换成 Flexible
+     SwiftUI: .frame(height:) 不能省略 | Compose: height() 不能用 wrapContent
+  ② 裁剪：设计稿 overflow:hidden 的容器，各平台必须同步裁剪
+     HTML: overflow:hidden | Flutter: ClipRect/ClipRRect | SwiftUI: .clipped()
+     Compose: clip() | Android: android:clipChildren="true"
+  ③ 颜色值：rgba(r,g,b,a) 转换到目标平台格式时，数值不得偏移
+     HTML: 保持 rgba() | Flutter: Color.fromRGBO() | SwiftUI: Color(red:green:blue:opacity:)
+     Compose: Color(r,g,b,a) | Android XML: #AARRGGBB，禁止四舍五入
+  ④ 渐变：linear-gradient 必须映射为平台渐变，不能退化为纯色
+     Flutter: LinearGradient | SwiftUI: LinearGradient | Compose: Brush.linearGradient
+  ⑤ 绝对定位：left/top 坐标值必须原样映射
+     Flutter: Positioned(left:,top:) | SwiftUI: .offset() | Compose: Modifier.offset()
+  ⑥ 字体：family、weight、size 三者都必须还原；HTML 还需保留 fallback 顺序
+  ⑦ 间距：每个方向的 margin/padding 数值不得改动
+     Flutter: EdgeInsets | SwiftUI: .padding() | Compose: Modifier.padding()
+     Android: android:layout_margin / android:padding
+  ⑧ 图片资源：任何图片不得被 SVG/CSS形状/emoji/占位图替换
+  ⑨ 元素完整性：设计稿中每个可见元素，目标代码中必须对应存在
+  ⑩ 远程 URL：最终代码中不得残留任何蓝湖 CDN 远程地址
+  核查结论：对每处差异明确说明是「有意的平台适配（如 px→dp 单位换算）」
+  还是「错误偏差（值发生了改变）」，错误偏差必须立即修正后再交付。
+
+❌ 严禁行为：
+  - 禁止修改 CSS 属性值（不要改颜色格式、不要简化渐变、不要调整数值）
+  - 禁止凭空编造设计参数（颜色、尺寸、间距等必须来自下方 CSS）
+  - 禁止用设计图的视觉感受覆盖 CSS 中的精确值
+  - 禁止用 SVG/CSS 形状/emoji 替换切图资源
+  - 禁止省略任何视觉元素
+  - 禁止在最终代码中使用蓝湖远程 URL
+
+📐 common.css 工具类含义（用于理解布局意图）：
+  flex-col = Column 方向布局    flex-row = Row 方向布局
+  justify-between/center/start/end/around/evenly = 主轴对齐
+  align-start/center/end = 交叉轴对齐
+
+
+--- 设计图 1：注册 ---
+
+   ⚠️ DDS Schema 不可用（store_schema_revise 失败: 登录权限校验失败），已使用「设计原图底图 + 真实文字 + CSS 标注」方案生成 HTML。
+   渲染策略：
+   - 设计原图作为 .design 容器的 background-image（一张图覆盖所有视觉效果）
+   - 文字图层：渲染真实文本（可选中/可编辑）+ font/color/size 属性
+   - 切图组件：<img> 标签 + 切图 URL
+   - 每个元素的 data-css 属性包含精确 CSS 标注值（颜色/圆角/阴影/字体等），供代码生成使用
+
+   📄 HTML+CSS 代码:
+   ```html
+<!DOCTYPE html><html><head><meta charset=UTF-8><meta name=referrer content=no-referrer><meta name=viewport content="width=device-width,initial-scale=1.0"><title>Design</title><style>
+*{margin:0;padding:0;box-sizing:border-box}img{display:block}.design{position:relative;width:375.0px;height:812.0px;overflow:hidden;margin:0 auto;background:url(https://alipic.lanhuapp.com/FigmaCover94b186e890804b5b246c7f471aea489e.png) no-repeat;background-size:375.0px 812.0px}} .el1{position:absolute;left:30.0px;top:519.0px;width:140.0px;height:17.0px;z-index:10;color:rgba(255,255,255,1);font-size:11.0px;font-family:"Poppins","PingFang SC","Microsoft YaHei","Hiragino Sans GB",sans-serif;font-weight:400;line-height:1;white-space:pre-wrap;overflow:hidden;word-break:break-all} .el2{position:absolute;left:40.0px;top:465.0px;width:134.0px;height:18.0px;z-index:10;color:rgba(243,241,255,1);font-size:14.0px;font-family:"Poppins","PingFang SC","Microsoft YaHei","Hiragino Sans GB",sans-serif;font-weight:400;line-height:18.0px;white-space:pre-wrap;overflow:hidden;word-break:break-all} .el3{position:absolute;left:24.0px;top:422.0px;width:56.0px;height:17.0px;z-index:10;color:rgba(255,255,255,1);font-size:11.0px;font-family:"Poppins","PingFang SC","Microsoft YaHei","Hiragino Sans GB",sans-serif;font-weight:700;line-height:1;white-space:pre-wrap;overflow:hidden;word-break:break-all} .el4{position:absolute;left:40.0px;top:374.0px;width:136.0px;height:18.0px;z-index:10;color:rgba(243,241,255,1);font-size:14.0px;font-family:"Poppins","PingFang SC","Microsoft YaHei","Hiragino Sans GB",sans-serif;font-weight:400;line-height:18.0px;white-space:pre-wrap;overflow:hidden;word-break:break-all} .el5{position:absolute;left:24.0px;top:331.0px;width:81.0px;height:17.0px;z-index:10;color:rgba(255,255,255,1);font-size:11.0px;font-family:"Poppins","PingFang SC","Microsoft YaHei","Hiragino Sans GB",sans-serif;font-weight:700;line-height:1;white-space:pre-wrap;overflow:hidden;word-break:break-all} .el6{position:absolute;left:36.0px;top:754.0px;width:299.0px;height:15.0px;z-index:10;color:rgba(255,255,255,1);font-size:12.0px;font-family:"Inter","PingFang SC","Microsoft YaHei","Hiragino Sans GB",sans-serif;font-weight:600;text-align:center;line-height:125.0px;white-space:pre-wrap;overflow:hidden;word-break:break-all} .el7{position:absolute;left:36.0px;top:734.0px;width:299.0px;height:15.0px;z-index:10;color:rgba(255,255,255,1);font-size:12.0px;font-family:"Inter","PingFang SC","Microsoft YaHei","Hiragino Sans GB",sans-serif;font-weight:400;text-align:center;line-height:125.0px;white-space:pre-wrap;overflow:hidden;word-break:break-all} .el8{position:absolute;left:87.5px;top:662.0px;width:200.0px;height:18.0px;z-index:10;color:rgba(255,255,255,1);font-size:12.0px;font-family:"Poppins","PingFang SC","Microsoft YaHei","Hiragino Sans GB",sans-serif;font-weight:700;line-height:1;white-space:pre-wrap;overflow:hidden;word-break:break-all} .el9{position:absolute;left:96.5px;top:599.0px;width:184.0px;height:24.0px;z-index:10;color:rgba(255,255,255,1);font-size:16.0px;font-family:"Poppins","PingFang SC","Microsoft YaHei","Hiragino Sans GB",sans-serif;font-weight:700;text-align:center;line-height:1;white-space:pre-wrap;overflow:hidden;word-break:break-all} .el10{position:absolute;left:23.0px;top:584.0px;width:331.0px;height:54.0px} .el11{position:absolute;left:24.0px;top:248.0px;width:327.0px;height:18.0px;z-index:10;color:rgba(255,255,255,1);font-size:12.0px;font-family:"Poppins","PingFang SC","Microsoft YaHei","Hiragino Sans GB",sans-serif;font-weight:400;line-height:1;white-space:pre-wrap;overflow:hidden;word-break:break-all} .el12{position:absolute;left:24.0px;top:162.0px;width:327.0px;height:78.0px;z-index:10;color:rgba(255,255,255,1);font-size:26.0px;font-family:"Poppins","PingFang SC","Microsoft YaHei","Hiragino Sans GB",sans-serif;font-weight:700;line-height:1;white-space:pre-wrap;overflow:hidden;word-break:break-all} .el13{position:absolute;left:25.0px;top:62.0px;width:5.8px;height:10.6px} .el14{position:absolute;left:15.0px;top:53.0px;width:28.0px;height:28.0px} .el15{position:absolute;left:119.5px;top:53.0px;width:136.0px;height:26.0px;z-index:10;color:rgba(243,241,255,1);font-size:17.0px;font-family:"Poppins","PingFang SC","Microsoft YaHei","Hiragino Sans GB",sans-serif;font-weight:700;line-height:1;white-space:pre-wrap;overflow:hidden;word-break:break-all} .el16{position:absolute;left:26.9px;top:13.8px;width:52.0px;height:17.0px;z-index:10;color:rgba(255,255,255,1);font-size:14.4px;font-family:"undefined-undefined","PingFang SC","Microsoft YaHei","Hiragino Sans GB",sans-serif;font-weight:590;text-align:center;line-height:1;white-space:pre-wrap;overflow:hidden;word-break:break-all} .el17{position:absolute;left:290.4px;top:19.2px;width:16.3px;height:10.3px} .el18{position:absolute;left:312.5px;top:19.2px;width:14.7px;height:10.6px} .el19{position:absolute;left:335.9px;top:20.5px;width:17.3px;height:7.1px} .el20{position:absolute;left:356.1px;top:22.1px;width:1.3px;height:3.8px} .el21{position:absolute;left:334.0px;top:18.6px;width:21.2px;height:10.9px} .el22{position:absolute;left:124.0px;top:799.0px;width:127.0px;height:4.0px} .el23{position:absolute;left:0.0px;top:0.0px;width:375.0px;height:812.0px}
+</style></head><body><div class=design><div class=el1 title="Use at least 8 characters." data-css="position: absolute; left: 30.0px; top: 519.0px; width: 140.0px; height: 17.0px; color: rgba(255,255,255,1); font-size: 11.0px; font-family: Poppins; font-weight: 400">Use at least 8 characters.</div><div class=el2 title=you@example.com data-css="position: absolute; left: 40.0px; top: 465.0px; width: 134.0px; height: 18.0px; color: rgba(243,241,255,1); font-size: 14.0px; font-family: Poppins; font-weight: 400">Create a password</div><div class=el3 title=Password data-css="position: absolute; left: 24.0px; top: 422.0px; width: 56.0px; height: 17.0px; color: rgba(255,255,255,1); font-size: 11.0px; font-family: Poppins; font-weight: 700">Password</div><div class=el4 title=you@example.com data-css="position: absolute; left: 40.0px; top: 374.0px; width: 136.0px; height: 18.0px; color: rgba(243,241,255,1); font-size: 14.0px; font-family: Poppins; font-weight: 400">you@example.com</div><div class=el5 title="Email address" data-css="position: absolute; left: 24.0px; top: 331.0px; width: 81.0px; height: 17.0px; color: rgba(255,255,255,1); font-size: 11.0px; font-family: Poppins; font-weight: 700">Email address</div><div class=el6 title="Legal links" data-css="position: absolute; left: 36.0px; top: 754.0px; width: 299.0px; height: 15.0px; color: rgba(255,255,255,1); font-size: 12.0px; font-family: Inter; font-weight: 600; text-align: center">Terms of Service & Privacy Policy</div><div class=el7 title="Legal notice" data-css="position: absolute; left: 36.0px; top: 734.0px; width: 299.0px; height: 15.0px; color: rgba(255,255,255,1); font-size: 12.0px; font-family: Inter; font-weight: 400; text-align: center">By continuing, you agree to our</div><div class=el8 title="Already have an account? Log in" data-css="position: absolute; left: 87.5px; top: 662.0px; width: 200.0px; height: 18.0px; color: rgba(255,255,255,1); font-size: 12.0px; font-family: Poppins; font-weight: 700">Already have an account? Log in</div><div class=el9 title="Send verification code" data-css="position: absolute; left: 96.5px; top: 599.0px; width: 184.0px; height: 24.0px; color: rgba(255,255,255,1); font-size: 16.0px; font-family: Poppins; font-weight: 700; text-align: center">Send verification code</div><div class=el10 title="Rectangle 1" data-css="position: absolute; left: 23.0px; top: 584.0px; width: 331.0px; height: 54.0px; background-color: rgba(0,0,0,1)"></div><div class=el11 title="Create your private Wemua account." data-css="position: absolute; left: 24.0px; top: 248.0px; width: 327.0px; height: 18.0px; color: rgba(255,255,255,1); font-size: 12.0px; font-family: Poppins; font-weight: 400">Create your private Wemua account.</div><div class=el12 title="A little closer starts here." data-css="position: absolute; left: 24.0px; top: 162.0px; width: 327.0px; height: 78.0px; color: rgba(255,255,255,1); font-size: 26.0px; font-family: Poppins; font-weight: 700">A little closer starts here.</div><div class=el13 title=Vector data-css="position: absolute; left: 25.0px; top: 62.0px; width: 5.8px; height: 10.6px; border: 1.0px solid rgba(255,255,255,1)"></div><div class=el14 title="Ellipse 3" data-css="position: absolute; left: 15.0px; top: 53.0px; width: 28.0px; height: 28.0px; background-color: rgba(5,5,5,0.46)"></div><div class=el15 title="Create account" data-css="position: absolute; left: 119.5px; top: 53.0px; width: 136.0px; height: 26.0px; color: rgba(243,241,255,1); font-size: 17.0px; font-family: Poppins; font-weight: 700">Create account</div><div class=el16 title=Time data-css="position: absolute; left: 26.9px; top: 13.8px; width: 52.0px; height: 17.0px; color: rgba(255,255,255,1); font-size: 14.4px; font-family: undefined-undefined; font-weight: 590; text-align: center">9:41</div><div class=el17 title="Cellular Connection" data-css="position: absolute; left: 290.4px; top: 19.2px; width: 16.3px; height: 10.3px; background-color: rgba(255,255,255,1)"></div><div class=el18 title=Wifi data-css="position: absolute; left: 312.5px; top: 19.2px; width: 14.7px; height: 10.6px; background-color: rgba(255,255,255,1)"></div><div class=el19 title=Capacity data-css="position: absolute; left: 335.9px; top: 20.5px; width: 17.3px; height: 7.1px; background-color: rgba(255,255,255,1)"></div><div class=el20 title=Cap data-css="position: absolute; left: 356.1px; top: 22.1px; width: 1.3px; height: 3.8px; background-color: rgba(255,255,255,1)"></div><div class=el21 title=Border data-css="position: absolute; left: 334.0px; top: 18.6px; width: 21.2px; height: 10.9px; border: 1.0px solid rgba(255,255,255,1)"></div><div class=el22 title=Vector data-css="position: absolute; left: 124.0px; top: 799.0px; width: 127.0px; height: 4.0px; background-color: rgba(243,241,255,1)"></div><div class=el23 title=Vector data-css="position: absolute; left: 0.0px; top: 0.0px; width: 375.0px; height: 812.0px"></div></div></body></html>
+   ```
+
+   📥 资源下载映射（共 1 个，请全部下载到项目本地后替换 HTML 中的 URL）:
+   ⚠️ 下载时必须带 Referer: https://lanhuapp.com/ 请求头
+     ./assets/designs/design.png ← https://alipic.lanhuapp.com/FigmaCover94b186e890804b5b246c7f471aea489e.png
+
+
+   🎯 使用指南:
+     1. 先下载上方所有资源到本地对应路径，然后替换 HTML 中的远程 URL 为本地路径
+     2. 其中 ./assets/designs/design.png 是设计底图，HTML 的 .design 容器用它做 background-image
+     3. 每个元素的 data-css 属性包含精确 CSS 标注值，请直接复用到代码中
+     4. 文字图层是真实文本（可选中/修改），切图是 <img> 标签
+     5. 调用 lanhu_get_design_slices 可获取更多细粒度切图资源
+
+
+   📐 图层精确 CSS 标注（共 23 个图层）:
+     [textLayer] Use at least 8 characters.: position: absolute; left: 30.0px; top: 519.0px; width: 140.0px; height: 17.0px; color: rgba(255,255,255,1); font-size: 11.0px; font-family: Poppins; font-weight: 400 | text="Use at least 8 characters."
+     [textLayer] you@example.com: position: absolute; left: 40.0px; top: 465.0px; width: 134.0px; height: 18.0px; color: rgba(243,241,255,1); font-size: 14.0px; font-family: Poppins; font-weight: 400 | text="Create a password"
+     [textLayer] Password: position: absolute; left: 24.0px; top: 422.0px; width: 56.0px; height: 17.0px; color: rgba(255,255,255,1); font-size: 11.0px; font-family: Poppins; font-weight: 700 | text="Password"
+     [textLayer] you@example.com: position: absolute; left: 40.0px; top: 374.0px; width: 136.0px; height: 18.0px; color: rgba(243,241,255,1); font-size: 14.0px; font-family: Poppins; font-weight: 400 | text="you@example.com"
+     [textLayer] Email address: position: absolute; left: 24.0px; top: 331.0px; width: 81.0px; height: 17.0px; color: rgba(255,255,255,1); font-size: 11.0px; font-family: Poppins; font-weight: 700 | text="Email address"
+     [textLayer] Legal links: position: absolute; left: 36.0px; top: 754.0px; width: 299.0px; height: 15.0px; color: rgba(255,255,255,1); font-size: 12.0px; font-family: Inter; font-weight: 600; text-align: center | text="Terms of Service & Privacy Policy"
+     [textLayer] Legal notice: position: absolute; left: 36.0px; top: 734.0px; width: 299.0px; height: 15.0px; color: rgba(255,255,255,1); font-size: 12.0px; font-family: Inter; font-weight: 400; text-align: center | text="By continuing, you agree to our"
+     [textLayer] Already have an account? Log in: position: absolute; left: 87.5px; top: 662.0px; width: 200.0px; height: 18.0px; color: rgba(255,255,255,1); font-size: 12.0px; font-family: Poppins; font-weight: 700 | text="Already have an account? Log in"
+     [textLayer] Send verification code: position: absolute; left: 96.5px; top: 599.0px; width: 184.0px; height: 24.0px; color: rgba(255,255,255,1); font-size: 16.0px; font-family: Poppins; font-weight: 700; text-align: center | text="Send verification code"
+     [shapeLayer] Rectangle 1: position: absolute; left: 23.0px; top: 584.0px; width: 331.0px; height: 54.0px; background-color: rgba(0,0,0,1)
+     [textLayer] Create your private Wemua account.: position: absolute; left: 24.0px; top: 248.0px; width: 327.0px; height: 18.0px; color: rgba(255,255,255,1); font-size: 12.0px; font-family: Poppins; font-weight: 400 | text="Create your private Wemua account."
+     [textLayer] A little closer starts here.: position: absolute; left: 24.0px; top: 162.0px; width: 327.0px; height: 78.0px; color: rgba(255,255,255,1); font-size: 26.0px; font-family: Poppins; font-weight: 700 | text="A little closer starts here."
+     [shapeLayer] Vector: position: absolute; left: 25.0px; top: 62.0px; width: 5.8px; height: 10.6px; border: 1.0px solid rgba(255,255,255,1)
+     [shapeLayer] Ellipse 3: position: absolute; left: 15.0px; top: 53.0px; width: 28.0px; height: 28.0px; background-color: rgba(5,5,5,0.46)
+     [textLayer] Create account: position: absolute; left: 119.5px; top: 53.0px; width: 136.0px; height: 26.0px; color: rgba(243,241,255,1); font-size: 17.0px; font-family: Poppins; font-weight: 700 | text="Create account"
+     [textLayer] Time: position: absolute; left: 26.9px; top: 13.8px; width: 52.0px; height: 17.0px; color: rgba(255,255,255,1); font-size: 14.4px; font-family: undefined-undefined; font-weight: 590; text-align: center | text="9:41"
+     [shapeLayer] Cellular Connection: position: absolute; left: 290.4px; top: 19.2px; width: 16.3px; height: 10.3px; background-color: rgba(255,255,255,1)
+     [shapeLayer] Wifi: position: absolute; left: 312.5px; top: 19.2px; width: 14.7px; height: 10.6px; background-color: rgba(255,255,255,1)
+     [shapeLayer] Capacity: position: absolute; left: 335.9px; top: 20.5px; width: 17.3px; height: 7.1px; background-color: rgba(255,255,255,1)
+     [shapeLayer] Cap: position: absolute; left: 356.1px; top: 22.1px; width: 1.3px; height: 3.8px; background-color: rgba(255,255,255,1)
+     [shapeLayer] Border: position: absolute; left: 334.0px; top: 18.6px; width: 21.2px; height: 10.9px; border: 1.0px solid rgba(255,255,255,1)
+     [shapeLayer] Vector: position: absolute; left: 124.0px; top: 799.0px; width: 127.0px; height: 4.0px; background-color: rgba(243,241,255,1)
+     [shapeLayer] Vector: position: absolute; left: 0.0px; top: 0.0px; width: 375.0px; height: 812.0px
+
+   --- 设计标注详情（参考补充） ---
+============================================================
+设计标注信息（从原始 Sketch/PSD 数据提取）
+============================================================
+设计稿名称: 
+设备:   |  缩放: @1x
+画布尺寸: 0.0x0.0 (逻辑像素)
+画布背景色: #FFFFFF
+
+以下所有尺寸/坐标均为逻辑像素（已除以 @1x）
+------------------------------------------------------------
+
+============================================================
+   --- End 设计标注 ---
+
+--- 设计图 2：发送验证码 ---
+
+--- 设计图 3：发送验证码 ---
+
+--- 设计图 4：验证成功 ---
+
+   ⚠️ DDS Schema 不可用（store_schema_revise 失败: 登录权限校验失败），已使用「设计原图底图 + 真实文字 + CSS 标注」方案生成 HTML。
+   渲染策略：
+   - 设计原图作为 .design 容器的 background-image（一张图覆盖所有视觉效果）
+   - 文字图层：渲染真实文本（可选中/可编辑）+ font/color/size 属性
+   - 切图组件：<img> 标签 + 切图 URL
+   - 每个元素的 data-css 属性包含精确 CSS 标注值（颜色/圆角/阴影/字体等），供代码生成使用
+
+   📄 HTML+CSS 代码:
+   ```html
+<!DOCTYPE html><html><head><meta charset=UTF-8><meta name=referrer content=no-referrer><meta name=viewport content="width=device-width,initial-scale=1.0"><title>Design</title><style>
+*{margin:0;padding:0;box-sizing:border-box}img{display:block}.design{position:relative;width:375.0px;height:812.0px;overflow:hidden;margin:0 auto;background:url(https://alipic.lanhuapp.com/FigmaCoverd4cc51adf53e3f14254eaa7251fefd27.png) no-repeat;background-size:375.0px 812.0px}} .el1{position:absolute;left:24.0px;top:389.0px;width:327.0px;height:60.0px;z-index:10;color:rgba(255,255,255,1);font-size:13.0px;font-family:"Poppins","PingFang SC","Microsoft YaHei","Hiragino Sans GB",sans-serif;font-weight:400;line-height:1;white-space:pre-wrap;overflow:hidden;word-break:break-all} .el2{position:absolute;left:24.0px;top:350.0px;width:207.0px;height:27.0px;z-index:10;color:rgba(255,255,255,1);font-size:18.0px;font-family:"Poppins","PingFang SC","Microsoft YaHei","Hiragino Sans GB",sans-serif;font-weight:700;line-height:1;white-space:pre-wrap;overflow:hidden;word-break:break-all} .el3{position:absolute;left:36.0px;top:754.0px;width:299.0px;height:15.0px;z-index:10;color:rgba(255,255,255,1);font-size:12.0px;font-family:"Inter","PingFang SC","Microsoft YaHei","Hiragino Sans GB",sans-serif;font-weight:600;text-align:center;line-height:125.0px;white-space:pre-wrap;overflow:hidden;word-break:break-all} .el4{position:absolute;left:36.0px;top:734.0px;width:299.0px;height:15.0px;z-index:10;color:rgba(255,255,255,1);font-size:12.0px;font-family:"Inter","PingFang SC","Microsoft YaHei","Hiragino Sans GB",sans-serif;font-weight:400;text-align:center;line-height:125.0px;white-space:pre-wrap;overflow:hidden;word-break:break-all} .el5{position:absolute;left:146.5px;top:662.0px;width:82.0px;height:18.0px;z-index:10;color:rgba(255,255,255,1);font-size:12.0px;font-family:"Poppins","PingFang SC","Microsoft YaHei","Hiragino Sans GB",sans-serif;font-weight:700;line-height:1;white-space:pre-wrap;overflow:hidden;word-break:break-all} .el6{position:absolute;left:119.0px;top:599.0px;width:139.0px;height:24.0px;z-index:10;color:rgba(255,255,255,1);font-size:16.0px;font-family:"Poppins","PingFang SC","Microsoft YaHei","Hiragino Sans GB",sans-serif;font-weight:700;text-align:center;line-height:1;white-space:pre-wrap;overflow:hidden;word-break:break-all} .el7{position:absolute;left:23.0px;top:584.0px;width:331.0px;height:54.0px} .el8{position:absolute;left:183.9px;top:271.7px;width:11.1px;height:3.5px} .el9{position:absolute;left:200.8px;top:267.8px;width:7.8px;height:7.8px} .el10{position:absolute;left:170.2px;top:267.8px;width:7.8px;height:7.8px} .el11{position:absolute;left:195.3px;top:262.2px;width:5.0px;height:5.0px} .el12{position:absolute;left:178.6px;top:262.2px;width:5.0px;height:5.0px} .el13{position:absolute;left:157.0px;top:239.0px;width:64.7px;height:42.4px} .el14{position:absolute;left:143.0px;top:218.0px;width:89.0px;height:89.0px} .el15{position:absolute;left:24.0px;top:171.0px;width:327.0px;height:18.0px;z-index:10;color:rgba(255,255,255,1);font-size:12.0px;font-family:"Poppins","PingFang SC","Microsoft YaHei","Hiragino Sans GB",sans-serif;font-weight:400;line-height:1;white-space:pre-wrap;overflow:hidden;word-break:break-all} .el16{position:absolute;left:24.0px;top:124.0px;width:327.0px;height:39.0px;z-index:10;color:rgba(243,241,255,1);font-size:26.0px;font-family:"Poppins","PingFang SC","Microsoft YaHei","Hiragino Sans GB",sans-serif;font-weight:700;line-height:1;white-space:pre-wrap;overflow:hidden;word-break:break-all} .el17{position:absolute;left:25.0px;top:62.0px;width:5.8px;height:10.6px} .el18{position:absolute;left:15.0px;top:53.0px;width:28.0px;height:28.0px} .el19{position:absolute;left:128.0px;top:53.0px;width:119.0px;height:26.0px;z-index:10;color:rgba(243,241,255,1);font-size:17.0px;font-family:"Poppins","PingFang SC","Microsoft YaHei","Hiragino Sans GB",sans-serif;font-weight:700;line-height:1;white-space:pre-wrap;overflow:hidden;word-break:break-all} .el20{position:absolute;left:26.9px;top:13.8px;width:52.0px;height:17.0px;z-index:10;color:rgba(255,255,255,1);font-size:14.4px;font-family:"undefined-undefined","PingFang SC","Microsoft YaHei","Hiragino Sans GB",sans-serif;font-weight:590;text-align:center;line-height:1;white-space:pre-wrap;overflow:hidden;word-break:break-all} .el21{position:absolute;left:290.4px;top:19.2px;width:16.3px;height:10.3px} .el22{position:absolute;left:312.5px;top:19.2px;width:14.7px;height:10.6px} .el23{position:absolute;left:335.9px;top:20.5px;width:17.3px;height:7.1px} .el24{position:absolute;left:356.1px;top:22.1px;width:1.3px;height:3.8px} .el25{position:absolute;left:334.0px;top:18.6px;width:21.2px;height:10.9px} .el26{position:absolute;left:124.0px;top:799.0px;width:127.0px;height:4.0px} .el27{position:absolute;left:0.0px;top:0.0px;width:375.0px;height:812.0px}
+</style></head><body><div class=design><div class=el1 title="Next, choose a nickname and a weather friend. Your email will stay private." data-css="position: absolute; left: 24.0px; top: 389.0px; width: 327.0px; height: 60.0px; color: rgba(255,255,255,1); font-size: 13.0px; font-family: Poppins; font-weight: 400">Next, choose a nickname and a weather friend. Your email will stay private.</div><div class=el2 title="Your account is ready." data-css="position: absolute; left: 24.0px; top: 350.0px; width: 207.0px; height: 27.0px; color: rgba(255,255,255,1); font-size: 18.0px; font-family: Poppins; font-weight: 700">Your account is ready.</div><div class=el3 title="Legal links" data-css="position: absolute; left: 36.0px; top: 754.0px; width: 299.0px; height: 15.0px; color: rgba(255,255,255,1); font-size: 12.0px; font-family: Inter; font-weight: 600; text-align: center">Terms of Service & Privacy Policy</div><div class=el4 title="Legal notice" data-css="position: absolute; left: 36.0px; top: 734.0px; width: 299.0px; height: 15.0px; color: rgba(255,255,255,1); font-size: 12.0px; font-family: Inter; font-weight: 400; text-align: center">By continuing, you agree to our</div><div class=el5 title="Back to log in" data-css="position: absolute; left: 146.5px; top: 662.0px; width: 82.0px; height: 18.0px; color: rgba(255,255,255,1); font-size: 12.0px; font-family: Poppins; font-weight: 700">Back to log in</div><div class=el6 title="Set up my profile" data-css="position: absolute; left: 119.0px; top: 599.0px; width: 139.0px; height: 24.0px; color: rgba(255,255,255,1); font-size: 16.0px; font-family: Poppins; font-weight: 700; text-align: center">Set up my profile</div><div class=el7 title="Rectangle 1" data-css="position: absolute; left: 23.0px; top: 584.0px; width: 331.0px; height: 54.0px; background-color: rgba(0,0,0,1)"></div><div class=el8 title=Vector data-css="position: absolute; left: 183.9px; top: 271.7px; width: 11.1px; height: 3.5px; border: 1.0px solid rgba(41,51,76,1)"></div><div class=el9 title=Vector data-css="position: absolute; left: 200.8px; top: 267.8px; width: 7.8px; height: 7.8px; background-color: rgba(255,187,193,1)"></div><div class=el10 title=Vector data-css="position: absolute; left: 170.2px; top: 267.8px; width: 7.8px; height: 7.8px; background-color: rgba(255,187,193,1)"></div><div class=el11 title=Vector data-css="position: absolute; left: 195.3px; top: 262.2px; width: 5.0px; height: 5.0px; background-color: rgba(41,51,76,1)"></div><div class=el12 title=Vector data-css="position: absolute; left: 178.6px; top: 262.2px; width: 5.0px; height: 5.0px; background-color: rgba(41,51,76,1)"></div><div class=el13 title=Vector data-css="position: absolute; left: 157.0px; top: 239.0px; width: 64.7px; height: 42.4px; box-shadow: 1.0px 4.0px 6.0px rgba(101,121,174,0.2),inset -2.0px -3.0px 4.0px rgba(255,255,255,0.9)"></div><div class=el14 title=Vector data-css="position: absolute; left: 143.0px; top: 218.0px; width: 89.0px; height: 89.0px; border: 1.0px solid rgba(54,52,68,1); background-color: rgba(41,38,63,1)"></div><div class=el15 title="Your email is verified. Welcome to Wemua." data-css="position: absolute; left: 24.0px; top: 171.0px; width: 327.0px; height: 18.0px; color: rgba(255,255,255,1); font-size: 12.0px; font-family: Poppins; font-weight: 400">Your email is verified. Welcome to Wemua.</div><div class=el16 title="You are in." data-css="position: absolute; left: 24.0px; top: 124.0px; width: 327.0px; height: 39.0px; color: rgba(243,241,255,1); font-size: 26.0px; font-family: Poppins; font-weight: 700">You are in.</div><div class=el17 title=Vector data-css="position: absolute; left: 25.0px; top: 62.0px; width: 5.8px; height: 10.6px; border: 1.0px solid rgba(255,255,255,1)"></div><div class=el18 title="Ellipse 3" data-css="position: absolute; left: 15.0px; top: 53.0px; width: 28.0px; height: 28.0px; background-color: rgba(5,5,5,0.46)"></div><div class=el19 title="Email verified" data-css="position: absolute; left: 128.0px; top: 53.0px; width: 119.0px; height: 26.0px; color: rgba(243,241,255,1); font-size: 17.0px; font-family: Poppins; font-weight: 700">Email verified</div><div class=el20 title=Time data-css="position: absolute; left: 26.9px; top: 13.8px; width: 52.0px; height: 17.0px; color: rgba(255,255,255,1); font-size: 14.4px; font-family: undefined-undefined; font-weight: 590; text-align: center">9:41</div><div class=el21 title="Cellular Connection" data-css="position: absolute; left: 290.4px; top: 19.2px; width: 16.3px; height: 10.3px; background-color: rgba(255,255,255,1)"></div><div class=el22 title=Wifi data-css="position: absolute; left: 312.5px; top: 19.2px; width: 14.7px; height: 10.6px; background-color: rgba(255,255,255,1)"></div><div class=el23 title=Capacity data-css="position: absolute; left: 335.9px; top: 20.5px; width: 17.3px; height: 7.1px; background-color: rgba(255,255,255,1)"></div><div class=el24 title=Cap data-css="position: absolute; left: 356.1px; top: 22.1px; width: 1.3px; height: 3.8px; background-color: rgba(255,255,255,1)"></div><div class=el25 title=Border data-css="position: absolute; left: 334.0px; top: 18.6px; width: 21.2px; height: 10.9px; border: 1.0px solid rgba(255,255,255,1)"></div><div class=el26 title=Vector data-css="position: absolute; left: 124.0px; top: 799.0px; width: 127.0px; height: 4.0px; background-color: rgba(243,241,255,1)"></div><div class=el27 title=Vector data-css="position: absolute; left: 0.0px; top: 0.0px; width: 375.0px; height: 812.0px"></div></div></body></html>
+   ```
+
+   📥 资源下载映射（共 1 个，请全部下载到项目本地后替换 HTML 中的 URL）:
+   ⚠️ 下载时必须带 Referer: https://lanhuapp.com/ 请求头
+     ./assets/designs/design.png ← https://alipic.lanhuapp.com/FigmaCoverd4cc51adf53e3f14254eaa7251fefd27.png
+
+
+   🎯 使用指南:
+     1. 先下载上方所有资源到本地对应路径，然后替换 HTML 中的远程 URL 为本地路径
+     2. 其中 ./assets/designs/design.png 是设计底图，HTML 的 .design 容器用它做 background-image
+     3. 每个元素的 data-css 属性包含精确 CSS 标注值，请直接复用到代码中
+     4. 文字图层是真实文本（可选中/修改），切图是 <img> 标签
+     5. 调用 lanhu_get_design_slices 可获取更多细粒度切图资源
+
+
+   📐 图层精确 CSS 标注（共 27 个图层）:
+     [textLayer] Next, choose a nickname and a weather friend. Your email will stay private.: position: absolute; left: 24.0px; top: 389.0px; width: 327.0px; height: 60.0px; color: rgba(255,255,255,1); font-size: 13.0px; font-family: Poppins; font-weight: 400 | text="Next, choose a nickname and a weather friend.
+Your"
+     [textLayer] Your account is ready.: position: absolute; left: 24.0px; top: 350.0px; width: 207.0px; height: 27.0px; color: rgba(255,255,255,1); font-size: 18.0px; font-family: Poppins; font-weight: 700 | text="Your account is ready."
+     [textLayer] Legal links: position: absolute; left: 36.0px; top: 754.0px; width: 299.0px; height: 15.0px; color: rgba(255,255,255,1); font-size: 12.0px; font-family: Inter; font-weight: 600; text-align: center | text="Terms of Service & Privacy Policy"
+     [textLayer] Legal notice: position: absolute; left: 36.0px; top: 734.0px; width: 299.0px; height: 15.0px; color: rgba(255,255,255,1); font-size: 12.0px; font-family: Inter; font-weight: 400; text-align: center | text="By continuing, you agree to our"
+     [textLayer] Back to log in: position: absolute; left: 146.5px; top: 662.0px; width: 82.0px; height: 18.0px; color: rgba(255,255,255,1); font-size: 12.0px; font-family: Poppins; font-weight: 700 | text="Back to log in"
+     [textLayer] Set up my profile: position: absolute; left: 119.0px; top: 599.0px; width: 139.0px; height: 24.0px; color: rgba(255,255,255,1); font-size: 16.0px; font-family: Poppins; font-weight: 700; text-align: center | text="Set up my profile"
+     [shapeLayer] Rectangle 1: position: absolute; left: 23.0px; top: 584.0px; width: 331.0px; height: 54.0px; background-color: rgba(0,0,0,1)
+     [shapeLayer] Vector: position: absolute; left: 183.9px; top: 271.7px; width: 11.1px; height: 3.5px; border: 1.0px solid rgba(41,51,76,1)
+     [shapeLayer] Vector: position: absolute; left: 200.8px; top: 267.8px; width: 7.8px; height: 7.8px; background-color: rgba(255,187,193,1)
+     [shapeLayer] Vector: position: absolute; left: 170.2px; top: 267.8px; width: 7.8px; height: 7.8px; background-color: rgba(255,187,193,1)
+     [shapeLayer] Vector: position: absolute; left: 195.3px; top: 262.2px; width: 5.0px; height: 5.0px; background-color: rgba(41,51,76,1)
+     [shapeLayer] Vector: position: absolute; left: 178.6px; top: 262.2px; width: 5.0px; height: 5.0px; background-color: rgba(41,51,76,1)
+     [shapeLayer] Vector: position: absolute; left: 157.0px; top: 239.0px; width: 64.7px; height: 42.4px; box-shadow: 1.0px 4.0px 6.0px rgba(101,121,174,0.2),inset -2.0px -3.0px 4.0px rgba(255,255,255,0.9)
+     [shapeLayer] Vector: position: absolute; left: 143.0px; top: 218.0px; width: 89.0px; height: 89.0px; border: 1.0px solid rgba(54,52,68,1); background-color: rgba(41,38,63,1)
+     [textLayer] Your email is verified. Welcome to Wemua.: position: absolute; left: 24.0px; top: 171.0px; width: 327.0px; height: 18.0px; color: rgba(255,255,255,1); font-size: 12.0px; font-family: Poppins; font-weight: 400 | text="Your email is verified. Welcome to Wemua."
+     [textLayer] You are in.: position: absolute; left: 24.0px; top: 124.0px; width: 327.0px; height: 39.0px; color: rgba(243,241,255,1); font-size: 26.0px; font-family: Poppins; font-weight: 700 | text="You are in."
+     [shapeLayer] Vector: position: absolute; left: 25.0px; top: 62.0px; width: 5.8px; height: 10.6px; border: 1.0px solid rgba(255,255,255,1)
+     [shapeLayer] Ellipse 3: position: absolute; left: 15.0px; top: 53.0px; width: 28.0px; height: 28.0px; background-color: rgba(5,5,5,0.46)
+     [textLayer] Email verified: position: absolute; left: 128.0px; top: 53.0px; width: 119.0px; height: 26.0px; color: rgba(243,241,255,1); font-size: 17.0px; font-family: Poppins; font-weight: 700 | text="Email verified"
+     [textLayer] Time: position: absolute; left: 26.9px; top: 13.8px; width: 52.0px; height: 17.0px; color: rgba(255,255,255,1); font-size: 14.4px; font-family: undefined-undefined; font-weight: 590; text-align: center | text="9:41"
+     [shapeLayer] Cellular Connection: position: absolute; left: 290.4px; top: 19.2px; width: 16.3px; height: 10.3px; background-color: rgba(255,255,255,1)
+     [shapeLayer] Wifi: position: absolute; left: 312.5px; top: 19.2px; width: 14.7px; height: 10.6px; background-color: rgba(255,255,255,1)
+     [shapeLayer] Capacity: position: absolute; left: 335.9px; top: 20.5px; width: 17.3px; height: 7.1px; background-color: rgba(255,255,255,1)
+     [shapeLayer] Cap: position: absolute; left: 356.1px; top: 22.1px; width: 1.3px; height: 3.8px; background-color: rgba(255,255,255,1)
+     [shapeLayer] Border: position: absolute; left: 334.0px; top: 18.6px; width: 21.2px; height: 10.9px; border: 1.0px solid rgba(255,255,255,1)
+     [shapeLayer] Vector: position: absolute; left: 124.0px; top: 799.0px; width: 127.0px; height: 4.0px; background-color: rgba(243,241,255,1)
+     [shapeLayer] Vector: position: absolute; left: 0.0px; top: 0.0px; width: 375.0px; height: 812.0px
+
+   --- 设计标注详情（参考补充） ---
+============================================================
+设计标注信息（从原始 Sketch/PSD 数据提取）
+============================================================
+设计稿名称: 
+设备:   |  缩放: @1x
+画布尺寸: 0.0x0.0 (逻辑像素)
+画布背景色: #FFFFFF
+
+以下所有尺寸/坐标均为逻辑像素（已除以 @1x）
+------------------------------------------------------------
+
+============================================================
+   --- End 设计标注 ---
+
+--- 设计图 5：设置资料 ---
+
+--- 设计图 6：设置资料 ---
+
+--- 设计图 7：选天气 ---
+
+   ⚠️ DDS Schema 不可用（store_schema_revise 失败: 登录权限校验失败），已使用「设计原图底图 + 真实文字 + CSS 标注」方案生成 HTML。
+   渲染策略：
+   - 设计原图作为 .design 容器的 background-image（一张图覆盖所有视觉效果）
+   - 文字图层：渲染真实文本（可选中/可编辑）+ font/color/size 属性
+   - 切图组件：<img> 标签 + 切图 URL
+   - 每个元素的 data-css 属性包含精确 CSS 标注值（颜色/圆角/阴影/字体等），供代码生成使用
+
+   📄 HTML+CSS 代码:
+   ```html
+<!DOCTYPE html><html><head><meta charset=UTF-8><meta name=referrer content=no-referrer><meta name=viewport content="width=device-width,initial-scale=1.0"><title>Design</title><style>
+*{margin:0;padding:0;box-sizing:border-box}img{display:block}.design{position:relative;width:375.0px;height:812.0px;overflow:hidden;margin:0 auto;background:url(https://alipic.lanhuapp.com/FigmaCover673a165d0b944b53dfa8a0cef59e9b19.png) no-repeat;background-size:375.0px 812.0px}} .el1{position:absolute;left:234.0px;top:421.0px;width:75.0px;height:75.0px} .el2{position:absolute;left:237.0px;top:421.0px;width:70.0px;height:70.0px} .el3{position:absolute;left:234.0px;top:241.0px;width:75.0px;height:75.0px} .el4{position:absolute;left:237.0px;top:246.0px;width:70.0px;height:70.0px} .el5{position:absolute;left:64.0px;top:243.0px;width:75.0px;height:75.0px} .el6{position:absolute;left:67.0px;top:246.0px;width:70.0px;height:70.0px} .el7{position:absolute;left:64.0px;top:421.0px;width:75.0px;height:75.0px} .el8{position:absolute;left:67.0px;top:421.0px;width:70.0px;height:70.0px} .el9{position:absolute;left:77.0px;top:586.0px;width:221.0px;height:18.0px;z-index:10;color:rgba(165,166,185,1);font-size:12.0px;font-family:"Poppins","PingFang SC","Microsoft YaHei","Hiragino Sans GB",sans-serif;font-weight:400;text-align:center;line-height:1;white-space:pre-wrap;overflow:hidden;word-break:break-all} .el10{position:absolute;left:227.5px;top:527.0px;width:91.0px;height:15.0px;z-index:10;color:rgba(165,166,185,1);font-size:10.0px;font-family:"Poppins","PingFang SC","Microsoft YaHei","Hiragino Sans GB",sans-serif;font-weight:400;text-align:center;line-height:1;white-space:pre-wrap;overflow:hidden;word-break:break-all} .el11{position:absolute;left:253.5px;top:501.0px;width:39.0px;height:21.0px;z-index:10;color:rgba(255,255,255,1);font-size:14.0px;font-family:"Poppins","PingFang SC","Microsoft YaHei","Hiragino Sans GB",sans-serif;font-weight:700;text-align:center;line-height:1;white-space:pre-wrap;overflow:hidden;word-break:break-all} .el12{position:absolute;left:195.0px;top:406.0px;width:156.0px;height:155.0px} .el13{position:absolute;left:74.0px;top:527.0px;width:56.0px;height:15.0px;z-index:10;color:rgba(165,166,185,1);font-size:10.0px;font-family:"Poppins","PingFang SC","Microsoft YaHei","Hiragino Sans GB",sans-serif;font-weight:400;text-align:center;line-height:1;white-space:pre-wrap;overflow:hidden;word-break:break-all} .el14{position:absolute;left:81.0px;top:501.0px;width:42.0px;height:21.0px;z-index:10;color:rgba(255,255,255,1);font-size:14.0px;font-family:"Poppins","PingFang SC","Microsoft YaHei","Hiragino Sans GB",sans-serif;font-weight:700;text-align:center;line-height:1;white-space:pre-wrap;overflow:hidden;word-break:break-all} .el15{position:absolute;left:24.0px;top:406.0px;width:156.0px;height:155.0px} .el16{position:absolute;left:239.0px;top:352.0px;width:68.0px;height:15.0px;z-index:10;color:rgba(165,166,185,1);font-size:10.0px;font-family:"Poppins","PingFang SC","Microsoft YaHei","Hiragino Sans GB",sans-serif;font-weight:400;text-align:center;line-height:1;white-space:pre-wrap;overflow:hidden;word-break:break-all} .el17{position:absolute;left:247.0px;top:326.0px;width:52.0px;height:21.0px;z-index:10;color:rgba(255,255,255,1);font-size:14.0px;font-family:"Poppins","PingFang SC","Microsoft YaHei","Hiragino Sans GB",sans-serif;font-weight:700;text-align:center;line-height:1;white-space:pre-wrap;overflow:hidden;word-break:break-all} .el18{position:absolute;left:195.0px;top:231.0px;width:156.0px;height:155.0px} .el19{position:absolute;left:69.5px;top:352.0px;width:65.0px;height:15.0px;z-index:10;color:rgba(165,166,185,1);font-size:10.0px;font-family:"Poppins","PingFang SC","Microsoft YaHei","Hiragino Sans GB",sans-serif;font-weight:400;text-align:center;line-height:1;white-space:pre-wrap;overflow:hidden;word-break:break-all} .el20{position:absolute;left:79.0px;top:326.0px;width:46.0px;height:21.0px;z-index:10;color:rgba(255,255,255,1);font-size:14.0px;font-family:"Poppins","PingFang SC","Microsoft YaHei","Hiragino Sans GB",sans-serif;font-weight:700;text-align:center;line-height:1;white-space:pre-wrap;overflow:hidden;word-break:break-all} .el21{position:absolute;left:24.0px;top:231.0px;width:156.0px;height:155.0px} .el22{position:absolute;left:24.0px;top:180.0px;width:191.0px;height:17.0px;z-index:10;color:rgba(165,166,185,1);font-size:11.0px;font-family:"Poppins","PingFang SC","Microsoft YaHei","Hiragino Sans GB",sans-serif;font-weight:400;line-height:1;white-space:pre-wrap;overflow:hidden;word-break:break-all} .el23{position:absolute;left:25.0px;top:159.0px;width:153.0px;height:17.0px;z-index:10;color:rgba(165,166,185,1);font-size:11.0px;font-family:"Poppins","PingFang SC","Microsoft YaHei","Hiragino Sans GB",sans-serif;font-weight:400;line-height:1;white-space:pre-wrap;overflow:hidden;word-break:break-all} .el24{position:absolute;left:24.0px;top:113.0px;width:237.0px;height:42.0px;z-index:10;color:rgba(243,241,255,1);font-size:28.0px;font-family:"Poppins","PingFang SC","Microsoft YaHei","Hiragino Sans GB",sans-serif;font-weight:700;line-height:1;white-space:pre-wrap;overflow:hidden;word-break:break-all} .el25{position:absolute;left:327.0px;top:59.0px;width:18.0px;height:17.0px;z-index:10;color:rgba(255,255,255,1);font-size:11.0px;font-family:"Poppins","PingFang SC","Microsoft YaHei","Hiragino Sans GB",sans-serif;font-weight:700;text-align:center;line-height:1;white-space:pre-wrap;overflow:hidden;word-break:break-all} .el26{position:absolute;left:310.0px;top:53.0px;width:52.0px;height:26.0px} .el27{position:absolute;left:167.0px;top:690.0px;width:43.0px;height:24.0px;z-index:10;color:rgba(255,255,255,1);font-size:16.0px;font-family:"Poppins","PingFang SC","Microsoft YaHei","Hiragino Sans GB",sans-serif;font-weight:700;text-align:center;line-height:1;white-space:pre-wrap;overflow:hidden;word-break:break-all} .el28{position:absolute;left:22.0px;top:675.0px;width:331.0px;height:54.0px} .el29{position:absolute;left:25.0px;top:62.0px;width:5.8px;height:10.6px} .el30{position:absolute;left:15.0px;top:53.0px;width:28.0px;height:28.0px} .el31{position:absolute;left:352.0px;top:21.0px;width:2.0px;height:5.0px} .el32{position:absolute;left:333.0px;top:20.0px;width:15.0px;height:7.0px} .el33{position:absolute;left:331.0px;top:18.0px;width:20.0px;height:11.0px} .el34{position:absolute;left:310.0px;top:18.5px;width:12.0px;height:8.5px} .el35{position:absolute;left:299.0px;top:17.0px;width:2.5px;height:12.0px} .el36{position:absolute;left:295.0px;top:20.0px;width:2.5px;height:9.0px} .el37{position:absolute;left:291.0px;top:23.0px;width:2.5px;height:6.0px} .el38{position:absolute;left:287.0px;top:25.0px;width:2.5px;height:4.0px} .el39{position:absolute;left:27.0px;top:17.0px;width:24.0px;height:18.0px;z-index:10;color:rgba(243,241,255,1);font-size:12.0px;font-family:"Poppins","PingFang SC","Microsoft YaHei","Hiragino Sans GB",sans-serif;font-weight:700;line-height:1;white-space:pre-wrap;overflow:hidden;word-break:break-all} .el40{position:absolute;left:124.0px;top:799.0px;width:127.0px;height:4.0px} .el41{position:absolute;left:124.0px;top:53.0px;width:128.0px;height:26.0px;z-index:10;color:rgba(243,241,255,1);font-size:17.0px;font-family:"Poppins","PingFang SC","Microsoft YaHei","Hiragino Sans GB",sans-serif;font-weight:700;text-align:center;line-height:1;white-space:pre-wrap;overflow:hidden;word-break:break-all} .el42{position:absolute;left:0.0px;top:0.0px;width:375.0px;height:812.0px}
+</style></head><body><div class=design><div class=el1 title="image 17" data-css="position: absolute; left: 234.0px; top: 421.0px; width: 75.0px; height: 75.0px"></div><div class=el2 title=Vector data-css="position: absolute; left: 237.0px; top: 421.0px; width: 70.0px; height: 70.0px; background-color: rgba(48,46,72,1)"></div><div class=el3 title="image 16" data-css="position: absolute; left: 234.0px; top: 241.0px; width: 75.0px; height: 75.0px"></div><div class=el4 title=Vector data-css="position: absolute; left: 237.0px; top: 246.0px; width: 70.0px; height: 70.0px; background-color: rgba(48,46,72,1)"></div><div class=el5 title="image 15" data-css="position: absolute; left: 64.0px; top: 243.0px; width: 75.0px; height: 75.0px"></div><div class=el6 title=Vector data-css="position: absolute; left: 67.0px; top: 246.0px; width: 70.0px; height: 70.0px; background-color: rgba(48,46,72,1)"></div><div class=el7 title="image 14" data-css="position: absolute; left: 64.0px; top: 421.0px; width: 75.0px; height: 75.0px"></div><div class=el8 title=Vector data-css="position: absolute; left: 67.0px; top: 421.0px; width: 70.0px; height: 70.0px; background-color: rgba(48,46,72,1)"></div><div class=el9 title="Your mood can change. That is okay." data-css="position: absolute; left: 77.0px; top: 586.0px; width: 221.0px; height: 18.0px; color: rgba(165,166,185,1); font-size: 12.0px; font-family: Poppins; font-weight: 400; text-align: center">Your mood can change. That is okay.</div><div class=el10 title="Need some space" data-css="position: absolute; left: 227.5px; top: 527.0px; width: 91.0px; height: 15.0px; color: rgba(165,166,185,1); font-size: 10.0px; font-family: Poppins; font-weight: 400; text-align: center">Need some space</div><div class=el11 title=Quiet data-css="position: absolute; left: 253.5px; top: 501.0px; width: 39.0px; height: 21.0px; color: rgba(255,255,255,1); font-size: 14.0px; font-family: Poppins; font-weight: 700; text-align: center">Quiet</div><div class=el12 title=Vector data-css="position: absolute; left: 195.0px; top: 406.0px; width: 156.0px; height: 155.0px; border: 1.0px solid rgba(54,52,68,1); background-color: rgba(34,34,45,1)"></div><div class=el13 title="Feeling low" data-css="position: absolute; left: 74.0px; top: 527.0px; width: 56.0px; height: 15.0px; color: rgba(165,166,185,1); font-size: 10.0px; font-family: Poppins; font-weight: 400; text-align: center">Feeling low</div><div class=el14 title=Rainy data-css="position: absolute; left: 81.0px; top: 501.0px; width: 42.0px; height: 21.0px; color: rgba(255,255,255,1); font-size: 14.0px; font-family: Poppins; font-weight: 700; text-align: center">Rainy</div><div class=el15 title=Vector data-css="position: absolute; left: 24.0px; top: 406.0px; width: 156.0px; height: 155.0px; border: 1.0px solid rgba(54,52,68,1); background-color: rgba(34,34,45,1)"></div><div class=el16 title="A little unsure" data-css="position: absolute; left: 239.0px; top: 352.0px; width: 68.0px; height: 15.0px; color: rgba(165,166,185,1); font-size: 10.0px; font-family: Poppins; font-weight: 400; text-align: center">A little unsure</div><div class=el17 title=Cloudy data-css="position: absolute; left: 247.0px; top: 326.0px; width: 52.0px; height: 21.0px; color: rgba(255,255,255,1); font-size: 14.0px; font-family: Poppins; font-weight: 700; text-align: center">Cloudy</div><div class=el18 title=Vector data-css="position: absolute; left: 195.0px; top: 231.0px; width: 156.0px; height: 155.0px; border: 1.0px solid rgba(175,156,255,1); background-color: rgba(34,34,45,1)"></div><div class=el19 title="Feeling good" data-css="position: absolute; left: 69.5px; top: 352.0px; width: 65.0px; height: 15.0px; color: rgba(165,166,185,1); font-size: 10.0px; font-family: Poppins; font-weight: 400; text-align: center">Feeling good</div><div class=el20 title=Sunny data-css="position: absolute; left: 79.0px; top: 326.0px; width: 46.0px; height: 21.0px; color: rgba(255,255,255,1); font-size: 14.0px; font-family: Poppins; font-weight: 700; text-align: center">Sunny</div><div class=el21 title=Vector data-css="position: absolute; left: 24.0px; top: 231.0px; width: 156.0px; height: 155.0px; border: 1.0px solid rgba(54,52,68,1); background-color: rgba(34,34,45,1)"></div><div class=el22 title="Pick the weather that feels like you." data-css="position: absolute; left: 24.0px; top: 180.0px; width: 191.0px; height: 17.0px; color: rgba(165,166,185,1); font-size: 11.0px; font-family: Poppins; font-weight: 400">Pick the weather that feels like you.</div><div class=el23 title="There is no right way to feel." data-css="position: absolute; left: 25.0px; top: 159.0px; width: 153.0px; height: 17.0px; color: rgba(165,166,185,1); font-size: 11.0px; font-family: Poppins; font-weight: 400">There is no right way to feel.</div><div class=el24 title="How is your sky?" data-css="position: absolute; left: 24.0px; top: 113.0px; width: 237.0px; height: 42.0px; color: rgba(243,241,255,1); font-size: 28.0px; font-family: Poppins; font-weight: 700">How is your sky?</div><div class=el25 title=2/2 data-css="position: absolute; left: 327.0px; top: 59.0px; width: 18.0px; height: 17.0px; color: rgba(255,255,255,1); font-size: 11.0px; font-family: Poppins; font-weight: 700; text-align: center">2/2</div><div class=el26 title=Vector data-css="position: absolute; left: 310.0px; top: 53.0px; width: 52.0px; height: 26.0px; background-color: rgba(211,220,253,0.42)"></div><div class=el27 title=Enter data-css="position: absolute; left: 167.0px; top: 690.0px; width: 43.0px; height: 24.0px; color: rgba(255,255,255,1); font-size: 16.0px; font-family: Poppins; font-weight: 700; text-align: center">Enter</div><div class=el28 title="Rectangle 1" data-css="position: absolute; left: 22.0px; top: 675.0px; width: 331.0px; height: 54.0px"></div><div class=el29 title=Vector data-css="position: absolute; left: 25.0px; top: 62.0px; width: 5.8px; height: 10.6px; border: 1.0px solid rgba(255,255,255,1)"></div><div class=el30 title="Ellipse 3" data-css="position: absolute; left: 15.0px; top: 53.0px; width: 28.0px; height: 28.0px; background-color: rgba(5,5,5,0.46)"></div><div class=el31 title=Vector data-css="position: absolute; left: 352.0px; top: 21.0px; width: 2.0px; height: 5.0px; background-color: rgba(243,241,255,1)"></div><div class=el32 title=Vector data-css="position: absolute; left: 333.0px; top: 20.0px; width: 15.0px; height: 7.0px; background-color: rgba(243,241,255,1)"></div><div class=el33 title=Vector data-css="position: absolute; left: 331.0px; top: 18.0px; width: 20.0px; height: 11.0px; border: 1.0px solid rgba(243,241,255,1)"></div><div class=el34 title=Vector data-css="position: absolute; left: 310.0px; top: 18.5px; width: 12.0px; height: 8.5px; border: 1.0px solid rgba(243,241,255,1)"></div><div class=el35 title=Vector data-css="position: absolute; left: 299.0px; top: 17.0px; width: 2.5px; height: 12.0px; background-color: rgba(243,241,255,1)"></div><div class=el36 title=Vector data-css="position: absolute; left: 295.0px; top: 20.0px; width: 2.5px; height: 9.0px; background-color: rgba(243,241,255,1)"></div><div class=el37 title=Vector data-css="position: absolute; left: 291.0px; top: 23.0px; width: 2.5px; height: 6.0px; background-color: rgba(243,241,255,1)"></div><div class=el38 title=Vector data-css="position: absolute; left: 287.0px; top: 25.0px; width: 2.5px; height: 4.0px; background-color: rgba(243,241,255,1)"></div><div class=el39 title=9:41 data-css="position: absolute; left: 27.0px; top: 17.0px; width: 24.0px; height: 18.0px; color: rgba(243,241,255,1); font-size: 12.0px; font-family: Poppins; font-weight: 700">9:41</div><div class=el40 title=Vector data-css="position: absolute; left: 124.0px; top: 799.0px; width: 127.0px; height: 4.0px; background-color: rgba(243,241,255,1)"></div><div class=el41 title="Daily check-in" data-css="position: absolute; left: 124.0px; top: 53.0px; width: 128.0px; height: 26.0px; color: rgba(243,241,255,1); font-size: 17.0px; font-family: Poppins; font-weight: 700; text-align: center">Daily check-in</div><div class=el42 title=Vector data-css="position: absolute; left: 0.0px; top: 0.0px; width: 375.0px; height: 812.0px"></div></div></body></html>
+   ```
+
+   📥 资源下载映射（共 1 个，请全部下载到项目本地后替换 HTML 中的 URL）:
+   ⚠️ 下载时必须带 Referer: https://lanhuapp.com/ 请求头
+     ./assets/designs/design.png ← https://alipic.lanhuapp.com/FigmaCover673a165d0b944b53dfa8a0cef59e9b19.png
+
+
+   🎯 使用指南:
+     1. 先下载上方所有资源到本地对应路径，然后替换 HTML 中的远程 URL 为本地路径
+     2. 其中 ./assets/designs/design.png 是设计底图，HTML 的 .design 容器用它做 background-image
+     3. 每个元素的 data-css 属性包含精确 CSS 标注值，请直接复用到代码中
+     4. 文字图层是真实文本（可选中/修改），切图是 <img> 标签
+     5. 调用 lanhu_get_design_slices 可获取更多细粒度切图资源
+
+
+   📐 图层精确 CSS 标注（共 42 个图层）:
+     [shapeLayer] image 17: position: absolute; left: 234.0px; top: 421.0px; width: 75.0px; height: 75.0px
+     [shapeLayer] Vector: position: absolute; left: 237.0px; top: 421.0px; width: 70.0px; height: 70.0px; background-color: rgba(48,46,72,1)
+     [shapeLayer] image 16: position: absolute; left: 234.0px; top: 241.0px; width: 75.0px; height: 75.0px
+     [shapeLayer] Vector: position: absolute; left: 237.0px; top: 246.0px; width: 70.0px; height: 70.0px; background-color: rgba(48,46,72,1)
+     [shapeLayer] image 15: position: absolute; left: 64.0px; top: 243.0px; width: 75.0px; height: 75.0px
+     [shapeLayer] Vector: position: absolute; left: 67.0px; top: 246.0px; width: 70.0px; height: 70.0px; background-color: rgba(48,46,72,1)
+     [shapeLayer] image 14: position: absolute; left: 64.0px; top: 421.0px; width: 75.0px; height: 75.0px
+     [shapeLayer] Vector: position: absolute; left: 67.0px; top: 421.0px; width: 70.0px; height: 70.0px; background-color: rgba(48,46,72,1)
+     [textLayer] Your mood can change. That is okay.: position: absolute; left: 77.0px; top: 586.0px; width: 221.0px; height: 18.0px; color: rgba(165,166,185,1); font-size: 12.0px; font-family: Poppins; font-weight: 400; text-align: center | text="Your mood can change. That is okay."
+     [textLayer] Need some space: position: absolute; left: 227.5px; top: 527.0px; width: 91.0px; height: 15.0px; color: rgba(165,166,185,1); font-size: 10.0px; font-family: Poppins; font-weight: 400; text-align: center | text="Need some space"
+     [textLayer] Quiet: position: absolute; left: 253.5px; top: 501.0px; width: 39.0px; height: 21.0px; color: rgba(255,255,255,1); font-size: 14.0px; font-family: Poppins; font-weight: 700; text-align: center | text="Quiet"
+     [shapeLayer] Vector: position: absolute; left: 195.0px; top: 406.0px; width: 156.0px; height: 155.0px; border: 1.0px solid rgba(54,52,68,1); background-color: rgba(34,34,45,1)
+     [textLayer] Feeling low: position: absolute; left: 74.0px; top: 527.0px; width: 56.0px; height: 15.0px; color: rgba(165,166,185,1); font-size: 10.0px; font-family: Poppins; font-weight: 400; text-align: center | text="Feeling low"
+     [textLayer] Rainy: position: absolute; left: 81.0px; top: 501.0px; width: 42.0px; height: 21.0px; color: rgba(255,255,255,1); font-size: 14.0px; font-family: Poppins; font-weight: 700; text-align: center | text="Rainy"
+     [shapeLayer] Vector: position: absolute; left: 24.0px; top: 406.0px; width: 156.0px; height: 155.0px; border: 1.0px solid rgba(54,52,68,1); background-color: rgba(34,34,45,1)
+     [textLayer] A little unsure: position: absolute; left: 239.0px; top: 352.0px; width: 68.0px; height: 15.0px; color: rgba(165,166,185,1); font-size: 10.0px; font-family: Poppins; font-weight: 400; text-align: center | text="A little unsure"
+     [textLayer] Cloudy: position: absolute; left: 247.0px; top: 326.0px; width: 52.0px; height: 21.0px; color: rgba(255,255,255,1); font-size: 14.0px; font-family: Poppins; font-weight: 700; text-align: center | text="Cloudy"
+     [shapeLayer] Vector: position: absolute; left: 195.0px; top: 231.0px; width: 156.0px; height: 155.0px; border: 1.0px solid rgba(175,156,255,1); background-color: rgba(34,34,45,1)
+     [textLayer] Feeling good: position: absolute; left: 69.5px; top: 352.0px; width: 65.0px; height: 15.0px; color: rgba(165,166,185,1); font-size: 10.0px; font-family: Poppins; font-weight: 400; text-align: center | text="Feeling good"
+     [textLayer] Sunny: position: absolute; left: 79.0px; top: 326.0px; width: 46.0px; height: 21.0px; color: rgba(255,255,255,1); font-size: 14.0px; font-family: Poppins; font-weight: 700; text-align: center | text="Sunny"
+     [shapeLayer] Vector: position: absolute; left: 24.0px; top: 231.0px; width: 156.0px; height: 155.0px; border: 1.0px solid rgba(54,52,68,1); background-color: rgba(34,34,45,1)
+     [textLayer] Pick the weather that feels like you.: position: absolute; left: 24.0px; top: 180.0px; width: 191.0px; height: 17.0px; color: rgba(165,166,185,1); font-size: 11.0px; font-family: Poppins; font-weight: 400 | text="Pick the weather that feels like you."
+     [textLayer] There is no right way to feel.: position: absolute; left: 25.0px; top: 159.0px; width: 153.0px; height: 17.0px; color: rgba(165,166,185,1); font-size: 11.0px; font-family: Poppins; font-weight: 400 | text="There is no right way to feel."
+     [textLayer] How is your sky?: position: absolute; left: 24.0px; top: 113.0px; width: 237.0px; height: 42.0px; color: rgba(243,241,255,1); font-size: 28.0px; font-family: Poppins; font-weight: 700 | text="How is your sky?"
+     [textLayer] 2/2: position: absolute; left: 327.0px; top: 59.0px; width: 18.0px; height: 17.0px; color: rgba(255,255,255,1); font-size: 11.0px; font-family: Poppins; font-weight: 700; text-align: center | text="2/2"
+     [shapeLayer] Vector: position: absolute; left: 310.0px; top: 53.0px; width: 52.0px; height: 26.0px; background-color: rgba(211,220,253,0.42)
+     [textLayer] Enter: position: absolute; left: 167.0px; top: 690.0px; width: 43.0px; height: 24.0px; color: rgba(255,255,255,1); font-size: 16.0px; font-family: Poppins; font-weight: 700; text-align: center | text="Enter"
+     [shapeLayer] Rectangle 1: position: absolute; left: 22.0px; top: 675.0px; width: 331.0px; height: 54.0px
+     [shapeLayer] Vector: position: absolute; left: 25.0px; top: 62.0px; width: 5.8px; height: 10.6px; border: 1.0px solid rgba(255,255,255,1)
+     [shapeLayer] Ellipse 3: position: absolute; left: 15.0px; top: 53.0px; width: 28.0px; height: 28.0px; background-color: rgba(5,5,5,0.46)
+     [shapeLayer] Vector: position: absolute; left: 352.0px; top: 21.0px; width: 2.0px; height: 5.0px; background-color: rgba(243,241,255,1)
+     [shapeLayer] Vector: position: absolute; left: 333.0px; top: 20.0px; width: 15.0px; height: 7.0px; background-color: rgba(243,241,255,1)
+     [shapeLayer] Vector: position: absolute; left: 331.0px; top: 18.0px; width: 20.0px; height: 11.0px; border: 1.0px solid rgba(243,241,255,1)
+     [shapeLayer] Vector: position: absolute; left: 310.0px; top: 18.5px; width: 12.0px; height: 8.5px; border: 1.0px solid rgba(243,241,255,1)
+     [shapeLayer] Vector: position: absolute; left: 299.0px; top: 17.0px; width: 2.5px; height: 12.0px; background-color: rgba(243,241,255,1)
+     [shapeLayer] Vector: position: absolute; left: 295.0px; top: 20.0px; width: 2.5px; height: 9.0px; background-color: rgba(243,241,255,1)
+     [shapeLayer] Vector: position: absolute; left: 291.0px; top: 23.0px; width: 2.5px; height: 6.0px; background-color: rgba(243,241,255,1)
+     [shapeLayer] Vector: position: absolute; left: 287.0px; top: 25.0px; width: 2.5px; height: 4.0px; background-color: rgba(243,241,255,1)
+     [textLayer] 9:41: position: absolute; left: 27.0px; top: 17.0px; width: 24.0px; height: 18.0px; color: rgba(243,241,255,1); font-size: 12.0px; font-family: Poppins; font-weight: 700 | text="9:41"
+     [shapeLayer] Vector: position: absolute; left: 124.0px; top: 799.0px; width: 127.0px; height: 4.0px; background-color: rgba(243,241,255,1)
+     [textLayer] Daily check-in: position: absolute; left: 124.0px; top: 53.0px; width: 128.0px; height: 26.0px; color: rgba(243,241,255,1); font-size: 17.0px; font-family: Poppins; font-weight: 700; text-align: center | text="Daily check-in"
+     [shapeLayer] Vector: position: absolute; left: 0.0px; top: 0.0px; width: 375.0px; height: 812.0px
+
+   --- 设计标注详情（参考补充） ---
+============================================================
+设计标注信息（从原始 Sketch/PSD 数据提取）
+============================================================
+设计稿名称: 
+设备:   |  缩放: @1x
+画布尺寸: 0.0x0.0 (逻辑像素)
+画布背景色: #FFFFFF
+
+以下所有尺寸/坐标均为逻辑像素（已除以 @1x）
+------------------------------------------------------------
+
+============================================================
+   --- End 设计标注 ---
+
+⚠️ Failed to generate 2 HTML codes (no fallback available):
+  ✗ 发送验证码: store_schema_revise 失败: 登录权限校验失败
+  ✗ 设置资料: store_schema_revise 失败: 登录权限校验失败
+

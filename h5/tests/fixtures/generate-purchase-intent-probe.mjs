@@ -1,0 +1,14 @@
+import fs from 'node:fs';
+import {fileURLToPath} from 'node:url';
+import {createHash} from 'node:crypto';
+import {build} from 'vite';
+const here=new URL('./',import.meta.url),path=new URL('platform.json',here),fixture=JSON.parse(fs.readFileSync(path,'utf8')),spec=JSON.parse(fs.readFileSync(new URL('purchase-intents.json',here),'utf8'));
+const built=await build({configFile:false,root:fileURLToPath(new URL('../../',here)),publicDir:false,logLevel:'silent',build:{write:false,minify:true,target:'es2022',lib:{entry:fileURLToPath(new URL('purchase-runtime-probe.ts',here)),name:'WemuaPurchaseIntentQA',formats:['iife']}}});
+const chunk=(Array.isArray(built)?built[0]:built).output.find(x=>x.type==='chunk');if(!chunk)throw Error('Missing purchase intention probe');
+const sourceSHA256={};for(const name of ['../../src/business/purchases.ts','../../src/business/runtime.ts','../../src/business/models.ts','../../src/data/ownership-schema-v1.json','../../src/generated/iap-products.json','purchase-runtime-probe.ts','purchase-intents.json','purchase-results.json'])sourceSHA256[name]=createHash('sha256').update(fs.readFileSync(new URL(name,here))).digest('hex');
+const product=spec.products[0],createdAt=(Date.parse(spec.clockISO)-978307200000)/1000,review={id:spec.intentID,productID:product.productID,displayPrice:product.displayPrice,createdAt};
+fixture.purchaseIntentPlatform={...spec,review,confirmed:{...review,confirmedAt:createdAt+1},cancelled:{...review,cancelledAt:createdAt+1},runtimeJavascript:chunk.code,sourceSHA256,expectedFlags:['currentVueRuntime','uniqueBridge','protectedStore','reviewSaved','stableIDs','explicitCancel','confirmationNotPayment','confirmedNotClientCancelled','accountIsolation','unrelatedBSavePreservesA','coldRecovery','languageStableIDs','avatarWeatherUnchanged','noCreditsOrDraws','noActualStoreKit']};
+fixture.storeKitOwnedCleanup=JSON.parse(fs.readFileSync(new URL('storekit-owned-cleanup.json',here),'utf8'));
+fixture.purchaseResultPlatform=JSON.parse(fs.readFileSync(new URL('purchase-results.json',here),'utf8'));
+fixture.walletPurchaseUI=Object.fromEntries(['en','th'].map(language=>{const text=JSON.parse(fs.readFileSync(new URL('../../src/locales/'+language+'.json',here),'utf8'));return[language,Object.fromEntries(['purchase.credited','purchase.pending','purchase.systemCancelled','purchase.unknown'].map(key=>[key,text[key]]))];}));
+fs.writeFileSync(path,JSON.stringify(fixture,null,2)+'\n');console.log('Generated current Vue intention probe; no test StoreKit transaction or actual-user intent');

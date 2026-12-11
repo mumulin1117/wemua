@@ -1,0 +1,33 @@
+{
+  "before": {
+    "productionSwiftFiles": 10,
+    "productionSwiftLines": 1235,
+    "files": {
+      "RegistrationModels.swift": 50,
+      "RoomModels.swift": 67,
+      "MindTestModels.swift": 121,
+      "H5ContainerController.swift": 152,
+      "WemuaStore.swift": 361,
+      "CommunityModels.swift": 152,
+      "MainModels.swift": 77,
+      "H5Models.swift": 202,
+      "AppDelegate.swift": 7,
+      "SceneDelegate.swift": 46
+    }
+  },
+  "after": {
+    "productionSwiftFiles": 4,
+    "productionSwiftLines": 424,
+    "files": {
+      "H5ContainerController.swift": 153,
+      "NativeStore.swift": 218,
+      "AppDelegate.swift": 7,
+      "SceneDelegate.swift": 46
+    }
+  },
+  "vueBusinessLines": {
+    "runtime.ts": 874,
+    "rules.ts": 162,
+    "models.ts": 150
+  }
+}

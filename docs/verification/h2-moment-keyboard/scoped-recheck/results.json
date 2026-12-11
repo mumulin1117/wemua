@@ -1,0 +1,81 @@
+{
+  "date": "2026-11-11",
+  "scope": [
+    "L10",
+    "L17",
+    "L18",
+    "shared reply editor"
+  ],
+  "productionUIChangedThisBatch": false,
+  "testChange": "Photo detail entry midpoint must be scrolled above floating TabBar before tapping",
+  "compile": {
+    "productionBuild": true,
+    "resourceAuditLocalFiles": 114,
+    "syncIOS": true,
+    "Debug": true,
+    "Release": true,
+    "diagnosticTestRunner": true
+  },
+  "web": {
+    "passed": 26,
+    "failed": 0,
+    "widths": [
+      320,
+      375,
+      390,
+      430
+    ],
+    "languages": [
+      "en",
+      "th"
+    ],
+    "results": "web/results.json"
+  },
+  "batches": [
+    {
+      "group": "se",
+      "result": "Failed",
+      "passed": 1,
+      "failed": 1,
+      "summary": "se-summary.json",
+      "xcresult": "/tmp/wemua-h2-scoped-se.xcresult"
+    },
+    {
+      "group": "se-photo",
+      "result": "Passed",
+      "passed": 1,
+      "failed": 0,
+      "summary": "se-photo-summary.json",
+      "xcresult": "/tmp/wemua-h2-scoped-photo-se.xcresult"
+    },
+    {
+      "group": "max",
+      "result": "Passed",
+      "passed": 2,
+      "failed": 0,
+      "summary": "max-summary.json",
+      "xcresult": "/tmp/wemua-h2-scoped-max.xcresult"
+    }
+  ],
+  "effectiveInteractions": {
+    "SE": "test05 passed in initial batch; test06 passed in independent se-photo batch after test-only touch positioning fix",
+    "Max": "test05/test06 both passed in initial batch; production app unchanged by subsequent test helper fix"
+  },
+  "runtime": "Release App with Debug XCTest runner; installed executable SHA and 115 H5 files verified",
+  "systemReduceMotion": {
+    "SE": 1,
+    "Max": 1
+  },
+  "data": "data-integrity.json",
+  "bundle": "installed-bundle-check.json",
+  "sources": "source-hashes.json",
+  "screenshots": "SCREENSHOTS.md",
+  "wholeH2Complete": false,
+  "pending": [
+    "Max full rendered software keyboard including cold launch, Mac manually unlock required",
+    "Native copy/paste menu operation",
+    "Physical iPhone and iOS17.0 boundary",
+    "Exact font version, gradient parameters, full Schema and independent L17 slices"
+  ],
+  "outOfScopeWorkCheckpoint": "scope-checkpoint.json"
+}

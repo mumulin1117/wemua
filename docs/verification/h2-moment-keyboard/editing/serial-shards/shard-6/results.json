@@ -1,0 +1,1192 @@
+{
+  "config": {
+    "argv": [
+      "/usr/local/bin/node",
+      "/Users/linqian/Documents/wemua/h5/node_modules/.bin/playwright",
+      "test",
+      "--fully-parallel",
+      "--workers=1",
+      "--max-failures=1",
+      "--shard=6/8",
+      "--output=../docs/verification/h2-moment-keyboard/editing/serial-shards/shard-6"
+    ],
+    "configFile": "/Users/linqian/Documents/wemua/h5/playwright.config.ts",
+    "rootDir": "/Users/linqian/Documents/wemua/h5/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": true,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 1,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/Users/linqian/Documents/wemua/docs/verification/h2-moment-keyboard/editing/serial-shards/shard-6",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "/Users/linqian/Documents/wemua/h5/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/Users/linqian/Documents/wemua/docs/verification/h2-moment-keyboard/editing/serial-shards/shard-6",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "",
+        "testDir": "/Users/linqian/Documents/wemua/h5/tests",
+        "snapshotDir": "/Users/linqian/Documents/wemua/h5/tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "browserName": "webkit",
+          "baseURL": "http://127.0.0.1:4173",
+          "trace": "retain-on-failure"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "test-results/results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": {
+      "current": 6,
+      "total": 8
+    },
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.0",
+    "workers": 1,
+    "webServer": {
+      "command": "npm run preview",
+      "url": "http://127.0.0.1:4173",
+      "reuseExistingServer": false
+    }
+  },
+  "suites": [
+    {
+      "title": "moment-keyboard.spec.ts",
+      "file": "moment-keyboard.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "430 th photo: safe detail chrome, keyboard, scroll and editing",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 5775,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('moment.reply')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('moment.reply') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('moment.reply')\u001b[22m\n\u001b[2m    14 × locator resolved to <input id=\"reply-input\" data-testid=\"moment.reply\" placeholder=\"เขียนข้อความดี ๆ สักหน่อย…\"/>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('moment.reply')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('moment.reply') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('moment.reply')\u001b[22m\n\u001b[2m    14 × locator resolved to <input id=\"reply-input\" data-testid=\"moment.reply\" placeholder=\"เขียนข้อความดี ๆ สักหน่อย…\"/>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n\n    at /Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts:74:29",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts",
+                      "column": 29,
+                      "line": 74
+                    },
+                    "snippet": " \u001b[90m 72 |\u001b[39m         \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mmove(x\u001b[33m,\u001b[39m y \u001b[33m-\u001b[39m \u001b[35m18\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 73 |\u001b[39m         \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mup()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 74 |\u001b[39m         \u001b[36mawait\u001b[39m expect(input)\u001b[33m.\u001b[39mtoBeFocused()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 75 |\u001b[39m         \u001b[36mfor\u001b[39m (\u001b[36mconst\u001b[39m event \u001b[36mof\u001b[39m [\u001b[32m\"pointercancel\"\u001b[39m\u001b[33m,\u001b[39m \u001b[32m\"lostpointercapture\"\u001b[39m]) {\n \u001b[90m 76 |\u001b[39m           \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mmove(x\u001b[33m,\u001b[39m y)\u001b[33m;\u001b[39m\n \u001b[90m 77 |\u001b[39m           \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mdown()\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts",
+                        "column": 29,
+                        "line": 74
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('moment.reply')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('moment.reply') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('moment.reply')\u001b[22m\n\u001b[2m    14 × locator resolved to <input id=\"reply-input\" data-testid=\"moment.reply\" placeholder=\"เขียนข้อความดี ๆ สักหน่อย…\"/>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n\n\n  72 |         await page.mouse.move(x, y - 18);\n  73 |         await page.mouse.up();\n> 74 |         await expect(input).toBeFocused();\n     |                             ^\n  75 |         for (const event of [\"pointercancel\", \"lostpointercapture\"]) {\n  76 |           await page.mouse.move(x, y);\n  77 |           await page.mouse.down();\n    at /Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts:74:29"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-11T17:23:24.651Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/docs/verification/h2-moment-keyboard/editing/serial-shards/shard-6/moment-keyboard-430-th-pho-cac24-keyboard-scroll-and-editing/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/docs/verification/h2-moment-keyboard/editing/serial-shards/shard-6/moment-keyboard-430-th-pho-cac24-keyboard-scroll-and-editing/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts",
+                    "column": 29,
+                    "line": 74
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "a0ab2a895e3b282d42b4-988deaa4702455453ab1",
+          "file": "moment-keyboard.spec.ts",
+          "line": 8,
+          "column": 7
+        },
+        {
+          "title": "430 th poll: safe detail chrome, keyboard, scroll and editing",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "a0ab2a895e3b282d42b4-fd582043a4afd4c3f99e",
+          "file": "moment-keyboard.spec.ts",
+          "line": 8,
+          "column": 7
+        },
+        {
+          "title": "en: send after a pending draft failure saves once and clears stale failure feedback",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "a0ab2a895e3b282d42b4-01e3195e4a5aa5bbada0",
+          "file": "moment-keyboard.spec.ts",
+          "line": 107,
+          "column": 3
+        },
+        {
+          "title": "en: uncertain draft exposes reconciliation without replaying a possibly saved write",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "a0ab2a895e3b282d42b4-cda89977b739746b586f",
+          "file": "moment-keyboard.spec.ts",
+          "line": 132,
+          "column": 3
+        },
+        {
+          "title": "en: navigation cancel feedback keeps editor and retry reachable",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "a0ab2a895e3b282d42b4-66a12c1b77b099cf1402",
+          "file": "moment-keyboard.spec.ts",
+          "line": 162,
+          "column": 3
+        },
+        {
+          "title": "en: failed draft blocks leaving, retains input and retries before returning",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "a0ab2a895e3b282d42b4-b682321e325f857c5049",
+          "file": "moment-keyboard.spec.ts",
+          "line": 195,
+          "column": 3
+        },
+        {
+          "title": "en: latest reply draft survives leaving while an earlier write is pending",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "a0ab2a895e3b282d42b4-29d306c5f07e1da0d8b7",
+          "file": "moment-keyboard.spec.ts",
+          "line": 226,
+          "column": 3
+        },
+        {
+          "title": "en: leaving a detail cleans up a pending blank gesture before another input opens",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "a0ab2a895e3b282d42b4-f79a91f8dbf1a6a070e0",
+          "file": "moment-keyboard.spec.ts",
+          "line": 260,
+          "column": 3
+        },
+        {
+          "title": "th: send after a pending draft failure saves once and clears stale failure feedback",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "a0ab2a895e3b282d42b4-b2a6a6d86e09c9dde86b",
+          "file": "moment-keyboard.spec.ts",
+          "line": 107,
+          "column": 3
+        },
+        {
+          "title": "th: uncertain draft exposes reconciliation without replaying a possibly saved write",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "a0ab2a895e3b282d42b4-4ac314d983eb3b5ae60b",
+          "file": "moment-keyboard.spec.ts",
+          "line": 132,
+          "column": 3
+        },
+        {
+          "title": "th: navigation cancel feedback keeps editor and retry reachable",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "a0ab2a895e3b282d42b4-722d1b910c2acc868dc2",
+          "file": "moment-keyboard.spec.ts",
+          "line": 162,
+          "column": 3
+        },
+        {
+          "title": "th: failed draft blocks leaving, retains input and retries before returning",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "a0ab2a895e3b282d42b4-c1c7f25d6f84b94899d2",
+          "file": "moment-keyboard.spec.ts",
+          "line": 195,
+          "column": 3
+        },
+        {
+          "title": "th: latest reply draft survives leaving while an earlier write is pending",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "a0ab2a895e3b282d42b4-7d9e945c5d8c01db25cf",
+          "file": "moment-keyboard.spec.ts",
+          "line": 226,
+          "column": 3
+        },
+        {
+          "title": "th: leaving a detail cleans up a pending blank gesture before another input opens",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "a0ab2a895e3b282d42b4-adb901a76b7832d516b1",
+          "file": "moment-keyboard.spec.ts",
+          "line": 260,
+          "column": 3
+        },
+        {
+          "title": "en: failed reply keeps input and error controls within the safe viewport; retry saves once",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "a0ab2a895e3b282d42b4-f5817ad8c74d77e8e013",
+          "file": "moment-keyboard.spec.ts",
+          "line": 282,
+          "column": 37
+        },
+        {
+          "title": "th: failed reply keeps input and error controls within the safe viewport; retry saves once",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "a0ab2a895e3b282d42b4-f6e3366b0f402ca386a5",
+          "file": "moment-keyboard.spec.ts",
+          "line": 282,
+          "column": 37
+        }
+      ]
+    },
+    {
+      "title": "moment-layout.spec.ts",
+      "file": "moment-layout.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "en text: reply design baseline at 375 by 812",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "083c7a658a9760177827-f05f217cf3641c291d3b",
+          "file": "moment-layout.spec.ts",
+          "line": 7,
+          "column": 5
+        },
+        {
+          "title": "en photo: reply design baseline at 375 by 812",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "083c7a658a9760177827-120937b6b22433491e09",
+          "file": "moment-layout.spec.ts",
+          "line": 7,
+          "column": 5
+        },
+        {
+          "title": "en poll: reply design baseline at 375 by 812",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "083c7a658a9760177827-10ab7de6949bf9da078d",
+          "file": "moment-layout.spec.ts",
+          "line": 7,
+          "column": 5
+        },
+        {
+          "title": "th text: reply design baseline at 375 by 812",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "083c7a658a9760177827-ef146eba76ba079328ac",
+          "file": "moment-layout.spec.ts",
+          "line": 7,
+          "column": 5
+        },
+        {
+          "title": "th photo: reply design baseline at 375 by 812",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "083c7a658a9760177827-59d073030fc3a3ea9340",
+          "file": "moment-layout.spec.ts",
+          "line": 7,
+          "column": 5
+        },
+        {
+          "title": "th poll: reply design baseline at 375 by 812",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "083c7a658a9760177827-5aee91aad1078718a52a",
+          "file": "moment-layout.spec.ts",
+          "line": 7,
+          "column": 5
+        },
+        {
+          "title": "320 en text: reply design metrics and contained viewport",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "083c7a658a9760177827-b12d25ea106eb2a841d0",
+          "file": "moment-layout.spec.ts",
+          "line": 22,
+          "column": 7
+        },
+        {
+          "title": "320 en photo: reply design metrics and contained viewport",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "083c7a658a9760177827-ca9ac017124c899b4f3c",
+          "file": "moment-layout.spec.ts",
+          "line": 22,
+          "column": 7
+        },
+        {
+          "title": "320 en poll: reply design metrics and contained viewport",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "083c7a658a9760177827-66bc369ce0014819d6e5",
+          "file": "moment-layout.spec.ts",
+          "line": 22,
+          "column": 7
+        },
+        {
+          "title": "320 th text: reply design metrics and contained viewport",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "083c7a658a9760177827-ea216366ae18f1091e18",
+          "file": "moment-layout.spec.ts",
+          "line": 22,
+          "column": 7
+        },
+        {
+          "title": "320 th photo: reply design metrics and contained viewport",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "083c7a658a9760177827-5936a80ba8b52ec4c2cf",
+          "file": "moment-layout.spec.ts",
+          "line": 22,
+          "column": 7
+        },
+        {
+          "title": "320 th poll: reply design metrics and contained viewport",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "083c7a658a9760177827-c0216058c51124ea24b9",
+          "file": "moment-layout.spec.ts",
+          "line": 22,
+          "column": 7
+        },
+        {
+          "title": "375 en text: reply design metrics and contained viewport",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "083c7a658a9760177827-25fa31494bb8b05c6b1a",
+          "file": "moment-layout.spec.ts",
+          "line": 22,
+          "column": 7
+        },
+        {
+          "title": "375 en photo: reply design metrics and contained viewport",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "083c7a658a9760177827-348441123480c64ada5f",
+          "file": "moment-layout.spec.ts",
+          "line": 22,
+          "column": 7
+        },
+        {
+          "title": "375 en poll: reply design metrics and contained viewport",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "083c7a658a9760177827-71035b242c82b515a692",
+          "file": "moment-layout.spec.ts",
+          "line": 22,
+          "column": 7
+        },
+        {
+          "title": "375 th text: reply design metrics and contained viewport",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "083c7a658a9760177827-9f37e412e647e7721820",
+          "file": "moment-layout.spec.ts",
+          "line": 22,
+          "column": 7
+        },
+        {
+          "title": "375 th photo: reply design metrics and contained viewport",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "083c7a658a9760177827-bffe9ea3d1db84f9645c",
+          "file": "moment-layout.spec.ts",
+          "line": 22,
+          "column": 7
+        },
+        {
+          "title": "375 th poll: reply design metrics and contained viewport",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "083c7a658a9760177827-dd797d74b7b2c4954c41",
+          "file": "moment-layout.spec.ts",
+          "line": 22,
+          "column": 7
+        },
+        {
+          "title": "390 en text: reply design metrics and contained viewport",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "083c7a658a9760177827-633d107be802ac22f20a",
+          "file": "moment-layout.spec.ts",
+          "line": 22,
+          "column": 7
+        },
+        {
+          "title": "390 en photo: reply design metrics and contained viewport",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "083c7a658a9760177827-82d39b22c455c30fe279",
+          "file": "moment-layout.spec.ts",
+          "line": 22,
+          "column": 7
+        },
+        {
+          "title": "390 en poll: reply design metrics and contained viewport",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "083c7a658a9760177827-e5a44fc244edfd766843",
+          "file": "moment-layout.spec.ts",
+          "line": 22,
+          "column": 7
+        },
+        {
+          "title": "390 th text: reply design metrics and contained viewport",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "083c7a658a9760177827-390a59899f979b6882db",
+          "file": "moment-layout.spec.ts",
+          "line": 22,
+          "column": 7
+        },
+        {
+          "title": "390 th photo: reply design metrics and contained viewport",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "083c7a658a9760177827-234542bef58b20022f9f",
+          "file": "moment-layout.spec.ts",
+          "line": 22,
+          "column": 7
+        },
+        {
+          "title": "390 th poll: reply design metrics and contained viewport",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "083c7a658a9760177827-693836d15df93f562072",
+          "file": "moment-layout.spec.ts",
+          "line": 22,
+          "column": 7
+        },
+        {
+          "title": "430 en text: reply design metrics and contained viewport",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "083c7a658a9760177827-beda67e8b17afc70e4ad",
+          "file": "moment-layout.spec.ts",
+          "line": 22,
+          "column": 7
+        },
+        {
+          "title": "430 en photo: reply design metrics and contained viewport",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "083c7a658a9760177827-c3440f3d3a2150cca8c3",
+          "file": "moment-layout.spec.ts",
+          "line": 22,
+          "column": 7
+        },
+        {
+          "title": "430 en poll: reply design metrics and contained viewport",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "083c7a658a9760177827-6deb7ebf5a13baad58df",
+          "file": "moment-layout.spec.ts",
+          "line": 22,
+          "column": 7
+        },
+        {
+          "title": "430 th text: reply design metrics and contained viewport",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "083c7a658a9760177827-6210620233e0ab6bff60",
+          "file": "moment-layout.spec.ts",
+          "line": 22,
+          "column": 7
+        },
+        {
+          "title": "430 th photo: reply design metrics and contained viewport",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "083c7a658a9760177827-5c7b8241ddaba2bb82b9",
+          "file": "moment-layout.spec.ts",
+          "line": 22,
+          "column": 7
+        },
+        {
+          "title": "430 th poll: reply design metrics and contained viewport",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "083c7a658a9760177827-344399e52a8b801ab435",
+          "file": "moment-layout.spec.ts",
+          "line": 22,
+          "column": 7
+        }
+      ]
+    },
+    {
+      "title": "photos-business.spec.ts",
+      "file": "photos-business.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "photo-only publication keeps stable order, draft recovery, original input and one receipt",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "8bc1e6b812cd28d032a6-141a99d1c695bd9b76d6",
+          "file": "photos-business.spec.ts",
+          "line": 17,
+          "column": 1
+        },
+        {
+          "title": "missing, foreign, oversized and malformed imports never replace a valid poll",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "8bc1e6b812cd28d032a6-84371f63d459b08b9c05",
+          "file": "photos-business.spec.ts",
+          "line": 23,
+          "column": 1
+        },
+        {
+          "title": "failed replacement and failed publication preserve the previous attachment transaction",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "8bc1e6b812cd28d032a6-8320d8536301fd63b8c1",
+          "file": "photos-business.spec.ts",
+          "line": 35,
+          "column": 1
+        },
+        {
+          "title": "a missing persisted file blocks publication but can be removed without losing other input",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "8bc1e6b812cd28d032a6-fab86091755276d36adf",
+          "file": "photos-business.spec.ts",
+          "line": 41,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [
+    {
+      "message": "\u001b[31mTesting stopped early after 1 maximum allowed failures.\u001b[39m"
+    }
+  ],
+  "stats": {
+    "startTime": "2026-11-11T17:23:24.031Z",
+    "duration": 7104.793000000001,
+    "expected": 0,
+    "skipped": 49,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}

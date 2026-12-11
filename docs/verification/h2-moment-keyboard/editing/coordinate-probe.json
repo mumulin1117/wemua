@@ -1,0 +1,103 @@
+{
+  "note": "Standalone HTML with no Wemua CSS, Vue or Bridge. Browser processes closed after comparison.",
+  "runs": [
+    {
+      "headless": true,
+      "requested": {
+        "start": {
+          "x": 80,
+          "y": 90
+        },
+        "end": {
+          "x": 80,
+          "y": 70
+        }
+      },
+      "observed": {
+        "events": [
+          {
+            "type": "pointerdown",
+            "x": -1164.4454040527344,
+            "y": 1211.1116075515747,
+            "target": "HTML"
+          },
+          {
+            "type": "pointermove",
+            "x": -1164.4454040527344,
+            "y": 1188.8893842697144,
+            "target": "HTML"
+          },
+          {
+            "type": "pointerup",
+            "x": -1164.4454040527344,
+            "y": 1188.8893842697144,
+            "target": "HTML"
+          }
+        ],
+        "viewport": {
+          "width": 320,
+          "height": 568,
+          "scale": 1
+        },
+        "screen": {
+          "x": -10000,
+          "y": -9848,
+          "width": 320,
+          "height": 568
+        }
+      }
+    },
+    {
+      "headless": false,
+      "requested": {
+        "start": {
+          "x": 80,
+          "y": 90
+        },
+        "end": {
+          "x": 80,
+          "y": 70
+        }
+      },
+      "observed": {
+        "events": [
+          {
+            "type": "pointermove",
+            "x": 4.111135959625244,
+            "y": 57.99994659423828,
+            "target": "HTML"
+          },
+          {
+            "type": "pointerdown",
+            "x": 4.111135959625244,
+            "y": 57.99994659423828,
+            "target": "HTML"
+          },
+          {
+            "type": "pointermove",
+            "x": 4.111135959625244,
+            "y": 35.77772331237793,
+            "target": "HTML"
+          },
+          {
+            "type": "pointerup",
+            "x": 4.111135959625244,
+            "y": 35.77772331237793,
+            "target": "HTML"
+          }
+        ],
+        "viewport": {
+          "width": 320,
+          "height": 568,
+          "scale": 1
+        },
+        "screen": {
+          "x": 517,
+          "y": 461,
+          "width": 320,
+          "height": 568
+        }
+      }
+    }
+  ]
+}

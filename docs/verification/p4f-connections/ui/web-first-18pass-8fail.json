@@ -1,0 +1,1283 @@
+{
+  "config": {
+    "argv": [
+      "/usr/local/bin/node",
+      "/Users/linqian/Documents/wemua/h5/node_modules/.bin/playwright",
+      "test",
+      "tests/profile-ui.spec.ts",
+      "tests/connections-business.spec.ts",
+      "--reporter=json"
+    ],
+    "configFile": "/Users/linqian/Documents/wemua/h5/playwright.config.ts",
+    "rootDir": "/Users/linqian/Documents/wemua/h5/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 2
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/Users/linqian/Documents/wemua/h5/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 2
+        },
+        "id": "",
+        "name": "",
+        "testDir": "/Users/linqian/Documents/wemua/h5/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/Users/linqian/Documents/wemua/h5/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 2
+        },
+        "name": "",
+        "testDir": "/Users/linqian/Documents/wemua/h5/tests",
+        "snapshotDir": "/Users/linqian/Documents/wemua/h5/tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "browserName": "webkit",
+          "baseURL": "http://127.0.0.1:4173",
+          "trace": "retain-on-failure"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.0",
+    "workers": 2,
+    "webServer": {
+      "command": "npm run preview",
+      "url": "http://127.0.0.1:4173",
+      "reuseExistingServer": false
+    }
+  },
+  "suites": [
+    {
+      "title": "connections-business.spec.ts",
+      "file": "connections-business.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "desired follow is one-way, concurrent retries do not toggle, no-op does not write, and Following reads same relation",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 48,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T11:39:01.051Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2277055924498bef3ba5-7dad955a1c5412d8f222",
+          "file": "connections-business.spec.ts",
+          "line": 19,
+          "column": 1
+        },
+        {
+          "title": "real A/B mutual is derived from two actual edges; unfollow removes only current direction",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 8,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T11:39:01.120Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2277055924498bef3ba5-30e63a3094e403198a03",
+          "file": "connections-business.spec.ts",
+          "line": 27,
+          "column": 1
+        },
+        {
+          "title": "cold runtime and language changes preserve edges and stable profile IDs without creating other data",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 6,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T11:39:01.134Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2277055924498bef3ba5-f57330f43f92dc06a734",
+          "file": "connections-business.spec.ts",
+          "line": 33,
+          "column": 1
+        },
+        {
+          "title": "commit failure retains relation and counters; same desired retry saves once",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 11,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T11:39:01.144Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2277055924498bef3ba5-10ce65027e62bf67c57a",
+          "file": "connections-business.spec.ts",
+          "line": 40,
+          "column": 1
+        },
+        {
+          "title": "self, absent users, nonboolean or extra fields and stale account cannot create follows",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 10,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T11:39:01.160Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2277055924498bef3ba5-e2cd3ae709c62b2882dc",
+          "file": "connections-business.spec.ts",
+          "line": 46,
+          "column": 1
+        },
+        {
+          "title": "either block direction hides profile and rejects follow; unblock does not restore follows",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 12,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T11:39:01.175Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2277055924498bef3ba5-08817d09d518d67db07e",
+          "file": "connections-business.spec.ts",
+          "line": 51,
+          "column": 1
+        },
+        {
+          "title": "public connection DTO cannot export account secrets, private weather/test answers, draft or demo extras",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 6,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T11:39:01.193Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2277055924498bef3ba5-1251ed41fedcd2dc3648",
+          "file": "connections-business.spec.ts",
+          "line": 58,
+          "column": 1
+        },
+        {
+          "title": "same nickname never collapses stable identities, actual account overrides matching demo identity",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T11:39:01.208Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2277055924498bef3ba5-8ac3db86f904d25115e1",
+          "file": "connections-business.spec.ts",
+          "line": 64,
+          "column": 1
+        },
+        {
+          "title": "duplicate legacy edges count once; foreign, deleted and self edges do not fabricate visible profile statistics",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 7,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T11:39:01.217Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2277055924498bef3ba5-505813b080aec1f38321",
+          "file": "connections-business.spec.ts",
+          "line": 70,
+          "column": 1
+        },
+        {
+          "title": "malformed relation fails feature locally, remains intact and cannot be silently reseeded",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 6,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T11:39:01.228Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2277055924498bef3ba5-eb8cc8cf5415c8913d94",
+          "file": "connections-business.spec.ts",
+          "line": 74,
+          "column": 1
+        },
+        {
+          "title": "account removal clears both relationship directions and retains unrelated edges",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 7,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T11:39:01.238Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2277055924498bef3ba5-0698f97e8bb66427dc75",
+          "file": "connections-business.spec.ts",
+          "line": 79,
+          "column": 1
+        },
+        {
+          "title": "legacy identity catalogue missing demo speakers cannot seed phantom room messages or reset existing authors",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 9,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T11:39:01.252Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2277055924498bef3ba5-7713f7dec5629d7f3d91",
+          "file": "connections-business.spec.ts",
+          "line": 85,
+          "column": 1
+        },
+        {
+          "title": "legacy demo speaker colliding with a real account never seeds a message impersonating that account",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 9,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T11:39:01.266Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2277055924498bef3ba5-35a5c2f08e4878a67ed9",
+          "file": "connections-business.spec.ts",
+          "line": 90,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "profile-ui.spec.ts",
+      "file": "profile-ui.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "profile 320 en: local hero, actual one-way follow, mutual guard and source return",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "failed",
+                  "duration": 7019,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveAttribute\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('tab.plaza')\nExpected: \u001b[32m\"true\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveAttribute\" getByTestId('tab.plaza') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('tab.plaza')\u001b[22m\n\u001b[2m    14 × locator resolved to <button type=\"button\" id=\"tab.plaza\" aria-busy=\"false\" aria-label=\"Plaza\" aria-current=\"page\" data-testid=\"tab.plaza\" class=\"touch-button plain tab\">…</button>\u001b[22m\n\u001b[2m       - unexpected value \"null\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveAttribute\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('tab.plaza')\nExpected: \u001b[32m\"true\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveAttribute\" getByTestId('tab.plaza') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('tab.plaza')\u001b[22m\n\u001b[2m    14 × locator resolved to <button type=\"button\" id=\"tab.plaza\" aria-busy=\"false\" aria-label=\"Plaza\" aria-current=\"page\" data-testid=\"tab.plaza\" class=\"touch-button plain tab\">…</button>\u001b[22m\n\u001b[2m       - unexpected value \"null\"\u001b[22m\n\n    at /Users/linqian/Documents/wemua/h5/tests/profile-ui.spec.ts:23:148",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/profile-ui.spec.ts",
+                      "column": 148,
+                      "line": 23
+                    },
+                    "snippet": " \u001b[90m 21 |\u001b[39m  \u001b[36mconst\u001b[39m after\u001b[33m=\u001b[39m\u001b[36mawait\u001b[39m documentState(page)\u001b[33m;\u001b[39mexpect(after\u001b[33m.\u001b[39mcommunity\u001b[33m.\u001b[39mfollows\u001b[33m.\u001b[39mfilter((f\u001b[33m:\u001b[39many)\u001b[33m=>\u001b[39mf\u001b[33m.\u001b[39muserID\u001b[33m===\u001b[39mafter\u001b[33m.\u001b[39msession\u001b[33m.\u001b[39muserID\u001b[33m&&\u001b[39mf\u001b[33m.\u001b[39mauthorID\u001b[33m===\u001b[39mtarget))\u001b[33m.\u001b[39mtoHaveLength(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39mexpect(after\u001b[33m.\u001b[39mcommunity\u001b[33m.\u001b[39mfollows\u001b[33m.\u001b[39msome((f\u001b[33m:\u001b[39many)\u001b[33m=>\u001b[39mf\u001b[33m.\u001b[39muserID\u001b[33m===\u001b[39mtarget\u001b[33m&&\u001b[39mf\u001b[33m.\u001b[39mauthorID\u001b[33m===\u001b[39mafter\u001b[33m.\u001b[39msession\u001b[33m.\u001b[39muserID))\u001b[33m.\u001b[39mtoBe(\u001b[36mfalse\u001b[39m)\u001b[33m;\u001b[39mexpect(after\u001b[33m.\u001b[39mroomChats)\u001b[33m.\u001b[39mtoEqual(before\u001b[33m.\u001b[39mroomChats)\u001b[33m;\u001b[39m\n \u001b[90m 22 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'profile.chat'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByText(language\u001b[33m===\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m?\u001b[39men[\u001b[32m'profile.chat.pending'\u001b[39m]\u001b[33m:\u001b[39mth[\u001b[32m'profile.chat.pending'\u001b[39m]\u001b[33m,\u001b[39m{exact\u001b[33m:\u001b[39m\u001b[36mtrue\u001b[39m}))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m{name\u001b[33m:\u001b[39mlanguage\u001b[33m===\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m?\u001b[39men\u001b[33m.\u001b[39mok\u001b[33m:\u001b[39mth\u001b[33m.\u001b[39mok\u001b[33m,\u001b[39mexact\u001b[33m:\u001b[39m\u001b[36mtrue\u001b[39m})\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 23 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'navigation.back'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'.tabbar'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'tab.plaza'\u001b[39m))\u001b[33m.\u001b[39mtoHaveAttribute(\u001b[32m'aria-selected'\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'true'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                                                                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 24 |\u001b[39m  \u001b[36mconst\u001b[39m post\u001b[33m=\u001b[39mdemo\u001b[33m.\u001b[39mcommunity\u001b[33m.\u001b[39mposts\u001b[33m.\u001b[39mfind(p\u001b[33m=>\u001b[39mp\u001b[33m.\u001b[39mauthorID\u001b[33m===\u001b[39mtarget)\u001b[33m!\u001b[39m\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'moment.author.'\u001b[39m\u001b[33m+\u001b[39mpost\u001b[33m.\u001b[39mid)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'profile.follow'\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(language\u001b[33m===\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m?\u001b[39men[\u001b[32m'profile.public.followed'\u001b[39m]\u001b[33m:\u001b[39mth[\u001b[32m'profile.public.followed'\u001b[39m])\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'profile.follow'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'profile.follow'\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(language\u001b[33m===\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m?\u001b[39men[\u001b[32m'moment.follow'\u001b[39m]\u001b[33m:\u001b[39mth[\u001b[32m'moment.follow'\u001b[39m])\u001b[33m;\u001b[39m\n \u001b[90m 25 |\u001b[39m  expect(\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39mdocument\u001b[33m.\u001b[39mdocumentElement\u001b[33m.\u001b[39mscrollWidth\u001b[33m<=\u001b[39minnerWidth))\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 26 |\u001b[39m })\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/profile-ui.spec.ts",
+                        "column": 148,
+                        "line": 23
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveAttribute\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('tab.plaza')\nExpected: \u001b[32m\"true\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveAttribute\" getByTestId('tab.plaza') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('tab.plaza')\u001b[22m\n\u001b[2m    14 × locator resolved to <button type=\"button\" id=\"tab.plaza\" aria-busy=\"false\" aria-label=\"Plaza\" aria-current=\"page\" data-testid=\"tab.plaza\" class=\"touch-button plain tab\">…</button>\u001b[22m\n\u001b[2m       - unexpected value \"null\"\u001b[22m\n\n\n  21 |  const after=await documentState(page);expect(after.community.follows.filter((f:any)=>f.userID===after.session.userID&&f.authorID===target)).toHaveLength(1);expect(after.community.follows.some((f:any)=>f.userID===target&&f.authorID===after.session.userID)).toBe(false);expect(after.roomChats).toEqual(before.roomChats);\n  22 |  await page.getByTestId('profile.chat').click();await expect(page.getByText(language==='en'?en['profile.chat.pending']:th['profile.chat.pending'],{exact:true})).toBeVisible();await page.getByRole('button',{name:language==='en'?en.ok:th.ok,exact:true}).click();\n> 23 |  await page.getByTestId('navigation.back').click();await expect(page.locator('.tabbar')).toBeVisible();await expect(page.getByTestId('tab.plaza')).toHaveAttribute('aria-selected','true');\n     |                                                                                                                                                    ^\n  24 |  const post=demo.community.posts.find(p=>p.authorID===target)!;await page.getByTestId('moment.author.'+post.id).click();await expect(page.getByTestId('profile.follow')).toHaveText(language==='en'?en['profile.public.followed']:th['profile.public.followed']);await page.getByTestId('profile.follow').click();await expect(page.getByTestId('profile.follow')).toHaveText(language==='en'?en['moment.follow']:th['moment.follow']);\n  25 |  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);\n  26 | });\n    at /Users/linqian/Documents/wemua/h5/tests/profile-ui.spec.ts:23:148"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T11:39:01.039Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/profile-ui-profile-320-en--2084c-ual-guard-and-source-return/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/profile-ui-profile-320-en--2084c-ual-guard-and-source-return/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/profile-ui.spec.ts",
+                    "column": 148,
+                    "line": 23
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "55de8dcc693e04704b96-db3311016fd5158097ef",
+          "file": "profile-ui.spec.ts",
+          "line": 14,
+          "column": 72
+        },
+        {
+          "title": "profile 320 th: local hero, actual one-way follow, mutual guard and source return",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 5770,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveAttribute\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('tab.plaza')\nExpected: \u001b[32m\"true\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveAttribute\" getByTestId('tab.plaza') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('tab.plaza')\u001b[22m\n\u001b[2m    14 × locator resolved to <button type=\"button\" id=\"tab.plaza\" aria-busy=\"false\" aria-current=\"page\" aria-label=\"ลานสนทนา\" data-testid=\"tab.plaza\" class=\"touch-button plain tab\">…</button>\u001b[22m\n\u001b[2m       - unexpected value \"null\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveAttribute\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('tab.plaza')\nExpected: \u001b[32m\"true\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveAttribute\" getByTestId('tab.plaza') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('tab.plaza')\u001b[22m\n\u001b[2m    14 × locator resolved to <button type=\"button\" id=\"tab.plaza\" aria-busy=\"false\" aria-current=\"page\" aria-label=\"ลานสนทนา\" data-testid=\"tab.plaza\" class=\"touch-button plain tab\">…</button>\u001b[22m\n\u001b[2m       - unexpected value \"null\"\u001b[22m\n\n    at /Users/linqian/Documents/wemua/h5/tests/profile-ui.spec.ts:23:148",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/profile-ui.spec.ts",
+                      "column": 148,
+                      "line": 23
+                    },
+                    "snippet": " \u001b[90m 21 |\u001b[39m  \u001b[36mconst\u001b[39m after\u001b[33m=\u001b[39m\u001b[36mawait\u001b[39m documentState(page)\u001b[33m;\u001b[39mexpect(after\u001b[33m.\u001b[39mcommunity\u001b[33m.\u001b[39mfollows\u001b[33m.\u001b[39mfilter((f\u001b[33m:\u001b[39many)\u001b[33m=>\u001b[39mf\u001b[33m.\u001b[39muserID\u001b[33m===\u001b[39mafter\u001b[33m.\u001b[39msession\u001b[33m.\u001b[39muserID\u001b[33m&&\u001b[39mf\u001b[33m.\u001b[39mauthorID\u001b[33m===\u001b[39mtarget))\u001b[33m.\u001b[39mtoHaveLength(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39mexpect(after\u001b[33m.\u001b[39mcommunity\u001b[33m.\u001b[39mfollows\u001b[33m.\u001b[39msome((f\u001b[33m:\u001b[39many)\u001b[33m=>\u001b[39mf\u001b[33m.\u001b[39muserID\u001b[33m===\u001b[39mtarget\u001b[33m&&\u001b[39mf\u001b[33m.\u001b[39mauthorID\u001b[33m===\u001b[39mafter\u001b[33m.\u001b[39msession\u001b[33m.\u001b[39muserID))\u001b[33m.\u001b[39mtoBe(\u001b[36mfalse\u001b[39m)\u001b[33m;\u001b[39mexpect(after\u001b[33m.\u001b[39mroomChats)\u001b[33m.\u001b[39mtoEqual(before\u001b[33m.\u001b[39mroomChats)\u001b[33m;\u001b[39m\n \u001b[90m 22 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'profile.chat'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByText(language\u001b[33m===\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m?\u001b[39men[\u001b[32m'profile.chat.pending'\u001b[39m]\u001b[33m:\u001b[39mth[\u001b[32m'profile.chat.pending'\u001b[39m]\u001b[33m,\u001b[39m{exact\u001b[33m:\u001b[39m\u001b[36mtrue\u001b[39m}))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m{name\u001b[33m:\u001b[39mlanguage\u001b[33m===\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m?\u001b[39men\u001b[33m.\u001b[39mok\u001b[33m:\u001b[39mth\u001b[33m.\u001b[39mok\u001b[33m,\u001b[39mexact\u001b[33m:\u001b[39m\u001b[36mtrue\u001b[39m})\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 23 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'navigation.back'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'.tabbar'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'tab.plaza'\u001b[39m))\u001b[33m.\u001b[39mtoHaveAttribute(\u001b[32m'aria-selected'\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'true'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                                                                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 24 |\u001b[39m  \u001b[36mconst\u001b[39m post\u001b[33m=\u001b[39mdemo\u001b[33m.\u001b[39mcommunity\u001b[33m.\u001b[39mposts\u001b[33m.\u001b[39mfind(p\u001b[33m=>\u001b[39mp\u001b[33m.\u001b[39mauthorID\u001b[33m===\u001b[39mtarget)\u001b[33m!\u001b[39m\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'moment.author.'\u001b[39m\u001b[33m+\u001b[39mpost\u001b[33m.\u001b[39mid)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'profile.follow'\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(language\u001b[33m===\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m?\u001b[39men[\u001b[32m'profile.public.followed'\u001b[39m]\u001b[33m:\u001b[39mth[\u001b[32m'profile.public.followed'\u001b[39m])\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'profile.follow'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'profile.follow'\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(language\u001b[33m===\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m?\u001b[39men[\u001b[32m'moment.follow'\u001b[39m]\u001b[33m:\u001b[39mth[\u001b[32m'moment.follow'\u001b[39m])\u001b[33m;\u001b[39m\n \u001b[90m 25 |\u001b[39m  expect(\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39mdocument\u001b[33m.\u001b[39mdocumentElement\u001b[33m.\u001b[39mscrollWidth\u001b[33m<=\u001b[39minnerWidth))\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 26 |\u001b[39m })\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/profile-ui.spec.ts",
+                        "column": 148,
+                        "line": 23
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveAttribute\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('tab.plaza')\nExpected: \u001b[32m\"true\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveAttribute\" getByTestId('tab.plaza') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('tab.plaza')\u001b[22m\n\u001b[2m    14 × locator resolved to <button type=\"button\" id=\"tab.plaza\" aria-busy=\"false\" aria-current=\"page\" aria-label=\"ลานสนทนา\" data-testid=\"tab.plaza\" class=\"touch-button plain tab\">…</button>\u001b[22m\n\u001b[2m       - unexpected value \"null\"\u001b[22m\n\n\n  21 |  const after=await documentState(page);expect(after.community.follows.filter((f:any)=>f.userID===after.session.userID&&f.authorID===target)).toHaveLength(1);expect(after.community.follows.some((f:any)=>f.userID===target&&f.authorID===after.session.userID)).toBe(false);expect(after.roomChats).toEqual(before.roomChats);\n  22 |  await page.getByTestId('profile.chat').click();await expect(page.getByText(language==='en'?en['profile.chat.pending']:th['profile.chat.pending'],{exact:true})).toBeVisible();await page.getByRole('button',{name:language==='en'?en.ok:th.ok,exact:true}).click();\n> 23 |  await page.getByTestId('navigation.back').click();await expect(page.locator('.tabbar')).toBeVisible();await expect(page.getByTestId('tab.plaza')).toHaveAttribute('aria-selected','true');\n     |                                                                                                                                                    ^\n  24 |  const post=demo.community.posts.find(p=>p.authorID===target)!;await page.getByTestId('moment.author.'+post.id).click();await expect(page.getByTestId('profile.follow')).toHaveText(language==='en'?en['profile.public.followed']:th['profile.public.followed']);await page.getByTestId('profile.follow').click();await expect(page.getByTestId('profile.follow')).toHaveText(language==='en'?en['moment.follow']:th['moment.follow']);\n  25 |  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);\n  26 | });\n    at /Users/linqian/Documents/wemua/h5/tests/profile-ui.spec.ts:23:148"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T11:39:09.233Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/profile-ui-profile-320-th--741a3-ual-guard-and-source-return/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/profile-ui-profile-320-th--741a3-ual-guard-and-source-return/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/profile-ui.spec.ts",
+                    "column": 148,
+                    "line": 23
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "55de8dcc693e04704b96-590ad9813c79d601ef1a",
+          "file": "profile-ui.spec.ts",
+          "line": 14,
+          "column": 72
+        },
+        {
+          "title": "profile 375 en: local hero, actual one-way follow, mutual guard and source return",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 5772,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveAttribute\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('tab.plaza')\nExpected: \u001b[32m\"true\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveAttribute\" getByTestId('tab.plaza') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('tab.plaza')\u001b[22m\n\u001b[2m    14 × locator resolved to <button type=\"button\" id=\"tab.plaza\" aria-busy=\"false\" aria-label=\"Plaza\" aria-current=\"page\" data-testid=\"tab.plaza\" class=\"touch-button plain tab\">…</button>\u001b[22m\n\u001b[2m       - unexpected value \"null\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveAttribute\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('tab.plaza')\nExpected: \u001b[32m\"true\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveAttribute\" getByTestId('tab.plaza') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('tab.plaza')\u001b[22m\n\u001b[2m    14 × locator resolved to <button type=\"button\" id=\"tab.plaza\" aria-busy=\"false\" aria-label=\"Plaza\" aria-current=\"page\" data-testid=\"tab.plaza\" class=\"touch-button plain tab\">…</button>\u001b[22m\n\u001b[2m       - unexpected value \"null\"\u001b[22m\n\n    at /Users/linqian/Documents/wemua/h5/tests/profile-ui.spec.ts:23:148",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/profile-ui.spec.ts",
+                      "column": 148,
+                      "line": 23
+                    },
+                    "snippet": " \u001b[90m 21 |\u001b[39m  \u001b[36mconst\u001b[39m after\u001b[33m=\u001b[39m\u001b[36mawait\u001b[39m documentState(page)\u001b[33m;\u001b[39mexpect(after\u001b[33m.\u001b[39mcommunity\u001b[33m.\u001b[39mfollows\u001b[33m.\u001b[39mfilter((f\u001b[33m:\u001b[39many)\u001b[33m=>\u001b[39mf\u001b[33m.\u001b[39muserID\u001b[33m===\u001b[39mafter\u001b[33m.\u001b[39msession\u001b[33m.\u001b[39muserID\u001b[33m&&\u001b[39mf\u001b[33m.\u001b[39mauthorID\u001b[33m===\u001b[39mtarget))\u001b[33m.\u001b[39mtoHaveLength(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39mexpect(after\u001b[33m.\u001b[39mcommunity\u001b[33m.\u001b[39mfollows\u001b[33m.\u001b[39msome((f\u001b[33m:\u001b[39many)\u001b[33m=>\u001b[39mf\u001b[33m.\u001b[39muserID\u001b[33m===\u001b[39mtarget\u001b[33m&&\u001b[39mf\u001b[33m.\u001b[39mauthorID\u001b[33m===\u001b[39mafter\u001b[33m.\u001b[39msession\u001b[33m.\u001b[39muserID))\u001b[33m.\u001b[39mtoBe(\u001b[36mfalse\u001b[39m)\u001b[33m;\u001b[39mexpect(after\u001b[33m.\u001b[39mroomChats)\u001b[33m.\u001b[39mtoEqual(before\u001b[33m.\u001b[39mroomChats)\u001b[33m;\u001b[39m\n \u001b[90m 22 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'profile.chat'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByText(language\u001b[33m===\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m?\u001b[39men[\u001b[32m'profile.chat.pending'\u001b[39m]\u001b[33m:\u001b[39mth[\u001b[32m'profile.chat.pending'\u001b[39m]\u001b[33m,\u001b[39m{exact\u001b[33m:\u001b[39m\u001b[36mtrue\u001b[39m}))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m{name\u001b[33m:\u001b[39mlanguage\u001b[33m===\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m?\u001b[39men\u001b[33m.\u001b[39mok\u001b[33m:\u001b[39mth\u001b[33m.\u001b[39mok\u001b[33m,\u001b[39mexact\u001b[33m:\u001b[39m\u001b[36mtrue\u001b[39m})\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 23 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'navigation.back'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'.tabbar'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'tab.plaza'\u001b[39m))\u001b[33m.\u001b[39mtoHaveAttribute(\u001b[32m'aria-selected'\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'true'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                                                                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 24 |\u001b[39m  \u001b[36mconst\u001b[39m post\u001b[33m=\u001b[39mdemo\u001b[33m.\u001b[39mcommunity\u001b[33m.\u001b[39mposts\u001b[33m.\u001b[39mfind(p\u001b[33m=>\u001b[39mp\u001b[33m.\u001b[39mauthorID\u001b[33m===\u001b[39mtarget)\u001b[33m!\u001b[39m\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'moment.author.'\u001b[39m\u001b[33m+\u001b[39mpost\u001b[33m.\u001b[39mid)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'profile.follow'\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(language\u001b[33m===\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m?\u001b[39men[\u001b[32m'profile.public.followed'\u001b[39m]\u001b[33m:\u001b[39mth[\u001b[32m'profile.public.followed'\u001b[39m])\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'profile.follow'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'profile.follow'\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(language\u001b[33m===\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m?\u001b[39men[\u001b[32m'moment.follow'\u001b[39m]\u001b[33m:\u001b[39mth[\u001b[32m'moment.follow'\u001b[39m])\u001b[33m;\u001b[39m\n \u001b[90m 25 |\u001b[39m  expect(\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39mdocument\u001b[33m.\u001b[39mdocumentElement\u001b[33m.\u001b[39mscrollWidth\u001b[33m<=\u001b[39minnerWidth))\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 26 |\u001b[39m })\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/profile-ui.spec.ts",
+                        "column": 148,
+                        "line": 23
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveAttribute\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('tab.plaza')\nExpected: \u001b[32m\"true\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveAttribute\" getByTestId('tab.plaza') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('tab.plaza')\u001b[22m\n\u001b[2m    14 × locator resolved to <button type=\"button\" id=\"tab.plaza\" aria-busy=\"false\" aria-label=\"Plaza\" aria-current=\"page\" data-testid=\"tab.plaza\" class=\"touch-button plain tab\">…</button>\u001b[22m\n\u001b[2m       - unexpected value \"null\"\u001b[22m\n\n\n  21 |  const after=await documentState(page);expect(after.community.follows.filter((f:any)=>f.userID===after.session.userID&&f.authorID===target)).toHaveLength(1);expect(after.community.follows.some((f:any)=>f.userID===target&&f.authorID===after.session.userID)).toBe(false);expect(after.roomChats).toEqual(before.roomChats);\n  22 |  await page.getByTestId('profile.chat').click();await expect(page.getByText(language==='en'?en['profile.chat.pending']:th['profile.chat.pending'],{exact:true})).toBeVisible();await page.getByRole('button',{name:language==='en'?en.ok:th.ok,exact:true}).click();\n> 23 |  await page.getByTestId('navigation.back').click();await expect(page.locator('.tabbar')).toBeVisible();await expect(page.getByTestId('tab.plaza')).toHaveAttribute('aria-selected','true');\n     |                                                                                                                                                    ^\n  24 |  const post=demo.community.posts.find(p=>p.authorID===target)!;await page.getByTestId('moment.author.'+post.id).click();await expect(page.getByTestId('profile.follow')).toHaveText(language==='en'?en['profile.public.followed']:th['profile.public.followed']);await page.getByTestId('profile.follow').click();await expect(page.getByTestId('profile.follow')).toHaveText(language==='en'?en['moment.follow']:th['moment.follow']);\n  25 |  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);\n  26 | });\n    at /Users/linqian/Documents/wemua/h5/tests/profile-ui.spec.ts:23:148"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T11:39:15.408Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/profile-ui-profile-375-en--2b3f6-ual-guard-and-source-return/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/profile-ui-profile-375-en--2b3f6-ual-guard-and-source-return/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/profile-ui.spec.ts",
+                    "column": 148,
+                    "line": 23
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "55de8dcc693e04704b96-b5fbff84a1aff77a80e0",
+          "file": "profile-ui.spec.ts",
+          "line": 14,
+          "column": 72
+        },
+        {
+          "title": "profile 375 th: local hero, actual one-way follow, mutual guard and source return",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 5792,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveAttribute\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('tab.plaza')\nExpected: \u001b[32m\"true\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveAttribute\" getByTestId('tab.plaza') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('tab.plaza')\u001b[22m\n\u001b[2m    14 × locator resolved to <button type=\"button\" id=\"tab.plaza\" aria-busy=\"false\" aria-current=\"page\" aria-label=\"ลานสนทนา\" data-testid=\"tab.plaza\" class=\"touch-button plain tab\">…</button>\u001b[22m\n\u001b[2m       - unexpected value \"null\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveAttribute\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('tab.plaza')\nExpected: \u001b[32m\"true\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveAttribute\" getByTestId('tab.plaza') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('tab.plaza')\u001b[22m\n\u001b[2m    14 × locator resolved to <button type=\"button\" id=\"tab.plaza\" aria-busy=\"false\" aria-current=\"page\" aria-label=\"ลานสนทนา\" data-testid=\"tab.plaza\" class=\"touch-button plain tab\">…</button>\u001b[22m\n\u001b[2m       - unexpected value \"null\"\u001b[22m\n\n    at /Users/linqian/Documents/wemua/h5/tests/profile-ui.spec.ts:23:148",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/profile-ui.spec.ts",
+                      "column": 148,
+                      "line": 23
+                    },
+                    "snippet": " \u001b[90m 21 |\u001b[39m  \u001b[36mconst\u001b[39m after\u001b[33m=\u001b[39m\u001b[36mawait\u001b[39m documentState(page)\u001b[33m;\u001b[39mexpect(after\u001b[33m.\u001b[39mcommunity\u001b[33m.\u001b[39mfollows\u001b[33m.\u001b[39mfilter((f\u001b[33m:\u001b[39many)\u001b[33m=>\u001b[39mf\u001b[33m.\u001b[39muserID\u001b[33m===\u001b[39mafter\u001b[33m.\u001b[39msession\u001b[33m.\u001b[39muserID\u001b[33m&&\u001b[39mf\u001b[33m.\u001b[39mauthorID\u001b[33m===\u001b[39mtarget))\u001b[33m.\u001b[39mtoHaveLength(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39mexpect(after\u001b[33m.\u001b[39mcommunity\u001b[33m.\u001b[39mfollows\u001b[33m.\u001b[39msome((f\u001b[33m:\u001b[39many)\u001b[33m=>\u001b[39mf\u001b[33m.\u001b[39muserID\u001b[33m===\u001b[39mtarget\u001b[33m&&\u001b[39mf\u001b[33m.\u001b[39mauthorID\u001b[33m===\u001b[39mafter\u001b[33m.\u001b[39msession\u001b[33m.\u001b[39muserID))\u001b[33m.\u001b[39mtoBe(\u001b[36mfalse\u001b[39m)\u001b[33m;\u001b[39mexpect(after\u001b[33m.\u001b[39mroomChats)\u001b[33m.\u001b[39mtoEqual(before\u001b[33m.\u001b[39mroomChats)\u001b[33m;\u001b[39m\n \u001b[90m 22 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'profile.chat'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByText(language\u001b[33m===\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m?\u001b[39men[\u001b[32m'profile.chat.pending'\u001b[39m]\u001b[33m:\u001b[39mth[\u001b[32m'profile.chat.pending'\u001b[39m]\u001b[33m,\u001b[39m{exact\u001b[33m:\u001b[39m\u001b[36mtrue\u001b[39m}))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m{name\u001b[33m:\u001b[39mlanguage\u001b[33m===\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m?\u001b[39men\u001b[33m.\u001b[39mok\u001b[33m:\u001b[39mth\u001b[33m.\u001b[39mok\u001b[33m,\u001b[39mexact\u001b[33m:\u001b[39m\u001b[36mtrue\u001b[39m})\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 23 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'navigation.back'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'.tabbar'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'tab.plaza'\u001b[39m))\u001b[33m.\u001b[39mtoHaveAttribute(\u001b[32m'aria-selected'\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'true'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                                                                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 24 |\u001b[39m  \u001b[36mconst\u001b[39m post\u001b[33m=\u001b[39mdemo\u001b[33m.\u001b[39mcommunity\u001b[33m.\u001b[39mposts\u001b[33m.\u001b[39mfind(p\u001b[33m=>\u001b[39mp\u001b[33m.\u001b[39mauthorID\u001b[33m===\u001b[39mtarget)\u001b[33m!\u001b[39m\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'moment.author.'\u001b[39m\u001b[33m+\u001b[39mpost\u001b[33m.\u001b[39mid)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'profile.follow'\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(language\u001b[33m===\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m?\u001b[39men[\u001b[32m'profile.public.followed'\u001b[39m]\u001b[33m:\u001b[39mth[\u001b[32m'profile.public.followed'\u001b[39m])\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'profile.follow'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'profile.follow'\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(language\u001b[33m===\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m?\u001b[39men[\u001b[32m'moment.follow'\u001b[39m]\u001b[33m:\u001b[39mth[\u001b[32m'moment.follow'\u001b[39m])\u001b[33m;\u001b[39m\n \u001b[90m 25 |\u001b[39m  expect(\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39mdocument\u001b[33m.\u001b[39mdocumentElement\u001b[33m.\u001b[39mscrollWidth\u001b[33m<=\u001b[39minnerWidth))\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 26 |\u001b[39m })\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/profile-ui.spec.ts",
+                        "column": 148,
+                        "line": 23
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveAttribute\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('tab.plaza')\nExpected: \u001b[32m\"true\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveAttribute\" getByTestId('tab.plaza') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('tab.plaza')\u001b[22m\n\u001b[2m    14 × locator resolved to <button type=\"button\" id=\"tab.plaza\" aria-busy=\"false\" aria-current=\"page\" aria-label=\"ลานสนทนา\" data-testid=\"tab.plaza\" class=\"touch-button plain tab\">…</button>\u001b[22m\n\u001b[2m       - unexpected value \"null\"\u001b[22m\n\n\n  21 |  const after=await documentState(page);expect(after.community.follows.filter((f:any)=>f.userID===after.session.userID&&f.authorID===target)).toHaveLength(1);expect(after.community.follows.some((f:any)=>f.userID===target&&f.authorID===after.session.userID)).toBe(false);expect(after.roomChats).toEqual(before.roomChats);\n  22 |  await page.getByTestId('profile.chat').click();await expect(page.getByText(language==='en'?en['profile.chat.pending']:th['profile.chat.pending'],{exact:true})).toBeVisible();await page.getByRole('button',{name:language==='en'?en.ok:th.ok,exact:true}).click();\n> 23 |  await page.getByTestId('navigation.back').click();await expect(page.locator('.tabbar')).toBeVisible();await expect(page.getByTestId('tab.plaza')).toHaveAttribute('aria-selected','true');\n     |                                                                                                                                                    ^\n  24 |  const post=demo.community.posts.find(p=>p.authorID===target)!;await page.getByTestId('moment.author.'+post.id).click();await expect(page.getByTestId('profile.follow')).toHaveText(language==='en'?en['profile.public.followed']:th['profile.public.followed']);await page.getByTestId('profile.follow').click();await expect(page.getByTestId('profile.follow')).toHaveText(language==='en'?en['moment.follow']:th['moment.follow']);\n  25 |  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);\n  26 | });\n    at /Users/linqian/Documents/wemua/h5/tests/profile-ui.spec.ts:23:148"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T11:39:21.577Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/profile-ui-profile-375-th--a78ed-ual-guard-and-source-return/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/profile-ui-profile-375-th--a78ed-ual-guard-and-source-return/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/profile-ui.spec.ts",
+                    "column": 148,
+                    "line": 23
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "55de8dcc693e04704b96-bb1842d2648ebb17644c",
+          "file": "profile-ui.spec.ts",
+          "line": 14,
+          "column": 72
+        },
+        {
+          "title": "profile 390 en: local hero, actual one-way follow, mutual guard and source return",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 5778,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveAttribute\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('tab.plaza')\nExpected: \u001b[32m\"true\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveAttribute\" getByTestId('tab.plaza') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('tab.plaza')\u001b[22m\n\u001b[2m    14 × locator resolved to <button type=\"button\" id=\"tab.plaza\" aria-busy=\"false\" aria-label=\"Plaza\" aria-current=\"page\" data-testid=\"tab.plaza\" class=\"touch-button plain tab\">…</button>\u001b[22m\n\u001b[2m       - unexpected value \"null\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveAttribute\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('tab.plaza')\nExpected: \u001b[32m\"true\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveAttribute\" getByTestId('tab.plaza') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('tab.plaza')\u001b[22m\n\u001b[2m    14 × locator resolved to <button type=\"button\" id=\"tab.plaza\" aria-busy=\"false\" aria-label=\"Plaza\" aria-current=\"page\" data-testid=\"tab.plaza\" class=\"touch-button plain tab\">…</button>\u001b[22m\n\u001b[2m       - unexpected value \"null\"\u001b[22m\n\n    at /Users/linqian/Documents/wemua/h5/tests/profile-ui.spec.ts:23:148",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/profile-ui.spec.ts",
+                      "column": 148,
+                      "line": 23
+                    },
+                    "snippet": " \u001b[90m 21 |\u001b[39m  \u001b[36mconst\u001b[39m after\u001b[33m=\u001b[39m\u001b[36mawait\u001b[39m documentState(page)\u001b[33m;\u001b[39mexpect(after\u001b[33m.\u001b[39mcommunity\u001b[33m.\u001b[39mfollows\u001b[33m.\u001b[39mfilter((f\u001b[33m:\u001b[39many)\u001b[33m=>\u001b[39mf\u001b[33m.\u001b[39muserID\u001b[33m===\u001b[39mafter\u001b[33m.\u001b[39msession\u001b[33m.\u001b[39muserID\u001b[33m&&\u001b[39mf\u001b[33m.\u001b[39mauthorID\u001b[33m===\u001b[39mtarget))\u001b[33m.\u001b[39mtoHaveLength(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39mexpect(after\u001b[33m.\u001b[39mcommunity\u001b[33m.\u001b[39mfollows\u001b[33m.\u001b[39msome((f\u001b[33m:\u001b[39many)\u001b[33m=>\u001b[39mf\u001b[33m.\u001b[39muserID\u001b[33m===\u001b[39mtarget\u001b[33m&&\u001b[39mf\u001b[33m.\u001b[39mauthorID\u001b[33m===\u001b[39mafter\u001b[33m.\u001b[39msession\u001b[33m.\u001b[39muserID))\u001b[33m.\u001b[39mtoBe(\u001b[36mfalse\u001b[39m)\u001b[33m;\u001b[39mexpect(after\u001b[33m.\u001b[39mroomChats)\u001b[33m.\u001b[39mtoEqual(before\u001b[33m.\u001b[39mroomChats)\u001b[33m;\u001b[39m\n \u001b[90m 22 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'profile.chat'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByText(language\u001b[33m===\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m?\u001b[39men[\u001b[32m'profile.chat.pending'\u001b[39m]\u001b[33m:\u001b[39mth[\u001b[32m'profile.chat.pending'\u001b[39m]\u001b[33m,\u001b[39m{exact\u001b[33m:\u001b[39m\u001b[36mtrue\u001b[39m}))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m{name\u001b[33m:\u001b[39mlanguage\u001b[33m===\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m?\u001b[39men\u001b[33m.\u001b[39mok\u001b[33m:\u001b[39mth\u001b[33m.\u001b[39mok\u001b[33m,\u001b[39mexact\u001b[33m:\u001b[39m\u001b[36mtrue\u001b[39m})\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 23 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'navigation.back'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'.tabbar'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'tab.plaza'\u001b[39m))\u001b[33m.\u001b[39mtoHaveAttribute(\u001b[32m'aria-selected'\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'true'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                                                                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 24 |\u001b[39m  \u001b[36mconst\u001b[39m post\u001b[33m=\u001b[39mdemo\u001b[33m.\u001b[39mcommunity\u001b[33m.\u001b[39mposts\u001b[33m.\u001b[39mfind(p\u001b[33m=>\u001b[39mp\u001b[33m.\u001b[39mauthorID\u001b[33m===\u001b[39mtarget)\u001b[33m!\u001b[39m\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'moment.author.'\u001b[39m\u001b[33m+\u001b[39mpost\u001b[33m.\u001b[39mid)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'profile.follow'\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(language\u001b[33m===\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m?\u001b[39men[\u001b[32m'profile.public.followed'\u001b[39m]\u001b[33m:\u001b[39mth[\u001b[32m'profile.public.followed'\u001b[39m])\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'profile.follow'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'profile.follow'\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(language\u001b[33m===\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m?\u001b[39men[\u001b[32m'moment.follow'\u001b[39m]\u001b[33m:\u001b[39mth[\u001b[32m'moment.follow'\u001b[39m])\u001b[33m;\u001b[39m\n \u001b[90m 25 |\u001b[39m  expect(\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39mdocument\u001b[33m.\u001b[39mdocumentElement\u001b[33m.\u001b[39mscrollWidth\u001b[33m<=\u001b[39minnerWidth))\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 26 |\u001b[39m })\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/profile-ui.spec.ts",
+                        "column": 148,
+                        "line": 23
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveAttribute\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('tab.plaza')\nExpected: \u001b[32m\"true\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveAttribute\" getByTestId('tab.plaza') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('tab.plaza')\u001b[22m\n\u001b[2m    14 × locator resolved to <button type=\"button\" id=\"tab.plaza\" aria-busy=\"false\" aria-label=\"Plaza\" aria-current=\"page\" data-testid=\"tab.plaza\" class=\"touch-button plain tab\">…</button>\u001b[22m\n\u001b[2m       - unexpected value \"null\"\u001b[22m\n\n\n  21 |  const after=await documentState(page);expect(after.community.follows.filter((f:any)=>f.userID===after.session.userID&&f.authorID===target)).toHaveLength(1);expect(after.community.follows.some((f:any)=>f.userID===target&&f.authorID===after.session.userID)).toBe(false);expect(after.roomChats).toEqual(before.roomChats);\n  22 |  await page.getByTestId('profile.chat').click();await expect(page.getByText(language==='en'?en['profile.chat.pending']:th['profile.chat.pending'],{exact:true})).toBeVisible();await page.getByRole('button',{name:language==='en'?en.ok:th.ok,exact:true}).click();\n> 23 |  await page.getByTestId('navigation.back').click();await expect(page.locator('.tabbar')).toBeVisible();await expect(page.getByTestId('tab.plaza')).toHaveAttribute('aria-selected','true');\n     |                                                                                                                                                    ^\n  24 |  const post=demo.community.posts.find(p=>p.authorID===target)!;await page.getByTestId('moment.author.'+post.id).click();await expect(page.getByTestId('profile.follow')).toHaveText(language==='en'?en['profile.public.followed']:th['profile.public.followed']);await page.getByTestId('profile.follow').click();await expect(page.getByTestId('profile.follow')).toHaveText(language==='en'?en['moment.follow']:th['moment.follow']);\n  25 |  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);\n  26 | });\n    at /Users/linqian/Documents/wemua/h5/tests/profile-ui.spec.ts:23:148"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T11:39:27.767Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/profile-ui-profile-390-en--d8706-ual-guard-and-source-return/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/profile-ui-profile-390-en--d8706-ual-guard-and-source-return/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/profile-ui.spec.ts",
+                    "column": 148,
+                    "line": 23
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "55de8dcc693e04704b96-4e808d6ac9a5e51c6b71",
+          "file": "profile-ui.spec.ts",
+          "line": 14,
+          "column": 72
+        },
+        {
+          "title": "profile 390 th: local hero, actual one-way follow, mutual guard and source return",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 6,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 5775,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveAttribute\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('tab.plaza')\nExpected: \u001b[32m\"true\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveAttribute\" getByTestId('tab.plaza') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('tab.plaza')\u001b[22m\n\u001b[2m    14 × locator resolved to <button type=\"button\" id=\"tab.plaza\" aria-busy=\"false\" aria-current=\"page\" aria-label=\"ลานสนทนา\" data-testid=\"tab.plaza\" class=\"touch-button plain tab\">…</button>\u001b[22m\n\u001b[2m       - unexpected value \"null\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveAttribute\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('tab.plaza')\nExpected: \u001b[32m\"true\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveAttribute\" getByTestId('tab.plaza') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('tab.plaza')\u001b[22m\n\u001b[2m    14 × locator resolved to <button type=\"button\" id=\"tab.plaza\" aria-busy=\"false\" aria-current=\"page\" aria-label=\"ลานสนทนา\" data-testid=\"tab.plaza\" class=\"touch-button plain tab\">…</button>\u001b[22m\n\u001b[2m       - unexpected value \"null\"\u001b[22m\n\n    at /Users/linqian/Documents/wemua/h5/tests/profile-ui.spec.ts:23:148",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/profile-ui.spec.ts",
+                      "column": 148,
+                      "line": 23
+                    },
+                    "snippet": " \u001b[90m 21 |\u001b[39m  \u001b[36mconst\u001b[39m after\u001b[33m=\u001b[39m\u001b[36mawait\u001b[39m documentState(page)\u001b[33m;\u001b[39mexpect(after\u001b[33m.\u001b[39mcommunity\u001b[33m.\u001b[39mfollows\u001b[33m.\u001b[39mfilter((f\u001b[33m:\u001b[39many)\u001b[33m=>\u001b[39mf\u001b[33m.\u001b[39muserID\u001b[33m===\u001b[39mafter\u001b[33m.\u001b[39msession\u001b[33m.\u001b[39muserID\u001b[33m&&\u001b[39mf\u001b[33m.\u001b[39mauthorID\u001b[33m===\u001b[39mtarget))\u001b[33m.\u001b[39mtoHaveLength(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39mexpect(after\u001b[33m.\u001b[39mcommunity\u001b[33m.\u001b[39mfollows\u001b[33m.\u001b[39msome((f\u001b[33m:\u001b[39many)\u001b[33m=>\u001b[39mf\u001b[33m.\u001b[39muserID\u001b[33m===\u001b[39mtarget\u001b[33m&&\u001b[39mf\u001b[33m.\u001b[39mauthorID\u001b[33m===\u001b[39mafter\u001b[33m.\u001b[39msession\u001b[33m.\u001b[39muserID))\u001b[33m.\u001b[39mtoBe(\u001b[36mfalse\u001b[39m)\u001b[33m;\u001b[39mexpect(after\u001b[33m.\u001b[39mroomChats)\u001b[33m.\u001b[39mtoEqual(before\u001b[33m.\u001b[39mroomChats)\u001b[33m;\u001b[39m\n \u001b[90m 22 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'profile.chat'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByText(language\u001b[33m===\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m?\u001b[39men[\u001b[32m'profile.chat.pending'\u001b[39m]\u001b[33m:\u001b[39mth[\u001b[32m'profile.chat.pending'\u001b[39m]\u001b[33m,\u001b[39m{exact\u001b[33m:\u001b[39m\u001b[36mtrue\u001b[39m}))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m{name\u001b[33m:\u001b[39mlanguage\u001b[33m===\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m?\u001b[39men\u001b[33m.\u001b[39mok\u001b[33m:\u001b[39mth\u001b[33m.\u001b[39mok\u001b[33m,\u001b[39mexact\u001b[33m:\u001b[39m\u001b[36mtrue\u001b[39m})\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 23 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'navigation.back'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'.tabbar'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'tab.plaza'\u001b[39m))\u001b[33m.\u001b[39mtoHaveAttribute(\u001b[32m'aria-selected'\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'true'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                                                                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 24 |\u001b[39m  \u001b[36mconst\u001b[39m post\u001b[33m=\u001b[39mdemo\u001b[33m.\u001b[39mcommunity\u001b[33m.\u001b[39mposts\u001b[33m.\u001b[39mfind(p\u001b[33m=>\u001b[39mp\u001b[33m.\u001b[39mauthorID\u001b[33m===\u001b[39mtarget)\u001b[33m!\u001b[39m\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'moment.author.'\u001b[39m\u001b[33m+\u001b[39mpost\u001b[33m.\u001b[39mid)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'profile.follow'\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(language\u001b[33m===\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m?\u001b[39men[\u001b[32m'profile.public.followed'\u001b[39m]\u001b[33m:\u001b[39mth[\u001b[32m'profile.public.followed'\u001b[39m])\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'profile.follow'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'profile.follow'\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(language\u001b[33m===\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m?\u001b[39men[\u001b[32m'moment.follow'\u001b[39m]\u001b[33m:\u001b[39mth[\u001b[32m'moment.follow'\u001b[39m])\u001b[33m;\u001b[39m\n \u001b[90m 25 |\u001b[39m  expect(\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39mdocument\u001b[33m.\u001b[39mdocumentElement\u001b[33m.\u001b[39mscrollWidth\u001b[33m<=\u001b[39minnerWidth))\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 26 |\u001b[39m })\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/profile-ui.spec.ts",
+                        "column": 148,
+                        "line": 23
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveAttribute\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('tab.plaza')\nExpected: \u001b[32m\"true\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveAttribute\" getByTestId('tab.plaza') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('tab.plaza')\u001b[22m\n\u001b[2m    14 × locator resolved to <button type=\"button\" id=\"tab.plaza\" aria-busy=\"false\" aria-current=\"page\" aria-label=\"ลานสนทนา\" data-testid=\"tab.plaza\" class=\"touch-button plain tab\">…</button>\u001b[22m\n\u001b[2m       - unexpected value \"null\"\u001b[22m\n\n\n  21 |  const after=await documentState(page);expect(after.community.follows.filter((f:any)=>f.userID===after.session.userID&&f.authorID===target)).toHaveLength(1);expect(after.community.follows.some((f:any)=>f.userID===target&&f.authorID===after.session.userID)).toBe(false);expect(after.roomChats).toEqual(before.roomChats);\n  22 |  await page.getByTestId('profile.chat').click();await expect(page.getByText(language==='en'?en['profile.chat.pending']:th['profile.chat.pending'],{exact:true})).toBeVisible();await page.getByRole('button',{name:language==='en'?en.ok:th.ok,exact:true}).click();\n> 23 |  await page.getByTestId('navigation.back').click();await expect(page.locator('.tabbar')).toBeVisible();await expect(page.getByTestId('tab.plaza')).toHaveAttribute('aria-selected','true');\n     |                                                                                                                                                    ^\n  24 |  const post=demo.community.posts.find(p=>p.authorID===target)!;await page.getByTestId('moment.author.'+post.id).click();await expect(page.getByTestId('profile.follow')).toHaveText(language==='en'?en['profile.public.followed']:th['profile.public.followed']);await page.getByTestId('profile.follow').click();await expect(page.getByTestId('profile.follow')).toHaveText(language==='en'?en['moment.follow']:th['moment.follow']);\n  25 |  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);\n  26 | });\n    at /Users/linqian/Documents/wemua/h5/tests/profile-ui.spec.ts:23:148"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T11:39:33.948Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/profile-ui-profile-390-th--db6c3-ual-guard-and-source-return/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/profile-ui-profile-390-th--db6c3-ual-guard-and-source-return/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/profile-ui.spec.ts",
+                    "column": 148,
+                    "line": 23
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "55de8dcc693e04704b96-d9ae462ad5df140204b2",
+          "file": "profile-ui.spec.ts",
+          "line": 14,
+          "column": 72
+        },
+        {
+          "title": "profile 430 en: local hero, actual one-way follow, mutual guard and source return",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 7,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 5833,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveAttribute\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('tab.plaza')\nExpected: \u001b[32m\"true\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveAttribute\" getByTestId('tab.plaza') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('tab.plaza')\u001b[22m\n\u001b[2m    14 × locator resolved to <button type=\"button\" id=\"tab.plaza\" aria-busy=\"false\" aria-label=\"Plaza\" aria-current=\"page\" data-testid=\"tab.plaza\" class=\"touch-button plain tab\">…</button>\u001b[22m\n\u001b[2m       - unexpected value \"null\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveAttribute\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('tab.plaza')\nExpected: \u001b[32m\"true\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveAttribute\" getByTestId('tab.plaza') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('tab.plaza')\u001b[22m\n\u001b[2m    14 × locator resolved to <button type=\"button\" id=\"tab.plaza\" aria-busy=\"false\" aria-label=\"Plaza\" aria-current=\"page\" data-testid=\"tab.plaza\" class=\"touch-button plain tab\">…</button>\u001b[22m\n\u001b[2m       - unexpected value \"null\"\u001b[22m\n\n    at /Users/linqian/Documents/wemua/h5/tests/profile-ui.spec.ts:23:148",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/profile-ui.spec.ts",
+                      "column": 148,
+                      "line": 23
+                    },
+                    "snippet": " \u001b[90m 21 |\u001b[39m  \u001b[36mconst\u001b[39m after\u001b[33m=\u001b[39m\u001b[36mawait\u001b[39m documentState(page)\u001b[33m;\u001b[39mexpect(after\u001b[33m.\u001b[39mcommunity\u001b[33m.\u001b[39mfollows\u001b[33m.\u001b[39mfilter((f\u001b[33m:\u001b[39many)\u001b[33m=>\u001b[39mf\u001b[33m.\u001b[39muserID\u001b[33m===\u001b[39mafter\u001b[33m.\u001b[39msession\u001b[33m.\u001b[39muserID\u001b[33m&&\u001b[39mf\u001b[33m.\u001b[39mauthorID\u001b[33m===\u001b[39mtarget))\u001b[33m.\u001b[39mtoHaveLength(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39mexpect(after\u001b[33m.\u001b[39mcommunity\u001b[33m.\u001b[39mfollows\u001b[33m.\u001b[39msome((f\u001b[33m:\u001b[39many)\u001b[33m=>\u001b[39mf\u001b[33m.\u001b[39muserID\u001b[33m===\u001b[39mtarget\u001b[33m&&\u001b[39mf\u001b[33m.\u001b[39mauthorID\u001b[33m===\u001b[39mafter\u001b[33m.\u001b[39msession\u001b[33m.\u001b[39muserID))\u001b[33m.\u001b[39mtoBe(\u001b[36mfalse\u001b[39m)\u001b[33m;\u001b[39mexpect(after\u001b[33m.\u001b[39mroomChats)\u001b[33m.\u001b[39mtoEqual(before\u001b[33m.\u001b[39mroomChats)\u001b[33m;\u001b[39m\n \u001b[90m 22 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'profile.chat'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByText(language\u001b[33m===\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m?\u001b[39men[\u001b[32m'profile.chat.pending'\u001b[39m]\u001b[33m:\u001b[39mth[\u001b[32m'profile.chat.pending'\u001b[39m]\u001b[33m,\u001b[39m{exact\u001b[33m:\u001b[39m\u001b[36mtrue\u001b[39m}))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m{name\u001b[33m:\u001b[39mlanguage\u001b[33m===\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m?\u001b[39men\u001b[33m.\u001b[39mok\u001b[33m:\u001b[39mth\u001b[33m.\u001b[39mok\u001b[33m,\u001b[39mexact\u001b[33m:\u001b[39m\u001b[36mtrue\u001b[39m})\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 23 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'navigation.back'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'.tabbar'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'tab.plaza'\u001b[39m))\u001b[33m.\u001b[39mtoHaveAttribute(\u001b[32m'aria-selected'\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'true'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                                                                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 24 |\u001b[39m  \u001b[36mconst\u001b[39m post\u001b[33m=\u001b[39mdemo\u001b[33m.\u001b[39mcommunity\u001b[33m.\u001b[39mposts\u001b[33m.\u001b[39mfind(p\u001b[33m=>\u001b[39mp\u001b[33m.\u001b[39mauthorID\u001b[33m===\u001b[39mtarget)\u001b[33m!\u001b[39m\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'moment.author.'\u001b[39m\u001b[33m+\u001b[39mpost\u001b[33m.\u001b[39mid)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'profile.follow'\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(language\u001b[33m===\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m?\u001b[39men[\u001b[32m'profile.public.followed'\u001b[39m]\u001b[33m:\u001b[39mth[\u001b[32m'profile.public.followed'\u001b[39m])\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'profile.follow'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'profile.follow'\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(language\u001b[33m===\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m?\u001b[39men[\u001b[32m'moment.follow'\u001b[39m]\u001b[33m:\u001b[39mth[\u001b[32m'moment.follow'\u001b[39m])\u001b[33m;\u001b[39m\n \u001b[90m 25 |\u001b[39m  expect(\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39mdocument\u001b[33m.\u001b[39mdocumentElement\u001b[33m.\u001b[39mscrollWidth\u001b[33m<=\u001b[39minnerWidth))\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 26 |\u001b[39m })\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/profile-ui.spec.ts",
+                        "column": 148,
+                        "line": 23
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveAttribute\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('tab.plaza')\nExpected: \u001b[32m\"true\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveAttribute\" getByTestId('tab.plaza') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('tab.plaza')\u001b[22m\n\u001b[2m    14 × locator resolved to <button type=\"button\" id=\"tab.plaza\" aria-busy=\"false\" aria-label=\"Plaza\" aria-current=\"page\" data-testid=\"tab.plaza\" class=\"touch-button plain tab\">…</button>\u001b[22m\n\u001b[2m       - unexpected value \"null\"\u001b[22m\n\n\n  21 |  const after=await documentState(page);expect(after.community.follows.filter((f:any)=>f.userID===after.session.userID&&f.authorID===target)).toHaveLength(1);expect(after.community.follows.some((f:any)=>f.userID===target&&f.authorID===after.session.userID)).toBe(false);expect(after.roomChats).toEqual(before.roomChats);\n  22 |  await page.getByTestId('profile.chat').click();await expect(page.getByText(language==='en'?en['profile.chat.pending']:th['profile.chat.pending'],{exact:true})).toBeVisible();await page.getByRole('button',{name:language==='en'?en.ok:th.ok,exact:true}).click();\n> 23 |  await page.getByTestId('navigation.back').click();await expect(page.locator('.tabbar')).toBeVisible();await expect(page.getByTestId('tab.plaza')).toHaveAttribute('aria-selected','true');\n     |                                                                                                                                                    ^\n  24 |  const post=demo.community.posts.find(p=>p.authorID===target)!;await page.getByTestId('moment.author.'+post.id).click();await expect(page.getByTestId('profile.follow')).toHaveText(language==='en'?en['profile.public.followed']:th['profile.public.followed']);await page.getByTestId('profile.follow').click();await expect(page.getByTestId('profile.follow')).toHaveText(language==='en'?en['moment.follow']:th['moment.follow']);\n  25 |  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);\n  26 | });\n    at /Users/linqian/Documents/wemua/h5/tests/profile-ui.spec.ts:23:148"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T11:39:40.167Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/profile-ui-profile-430-en--5aeb7-ual-guard-and-source-return/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/profile-ui-profile-430-en--5aeb7-ual-guard-and-source-return/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/profile-ui.spec.ts",
+                    "column": 148,
+                    "line": 23
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "55de8dcc693e04704b96-609e57d718622facb160",
+          "file": "profile-ui.spec.ts",
+          "line": 14,
+          "column": 72
+        },
+        {
+          "title": "profile 430 th: local hero, actual one-way follow, mutual guard and source return",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 8,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 5752,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveAttribute\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('tab.plaza')\nExpected: \u001b[32m\"true\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveAttribute\" getByTestId('tab.plaza') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('tab.plaza')\u001b[22m\n\u001b[2m    14 × locator resolved to <button type=\"button\" id=\"tab.plaza\" aria-busy=\"false\" aria-current=\"page\" aria-label=\"ลานสนทนา\" data-testid=\"tab.plaza\" class=\"touch-button plain tab\">…</button>\u001b[22m\n\u001b[2m       - unexpected value \"null\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveAttribute\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('tab.plaza')\nExpected: \u001b[32m\"true\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveAttribute\" getByTestId('tab.plaza') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('tab.plaza')\u001b[22m\n\u001b[2m    14 × locator resolved to <button type=\"button\" id=\"tab.plaza\" aria-busy=\"false\" aria-current=\"page\" aria-label=\"ลานสนทนา\" data-testid=\"tab.plaza\" class=\"touch-button plain tab\">…</button>\u001b[22m\n\u001b[2m       - unexpected value \"null\"\u001b[22m\n\n    at /Users/linqian/Documents/wemua/h5/tests/profile-ui.spec.ts:23:148",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/profile-ui.spec.ts",
+                      "column": 148,
+                      "line": 23
+                    },
+                    "snippet": " \u001b[90m 21 |\u001b[39m  \u001b[36mconst\u001b[39m after\u001b[33m=\u001b[39m\u001b[36mawait\u001b[39m documentState(page)\u001b[33m;\u001b[39mexpect(after\u001b[33m.\u001b[39mcommunity\u001b[33m.\u001b[39mfollows\u001b[33m.\u001b[39mfilter((f\u001b[33m:\u001b[39many)\u001b[33m=>\u001b[39mf\u001b[33m.\u001b[39muserID\u001b[33m===\u001b[39mafter\u001b[33m.\u001b[39msession\u001b[33m.\u001b[39muserID\u001b[33m&&\u001b[39mf\u001b[33m.\u001b[39mauthorID\u001b[33m===\u001b[39mtarget))\u001b[33m.\u001b[39mtoHaveLength(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39mexpect(after\u001b[33m.\u001b[39mcommunity\u001b[33m.\u001b[39mfollows\u001b[33m.\u001b[39msome((f\u001b[33m:\u001b[39many)\u001b[33m=>\u001b[39mf\u001b[33m.\u001b[39muserID\u001b[33m===\u001b[39mtarget\u001b[33m&&\u001b[39mf\u001b[33m.\u001b[39mauthorID\u001b[33m===\u001b[39mafter\u001b[33m.\u001b[39msession\u001b[33m.\u001b[39muserID))\u001b[33m.\u001b[39mtoBe(\u001b[36mfalse\u001b[39m)\u001b[33m;\u001b[39mexpect(after\u001b[33m.\u001b[39mroomChats)\u001b[33m.\u001b[39mtoEqual(before\u001b[33m.\u001b[39mroomChats)\u001b[33m;\u001b[39m\n \u001b[90m 22 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'profile.chat'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByText(language\u001b[33m===\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m?\u001b[39men[\u001b[32m'profile.chat.pending'\u001b[39m]\u001b[33m:\u001b[39mth[\u001b[32m'profile.chat.pending'\u001b[39m]\u001b[33m,\u001b[39m{exact\u001b[33m:\u001b[39m\u001b[36mtrue\u001b[39m}))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m{name\u001b[33m:\u001b[39mlanguage\u001b[33m===\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m?\u001b[39men\u001b[33m.\u001b[39mok\u001b[33m:\u001b[39mth\u001b[33m.\u001b[39mok\u001b[33m,\u001b[39mexact\u001b[33m:\u001b[39m\u001b[36mtrue\u001b[39m})\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 23 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'navigation.back'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'.tabbar'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'tab.plaza'\u001b[39m))\u001b[33m.\u001b[39mtoHaveAttribute(\u001b[32m'aria-selected'\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'true'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                                                                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 24 |\u001b[39m  \u001b[36mconst\u001b[39m post\u001b[33m=\u001b[39mdemo\u001b[33m.\u001b[39mcommunity\u001b[33m.\u001b[39mposts\u001b[33m.\u001b[39mfind(p\u001b[33m=>\u001b[39mp\u001b[33m.\u001b[39mauthorID\u001b[33m===\u001b[39mtarget)\u001b[33m!\u001b[39m\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'moment.author.'\u001b[39m\u001b[33m+\u001b[39mpost\u001b[33m.\u001b[39mid)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'profile.follow'\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(language\u001b[33m===\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m?\u001b[39men[\u001b[32m'profile.public.followed'\u001b[39m]\u001b[33m:\u001b[39mth[\u001b[32m'profile.public.followed'\u001b[39m])\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'profile.follow'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'profile.follow'\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(language\u001b[33m===\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m?\u001b[39men[\u001b[32m'moment.follow'\u001b[39m]\u001b[33m:\u001b[39mth[\u001b[32m'moment.follow'\u001b[39m])\u001b[33m;\u001b[39m\n \u001b[90m 25 |\u001b[39m  expect(\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39mdocument\u001b[33m.\u001b[39mdocumentElement\u001b[33m.\u001b[39mscrollWidth\u001b[33m<=\u001b[39minnerWidth))\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 26 |\u001b[39m })\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/profile-ui.spec.ts",
+                        "column": 148,
+                        "line": 23
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveAttribute\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('tab.plaza')\nExpected: \u001b[32m\"true\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveAttribute\" getByTestId('tab.plaza') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('tab.plaza')\u001b[22m\n\u001b[2m    14 × locator resolved to <button type=\"button\" id=\"tab.plaza\" aria-busy=\"false\" aria-current=\"page\" aria-label=\"ลานสนทนา\" data-testid=\"tab.plaza\" class=\"touch-button plain tab\">…</button>\u001b[22m\n\u001b[2m       - unexpected value \"null\"\u001b[22m\n\n\n  21 |  const after=await documentState(page);expect(after.community.follows.filter((f:any)=>f.userID===after.session.userID&&f.authorID===target)).toHaveLength(1);expect(after.community.follows.some((f:any)=>f.userID===target&&f.authorID===after.session.userID)).toBe(false);expect(after.roomChats).toEqual(before.roomChats);\n  22 |  await page.getByTestId('profile.chat').click();await expect(page.getByText(language==='en'?en['profile.chat.pending']:th['profile.chat.pending'],{exact:true})).toBeVisible();await page.getByRole('button',{name:language==='en'?en.ok:th.ok,exact:true}).click();\n> 23 |  await page.getByTestId('navigation.back').click();await expect(page.locator('.tabbar')).toBeVisible();await expect(page.getByTestId('tab.plaza')).toHaveAttribute('aria-selected','true');\n     |                                                                                                                                                    ^\n  24 |  const post=demo.community.posts.find(p=>p.authorID===target)!;await page.getByTestId('moment.author.'+post.id).click();await expect(page.getByTestId('profile.follow')).toHaveText(language==='en'?en['profile.public.followed']:th['profile.public.followed']);await page.getByTestId('profile.follow').click();await expect(page.getByTestId('profile.follow')).toHaveText(language==='en'?en['moment.follow']:th['moment.follow']);\n  25 |  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);\n  26 | });\n    at /Users/linqian/Documents/wemua/h5/tests/profile-ui.spec.ts:23:148"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T11:39:46.434Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/profile-ui-profile-430-th--2fcac-ual-guard-and-source-return/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/profile-ui-profile-430-th--2fcac-ual-guard-and-source-return/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/profile-ui.spec.ts",
+                    "column": 148,
+                    "line": 23
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "55de8dcc693e04704b96-e0df80d8fe3a32ed498b",
+          "file": "profile-ui.spec.ts",
+          "line": 14,
+          "column": 72
+        },
+        {
+          "title": "failed follow retains public state and retries once without duplicating the edge",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 9,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 366,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T11:39:52.588Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "55de8dcc693e04704b96-980ea4d68cd2ef319fd1",
+          "file": "profile-ui.spec.ts",
+          "line": 27,
+          "column": 1
+        },
+        {
+          "title": "actual account profile never borrows demo bio, interests or private weather; self controls are disabled",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 9,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 219,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T11:39:53.096Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "55de8dcc693e04704b96-d114c11da8239809b975",
+          "file": "profile-ui.spec.ts",
+          "line": 32,
+          "column": 1
+        },
+        {
+          "title": "blocked profile does not leak identity and can return to its source",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 9,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 264,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T11:39:53.320Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "55de8dcc693e04704b96-13f22983d1e9f27b7237",
+          "file": "profile-ui.spec.ts",
+          "line": 36,
+          "column": 1
+        },
+        {
+          "title": "Thai long actual nickname wraps inside the hero with every control reachable and no distorted image",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 9,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 275,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T11:39:53.588Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "55de8dcc693e04704b96-f0c61b83982772e5a48b",
+          "file": "profile-ui.spec.ts",
+          "line": 39,
+          "column": 1
+        },
+        {
+          "title": "profile report and block bind the real author and remove visible identity after saved block",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 9,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 379,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T11:39:53.867Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "55de8dcc693e04704b96-79f156066c47fa4482d3",
+          "file": "profile-ui.spec.ts",
+          "line": 43,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-11-13T11:38:59.752Z",
+    "duration": 54532.186,
+    "expected": 18,
+    "skipped": 0,
+    "unexpected": 8,
+    "flaky": 0
+  }
+}

@@ -1,0 +1,289 @@
+{
+  "date": "2026-11-02",
+  "scope": [
+    "L86",
+    "L14",
+    "L15",
+    "L83"
+  ],
+  "matrixCasesPassed": 24,
+  "devices": [
+    {
+      "name": "se",
+      "udid": "97431E12-0FF9-4ED5-8B31-C61085BBEC38",
+      "os": "17.5",
+      "logicalCanvas": [
+        375,
+        667
+      ],
+      "passedCases": [
+        "WemuaStoreTests.WemuaStoreTests testAccountIsolationAndStaleSession",
+        "WemuaStoreTests.WemuaStoreTests testBundledFontsAreActuallySelected",
+        "WemuaStoreTests.WemuaStoreTests testConsentSessionAndLanguageSurviveReopen",
+        "WemuaStoreTests.WemuaStoreTests testCredentialErrorsDoNotModifySession",
+        "WemuaStoreTests.WemuaStoreTests testSeedIsNotRecreatedAndCorruptionIsNotOverwritten",
+        "WemuaStoreTests.WemuaStoreTests testWriteFailureNeverPublishesSuccess",
+        "WemuaAuthUITests.WemuaAuthUITests test01CompleteAuthFlow",
+        "WemuaAuthUITests.WemuaAuthUITests test02NativeKeyboardCapture"
+      ],
+      "xcresult": "/tmp/wemua-p1-delivery-se/Tests.xcresult"
+    },
+    {
+      "name": "reference",
+      "udid": "803165C8-526B-4B58-9C15-368E79620C3C",
+      "os": "17.5",
+      "logicalCanvas": [
+        375,
+        812
+      ],
+      "passedCases": [
+        "WemuaStoreTests.WemuaStoreTests testAccountIsolationAndStaleSession",
+        "WemuaStoreTests.WemuaStoreTests testBundledFontsAreActuallySelected",
+        "WemuaStoreTests.WemuaStoreTests testConsentSessionAndLanguageSurviveReopen",
+        "WemuaStoreTests.WemuaStoreTests testCredentialErrorsDoNotModifySession",
+        "WemuaStoreTests.WemuaStoreTests testSeedIsNotRecreatedAndCorruptionIsNotOverwritten",
+        "WemuaStoreTests.WemuaStoreTests testWriteFailureNeverPublishesSuccess",
+        "WemuaAuthUITests.WemuaAuthUITests test01CompleteAuthFlow",
+        "WemuaAuthUITests.WemuaAuthUITests test02NativeKeyboardCapture"
+      ],
+      "xcresult": "/tmp/wemua-p1-delivery-reference/Tests.xcresult"
+    },
+    {
+      "name": "max",
+      "udid": "55DB7B41-4D50-49CF-8F1E-3ADC8266DB9A",
+      "os": "26.5",
+      "logicalCanvas": [
+        440,
+        956
+      ],
+      "passedCases": [
+        "WemuaStoreTests.WemuaStoreTests testAccountIsolationAndStaleSession",
+        "WemuaStoreTests.WemuaStoreTests testBundledFontsAreActuallySelected",
+        "WemuaStoreTests.WemuaStoreTests testConsentSessionAndLanguageSurviveReopen",
+        "WemuaStoreTests.WemuaStoreTests testCredentialErrorsDoNotModifySession",
+        "WemuaStoreTests.WemuaStoreTests testSeedIsNotRecreatedAndCorruptionIsNotOverwritten",
+        "WemuaStoreTests.WemuaStoreTests testWriteFailureNeverPublishesSuccess",
+        "WemuaAuthUITests.WemuaAuthUITests test01CompleteAuthFlow",
+        "WemuaAuthUITests.WemuaAuthUITests test02NativeKeyboardCapture"
+      ],
+      "xcresult": "/tmp/wemua-p1-delivery-max/Tests.xcresult"
+    }
+  ],
+  "build": {
+    "debug": "passed on all three devices",
+    "release": "passed generic iOS Simulator",
+    "releaseLog": "/tmp/wemua-p1-delivery-release.log",
+    "warnings": [
+      "AppIntents metadata extraction skipped because the app has no AppIntents.framework dependency"
+    ]
+  },
+  "visual": {
+    "status": "reviewed with documented differences",
+    "referenceArtboard": [
+      375,
+      812
+    ],
+    "nativeKeyboardEvidence": "se/15-native-keyboard.png",
+    "limitations": "See WEMUA_P1_AUTH_VERIFICATION.md; no pixel-perfect completion claim"
+  },
+  "sourceFileSHA256": {
+    "WemuanoneBed/WemuanoneBed/ViewController.swift": "c48823ab65801185777dd4bae5ff1a30014cd3d499aefb8c5b35d4f3aa37170c",
+    "WemuanoneBed/WemuanoneBed/AuthUI.swift": "897f6ec6481f94da3724f2c32b10a73d362e10cd7da07940fbd5eb903b83ff1d",
+    "WemuanoneBed/WemuanoneBed/WemuaStore.swift": "e172db7c180b9b96a4f8697995a2cc1f2e22612dc4628766cbb795785a1cd967",
+    "WemuanoneBed/WemuanoneBed/AuthControllers.swift": "8bd86ef54f0b7f8e48283bb12638fb0b0675674e4cf4c583d9e8d19f4befbc8c",
+    "WemuanoneBed/WemuanoneBed/AppDelegate.swift": "4644cd5b250830977f2c777d1c9af7ab07dc27a6550a683d6af3eea7c31e3574",
+    "WemuanoneBed/WemuanoneBed/SceneDelegate.swift": "4112210f1f84e7997432850cb127b320f931e8a26d7bdefeb0bbdacb34c95daf"
+  },
+  "screenshots": [
+    {
+      "file": "max/01-first-eula.png",
+      "sha256": "9784341034e85d1c163b3398bffa8ff1fc0690cf3de6843b5f4370c42f378394"
+    },
+    {
+      "file": "max/01a-close-stays-welcome.png",
+      "sha256": "db2faf12f1b894a621c4b93fc7f9b6bee909d33e8d835ae03ae2b08afa50e7e2"
+    },
+    {
+      "file": "max/02-cancel-stays-welcome.png",
+      "sha256": "db2faf12f1b894a621c4b93fc7f9b6bee909d33e8d835ae03ae2b08afa50e7e2"
+    },
+    {
+      "file": "max/03-agree-checkbox.png",
+      "sha256": "07279f08d3605a58dd8975c14257f8ecd5c6586c790dc6cb9b36dd003c3a2b6c"
+    },
+    {
+      "file": "max/04-thai-welcome.png",
+      "sha256": "9774843c45915be66ba523443f193a26b76e7ff412936480be09b6b3b8a5bf4c"
+    },
+    {
+      "file": "max/05-thai-privacy.png",
+      "sha256": "5041bee49df1f34398566ed69ef5d43daaee13430501b6590468e37f30e2f999"
+    },
+    {
+      "file": "max/06-login-default.png",
+      "sha256": "4382579fece7f5846ba0be539a4a9b2a246b86e736d13832465855672b08c480"
+    },
+    {
+      "file": "max/07-keyboard-input.png",
+      "sha256": "29ff3326320fe4697ed0a1e191e4f64030a79d6ffb490513c5400ef8b315e3e1"
+    },
+    {
+      "file": "max/08-account-missing.png",
+      "sha256": "894a14e69fba49e44bda7662bcb0bb1c67c0b1a68df21e365326e6d37a84d2cd"
+    },
+    {
+      "file": "max/09-incorrect-password.png",
+      "sha256": "14fd79492ee64cd10b6a91ec8216362a9d05408bde71f5fc62625ee6aee5eba6"
+    },
+    {
+      "file": "max/10-thai-login-error.png",
+      "sha256": "bf88cbb87a3f4a1df2ce5a2f905f165bbb721c0595e907d72c64278c8d9020f0"
+    },
+    {
+      "file": "max/11-login-success.png",
+      "sha256": "b3a3c940ae9cb313b01939a57ee30553d82b379cd20e536d8d0eecd099f02cfe"
+    },
+    {
+      "file": "max/12-session-restored-thai.png",
+      "sha256": "b3a3c940ae9cb313b01939a57ee30553d82b379cd20e536d8d0eecd099f02cfe"
+    },
+    {
+      "file": "max/13-logout-keeps-language.png",
+      "sha256": "abdf7abfb7e74cfece887ec81ba2924bfd13a79ab99fc0d2fa092e4d477e1302"
+    },
+    {
+      "file": "max/14-relogin-same-account.png",
+      "sha256": "b3a3c940ae9cb313b01939a57ee30553d82b379cd20e536d8d0eecd099f02cfe"
+    },
+    {
+      "file": "reference/01-first-eula.png",
+      "sha256": "8c774802124a33e08d93c593593a89d43c292d1c1731988e32b24c002c4dc839"
+    },
+    {
+      "file": "reference/01a-close-stays-welcome.png",
+      "sha256": "ebe22c71fe7d30a0cb469b8e070683e37ef575c564974afa84b121e9647f94d7"
+    },
+    {
+      "file": "reference/02-cancel-stays-welcome.png",
+      "sha256": "ebe22c71fe7d30a0cb469b8e070683e37ef575c564974afa84b121e9647f94d7"
+    },
+    {
+      "file": "reference/03-agree-checkbox.png",
+      "sha256": "ca650d6a3dad695257c2854fe134c83cd4b0764d356dea648eb2402e1de8c719"
+    },
+    {
+      "file": "reference/04-thai-welcome.png",
+      "sha256": "43439b2be4cc99612a8bf261faa6eb49cbac22dea5f07769c4ecc79623cff07b"
+    },
+    {
+      "file": "reference/05-thai-privacy.png",
+      "sha256": "1c78940a5bd39f69c77bbdc5120d58c20fa2a6a79a938770bdba747bde9fe79d"
+    },
+    {
+      "file": "reference/06-login-default.png",
+      "sha256": "c4d724ef6984d0157410643141fba345e00e66c3477859e272035ac47066b0da"
+    },
+    {
+      "file": "reference/07-keyboard-input.png",
+      "sha256": "860504a493b00f466efbceae71695199aaeff95583139f10684ac7ef100d0394"
+    },
+    {
+      "file": "reference/08-account-missing.png",
+      "sha256": "7eb6c83e54bc071874ccabbedda6152b83cc7360e90dca2545e7c6c51608ddc8"
+    },
+    {
+      "file": "reference/09-incorrect-password.png",
+      "sha256": "7efee82c51eebe860c17e352c6af2039d613b0581c007e6d29c051c40eb4486e"
+    },
+    {
+      "file": "reference/10-thai-login-error.png",
+      "sha256": "21369980f219cf1f9384ca5f93430290abf779baeb432e0eaefdd5f7bf8650ac"
+    },
+    {
+      "file": "reference/11-login-success.png",
+      "sha256": "41e086f73827bc12a27b5ded2e50a5d69386c55ffaed0320300d60fa6cc94516"
+    },
+    {
+      "file": "reference/12-session-restored-thai.png",
+      "sha256": "93e68164a90b1be322bacea3469ed02aa1f8fae9da227d2b1e57b2af2ac00644"
+    },
+    {
+      "file": "reference/13-logout-keeps-language.png",
+      "sha256": "9caf160252a255e493493d1844a0b7e45890d9cc6060857fe4ff0815b8eac34b"
+    },
+    {
+      "file": "reference/14-relogin-same-account.png",
+      "sha256": "41e086f73827bc12a27b5ded2e50a5d69386c55ffaed0320300d60fa6cc94516"
+    },
+    {
+      "file": "se/01-first-eula.png",
+      "sha256": "98866767a24ffc0a5f058ce03f3dceff373478e26e98d271bdbd906cb07e6399"
+    },
+    {
+      "file": "se/01a-close-stays-welcome.png",
+      "sha256": "e3c327ddb5ca55cf40ced9cee6d825016ef38b5109e62f7ac5a74465f1cb0248"
+    },
+    {
+      "file": "se/02-cancel-stays-welcome.png",
+      "sha256": "e3c327ddb5ca55cf40ced9cee6d825016ef38b5109e62f7ac5a74465f1cb0248"
+    },
+    {
+      "file": "se/03-agree-checkbox.png",
+      "sha256": "28ee7772637a3ca4d47cf0660c810ef6684f0ed05dbf3816c058608bc728325a"
+    },
+    {
+      "file": "se/04-thai-welcome.png",
+      "sha256": "1ba272f8a9a2dc5c694e0ab937c2579b96258bdbfcbb054f4f3939246cf135ff"
+    },
+    {
+      "file": "se/05-thai-privacy.png",
+      "sha256": "d778edc95e0ecf6a8c9eab3d13a5b9e40fbfeed9062b82141629b829779db265"
+    },
+    {
+      "file": "se/06-login-default.png",
+      "sha256": "a9e4e4d6864cb4105e5e2026d387721b1c5343d8e16668dd6666faa26f4edfe6"
+    },
+    {
+      "file": "se/07-keyboard-input.png",
+      "sha256": "7a1c434bab86e74e8d15e00880a532aed9f4c775796870af99dc7080a6b0ee6c"
+    },
+    {
+      "file": "se/08-account-missing.png",
+      "sha256": "450177462442ccee3e9c08e50a54ff4e31ae6934e2e2c8f7cd7ccce689b5b184"
+    },
+    {
+      "file": "se/09-incorrect-password.png",
+      "sha256": "0d12253de6097b2a5b9523eae10fa81dd746ee83d2833323c23e2ce8f5f34196"
+    },
+    {
+      "file": "se/10-thai-login-error.png",
+      "sha256": "8ee21fda70ed0bd6e4aa8557289ab6523a0d11609ef6f61999d8bd6cb9cc6b9f"
+    },
+    {
+      "file": "se/11-login-success.png",
+      "sha256": "968b75bea4ac478dcde9bd9f702daeec34239b083893f1633d94fbc46d9473e3"
+    },
+    {
+      "file": "se/12-session-restored-thai.png",
+      "sha256": "968b75bea4ac478dcde9bd9f702daeec34239b083893f1633d94fbc46d9473e3"
+    },
+    {
+      "file": "se/13-logout-keeps-language.png",
+      "sha256": "2f7eb093a6b5cd03b310ca5768e71531bb06a8fe41e74d3741a3311dcc549702"
+    },
+    {
+      "file": "se/14-relogin-same-account.png",
+      "sha256": "968b75bea4ac478dcde9bd9f702daeec34239b083893f1633d94fbc46d9473e3"
+    },
+    {
+      "file": "se/15-native-keyboard.png",
+      "sha256": "265a1b2c882cd7b9824b2ee54d559c3599c10cf51152d7ccef4d753b2a8323f7"
+    }
+  ],
+  "reproductionScript": {
+    "status": "passed",
+    "resultBundle": "/tmp/wemua-p1-repro-se/Tests.xcresult",
+    "cases": 8,
+    "capturesRealKeyboard": true
+  }
+}

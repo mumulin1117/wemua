@@ -1,0 +1,239 @@
+{
+  "coinCreditsByAccount": {
+    "4C35A53B-6D21-49B6-ACAF-659F58327D88": [
+      {
+        "coins": 500,
+        "createdAt": 816608551.392,
+        "id": "B9B882DF-B794-894B-CED8-713BEC4766DD",
+        "productID": "dgmsnsdctldxaiiv",
+        "transactionID": "Xcode:135"
+      },
+      {
+        "coins": 500,
+        "createdAt": 816608739.382,
+        "id": "00FBA464-604D-CB12-0556-BD79A00FF243",
+        "productID": "dgmsnsdctldxaiiv",
+        "transactionID": "Xcode:136"
+      },
+      {
+        "coins": 500,
+        "createdAt": 816608960.892,
+        "id": "BE028108-DD15-985E-DA0E-D91F3B9A3323",
+        "productID": "dgmsnsdctldxaiiv",
+        "transactionID": "Xcode:137"
+      }
+    ],
+    "8052516C-9D6D-453E-9646-91D417D17D9F": [
+      {
+        "coins": 500,
+        "createdAt": 816610422.5940001,
+        "id": "7DE0FD0D-76ED-6845-2D66-71B2DA544E18",
+        "productID": "dgmsnsdctldxaiiv",
+        "transactionID": "Xcode:138"
+      },
+      {
+        "coins": 500,
+        "createdAt": 816610833.2750001,
+        "id": "797F78AF-71B1-316E-4655-4EF525897490",
+        "productID": "dgmsnsdctldxaiiv",
+        "transactionID": "Xcode:139"
+      }
+    ]
+  },
+  "nativePurchaseClaims": {
+    "requests": {
+      "0b16eb63dbf41368940460371b78f685a50465dcbbbee88d813cd02b2fc15403": {
+        "ownerDigest": "ef01861afee346779f8bf44761f61fc4eb10bd6533cb7cb58dc74da73fc6c3b8",
+        "phase": "credited",
+        "productID": "dgmsnsdctldxaiiv",
+        "tokenDigest": "17a3334edbe704e7fe0e41e0f0c2566e7bf485e7f80021e187bb1cb6da682e66",
+        "transactionDigest": "00fba464604dcb120556bd79a00ff2439ee31e4ac537bb46652c1c20ed2c4af8"
+      },
+      "3c6934c8b191be017f30b5787e4950a266271256135a1bece56a64620d709221": {
+        "ownerDigest": "ef01861afee346779f8bf44761f61fc4eb10bd6533cb7cb58dc74da73fc6c3b8",
+        "phase": "claimed",
+        "productID": "dgmsnsdctldxaiiv",
+        "tokenDigest": "1f8ec6b715d767f159280f1882a3a630fbbd77f2e051d2371991f3e72654393a"
+      },
+      "6a848e8728706e67df65ffedceb598e2689c2cdf205511942267e4c85c9428d6": {
+        "ownerDigest": "1461f460a6a9ff75871c34de2847db161ddc8000e1e4cfb564edff94ac4d0426",
+        "phase": "cancelled",
+        "productID": "dgmsnsdctldxaiiv",
+        "tokenDigest": "2d2c433e5db68330ad98b6fae69571ebefebe4bddeb3975cb90d1343e2ac820f"
+      },
+      "62bfee3c18d9a8c1525bbe9d1b18705f8e78c5f156b5c55d2a518b103e209323": {
+        "ownerDigest": "1461f460a6a9ff75871c34de2847db161ddc8000e1e4cfb564edff94ac4d0426",
+        "phase": "cancelled",
+        "productID": "dgmsnsdctldxaiiv",
+        "tokenDigest": "b0e7e59dbd5799cd301f217d4cac177367c9adf7848f61ad3a9f862a91140b15"
+      },
+      "86331aed12035435bde243ba76aeaff8490fdd53b5e41fd927c079ebad2b71c9": {
+        "ownerDigest": "1461f460a6a9ff75871c34de2847db161ddc8000e1e4cfb564edff94ac4d0426",
+        "phase": "cancelled",
+        "productID": "dgmsnsdctldxaiiv",
+        "tokenDigest": "50b01bcbd71dfb7900e838274070d00022673bc78503d650951ca7c5fb228eb5"
+      },
+      "d4369bca5b01e80b5509b53a35d3452b8a7cdaddd7f68d9f0cf263804d5160b4": {
+        "ownerDigest": "1461f460a6a9ff75871c34de2847db161ddc8000e1e4cfb564edff94ac4d0426",
+        "phase": "credited",
+        "productID": "dgmsnsdctldxaiiv",
+        "tokenDigest": "189392e7235f699f0cbc56bc5b0500e7ae1ac791d080abefa810d724f2f15b1b",
+        "transactionDigest": "7de0fd0d76ed68452d6671b2da544e18a059b5e8187ffad4451450df4e159a2a"
+      },
+      "d95377f0726c4dc9169f2a6e6b05eb129d47d63b8c7c9f8e2c4f812a12c4d856": {
+        "ownerDigest": "ef01861afee346779f8bf44761f61fc4eb10bd6533cb7cb58dc74da73fc6c3b8",
+        "phase": "credited",
+        "productID": "dgmsnsdctldxaiiv",
+        "tokenDigest": "85e9a1dc8ea2286393831a1cc0a1d7dba781f06add73927be0c5bf7a9a2a819b",
+        "transactionDigest": "be028108dd15985eda0ed91f3b9a33238d4a33d2dc4748e9583f6e36e5aadda1"
+      },
+      "ead879a2a23d95eee2e1fcf96fafccbe2113dd627474b8d49bdc597cede0b0d3": {
+        "ownerDigest": "ef01861afee346779f8bf44761f61fc4eb10bd6533cb7cb58dc74da73fc6c3b8",
+        "phase": "credited",
+        "productID": "dgmsnsdctldxaiiv",
+        "tokenDigest": "cef033beb8ad4a34b83f2ed1a19b873978fb7a8b2a24253c348d28cf45b951f4",
+        "transactionDigest": "b9b882dfb794894bced8713bec4766ddb2202a7cd8dc5423717fffc1f011ceb9"
+      },
+      "ffc47e041b3e0066c2aac00e5aeb1ae15f08ac784489ffe2038aca172dc80893": {
+        "ownerDigest": "1461f460a6a9ff75871c34de2847db161ddc8000e1e4cfb564edff94ac4d0426",
+        "phase": "credited",
+        "productID": "dgmsnsdctldxaiiv",
+        "tokenDigest": "44a328ecbef6dd4d0b5b3e48ae85846906e071356a61d5c924937c2534a6c11d",
+        "transactionDigest": "797f78af71b1316e46554ef525897490e9b50ec3fe1494aba49150672fa59aa9"
+      }
+    },
+    "version": 1
+  },
+  "nativePurchaseProtection": {
+    "receipts": {
+      "00fba464604dcb120556bd79a00ff2439ee31e4ac537bb46652c1c20ed2c4af8": true,
+      "7de0fd0d76ed68452d6671b2da544e18a059b5e8187ffad4451450df4e159a2a": true,
+      "797f78af71b1316e46554ef525897490e9b50ec3fe1494aba49150672fa59aa9": true,
+      "b9b882dfb794894bced8713bec4766ddb2202a7cd8dc5423717fffc1f011ceb9": true,
+      "be028108dd15985eda0ed91f3b9a33238d4a33d2dc4748e9583f6e36e5aadda1": true
+    },
+    "retiredTokens": {},
+    "version": 1
+  },
+  "purchaseIntentsByAccount": {
+    "4C35A53B-6D21-49B6-ACAF-659F58327D88": {
+      "intents": [
+        {
+          "cancelledAt": 816608531.028,
+          "createdAt": 816608518.191,
+          "displayPrice": "$0.99",
+          "id": "BE3782E8-863A-4120-B4F6-42D934B06C05",
+          "productID": "dgmsnsdctldxaiiv"
+        },
+        {
+          "confirmedAt": 816608551.212,
+          "createdAt": 816608547.414,
+          "displayPrice": "$0.99",
+          "id": "A2F93392-5BBC-43BB-BEC4-3F93705A8D4E",
+          "productID": "dgmsnsdctldxaiiv"
+        },
+        {
+          "cancelledAt": 816608719.917,
+          "createdAt": 816608707.281,
+          "displayPrice": "$0.99",
+          "id": "69B0D065-8F2E-4E19-9A38-4191F034A954",
+          "productID": "dgmsnsdctldxaiiv"
+        },
+        {
+          "confirmedAt": 816608739.295,
+          "createdAt": 816608735.553,
+          "displayPrice": "$0.99",
+          "id": "233AED02-A20B-47CC-9665-458724AD6335",
+          "productID": "dgmsnsdctldxaiiv"
+        },
+        {
+          "cancelledAt": 816608941.546,
+          "createdAt": 816608928.902,
+          "displayPrice": "$0.99",
+          "id": "A2AD4F60-4E6C-47B9-8EF9-2A124AD5142E",
+          "productID": "dgmsnsdctldxaiiv"
+        },
+        {
+          "confirmedAt": 816608960.783,
+          "createdAt": 816608957.027,
+          "displayPrice": "$0.99",
+          "id": "905438DE-D4DE-4C3E-AEE3-0612FB2BA1B4",
+          "productID": "dgmsnsdctldxaiiv"
+        },
+        {
+          "cancelledAt": 816609014.907,
+          "createdAt": 816609011.179,
+          "displayPrice": "$0.99",
+          "id": "A8075A15-234C-44F9-A668-01C81D3BBA81",
+          "productID": "dgmsnsdctldxaiiv"
+        },
+        {
+          "confirmedAt": 816609619.994,
+          "createdAt": 816609616.14,
+          "displayPrice": "$0.99",
+          "id": "40AA1C22-B56A-47C0-839E-B7B7E0DA392F",
+          "productID": "dgmsnsdctldxaiiv"
+        }
+      ],
+      "version": 1
+    },
+    "8052516C-9D6D-453E-9646-91D417D17D9F": {
+      "intents": [
+        {
+          "confirmedAt": 816610108.052,
+          "createdAt": 816610104.34,
+          "displayPrice": "$0.99",
+          "id": "4597F2EE-149A-40BA-A440-B369A5D23C43",
+          "productID": "dgmsnsdctldxaiiv"
+        },
+        {
+          "confirmedAt": 816610369.456,
+          "createdAt": 816610365.661,
+          "displayPrice": "$0.99",
+          "id": "2E40F253-BB09-46E5-BFF7-E9FFAF6D3117",
+          "productID": "dgmsnsdctldxaiiv"
+        },
+        {
+          "confirmedAt": 816610418.441,
+          "createdAt": 816610414.674,
+          "displayPrice": "$0.99",
+          "id": "B8E7A1B5-44B3-47D9-8AC4-3A5A56B46602",
+          "productID": "dgmsnsdctldxaiiv"
+        },
+        {
+          "confirmedAt": 816610778.852,
+          "createdAt": 816610775.092,
+          "displayPrice": "$0.99",
+          "id": "C1AE9305-ED64-4849-9AA7-24F5B070E120",
+          "productID": "dgmsnsdctldxaiiv"
+        },
+        {
+          "confirmedAt": 816610829.064,
+          "createdAt": 816610825.32,
+          "displayPrice": "$0.99",
+          "id": "B95E8BFE-EEAD-4FCE-81A0-3D54C0560D9E",
+          "productID": "dgmsnsdctldxaiiv"
+        }
+      ],
+      "version": 1
+    }
+  },
+  "skySecretsByAccount": {
+    "4C35A53B-6D21-49B6-ACAF-659F58327D88": {
+      "baseCollection": {},
+      "draws": [],
+      "observedAt": 816610017.653,
+      "unseen": [],
+      "version": 1,
+      "zone": "Asia/Shanghai"
+    },
+    "8052516C-9D6D-453E-9646-91D417D17D9F": {
+      "baseCollection": {},
+      "draws": [],
+      "observedAt": 816610815.345,
+      "unseen": [],
+      "version": 1,
+      "zone": "Asia/Shanghai"
+    }
+  }
+}

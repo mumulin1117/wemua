@@ -1,0 +1,34 @@
+/* 沿用 L19 的 106×154 小窗和 54 点底部控件。 */
+.video-page{position:relative;width:100%;height:100%;overflow:hidden;color:rgba(255,255,255,1);--video-top:max(20px,var(--safe-top));--video-tile-top:calc(var(--video-top) + 88px);--video-footer:calc(max(12px,var(--safe-bottom)) + 15px);background:transparent}
+.video-toolbar{position:absolute;z-index:1;top:calc(var(--video-top) + 14px);left:max(13px,var(--safe-left));right:max(13px,var(--safe-right));display:flex;align-items:center;gap:9px;min-height:48px}
+.video-round{position:relative;flex:0 0 44px;width:44px;height:44px;border-radius:50%;background:transparent;padding:15px}
+.video-round::before{position:absolute;content:"";inset:3px;border-radius:50%;background:rgba(0,0,0,.4)}
+.video-round img{position:relative;width:14px;height:14px;object-fit:contain}
+.video-identity{min-width:0;flex:1;align-self:flex-start}
+.video-identity h1{font-size:18px;font-weight:700;line-height:22px;overflow-wrap:anywhere;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.video-identity p{color:#fff;font-size:12px;line-height:18px;margin-top:7px;overflow-wrap:anywhere}
+/* 双方头像按比例裁切。渐变只用于保证头像上的标题和控件可读。 */
+.video-scene{position:absolute;inset:0;overflow:hidden;background:#252337;pointer-events:none}
+/* 用原角色立绘取上半身。矩形底色填满透明像素，小窗只在容器外沿裁一次圆角。 */
+.video-portrait{display:block;width:100%;height:160%;object-fit:cover;object-position:center top;background-color:#302d40}
+/* 给右上角的小窗留出空间，窄屏上也能看清对方的脸。 */
+.video-scene .video-portrait{object-position:calc(50% - 24px) top}
+.video-portrait[data-character="sunny"]{background-color:#fecf4c}
+.video-portrait[data-character="rain"]{background-color:#2b91ff}
+.video-portrait[data-character="moon_dreamer"]{background-color:#a372ff}
+.video-portrait[data-character="cloud_friend"]{background-color:#fe7dcc}
+.video-scene::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(16,12,26,.76),rgba(16,12,26,.08) 36%,rgba(16,12,26,.08) 65%,rgba(16,12,26,.54))}
+.video-self{position:absolute;top:var(--video-tile-top);right:max(15px,var(--safe-right));width:106px;height:154px;border-radius:16px;overflow:hidden;background:#302d40}
+.video-self.camera-visible{background:transparent;overflow:visible}
+.video-tile-action{position:absolute;inset:auto 0 0;width:100%;min-height:44px;padding:5px;color:white;font-size:11px;line-height:15px;overflow-wrap:anywhere;background:linear-gradient(transparent,rgba(0,0,0,.72))}
+/* 原生预览占满小窗，切换镜头按钮放在小窗下方。 */
+.video-self.camera-visible .video-tile-action{top:calc(100% + 4px);bottom:auto;border-radius:12px;background:rgba(0,0,0,.55)}
+.video-controls{position:absolute;z-index:1;left:max(20px,var(--safe-left));right:max(20px,var(--safe-right));bottom:var(--video-footer);display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.video-controls>div{display:flex;flex-direction:column;align-items:center;gap:8px;flex:0 0 54px;min-width:54px}
+.video-controls>div>span{font-size:11px;line-height:16px;text-align:center;overflow-wrap:anywhere}
+.video-control{position:relative;width:54px;height:54px;flex:0 0 54px;padding:0;border-radius:50%;overflow:hidden}
+.video-control img{display:block;width:54px;height:54px;object-fit:contain}
+.video-slash{position:absolute;left:15px;right:15px;top:26px;height:2px;background:currentColor;transform:rotate(-45deg);box-shadow:0 0 1px #101017;pointer-events:none}
+.video-control:nth-child(1){color:#fff}.video-controls>div:nth-child(2) .video-slash{color:#070708}
+.video-page .touch-button:focus{outline:none}.video-page .touch-button:focus-visible{outline:2px solid #7756f6;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){.video-page .touch-button{transition:none}}

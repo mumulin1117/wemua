@@ -1,0 +1,932 @@
+{
+  "config": {
+    "argv": [
+      "/usr/local/bin/node",
+      "/Users/linqian/Documents/wemua/h5/node_modules/.bin/playwright",
+      "test",
+      "tests/moment-keyboard.spec.ts",
+      "--max-failures=1",
+      "--workers=1",
+      "--output=../docs/verification/h2-moment-keyboard/editing/current-gesture"
+    ],
+    "configFile": "/Users/linqian/Documents/wemua/h5/playwright.config.ts",
+    "rootDir": "/Users/linqian/Documents/wemua/h5/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 1,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/Users/linqian/Documents/wemua/docs/verification/h2-moment-keyboard/editing/current-gesture",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "/Users/linqian/Documents/wemua/h5/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/Users/linqian/Documents/wemua/docs/verification/h2-moment-keyboard/editing/current-gesture",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "",
+        "testDir": "/Users/linqian/Documents/wemua/h5/tests",
+        "snapshotDir": "/Users/linqian/Documents/wemua/h5/tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "browserName": "webkit",
+          "baseURL": "http://127.0.0.1:4173",
+          "trace": "retain-on-failure"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "test-results/results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.0",
+    "workers": 1,
+    "webServer": {
+      "command": "npm run preview",
+      "url": "http://127.0.0.1:4173",
+      "reuseExistingServer": false
+    }
+  },
+  "suites": [
+    {
+      "title": "moment-keyboard.spec.ts",
+      "file": "moment-keyboard.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "320 en text: safe detail chrome, keyboard, scroll and editing",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 5966,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('moment.reply')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('moment.reply') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('moment.reply')\u001b[22m\n\u001b[2m    14 × locator resolved to <input id=\"reply-input\" data-testid=\"moment.reply\" placeholder=\"Write something kind…\"/>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('moment.reply')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('moment.reply') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('moment.reply')\u001b[22m\n\u001b[2m    14 × locator resolved to <input id=\"reply-input\" data-testid=\"moment.reply\" placeholder=\"Write something kind…\"/>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n\n    at /Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts:74:29",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts",
+                      "column": 29,
+                      "line": 74
+                    },
+                    "snippet": " \u001b[90m 72 |\u001b[39m         \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mmove(x\u001b[33m,\u001b[39m y \u001b[33m-\u001b[39m \u001b[35m18\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 73 |\u001b[39m         \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mup()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 74 |\u001b[39m         \u001b[36mawait\u001b[39m expect(input)\u001b[33m.\u001b[39mtoBeFocused()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 75 |\u001b[39m         \u001b[36mfor\u001b[39m (\u001b[36mconst\u001b[39m event \u001b[36mof\u001b[39m [\u001b[32m\"pointercancel\"\u001b[39m\u001b[33m,\u001b[39m \u001b[32m\"lostpointercapture\"\u001b[39m]) {\n \u001b[90m 76 |\u001b[39m           \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mmove(x\u001b[33m,\u001b[39m y)\u001b[33m;\u001b[39m\n \u001b[90m 77 |\u001b[39m           \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mdown()\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts",
+                        "column": 29,
+                        "line": 74
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('moment.reply')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('moment.reply') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('moment.reply')\u001b[22m\n\u001b[2m    14 × locator resolved to <input id=\"reply-input\" data-testid=\"moment.reply\" placeholder=\"Write something kind…\"/>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n\n\n  72 |         await page.mouse.move(x, y - 18);\n  73 |         await page.mouse.up();\n> 74 |         await expect(input).toBeFocused();\n     |                             ^\n  75 |         for (const event of [\"pointercancel\", \"lostpointercapture\"]) {\n  76 |           await page.mouse.move(x, y);\n  77 |           await page.mouse.down();\n    at /Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts:74:29"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-11T16:55:45.143Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/docs/verification/h2-moment-keyboard/editing/current-gesture/moment-keyboard-320-en-tex-f22a5-keyboard-scroll-and-editing/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/docs/verification/h2-moment-keyboard/editing/current-gesture/moment-keyboard-320-en-tex-f22a5-keyboard-scroll-and-editing/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts",
+                    "column": 29,
+                    "line": 74
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "a0ab2a895e3b282d42b4-bd7c29d0f6a55dd7abef",
+          "file": "moment-keyboard.spec.ts",
+          "line": 8,
+          "column": 7
+        },
+        {
+          "title": "320 en photo: safe detail chrome, keyboard, scroll and editing",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "a0ab2a895e3b282d42b4-005027926a4c5d8ef1bf",
+          "file": "moment-keyboard.spec.ts",
+          "line": 8,
+          "column": 7
+        },
+        {
+          "title": "320 en poll: safe detail chrome, keyboard, scroll and editing",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "a0ab2a895e3b282d42b4-019a9c24a026d49697e7",
+          "file": "moment-keyboard.spec.ts",
+          "line": 8,
+          "column": 7
+        },
+        {
+          "title": "320 th text: safe detail chrome, keyboard, scroll and editing",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "a0ab2a895e3b282d42b4-5857179350bd8f2229db",
+          "file": "moment-keyboard.spec.ts",
+          "line": 8,
+          "column": 7
+        },
+        {
+          "title": "320 th photo: safe detail chrome, keyboard, scroll and editing",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "a0ab2a895e3b282d42b4-3c698094d0309e7a7931",
+          "file": "moment-keyboard.spec.ts",
+          "line": 8,
+          "column": 7
+        },
+        {
+          "title": "320 th poll: safe detail chrome, keyboard, scroll and editing",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "a0ab2a895e3b282d42b4-b57c091fbbf3b2c7b215",
+          "file": "moment-keyboard.spec.ts",
+          "line": 8,
+          "column": 7
+        },
+        {
+          "title": "375 en text: safe detail chrome, keyboard, scroll and editing",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "a0ab2a895e3b282d42b4-ef7693c1e0ba0410c380",
+          "file": "moment-keyboard.spec.ts",
+          "line": 8,
+          "column": 7
+        },
+        {
+          "title": "375 en photo: safe detail chrome, keyboard, scroll and editing",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "a0ab2a895e3b282d42b4-1a2cba14878b9cc820c6",
+          "file": "moment-keyboard.spec.ts",
+          "line": 8,
+          "column": 7
+        },
+        {
+          "title": "375 en poll: safe detail chrome, keyboard, scroll and editing",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "a0ab2a895e3b282d42b4-9e1f85cd891b4fd422f0",
+          "file": "moment-keyboard.spec.ts",
+          "line": 8,
+          "column": 7
+        },
+        {
+          "title": "375 th text: safe detail chrome, keyboard, scroll and editing",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "a0ab2a895e3b282d42b4-a160b3be58d8b3ce46df",
+          "file": "moment-keyboard.spec.ts",
+          "line": 8,
+          "column": 7
+        },
+        {
+          "title": "375 th photo: safe detail chrome, keyboard, scroll and editing",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "a0ab2a895e3b282d42b4-46488229142017804846",
+          "file": "moment-keyboard.spec.ts",
+          "line": 8,
+          "column": 7
+        },
+        {
+          "title": "375 th poll: safe detail chrome, keyboard, scroll and editing",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "a0ab2a895e3b282d42b4-0f7c117cc7d2d66ed16e",
+          "file": "moment-keyboard.spec.ts",
+          "line": 8,
+          "column": 7
+        },
+        {
+          "title": "390 en text: safe detail chrome, keyboard, scroll and editing",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "a0ab2a895e3b282d42b4-46605548f9d1a75cb304",
+          "file": "moment-keyboard.spec.ts",
+          "line": 8,
+          "column": 7
+        },
+        {
+          "title": "390 en photo: safe detail chrome, keyboard, scroll and editing",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "a0ab2a895e3b282d42b4-eab36e3a7f3a5a7efac2",
+          "file": "moment-keyboard.spec.ts",
+          "line": 8,
+          "column": 7
+        },
+        {
+          "title": "390 en poll: safe detail chrome, keyboard, scroll and editing",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "a0ab2a895e3b282d42b4-310a0ac3dcc1e029502f",
+          "file": "moment-keyboard.spec.ts",
+          "line": 8,
+          "column": 7
+        },
+        {
+          "title": "390 th text: safe detail chrome, keyboard, scroll and editing",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "a0ab2a895e3b282d42b4-e48a6b3f7e0dd2fa595e",
+          "file": "moment-keyboard.spec.ts",
+          "line": 8,
+          "column": 7
+        },
+        {
+          "title": "390 th photo: safe detail chrome, keyboard, scroll and editing",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "a0ab2a895e3b282d42b4-51fbd126e36d4560c31a",
+          "file": "moment-keyboard.spec.ts",
+          "line": 8,
+          "column": 7
+        },
+        {
+          "title": "390 th poll: safe detail chrome, keyboard, scroll and editing",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "a0ab2a895e3b282d42b4-126a875e59075c0e19f8",
+          "file": "moment-keyboard.spec.ts",
+          "line": 8,
+          "column": 7
+        },
+        {
+          "title": "430 en text: safe detail chrome, keyboard, scroll and editing",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "a0ab2a895e3b282d42b4-2f6beede8bfa6376fba1",
+          "file": "moment-keyboard.spec.ts",
+          "line": 8,
+          "column": 7
+        },
+        {
+          "title": "430 en photo: safe detail chrome, keyboard, scroll and editing",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "a0ab2a895e3b282d42b4-70085ce6cba953f59366",
+          "file": "moment-keyboard.spec.ts",
+          "line": 8,
+          "column": 7
+        },
+        {
+          "title": "430 en poll: safe detail chrome, keyboard, scroll and editing",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "a0ab2a895e3b282d42b4-56e2019db70a03a756a4",
+          "file": "moment-keyboard.spec.ts",
+          "line": 8,
+          "column": 7
+        },
+        {
+          "title": "430 th text: safe detail chrome, keyboard, scroll and editing",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "a0ab2a895e3b282d42b4-990f3bd147d0161a99a3",
+          "file": "moment-keyboard.spec.ts",
+          "line": 8,
+          "column": 7
+        },
+        {
+          "title": "430 th photo: safe detail chrome, keyboard, scroll and editing",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "a0ab2a895e3b282d42b4-988deaa4702455453ab1",
+          "file": "moment-keyboard.spec.ts",
+          "line": 8,
+          "column": 7
+        },
+        {
+          "title": "430 th poll: safe detail chrome, keyboard, scroll and editing",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "a0ab2a895e3b282d42b4-fd582043a4afd4c3f99e",
+          "file": "moment-keyboard.spec.ts",
+          "line": 8,
+          "column": 7
+        },
+        {
+          "title": "en: send after a pending draft failure saves once and clears stale failure feedback",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "a0ab2a895e3b282d42b4-01e3195e4a5aa5bbada0",
+          "file": "moment-keyboard.spec.ts",
+          "line": 107,
+          "column": 3
+        },
+        {
+          "title": "en: uncertain draft exposes reconciliation without replaying a possibly saved write",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "a0ab2a895e3b282d42b4-cda89977b739746b586f",
+          "file": "moment-keyboard.spec.ts",
+          "line": 132,
+          "column": 3
+        },
+        {
+          "title": "en: navigation cancel feedback keeps editor and retry reachable",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "a0ab2a895e3b282d42b4-66a12c1b77b099cf1402",
+          "file": "moment-keyboard.spec.ts",
+          "line": 162,
+          "column": 3
+        },
+        {
+          "title": "en: failed draft blocks leaving, retains input and retries before returning",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "a0ab2a895e3b282d42b4-b682321e325f857c5049",
+          "file": "moment-keyboard.spec.ts",
+          "line": 195,
+          "column": 3
+        },
+        {
+          "title": "en: latest reply draft survives leaving while an earlier write is pending",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "a0ab2a895e3b282d42b4-29d306c5f07e1da0d8b7",
+          "file": "moment-keyboard.spec.ts",
+          "line": 226,
+          "column": 3
+        },
+        {
+          "title": "en: leaving a detail cleans up a pending blank gesture before another input opens",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "a0ab2a895e3b282d42b4-f79a91f8dbf1a6a070e0",
+          "file": "moment-keyboard.spec.ts",
+          "line": 260,
+          "column": 3
+        },
+        {
+          "title": "th: send after a pending draft failure saves once and clears stale failure feedback",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "a0ab2a895e3b282d42b4-b2a6a6d86e09c9dde86b",
+          "file": "moment-keyboard.spec.ts",
+          "line": 107,
+          "column": 3
+        },
+        {
+          "title": "th: uncertain draft exposes reconciliation without replaying a possibly saved write",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "a0ab2a895e3b282d42b4-4ac314d983eb3b5ae60b",
+          "file": "moment-keyboard.spec.ts",
+          "line": 132,
+          "column": 3
+        },
+        {
+          "title": "th: navigation cancel feedback keeps editor and retry reachable",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "a0ab2a895e3b282d42b4-722d1b910c2acc868dc2",
+          "file": "moment-keyboard.spec.ts",
+          "line": 162,
+          "column": 3
+        },
+        {
+          "title": "th: failed draft blocks leaving, retains input and retries before returning",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "a0ab2a895e3b282d42b4-c1c7f25d6f84b94899d2",
+          "file": "moment-keyboard.spec.ts",
+          "line": 195,
+          "column": 3
+        },
+        {
+          "title": "th: latest reply draft survives leaving while an earlier write is pending",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "a0ab2a895e3b282d42b4-7d9e945c5d8c01db25cf",
+          "file": "moment-keyboard.spec.ts",
+          "line": 226,
+          "column": 3
+        },
+        {
+          "title": "th: leaving a detail cleans up a pending blank gesture before another input opens",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "a0ab2a895e3b282d42b4-adb901a76b7832d516b1",
+          "file": "moment-keyboard.spec.ts",
+          "line": 260,
+          "column": 3
+        },
+        {
+          "title": "en: failed reply keeps input and error controls within the safe viewport; retry saves once",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "a0ab2a895e3b282d42b4-f5817ad8c74d77e8e013",
+          "file": "moment-keyboard.spec.ts",
+          "line": 282,
+          "column": 37
+        },
+        {
+          "title": "th: failed reply keeps input and error controls within the safe viewport; retry saves once",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "a0ab2a895e3b282d42b4-f6e3366b0f402ca386a5",
+          "file": "moment-keyboard.spec.ts",
+          "line": 282,
+          "column": 37
+        }
+      ]
+    }
+  ],
+  "errors": [
+    {
+      "message": "\u001b[31mTesting stopped early after 1 maximum allowed failures.\u001b[39m"
+    }
+  ],
+  "stats": {
+    "startTime": "2026-11-11T16:55:44.050Z",
+    "duration": 7383.207,
+    "expected": 0,
+    "skipped": 37,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}

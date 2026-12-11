@@ -1,0 +1,51 @@
+{
+  "devicesAndConfigurations": [
+    {
+      "device": {
+        "architecture": "arm64",
+        "deviceId": "7FFCBDD9-1E75-4A91-AE0A-DEACAEA72D6F",
+        "deviceName": "Wemua H5 Cleanup QA SE",
+        "modelName": "iPhone SE (3rd generation)",
+        "osBuildNumber": "21F79",
+        "osVersion": "17.5",
+        "platform": "iOS Simulator"
+      },
+      "expectedFailures": 0,
+      "failedTests": 1,
+      "passedTests": 113,
+      "skippedTests": 0,
+      "testPlanConfiguration": {
+        "configurationId": "1",
+        "configurationName": "Test Scheme Action"
+      }
+    }
+  ],
+  "environmentDescription": "WemuaAuthQA \u00b7 Built with macOS 26.5.1",
+  "expectedFailures": 0,
+  "failedTests": 1,
+  "finishTime": 1794568319.925,
+  "passedTests": 113,
+  "result": "Failed",
+  "skippedTests": 0,
+  "startTime": 1794568189.419,
+  "statistics": [],
+  "testFailures": [
+    {
+      "failureText": "failed: caught error: \"Error Domain=WKErrorDomain Code=4 \"A JavaScript exception occurred\" UserInfo={WKJavaScriptExceptionLineNumber=0, WKJavaScriptExceptionMessage=Error: h5.invalidRequest, WKJavaScriptExceptionColumnNumber=0, NSLocalizedDescription=A JavaScript exception occurred}\"",
+      "targetName": "WemuaStoreTests",
+      "testIdentifier": 27,
+      "testIdentifierString": "WemuaStoreTests/testConnectionsActualVueRuntimeUsesUniqueBridgeProtectedRelationsAndPrivateProjection()",
+      "testIdentifierURL": "test://com.apple.xcode/WemuanoneBed/WemuaStoreTests/WemuaStoreTests/testConnectionsActualVueRuntimeUsesUniqueBridgeProtectedRelationsAndPrivateProjection",
+      "testName": "testConnectionsActualVueRuntimeUsesUniqueBridgeProtectedRelationsAndPrivateProjection()"
+    }
+  ],
+  "title": "Test - WemuaAuthQA",
+  "topInsights": [
+    {
+      "category": "Longest Test Runs",
+      "impact": "62% of duration",
+      "text": "1 longest test run with outlier durations exceeding 17.27s (three standard deviations)"
+    }
+  ],
+  "totalTestCount": 114
+}

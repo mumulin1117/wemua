@@ -1,0 +1,30 @@
+{
+  "at": "2026-11-13T05:41:32.806314+00:00",
+  "devices": [
+    {
+      "device": "se",
+      "udid": "7FFCBDD9-1E75-4A91-AE0A-DEACAEA72D6F",
+      "priorRealAuthorizationRaw": 0,
+      "setup": "specific App location grant and explicit QA simulated coordinate",
+      "coordinate": {
+        "latitude": 37.3349,
+        "longitude": -122.009
+      },
+      "physicalGPS": false,
+      "permissionUIValidated": false
+    },
+    {
+      "device": "max",
+      "udid": "6238E15B-1AA1-4A31-8981-C743DD1F2791",
+      "priorRealAuthorizationRaw": 0,
+      "setup": "specific App location grant and explicit QA simulated coordinate",
+      "coordinate": {
+        "latitude": 37.3349,
+        "longitude": -122.009
+      },
+      "physicalGPS": false,
+      "permissionUIValidated": false
+    }
+  ],
+  "mustRestore": "reset this App location permission to previous notDetermined and clear explicit simulation after selected tests"
+}

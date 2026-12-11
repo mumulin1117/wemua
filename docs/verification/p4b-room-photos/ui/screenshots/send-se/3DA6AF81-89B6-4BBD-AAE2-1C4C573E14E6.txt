@@ -1,0 +1,6 @@
+Query chain:
+ →Find: Target Application 'com.lisBuatoia.WemuanoneBed'
+  ↪︎Find: Descendants matching type WebView
+    ↪︎Find: First Match
+      ↪︎Find: Descendants matching type Button
+        ↪︎Find: Elements matching predicate '"Close" IN identifiers'

@@ -1,0 +1,90 @@
+[
+  {
+    "device": "se",
+    "step": "off",
+    "test": "test00BDisableSystemReduceMotionForExpressionPlayback",
+    "bundle": "/tmp/wemua-p4c-final-ui-se-off.xcresult",
+    "log": "/tmp/wemua-p4c-final-ui-se-off.log",
+    "status": "passed",
+    "started": 1794535231.688353,
+    "exitCode": 0,
+    "finished": 1794535246.7102442
+  },
+  {
+    "device": "se",
+    "step": "normal",
+    "test": "test28ExpressionReadOnlyNormalMotionReplayEndsAndReturns",
+    "bundle": "/tmp/wemua-p4c-final-ui-se-normal.xcresult",
+    "log": "/tmp/wemua-p4c-final-ui-se-normal.log",
+    "status": "passed",
+    "started": 1794535246.7106738,
+    "exitCode": 0,
+    "finished": 1794535317.4873888
+  },
+  {
+    "device": "se",
+    "step": "on",
+    "test": "test00AEnableSystemReduceMotion",
+    "bundle": "/tmp/wemua-p4c-final-ui-se-on.xcresult",
+    "log": "/tmp/wemua-p4c-final-ui-se-on.log",
+    "status": "passed",
+    "started": 1794535317.488883,
+    "exitCode": 0,
+    "finished": 1794535332.03305
+  },
+  {
+    "device": "se",
+    "step": "reduced",
+    "test": "test29ExpressionReadOnlyReducedReplayAndSafeReturn",
+    "bundle": "/tmp/wemua-p4c-final-ui-se-reduced.xcresult",
+    "log": "/tmp/wemua-p4c-final-ui-se-reduced.log",
+    "status": "passed",
+    "started": 1794535332.034566,
+    "exitCode": 0,
+    "finished": 1794535396.182059
+  },
+  {
+    "device": "max",
+    "step": "off",
+    "test": "test00BDisableSystemReduceMotionForExpressionPlayback",
+    "bundle": "/tmp/wemua-p4c-final-ui-max-off.xcresult",
+    "log": "/tmp/wemua-p4c-final-ui-max-off.log",
+    "status": "passed",
+    "started": 1794535396.182581,
+    "exitCode": 0,
+    "finished": 1794535414.6665401
+  },
+  {
+    "device": "max",
+    "step": "normal",
+    "test": "test28ExpressionReadOnlyNormalMotionReplayEndsAndReturns",
+    "bundle": "/tmp/wemua-p4c-final-ui-max-normal.xcresult",
+    "log": "/tmp/wemua-p4c-final-ui-max-normal.log",
+    "status": "passed",
+    "started": 1794535414.6681569,
+    "exitCode": 0,
+    "finished": 1794535484.645292
+  },
+  {
+    "device": "max",
+    "step": "on",
+    "test": "test00AEnableSystemReduceMotion",
+    "bundle": "/tmp/wemua-p4c-final-ui-max-on.xcresult",
+    "log": "/tmp/wemua-p4c-final-ui-max-on.log",
+    "status": "passed",
+    "started": 1794535484.645837,
+    "exitCode": 0,
+    "finished": 1794535503.714432
+  },
+  {
+    "device": "max",
+    "step": "reduced",
+    "test": "test29ExpressionReadOnlyReducedReplayAndSafeReturn",
+    "bundle": "/tmp/wemua-p4c-final-ui-max-reduced.xcresult",
+    "log": "/tmp/wemua-p4c-final-ui-max-reduced.log",
+    "status": "passed",
+    "started": 1794535503.715916,
+    "exitCode": 0,
+    "finished": 1794535567.6206
+  }
+]

@@ -1,0 +1,97 @@
+{
+  "date": "2026-11-03",
+  "inspection": "Lanhu originals, fallback layer CSS and independent PNG/SVG slices; full DDS Schema authorization unavailable",
+  "designBasis": {
+    "logicalWidth": 375,
+    "originalPixelWidth": 750,
+    "catalogThumbnailWidth": 187.5,
+    "uikit": "375pt source grid; margins and type preserved; SafeArea and native status/keyboard; width stretches and long English/Thai increases height"
+  },
+  "designs": [
+    {
+      "index": 11,
+      "id": "7ea0a4cf-5178-48cf-8a1f-d10e5ffe94d3",
+      "name": "首页",
+      "relation": "One Home container: Room directory",
+      "original": "references/L11.png",
+      "annotation": "references/L11-detail.txt",
+      "slices": "references/L11-slices.json",
+      "sliceCount": 22,
+      "originalImageReviewed": true,
+      "independentSliceListVerified": true
+    },
+    {
+      "index": 56,
+      "id": "77d6af78-c079-43a9-a730-3949465f3e7b",
+      "name": "首页-群组",
+      "relation": "Same Home container: Group directory",
+      "original": "references/L56.png",
+      "annotation": "references/L56-detail.txt",
+      "slices": "references/L56-slices.json",
+      "sliceCount": 6,
+      "originalImageReviewed": true,
+      "independentSliceListVerified": true
+    },
+    {
+      "index": 46,
+      "id": "771f34c2-0cba-4d45-9aa8-519b31f0b608",
+      "name": "搜索房间",
+      "relation": "One RoomSearch controller: empty input / recommendations",
+      "original": "references/L46.png",
+      "annotation": "references/L46-detail.txt",
+      "slices": "references/L46-slices.json",
+      "sliceCount": 6,
+      "originalImageReviewed": true,
+      "independentSliceListVerified": true
+    },
+    {
+      "index": 45,
+      "id": "447176f1-24e0-42e0-b14a-ec49bbcaab89",
+      "name": "搜索结果",
+      "relation": "Same RoomSearch controller: matched records",
+      "original": "references/L45.png",
+      "annotation": "references/L45-detail.txt",
+      "slices": "references/L45-slices.json",
+      "sliceCount": 3,
+      "originalImageReviewed": true,
+      "independentSliceListVerified": true
+    },
+    {
+      "index": 44,
+      "id": "b395be06-b4be-40f1-9f01-8f73e7e2e38b",
+      "name": "空状态",
+      "relation": "Same RoomSearch controller: no matches",
+      "original": "references/L44.png",
+      "annotation": "references/L44-detail.txt",
+      "slices": "references/L44-slices.json",
+      "sliceCount": 4,
+      "originalImageReviewed": true,
+      "independentSliceListVerified": true
+    },
+    {
+      "index": 53,
+      "id": "0869eaa0-1a4d-47f1-ad42-cd6ff957714f",
+      "name": "群聊房间+Ai话题引导",
+      "relation": "Read-only room container using header, rule banner and visual conventions; chat deferred to P4",
+      "original": "references/L53.png",
+      "annotation": "references/L53-detail.txt",
+      "slices": "references/L53-slices.json",
+      "sliceCount": 8,
+      "originalImageReviewed": true,
+      "independentSliceListVerified": true
+    }
+  ],
+  "assetFindings": [
+    "Seven text-free standalone card backgrounds and four weather illustrations verified visually",
+    "RoomMembers 143:13039 is person outline",
+    "155:16987 named Frame is a person, not chevron. Existing NavChevron also proved to be a search glyph; not used. Right arrow is a native mirror of RoomBack SVG Vector at L45 5.2x10.5 and 1pt; independent right-arrow slice unavailable.",
+    "203:44039 named Back / Reference is ellipsis, not back; true back 152:15411 imported",
+    "No chat history, AI topic, message input or animation imported for P2-B"
+  ],
+  "remaining": [
+    "Full original Schema",
+    "Exact existing dark room/auth gradient and home moment gradient",
+    "Exact font versions",
+    "Thai source design and native-language proofreading"
+  ]
+}

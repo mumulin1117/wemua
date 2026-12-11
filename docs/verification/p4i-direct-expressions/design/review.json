@@ -1,0 +1,59 @@
+{
+  "date": "2026-11-16",
+  "catalogCount": 86,
+  "designs": {
+    "L26": {
+      "originalFile": "L26-original.png",
+      "sha256": "be8ed44700a8f91a8b552114147785b83d67c6b9572f8b33f41356873275c1ab",
+      "logicalSize": [
+        375,
+        812
+      ],
+      "thumbnailSize": [
+        187.5,
+        406
+      ],
+      "sliceCatalogVersion": "version1",
+      "sliceCount": 3,
+      "fullDDSAvailable": false
+    },
+    "L52": {
+      "originalFile": "L52-original.png",
+      "sha256": "f54f014b71406802f1fdfd75347c1a5634acdbdf2e816dfb54ef190a936b4cf8",
+      "logicalSize": [
+        375,
+        812
+      ],
+      "thumbnailSize": [
+        187.5,
+        406
+      ],
+      "sliceCatalogVersion": "version2",
+      "sliceCount": 17,
+      "fullDDSAvailable": false
+    },
+    "L75": {
+      "originalFile": "L75-original.png",
+      "sha256": "dfe04e0ac38b308df2b111d31922d517c6113eda7f6d3b34da242ff25dd64273",
+      "logicalSize": [
+        375,
+        812
+      ],
+      "thumbnailSize": [
+        187.5,
+        406
+      ],
+      "sliceCatalogVersion": "version1",
+      "sliceCount": 1,
+      "fullDDSAvailable": false
+    }
+  },
+  "source": "Current Lanhu MCP original image bytes and fallback annotations; local bundle assets remain original tracked/user-provided resources",
+  "privatePanel": "L52 grid and L75 same renderer within L26 conversation; confirmation and typed message are necessary shared states without dedicated private annotations",
+  "gaps": [
+    "precise DDS, font versions and root gradients",
+    "exact L75 composition geometry/timing beyond current local VAP config",
+    "physical devices and prior keyboard/title/startup gates remain open"
+  ],
+  "noLoginOrPhysicalDevicesRequested": true
+}

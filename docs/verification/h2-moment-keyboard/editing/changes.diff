@@ -1,0 +1,306 @@
+--- before/h5/src/components/MainPage.vue
++++ after/h5/src/components/MainPage.vue
+@@ -13,7 +13,7 @@
+ } from "../services/state";
+ import { useTask } from "../composables/task";
+ import { useBlankTapDismiss } from "../composables/blankTapDismiss";
+-import { requestID } from "../services/bridge";
++import { BridgeError, requestID } from "../services/bridge";
+ import TouchButton from "./TouchButton.vue";
+ import TaskStatus from "./TaskStatus.vue";
+ import PageHeader from "./PageHeader.vue";
+@@ -95,26 +95,53 @@
+   else if (momentScroll.value) momentScroll.value.scrollTop = offset;
+   else if (page.value) page.value.scrollTop = offset;
+ }
+-defineExpose({ scrollTop, restore });
++defineExpose({ scrollTop, restore, flushReplyDraft });
+ onMounted(async () => {
+   await nextTick();
+   restore();
+ });
+ let active = true,
+   draftWrites = Promise.resolve(),
++  draftSequence = 0,
++  draftFailed = false,
+   submissionAttemptID: string | undefined;
+ onBeforeUnmount(() => (active = false));
+ function draft() {
+   const text = reply.value,
+-    postID = props.route.id;
+-  draftWrites = draftWrites
+-    .then(async () => {
+-      if (!active) return;
+-      await request("moment.draft", { postID, text });
++    postID = props.route.id,
++    sequence = ++draftSequence;
++  // Enqueue every captured input before a later navigation intent. The shared
++  // BusinessRuntime already serializes writes and validates account scope.
++  // A page-local promise chain could defer the final input until after unmount
++  // and then silently drop it. Only local feedback stops when this view leaves.
++  draftWrites = request("moment.draft", { postID, text })
++    .then(() => {
++      if (sequence !== draftSequence) return;
++      draftFailed = false;
++      if (active && error.value === "save.failed") error.value = "";
+     })
+-    .catch(() => {
+-      if (active) error.value = "save.failed";
++    .catch((failure) => {
++      if (sequence === draftSequence) {
++        draftFailed = true;
++        if (active) {
++          error.value = failure instanceof BridgeError ? failure.key : "save.failed";
++          uncertain.value = failure instanceof BridgeError && failure.uncertain;
++        }
++      }
+     });
++}
++async function flushReplyDraft() {
++  if (props.route.page !== "moment") return true;
++  await draftWrites;
++  // A failed save must keep the source view and its text available. A later
++  // navigation attempt can retry the captured input through the same service.
++  if (draftFailed) {
++    draft();
++    await draftWrites;
++  }
++  // The source view already owns the localized error. Do not add a second
++  // navigation overlay over the editor when this save prevents leaving.
++  return !draftFailed;
+ }
+ async function send() {
+   await run(async (s) => {
+@@ -131,6 +158,9 @@
+     );
+     if (!s.aborted) {
+       reply.value = "";
++      draftFailed = false;
++      error.value = "";
++      uncertain.value = false;
+       submissionAttemptID = undefined;
+     }
+   });
+@@ -576,6 +606,7 @@
+         <form class="reply-editor" @submit.prevent="send">
+           <TouchButton
+             :aria-label="t('moment.voice')"
++            :disabled="busy || navigationBusy"
+             @activate="$emit('notice', 'voice.reply.pending')"
+             ><img :src="image('MomentMicrophone')" alt="" /></TouchButton
+           ><label class="sr-only" for="reply-input">{{
+@@ -584,14 +615,14 @@
+           ><input
+             id="reply-input"
+             v-model="reply"
+-            :disabled="busy"
++            :disabled="busy || navigationBusy"
+             :placeholder="t('moment.placeholder')"
+             data-testid="moment.reply"
+             @input="draft"
+           /><TouchButton
+             class="send-button"
+             :busy="busy"
+-            :disabled="!reply.trim()"
++            :disabled="!reply.trim() || navigationBusy"
+             :aria-label="t('moment.send')"
+             data-testid="moment.send"
+             @activate="send"
+--- before/h5/src/styles/main.css
++++ after/h5/src/styles/main.css
+@@ -629,7 +629,10 @@
+   margin-top: 20px;
+ }
+ .reply-editor > button:first-child {
+-  flex: 0 0 30px;
++  /* L18: field starts at x57 on the 375px canvas. A 32px layout slot
++     keeps that alignment while the actual voice button stays 44px wide. */
++  flex: 0 0 44px;
++  margin-inline: -6px;
+ }
+ .reply-editor > button:first-child img {
+   width: 18px;
+@@ -639,8 +642,13 @@
+   flex: 1;
+   width: 0;
+   border-radius: 25px;
+-  height: 46px;
++  height: 47px;
+   font-size: 11px;
++  margin-inline-end: 5px;
++  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
++}
++.reply-editor input::placeholder {
++  color: var(--secondary);
+ }
+ /* L10/L17/L18 share a detail viewport: safe-area chrome does not scroll with replies.
+    Keep existing header, card and editor metrics; only the body consumes spare height. */
+@@ -648,6 +656,9 @@
+   display: flex;
+   flex-direction: column;
+   overflow: hidden;
++  /* L18 field bottom is 9px above the bottom safe area. Do not inherit
++     the auth page's extra keyboard padding inside this contained viewport. */
++  padding-bottom: calc(var(--safe-bottom) + 9px);
+ }
+ .moment-page > .page-header {
+   flex: 0 0 auto;
+@@ -668,6 +679,10 @@
+ .moment-page > .reply-editor {
+   position: static;
+   flex: 0 0 auto;
++  padding-bottom: 0;
++}
++.moment-page .send-button {
++  margin-top: 1px;
+ }
+ .moment-page .reply-editor input {
+   outline: none;
+@@ -681,6 +696,38 @@
+ .moment-page button:focus-visible {
+   outline: 2px solid var(--purple);
+   outline-offset: 2px;
++}
++/* Detail navigation feedback participates in layout. Busy/cancel/reconciliation
++   must not float over the keyboard editor. Keep root Tab feedback unchanged. */
++.main-app:has(> .moment-page) {
++  display: flex;
++  flex-direction: column;
++  background: #101017;
++}
++.main-app > .moment-page {
++  flex: 1 1 0;
++  min-height: 0;
++  height: auto;
++}
++.main-app:has(> .navigation-status) > .moment-page {
++  padding-bottom: 12px;
++}
++.main-app:has(> .moment-page) > .navigation-status {
++  position: static;
++  inset: auto;
++  flex: 0 0 auto;
++  display: flex;
++  flex-direction: column;
++  margin: 0 max(15px, var(--safe-left)) calc(var(--safe-bottom) + 12px);
++  max-height: calc(var(--visible-height, 100dvh) - var(--safe-top) - var(--safe-bottom) - 165px);
++}
++.main-app:has(> .moment-page) > .navigation-status > .error {
++  min-height: 0;
++  overflow-y: auto;
++}
++.main-app:has(> .moment-page) > .navigation-status > button {
++  flex: 0 0 auto;
++  min-height: 44px;
+ }
+ .send-button {
+   border-radius: 50%;
+@@ -689,8 +736,8 @@
+   height: 44px;
+ }
+ .send-button img {
+-  width: 19px;
+-  height: 19px;
++  width: 18px;
++  height: 18px;
+ }
+ .empty-panel {
+   padding: 32px 10px;
+--- before/WemuanoneBed/WemuaAuthUITests/WemuaH5UITests.swift
++++ after/WemuanoneBed/WemuaAuthUITests/WemuaH5UITests.swift
+@@ -329,9 +329,94 @@
+             XCTAssertGreaterThanOrEqual(back.frame.minY,safeTop);XCTAssertTrue(send.isHittable);XCTAssertLessThanOrEqual(send.frame.maxY,root.frame.maxY);shot("P-keyboard-\(thai ? "th" : "en")")
+             root.staticTexts[thai ? "ช่วงเวลา" : "Moment"].coordinate(withNormalizedOffset:CGVector(dx:0.5,dy:0.5)).tap();let gone=XCTNSPredicateExpectation(predicate:NSPredicate(format:"exists == false"),object:app.keyboards.firstMatch);XCTAssertEqual(XCTWaiter.wait(for:[gone],timeout:5),.completed)
+             let photo=root.buttons[thai ? "ดูภาพ" : "View image"].firstMatch;XCTAssertTrue(photo.waitForExistence(timeout:10));reveal(photo);photo.coordinate(withNormalizedOffset:CGVector(dx:0.5,dy:0.5)).tap();let close=root.buttons[thai ? "ปิด" : "Close"].firstMatch;XCTAssertTrue(close.waitForExistence(timeout:10));shot("P-viewer-\(thai ? "th" : "en")");close.coordinate(withNormalizedOffset:CGVector(dx:0.5,dy:0.5)).tap()
+-            back.coordinate(withNormalizedOffset:CGVector(dx:0.5,dy:0.5)).tap();XCTAssertTrue(body.waitForExistence(timeout:10))
++            let viewerGone=XCTNSPredicateExpectation(predicate:NSPredicate(format:"exists == false"),object:close)
++            XCTAssertEqual(XCTWaiter.wait(for:[viewerGone],timeout:5),.completed)
++            let backReady=XCTNSPredicateExpectation(predicate:NSPredicate(format:"enabled == true AND hittable == true"),object:back)
++            XCTAssertEqual(XCTWaiter.wait(for:[backReady],timeout:5),.completed);shot("P-before-return-\(thai ? "th" : "en")")
++            back.coordinate(withNormalizedOffset:CGVector(dx:0.5,dy:0.5)).tap()
++            let returned=body.waitForExistence(timeout:10)
++            if !returned {shot("P-return-failure-\(thai ? "th" : "en")");print("WEMUA_PHOTO_RETURN_FAILURE\n"+app.debugDescription)}
++            XCTAssertTrue(returned)
+         }
+         root.buttons["ฉัน"].coordinate(withNormalizedOffset:CGVector(dx:0.5,dy:0.5)).tap();root.buttons["การตั้งค่า"].coordinate(withNormalizedOffset:CGVector(dx:0.5,dy:0.5)).tap();tap("language.en");tap("settings.logout");tap("logout.confirm")
++    }
++
++    func test11ReplySystemSelectionCopyPasteEnglishThai() throws {
++        prepareEnglishWelcome();tap("welcome.login");field("auth-email",qa["email"]!);field("auth-password",qa["password"]!,secure:true);tap("login.submit")
++        let root = app.webViews.firstMatch
++        func editControl(_ names:[String], timeout:TimeInterval = 5) -> XCUIElement? {
++            let match = NSPredicate(format:"label IN %@",names)
++            let candidates = [app.menuItems.matching(match).firstMatch, app.buttons.matching(match).firstMatch]
++            let present = XCTNSPredicateExpectation(predicate:NSPredicate { _,_ in MainActor.assumeIsolated { candidates.contains { $0.exists && $0.isHittable } } },object:app)
++            guard XCTWaiter.wait(for:[present],timeout:timeout) == .completed else {return nil}
++            return candidates.first { $0.exists && $0.isHittable }
++        }
++        for thai in [false,true] {
++            if thai {tap("tab.me");tap("account.settings");tap("language.th");root.buttons["กลับ"].coordinate(withNormalizedOffset:CGVector(dx:0.5,dy:0.5)).tap()}
++            root.buttons[thai ? "ลานสนทนา" : "Plaza"].coordinate(withNormalizedOffset:CGVector(dx:0.5,dy:0.5)).tap()
++            let body = root.buttons[qa[thai ? "postBodyTH" : "postBody"]!].firstMatch
++            XCTAssertTrue(body.waitForExistence(timeout:10));revealFeedBodyAboveTabs(body);body.coordinate(withNormalizedOffset:CGVector(dx:0.5,dy:0.5)).tap()
++            let placeholder = thai ? "เขียนข้อความดี ๆ สักหน่อย…" : "Write something kind…"
++            let input = app.textFields[placeholder].firstMatch
++            XCTAssertTrue(input.waitForExistence(timeout:10))
++            let original = input.value as? String ?? ""
++            // This dedicated QA post must have no draft. Never erase an unexpected existing draft.
++            XCTAssertTrue(original.isEmpty || original == placeholder || original == qa["clipboardText"]!,"Preserve an existing nonempty reply draft")
++            input.tap();if original != qa["clipboardText"]! {input.typeText(qa["clipboardText"]!)}
++            XCTAssertEqual(input.value as? String,qa["clipboardText"]!)
++            // Target the rendered word, not the empty midpoint of a wide field.
++            input.coordinate(withNormalizedOffset:CGVector(dx:0,dy:0.5)).withOffset(CGVector(dx:24,dy:0)).doubleTap();shot("E-edit-menu-\(thai ? "th" : "en")")
++            if let all = editControl(["Select All","Select all","เลือกทั้งหมด"],timeout:1) {all.coordinate(withNormalizedOffset:CGVector(dx:0.5,dy:0.5)).tap()}
++            guard let copy = editControl(["Copy","คัดลอก"]) else {shot("E-copy-missing");print("WEMUA_EDIT_MENU\n"+app.debugDescription);XCTFail("System Copy action must be accessible");return}
++            copy.coordinate(withNormalizedOffset:CGVector(dx:0.5,dy:0.5)).tap();shot("E-selected-copy-\(thai ? "th" : "en")")
++            input.typeText(String(repeating:XCUIKeyboardKey.delete.rawValue,count:qa["clipboardText"]!.count))
++            XCTAssertTrue((input.value as? String ?? "").isEmpty || input.value as? String == placeholder)
++            input.coordinate(withNormalizedOffset:CGVector(dx:0,dy:0.5)).withOffset(CGVector(dx:18,dy:0)).tap()
++            guard let paste = editControl(["Paste","วาง"]) else {shot("E-paste-missing");print("WEMUA_PASTE_MENU\n"+app.debugDescription);XCTFail("System Paste action must be accessible");return}
++            shot("E-paste-menu-\(thai ? "th" : "en")");paste.coordinate(withNormalizedOffset:CGVector(dx:0.5,dy:0.5)).tap()
++            XCTAssertEqual(input.value as? String,qa["clipboardText"]!);shot("E-pasted-\(thai ? "th" : "en")")
++            input.typeText(String(repeating:XCUIKeyboardKey.delete.rawValue,count:qa["clipboardText"]!.count))
++            XCTAssertTrue((input.value as? String ?? "").isEmpty || input.value as? String == placeholder)
++            Thread.sleep(forTimeInterval:1.2);app.terminate();app.launch()
++            XCTAssertTrue(input.waitForExistence(timeout:20));XCTAssertTrue((input.value as? String ?? "").isEmpty || input.value as? String == placeholder)
++            shot("E-original-empty-draft-restored-\(thai ? "th" : "en")")
++            root.buttons[thai ? "กลับ" : "Back"].coordinate(withNormalizedOffset:CGVector(dx:0.5,dy:0.5)).tap()
++        }
++        root.buttons["ฉัน"].coordinate(withNormalizedOffset:CGVector(dx:0.5,dy:0.5)).tap();root.buttons["การตั้งค่า"].coordinate(withNormalizedOffset:CGVector(dx:0.5,dy:0.5)).tap();tap("language.en");tap("settings.logout");tap("logout.confirm")
++    }
++
++    func test12ReplyFastReturnColdRestoreAndClear() throws {
++        prepareEnglishWelcome();tap("welcome.login");field("auth-email",qa["email"]!);field("auth-password",qa["password"]!,secure:true);tap("login.submit");tap("tab.plaza")
++        let root=app.webViews.firstMatch,body=root.buttons[qa["postBody"]!].firstMatch
++        func openDetail() {
++            XCTAssertTrue(body.waitForExistence(timeout:10));revealFeedBodyAboveTabs(body);body.coordinate(withNormalizedOffset:CGVector(dx:0.5,dy:0.5)).tap()
++        }
++        openDetail()
++        let input=app.textFields["Write something kind…"].firstMatch
++        XCTAssertTrue(input.waitForExistence(timeout:10))
++        let original=input.value as? String ?? ""
++        XCTAssertTrue(original.isEmpty || original == "Write something kind…" || original == qa["clipboardText"]!,"Do not replace an existing draft")
++        input.tap();if original != qa["clipboardText"]! {input.typeText(qa["clipboardText"]!)};XCTAssertEqual(input.value as? String,qa["clipboardText"]!)
++        // No arbitrary save delay: leaving must flush the captured latest input.
++        root.buttons["Back"].coordinate(withNormalizedOffset:CGVector(dx:0.5,dy:0.5)).tap()
++        XCTAssertTrue(body.waitForExistence(timeout:10));app.terminate();app.launch();openDetail()
++        XCTAssertTrue(input.waitForExistence(timeout:10));XCTAssertEqual(input.value as? String,qa["clipboardText"]!);shot("D-fast-return-cold-restored")
++        input.tap();XCTAssertTrue(app.keyboards.firstMatch.waitForExistence(timeout:8))
++        let fitted=XCTNSPredicateExpectation(predicate:NSPredicate { _,_ in MainActor.assumeIsolated { input.isHittable && input.frame.maxY <= root.frame.maxY && root.frame.maxY <= self.app.keyboards.firstMatch.frame.minY + 1 } },object:app)
++        XCTAssertEqual(XCTWaiter.wait(for:[fitted],timeout:8),.completed)
++        // Cold restoration may put the caret at the start. Select the actual
++        // word before deleting rather than assuming a tap put it at the end.
++        input.coordinate(withNormalizedOffset:CGVector(dx:0,dy:0.5)).withOffset(CGVector(dx:24,dy:0)).doubleTap();shot("D-selected-before-clear")
++        let allName=NSPredicate(format:"label IN %@",["Select All","Select all"])
++        let allControls=[app.menuItems.matching(allName).firstMatch,app.buttons.matching(allName).firstMatch]
++        let allReady=XCTNSPredicateExpectation(predicate:NSPredicate { _,_ in MainActor.assumeIsolated { allControls.contains { $0.exists && $0.isHittable } } },object:app)
++        if XCTWaiter.wait(for:[allReady],timeout:1) == .completed, let all=allControls.first(where:{$0.exists && $0.isHittable}) {all.coordinate(withNormalizedOffset:CGVector(dx:0.5,dy:0.5)).tap()}
++        input.typeText(XCUIKeyboardKey.delete.rawValue)
++        XCTAssertTrue((input.value as? String ?? "").isEmpty || input.value as? String == "Write something kind…","The clear input action must finish before testing persistence")
++        root.buttons["Back"].coordinate(withNormalizedOffset:CGVector(dx:0.5,dy:0.5)).tap();XCTAssertTrue(body.waitForExistence(timeout:10))
++        app.terminate();app.launch();openDetail();XCTAssertTrue(input.waitForExistence(timeout:10))
++        XCTAssertTrue((input.value as? String ?? "").isEmpty || input.value as? String == "Write something kind…");shot("D-cleared-draft-cold-restored")
++        root.buttons["Back"].coordinate(withNormalizedOffset:CGVector(dx:0.5,dy:0.5)).tap();tap("tab.me");tap("account.settings");tap("settings.logout");tap("logout.confirm")
+     }
+ 
+     func test07PublishingDraftPollAndColdRecoveryEnglishThai() throws {

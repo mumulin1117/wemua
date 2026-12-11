@@ -1,0 +1,51 @@
+{
+  "devicesAndConfigurations": [
+    {
+      "device": {
+        "architecture": "arm64",
+        "deviceId": "7FFCBDD9-1E75-4A91-AE0A-DEACAEA72D6F",
+        "deviceName": "Wemua H5 Cleanup QA SE",
+        "modelName": "iPhone SE (3rd generation)",
+        "osBuildNumber": "21F79",
+        "osVersion": "17.5",
+        "platform": "iOS Simulator"
+      },
+      "expectedFailures": 0,
+      "failedTests": 1,
+      "passedTests": 132,
+      "skippedTests": 0,
+      "testPlanConfiguration": {
+        "configurationId": "1",
+        "configurationName": "Test Scheme Action"
+      }
+    }
+  ],
+  "environmentDescription": "WemuaAuthQA \u00b7 Built with macOS 26.5.1",
+  "expectedFailures": 0,
+  "failedTests": 1,
+  "finishTime": 1794580230.591,
+  "passedTests": 132,
+  "result": "Failed",
+  "skippedTests": 0,
+  "startTime": 1794580108.722,
+  "statistics": [],
+  "testFailures": [
+    {
+      "failureText": "failed: caught error: \"invalid\"",
+      "targetName": "WemuaStoreTests",
+      "testIdentifier": 38,
+      "testIdentifierString": "WemuaStoreTests/testDirectPhotoLegacyJPEGSidecarReleaseAndColdReadPreserveSelectedOwnership()",
+      "testIdentifierURL": "test://com.apple.xcode/WemuanoneBed/WemuaStoreTests/WemuaStoreTests/testDirectPhotoLegacyJPEGSidecarReleaseAndColdReadPreserveSelectedOwnership",
+      "testName": "testDirectPhotoLegacyJPEGSidecarReleaseAndColdReadPreserveSelectedOwnership()"
+    }
+  ],
+  "title": "Test - WemuaAuthQA",
+  "topInsights": [
+    {
+      "category": "Longest Test Runs",
+      "impact": "67% of duration",
+      "text": "1 longest test run with outlier durations exceeding 14.69s (three standard deviations)"
+    }
+  ],
+  "totalTestCount": 133
+}

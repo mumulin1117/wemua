@@ -1,0 +1,142 @@
+{
+  "date": "2026-11-17",
+  "sourceSHA256": {
+    "WemuanoneBed/WemuanoneBed/NativeStoreKitFoundation.swift": "9c54df9cb19a555ef51274d5bb048db87464e657844a3da72059f8fe2b6caea6",
+    "WemuanoneBed/WemuanoneBed/NativeStore.swift": "82e9babd537004d333ef9198dd5a149cf7027ffff597936cb06eb1b1e9908835",
+    "WemuanoneBed/WemuaStoreTests/WemuaStoreTests.swift": "20105b042a0838901d4b4ec78d74da881ec2c7e326a4008dbf28d6532bd00847",
+    "h5/scripts/prepare-resources.py": "bec33980f61137e5e0b39e2c7b98b5f10f9fdf6cc53e252e65fb69672be24772",
+    "h5/scripts/verify-wallet-catalog.py": "50923a929565f2beca413d086753ca53f52eea0c4b3857e8154784e4a988c7f3",
+    "h5/tests/fixtures/platform.json": "51e27d4f129887d6e1d3ef79817834480d22a4d681506355963dfac73f75011b",
+    "h5/tests/fixtures/purchase-intents.json": "059fd0b84fe1b8f11f19a9b92edac6f2cc6468c6680a2cfbbea93e9385d5ef40",
+    "h5/tests/fixtures/generate-purchase-intent-probe.mjs": "f4ab693d08c077d8b596afed73fd8a56c41058d124ab59f17e8b1c2c55497432",
+    "docs/h5-migration/contracts.json": "20ef74baa585e348ab9ce5751d185b8b9f611c3d98b9c640153594d3b5b1df23",
+    "docs/h5-migration/iap-product-catalog.json": "602e5530ca2f88770c4cf6d89cb5ca9dc6d0cc7455997abef8f505748c7341f8",
+    "h5/src/generated/iap-products.json": "bdb68b700331840b7ea888d8f13c1af9d01435b390feb3050799d4ae4d5a5f58",
+    "h5/tests/fixtures/storekit-owned-cleanup.json": "9fe014d8cb3848f66aa6cc6f3a5e3ca59b73a41909be44e735763c0fefaf3677"
+  },
+  "schema": 1,
+  "bridgeMethods": 22,
+  "productionEnabled": false,
+  "paymentUIEnabled": false,
+  "nativePrivateRoot": "nativePurchaseClaims",
+  "businessTestFixtureOwner": "h5/tests/fixtures/purchase-intents.json -> platform.json",
+  "regeneratedProbes": [
+    "generate-connections-probe.mjs",
+    "generate-direct-expression-probe.mjs",
+    "generate-direct-location-probe.mjs",
+    "generate-direct-photo-probe.mjs",
+    "generate-direct-probe.mjs",
+    "generate-direct-voice-probe.mjs",
+    "generate-purchase-intent-probe.mjs",
+    "generate-room-location-probe.mjs",
+    "generate-room-voice-probe.mjs",
+    "generate-sky-secrets-probe.mjs",
+    "generate-video-probe.mjs"
+  ],
+  "relatedWebPassed": 291,
+  "webIsNotFullSuite": true,
+  "testOnlyCleanupNotApplicationBehavior": true,
+  "knownFinishedConsumableRefundDeliveryGate": "testStoreKitClaimSDKPostCreditRevocationRemainsUnresolvedWithoutClawbackOrFalseFinish",
+  "seScopedRestartNoEraseAndBusinessBytesUnchanged": true,
+  "allNativeResultBundlesRemainAvailable": [
+    "/tmp/wemua-p5d3c-se-first.xcresult",
+    "/tmp/wemua-p5d3c-se-third.xcresult",
+    "/tmp/wemua-p5d3c-se-core.xcresult",
+    "/tmp/wemua-p5d3c-se-final-core.xcresult",
+    "/tmp/wemua-p5d3c-max17-first.xcresult",
+    "/tmp/wemua-p5d3c-max17-third.xcresult",
+    "/tmp/wemua-p5d3c-max17-core.xcresult",
+    "/tmp/wemua-p5d3c-max17-final-core.xcresult",
+    "/tmp/wemua-p5d3c-max26-first.xcresult",
+    "/tmp/wemua-p5d3c-max26-third.xcresult",
+    "/tmp/wemua-p5d3c-max26-core.xcresult",
+    "/tmp/wemua-p5d3c-max26-final-core.xcresult",
+    "/tmp/wemua-p5d3c-se-repaired-core.xcresult",
+    "/tmp/wemua-p5d3c-se-guarded-mock-reset.xcresult",
+    "/tmp/wemua-p5d3c-se-after-mock-reset-readonly.xcresult",
+    "/tmp/wemua-p5d3c-se-after-guarded-reset-core.xcresult"
+  ],
+  "finalSelectedCore": {
+    "se": {
+      "resultBundle": "/tmp/wemua-p5d3c-se-after-guarded-reset-core.xcresult",
+      "excluded": [
+        "testLocationActualSimulatorOneShotWithExplicitSetup",
+        "testLocationSystemMapSearchReverseUseActualProviderAndLeaveBusinessUntouched",
+        "testStoreKitClaimSDKPostCreditRevocationRemainsUnresolvedWithoutClawbackOrFalseFinish"
+      ],
+      "passed": 204,
+      "failed": 0
+    },
+    "max17": {
+      "resultBundle": "/tmp/wemua-p5d3c-max17-final-core.xcresult",
+      "excluded": [
+        "testLocationActualSimulatorOneShotWithExplicitSetup",
+        "testLocationSystemMapSearchReverseUseActualProviderAndLeaveBusinessUntouched",
+        "testStoreKitClaimSDKPostCreditRevocationRemainsUnresolvedWithoutClawbackOrFalseFinish"
+      ],
+      "passed": 204,
+      "failed": 0,
+      "testSourceBoundary": "Same production code; before final opt-in diagnostics methods and cleanup fixture embedding"
+    },
+    "max26": {
+      "resultBundle": "/tmp/wemua-p5d3c-max26-final-core.xcresult",
+      "excluded": [
+        "testLocationActualSimulatorOneShotWithExplicitSetup",
+        "testLocationSystemMapSearchReverseUseActualProviderAndLeaveBusinessUntouched",
+        "testStoreKitLocalSevenProductsVerifiedAtomicCreditsRecoveryAndDeletedOwnerReplay",
+        "testStoreKitSDKLoadFailureCancellationPendingApprovalAndDeclinePreserveAtomicWallet",
+        "testStoreKitSDKVerificationFailureQuantityTwoWrongBundleAndRevokedBeforeGrant",
+        "testStoreKitCatalogActualSDKThroughUniqueBridgeReadOnlyWalletENAndTH",
+        "testStoreKitClaimSDKDispatchOnceUsesVerifiedXcodeGateAndCurrentSystemQuote",
+        "testStoreKitClaimSDKUserCancellationIsDurableAndDoesNotReplaySystemPurchase",
+        "testStoreKitClaimSDKPendingApprovalAfterAccountSwitchCreditsOriginalOwnerOnly",
+        "testStoreKitClaimSDKAtomicFailureLeavesUnfinishedAndColdRecoveryNeverRepurchases",
+        "testStoreKitClaimSDKUnverifiedDenialColdNoReplayAndRecoveryFollowsSystemVerdict",
+        "testStoreKitClaimSDKRejectsQuantityTwoWithoutGrantOrCompletingRequest",
+        "testStoreKitClaimSDKPreGrantRevocationTombstoneRejectsColdStaleVerifiedCallback",
+        "testStoreKitClaimSDKPostCreditRevocationRemainsUnresolvedWithoutClawbackOrFalseFinish",
+        "testStoreKitClaimSDKDurableCreditBeforeFinishRevocationKeepsLedgerAndRejectsStaleReplay",
+        "testStoreKitClaimSDKDeletedOwnerAndUnclaimedTransactionsCannotRebindToActiveAccount"
+      ],
+      "passed": 191,
+      "failed": 0,
+      "testSourceBoundary": "Same production code; before final opt-in diagnostics methods and cleanup fixture embedding"
+    }
+  },
+  "positiveReverificationNotAssumed": true,
+  "systemSheetDialogsDisabledInSDKTests": true,
+  "physicalDevicesUsed": false,
+  "AppStartupAndVuePaymentBridgeStillNotWired": true,
+  "fullCoreAfterOwnedCleanup": {
+    "se": {
+      "selected": 204,
+      "assertionFailures": 18,
+      "unexpectedFailures": 11,
+      "allFailuresSDKTokenMismatch": true,
+      "resultBundle": "/tmp/wemua-p5d3c-se-final-core.xcresult"
+    },
+    "max17": {
+      "passed": 204,
+      "failed": 0,
+      "resultBundle": "/tmp/wemua-p5d3c-max17-final-core.xcresult"
+    },
+    "max26": {
+      "passed": 191,
+      "failed": 0,
+      "resultBundle": "/tmp/wemua-p5d3c-max26-final-core.xcresult"
+    }
+  },
+  "readOnlySDKDiagnosticClassNotPartOfCore": "WemuaStoreKitSDKDiagnostics",
+  "seExactOwnedMockMaintenance": {
+    "explicitOptInOnly": true,
+    "recordedXcodeTransactionID": "216",
+    "finishDidNotClearQueue": true,
+    "allPendingAndMockHistoryMustMatchBatchTargetsBeforeClear": true,
+    "guardedLocalMockClearPassed": true,
+    "independentNextProcessQueueEmpty": true,
+    "noAppOrSimulatorEraseOrRestore": true,
+    "businessTreeByteIdentical": true
+  },
+  "finalProductionAudit": "final-data-install-audit.json",
+  "productionFiles": 328
+}

@@ -1,0 +1,31 @@
+Attributes: Button, 0x113323d40, {{25.0, 746.0}, {390.0, 23.0}}, label: 'ท้องฟ้าเล็ก ๆ ที่อยากเก็บไว้ ภาพวาดอากาศสำหรับช่วงเวลาเงียบสงบ'
+Element subtree:
+ →Button, 0x113323d40, {{25.0, 746.0}, {390.0, 23.0}}, label: 'ท้องฟ้าเล็ก ๆ ที่อยากเก็บไว้ ภาพวาดอากาศสำหรับช่วงเวลาเงียบสงบ'
+Path to element:
+ →Button, 0x113323d40, {{25.0, 746.0}, {390.0, 23.0}}, label: 'ท้องฟ้าเล็ก ๆ ที่อยากเก็บไว้ ภาพวาดอากาศสำหรับช่วงเวลาเงียบสงบ'
+Query chain:
+ →Find: Target Application 'com.lisBuatoia.WemuanoneBed'
+  Output: {
+    Application, 0x114ee08c0, pid: 76196, label: 'Wemua'
+  }
+  ↪︎Find: Descendants matching type WebView
+    Output: {
+      WebView, 0x1133c2e40, {{0.0, 0.0}, {440.0, 956.0}}
+      WebView, 0x1133c0280, {{0.0, 0.0}, {440.0, 956.0}}
+      WebView, 0x1133c3200, {{0.0, 0.0}, {440.0, 956.0}}
+    }
+    ↪︎Find: First Match
+      Output: {
+        WebView, 0x11332dcc0, {{0.0, 0.0}, {440.0, 956.0}}
+      }
+      ↪︎Find: Descendants matching type Button
+        Output: {
+          Button, 0x114eebc00, {{9.0, 66.0}, {44.0, 44.0}}, label: 'กลับ', Focused
+          Button, 0x114ee8c80, {{30.0, 194.0}, {223.0, 240.0}}, label: 'ดูภาพ', Focused
+          Button, 0x11332f840, {{9.0, 856.0}, {44.0, 45.0}}, label: 'ตอบกลับด้วยเสียง', Focused
+          Button, 0x11332f200, {{381.0, 856.0}, {44.0, 45.0}}, label: 'ส่งข้อความตอบกลับ', Focused
+          Button, 0x114ee8dc0, {{30.0, 131.0}, {380.0, 53.0}}, label: 'เมฆนุ่ม', Focused
+          Button, 0x114ee9a40, {{378.0, 498.0}, {32.0, 44.0}}, label: 'ตัวเลือกเพิ่มเติม', Focused
+        }
+        ↪︎Find: Elements matching predicate '"ท้องฟ้าเล็ก ๆ ที่อยากเก็บไว้ ภาพวาดอากาศสำหรับช่วงเวลาเงียบสงบ" IN identifiers'
+          ↪︎Find: First Match

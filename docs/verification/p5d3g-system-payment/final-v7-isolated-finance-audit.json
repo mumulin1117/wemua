@@ -1,0 +1,43 @@
+{
+  "checkedAt": "2026-11-17T12:30:21.669624+00:00",
+  "readOnly": true,
+  "localStoreKitOnlyNoRealMoney": true,
+  "originalAppAuditedSeparately": true,
+  "devices": {
+    "se": {
+      "UDID": "7FFCBDD9-1E75-4A91-AE0A-DEACAEA72D6F",
+      "isolatedAccounts": 2,
+      "firstQAAccountCoins": 1500,
+      "secondQAAccountCoins": 1000,
+      "priorCreditsClaimsReceiptsCanonicalBytesUnchanged": true,
+      "newVerifiedCreditRows": 2,
+      "uniqueCreditRowsAndReceipts": 5,
+      "claimPhases": {
+        "credited": 5,
+        "claimed": 1,
+        "cancelled": 3
+      },
+      "hostEndedBeforeConfirmationClaimNotInventedAsCancelled": true,
+      "draws": 0,
+      "language": "en",
+      "stateSHA256": "379d32d66ce8c0f12751de0914249160e7d5e1b033ba313050d9be43c5fba0ac"
+    },
+    "max17": {
+      "UDID": "7FFAAE90-E053-4A88-A6F1-BA6D8556BD40",
+      "isolatedAccounts": 2,
+      "firstQAAccountCoins": 1500,
+      "secondQAAccountCoins": 1000,
+      "priorCreditsClaimsReceiptsCanonicalBytesUnchanged": true,
+      "newVerifiedCreditRows": 2,
+      "uniqueCreditRowsAndReceipts": 5,
+      "claimPhases": {
+        "cancelled": 3,
+        "credited": 5
+      },
+      "hostEndedBeforeConfirmationClaimNotInventedAsCancelled": false,
+      "draws": 0,
+      "language": "en",
+      "stateSHA256": "b62a5de014786895aea4b88c06699dbd298e188b7a8ed00a8e166a3c7cc21de4"
+    }
+  }
+}

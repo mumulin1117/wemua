@@ -1,0 +1,158 @@
+{
+  "se": {
+    "capture-platform-real-bridge": {
+      "file": "current-se-attachments/5C61E80E-311F-466A-B6D8-0C9008353F78.json",
+      "result": {
+        "actualOfflineProcess": true,
+        "actualWKRequest": true,
+        "foreignAccountRejected": true,
+        "processedFile": {
+          "bytes": 36975,
+          "channels": 1,
+          "duration": 1.5,
+          "id": "506A9ABC-1A61-4224-AF39-A7B810E67EFF",
+          "mime": "audio/mp4",
+          "sampleRate": 24000
+        },
+        "recorder": "fixture driver, not system microphone",
+        "singleHandler": "wemua",
+        "status": {
+          "data": {
+            "receipts": [
+              {
+                "captureID": "81EA6C28-DFDD-42D2-8724-80B3E717025B",
+                "contextID": "0EFB5523-A820-4F98-8365-936F06DE371F",
+                "duration": 1.5,
+                "file": {
+                  "bytes": 9747,
+                  "channels": 1,
+                  "duration": 1.5,
+                  "id": "C57D23D4-BCD1-4950-B9AD-44780C33D66E",
+                  "mime": "audio/mp4",
+                  "sampleRate": 24000
+                },
+                "level": 0,
+                "reason": "stopped",
+                "state": "ready"
+              }
+            ]
+          },
+          "id": "ED62D69F-FE4B-438B-8789-AD51F04F5C0E",
+          "ok": true
+        }
+      }
+    },
+    "voice-disguise-decoded-signal": {
+      "file": "current-se-attachments/4C6E399A-92F3-4838-BCD9-6520E50358E0.json",
+      "result": {
+        "processed": {
+          "frequencyHz": 349.4117647058824,
+          "rms": 0.08410856694303814,
+          "duration": 1.5
+        },
+        "source": {
+          "duration": 1.5,
+          "frequencyHz": 438.8235294117647,
+          "rms": 0.08627293728378696
+        },
+        "preset": "weather-low-v1",
+        "actualOfflineDSP": true
+      }
+    },
+    "WKAudio-real-processed-public-selection": {
+      "file": "current-se-attachments/C4FE87D0-7261-440B-A4DE-E9199B9BA755.json",
+      "result": [
+        {
+          "cleaned": true,
+          "duration": 1.5,
+          "ended": true,
+          "fetchedBytes": 36975,
+          "mime": "audio/mp4",
+          "mode": "direct",
+          "paused": true,
+          "progress": 0.10242879133340287,
+          "seeked": true,
+          "success": true
+        }
+      ]
+    }
+  },
+  "max": {
+    "capture-platform-real-bridge": {
+      "file": "current-max-attachments/2A913A30-1B0C-421A-8A51-1179E5C88CCF.json",
+      "result": {
+        "actualOfflineProcess": true,
+        "actualWKRequest": true,
+        "foreignAccountRejected": true,
+        "processedFile": {
+          "bytes": 36975,
+          "channels": 1,
+          "duration": 1.5,
+          "id": "A5F69757-6F54-4D08-973F-79C3748B9F5A",
+          "mime": "audio/mp4",
+          "sampleRate": 24000
+        },
+        "recorder": "fixture driver, not system microphone",
+        "singleHandler": "wemua",
+        "status": {
+          "data": {
+            "receipts": [
+              {
+                "captureID": "C09ED8AB-CDB6-47A4-8983-EE16C1E1B0D9",
+                "contextID": "08A62098-309D-442B-8ECA-E9AF9405CB6E",
+                "duration": 1.5,
+                "file": {
+                  "bytes": 9747,
+                  "channels": 1,
+                  "duration": 1.5,
+                  "id": "5C3C7ECB-62B5-444E-B531-E4B0E0FADF2B",
+                  "mime": "audio/mp4",
+                  "sampleRate": 24000
+                },
+                "level": 0,
+                "reason": "stopped",
+                "state": "ready"
+              }
+            ]
+          },
+          "id": "3180BBE5-4444-4B96-98B3-7A9CB896549C",
+          "ok": true
+        }
+      }
+    },
+    "voice-disguise-decoded-signal": {
+      "file": "current-max-attachments/FDA19FEC-1F34-44AC-88C6-2487E2E04F43.json",
+      "result": {
+        "processed": {
+          "duration": 1.5,
+          "rms": 0.08410856694303814,
+          "frequencyHz": 349.4117647058824
+        },
+        "source": {
+          "rms": 0.08627293728378696,
+          "frequencyHz": 438.8235294117647,
+          "duration": 1.5
+        },
+        "preset": "weather-low-v1",
+        "actualOfflineDSP": true
+      }
+    },
+    "WKAudio-real-processed-public-selection": {
+      "file": "current-max-attachments/55879350-0E39-40B7-805D-A4BEC4A20E3B.json",
+      "result": [
+        {
+          "cleaned": true,
+          "duration": 1.5,
+          "ended": true,
+          "fetchedBytes": 36975,
+          "mime": "audio/mp4",
+          "mode": "direct",
+          "paused": true,
+          "progress": 0.10216108337044716,
+          "seeked": true,
+          "success": true
+        }
+      ]
+    }
+  }
+}

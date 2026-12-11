@@ -1,0 +1,1444 @@
+{
+  "config": {
+    "argv": [
+      "/usr/local/bin/node",
+      "/Users/linqian/Documents/wemua/h5/node_modules/.bin/playwright",
+      "test",
+      "tests/sky-secrets-business.spec.ts",
+      "tests/sky-secrets-ui.spec.ts"
+    ],
+    "configFile": "/Users/linqian/Documents/wemua/h5/playwright.config.ts",
+    "rootDir": "/Users/linqian/Documents/wemua/h5/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 2
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/Users/linqian/Documents/wemua/h5/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 2
+        },
+        "id": "",
+        "name": "",
+        "testDir": "/Users/linqian/Documents/wemua/h5/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/Users/linqian/Documents/wemua/h5/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 2
+        },
+        "name": "",
+        "testDir": "/Users/linqian/Documents/wemua/h5/tests",
+        "snapshotDir": "/Users/linqian/Documents/wemua/h5/tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "browserName": "webkit",
+          "baseURL": "http://127.0.0.1:4173",
+          "trace": "retain-on-failure"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "test-results/results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.0",
+    "workers": 2,
+    "webServer": {
+      "command": "npm run preview",
+      "url": "http://127.0.0.1:4173",
+      "reuseExistingServer": false
+    }
+  },
+  "suites": [
+    {
+      "title": "sky-secrets-business.spec.ts",
+      "file": "sky-secrets-business.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "explicit observation initializes only missing private finance, with four starter rights and 0/5 collection",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 17,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T14:24:57.000Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2b4ee78222f91006ffd7-21eefea99da9fe7d7d47",
+          "file": "sky-secrets-business.spec.ts",
+          "line": 21,
+          "column": 1
+        },
+        {
+          "title": "all 60 deterministic tickets encode exact 27/27/2/2/2 weights; card slots never affect the result",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 23,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T14:24:57.033Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2b4ee78222f91006ffd7-ed51b1c59f697fd7f44e",
+          "file": "sky-secrets-business.spec.ts",
+          "line": 24,
+          "column": 1
+        },
+        {
+          "title": "secure random uses rejection sampling rather than a biased modulo or Math.random",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 0,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T14:24:57.060Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2b4ee78222f91006ffd7-b1bc75817df4048b01a7",
+          "file": "sky-secrets-business.spec.ts",
+          "line": 29,
+          "column": 1
+        },
+        {
+          "title": "begin/select/cancel and changed card never consume coins, free allowance, grant, or random entropy",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 9,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T14:24:57.065Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2b4ee78222f91006ffd7-673dcdeaff0d9bd91aee",
+          "file": "sky-secrets-business.spec.ts",
+          "line": 34,
+          "column": 1
+        },
+        {
+          "title": "confirm atomically stores one result/count/free use; retries and reveal never re-roll or grant twice",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 7,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T14:24:57.077Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2b4ee78222f91006ffd7-b7c0b719de53b77ae28f",
+          "file": "sky-secrets-business.spec.ts",
+          "line": 37,
+          "column": 1
+        },
+        {
+          "title": "paid draws deduct exactly 10 from native credits, free and paid share odds, duplicate counts and NEW are independent",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 7,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T14:24:57.088Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2b4ee78222f91006ffd7-3865b31055989cba5db6",
+          "file": "sky-secrets-business.spec.ts",
+          "line": 40,
+          "column": 1
+        },
+        {
+          "title": "known write failure retains exact selection and grants nothing, retry and cold restore retain the saved result",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 6,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T14:24:57.099Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2b4ee78222f91006ffd7-df983b7ca393a2565513",
+          "file": "sky-secrets-business.spec.ts",
+          "line": 45,
+          "column": 1
+        },
+        {
+          "title": "unrevealed draw must resume first across midnight; old confirm cannot clear the next selection",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T14:24:57.116Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2b4ee78222f91006ffd7-2fc783001f13c4c05fb9",
+          "file": "sky-secrets-business.spec.ts",
+          "line": 49,
+          "column": 1
+        },
+        {
+          "title": "midnight expires an old quote without silently charging; explicit requote preserves the slot and mode",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T14:24:57.124Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2b4ee78222f91006ffd7-c1cf2d29e5889e1667d0",
+          "file": "sky-secrets-business.spec.ts",
+          "line": 52,
+          "column": 1
+        },
+        {
+          "title": "DST day boundaries use the account calendar, including 23h, 25h and skipped local dates",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 0,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T14:24:57.131Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2b4ee78222f91006ffd7-1b77d794168e3e6fc92f",
+          "file": "sky-secrets-business.spec.ts",
+          "line": 55,
+          "column": 1
+        },
+        {
+          "title": "wall clock rollback uses saved observations and running monotonic elapsed time; language/device zone do not reset",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T14:24:57.135Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2b4ee78222f91006ffd7-14056ac1cbbe58662bf1",
+          "file": "sky-secrets-business.spec.ts",
+          "line": 58,
+          "column": 1
+        },
+        {
+          "title": "selection replacements are explicit and conflicting IDs or extra amount/price/result inputs are refused",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T14:24:57.143Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2b4ee78222f91006ffd7-f9bb26762de9117e3d73",
+          "file": "sky-secrets-business.spec.ts",
+          "line": 63,
+          "column": 1
+        },
+        {
+          "title": "invalid randomness cannot grant or consume, and corrupt history fails locally without reseeding on unrelated actions",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T14:24:57.154Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2b4ee78222f91006ffd7-13e02fda2f25ffd67b9b",
+          "file": "sky-secrets-business.spec.ts",
+          "line": 66,
+          "column": 1
+        },
+        {
+          "title": "account removal shares the single ownership manifest and preserves another account finance in primary/backup",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T14:24:57.162Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2b4ee78222f91006ffd7-f68c7bdbb465db1e8a43",
+          "file": "sky-secrets-business.spec.ts",
+          "line": 69,
+          "column": 1
+        },
+        {
+          "title": "an unknown acknowledgement after an actual commit is reconciled before any retry can produce another result",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T14:24:57.169Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2b4ee78222f91006ffd7-b68dd46737ba58db63ab",
+          "file": "sky-secrets-business.spec.ts",
+          "line": 72,
+          "column": 1
+        },
+        {
+          "title": "two runtimes competing for one confirmation store only one result, one debit and one award",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T14:24:57.177Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2b4ee78222f91006ffd7-6fbe188bff7760c82a2c",
+          "file": "sky-secrets-business.spec.ts",
+          "line": 78,
+          "column": 1
+        },
+        {
+          "title": "A/B private selections, free dates, balances and collection remain independent through logout/login",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 8,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T14:24:57.188Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2b4ee78222f91006ffd7-e13eda4e7cf000b301f2",
+          "file": "sky-secrets-business.spec.ts",
+          "line": 81,
+          "column": 1
+        },
+        {
+          "title": "legacy collected quantities are preserved once as the baseline rather than regranted or reset",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T14:24:57.199Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2b4ee78222f91006ffd7-2086784348801e6480fd",
+          "file": "sky-secrets-business.spec.ts",
+          "line": 86,
+          "column": 1
+        },
+        {
+          "title": "explicit avatar use checks starter-or-drawn eligibility and synchronizes all author DTOs without altering grants or weather",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 7,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T14:24:57.206Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2b4ee78222f91006ffd7-580f825992e6533a030a",
+          "file": "sky-secrets-business.spec.ts",
+          "line": 89,
+          "column": 1
+        },
+        {
+          "title": "first discovery on a saved result is immutable even after NEW is viewed and duplicates are drawn",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T14:24:57.216Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2b4ee78222f91006ffd7-43443762a84b84119e02",
+          "file": "sky-secrets-business.spec.ts",
+          "line": 98,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "sky-secrets-ui.spec.ts",
+      "file": "sky-secrets-ui.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "Sky Secrets 320 en: free, real artwork, collection, use and insufficient balance",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "failed",
+                  "duration": 6713,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('tab.me')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByTestId('tab.me') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('tab.me')\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('tab.me')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByTestId('tab.me') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('tab.me')\u001b[22m\n\n    at /Users/linqian/Documents/wemua/h5/tests/sky-secrets-ui.spec.ts:22:470",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/sky-secrets-ui.spec.ts",
+                      "column": 470,
+                      "line": 22
+                    },
+                    "snippet": " \u001b[90m 20 |\u001b[39m  \u001b[36mconst\u001b[39m committed\u001b[33m=\u001b[39m\u001b[36mawait\u001b[39m raw(page)\u001b[33m;\u001b[39mexpect(committed\u001b[33m.\u001b[39maccounts[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mavatarID)\u001b[33m.\u001b[39mtoBe(initial\u001b[33m.\u001b[39maccounts[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mavatarID)\u001b[33m;\u001b[39mexpect(committed\u001b[33m.\u001b[39maccounts[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mcollectedCharacters)\u001b[33m.\u001b[39mtoEqual({aurora_muse\u001b[33m:\u001b[39m\u001b[35m1\u001b[39m})\u001b[33m;\u001b[39mexpect(committed\u001b[33m.\u001b[39mskySecretsByAccount[owner]\u001b[33m.\u001b[39mdraws)\u001b[33m.\u001b[39mtoHaveLength(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39mexpect(committed\u001b[33m.\u001b[39mmoodRecords)\u001b[33m.\u001b[39mtoEqual(initial\u001b[33m.\u001b[39mmoodRecords)\u001b[33m;\u001b[39m\n \u001b[90m 21 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.resultCollection'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.character.aurora_muse'\u001b[39m))\u001b[33m.\u001b[39mtoContainText(tr[\u001b[32m'secrets.new'\u001b[39m])\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m geometry(page)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m screenshot(page\u001b[33m,\u001b[39m\u001b[32m`${width}-${language}-collection`\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.filter.hidden'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'.sky-character-tile'\u001b[39m))\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m3\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.character.aurora_muse'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.use'\u001b[39m))\u001b[33m.\u001b[39mtoBeEnabled()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m geometry(page)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m screenshot(page\u001b[33m,\u001b[39m\u001b[32m`${width}-${language}-detail`\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.use'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.useSuccess'\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(tr[\u001b[32m'secrets.used'\u001b[39m])\u001b[33m;\u001b[39mexpect((\u001b[36mawait\u001b[39m raw(page))\u001b[33m.\u001b[39maccounts[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mavatarID)\u001b[33m.\u001b[39mtoBe(\u001b[32m'aurora_muse'\u001b[39m)\u001b[33m;\u001b[39mexpect((\u001b[36mawait\u001b[39m raw(page))\u001b[33m.\u001b[39mskySecretsByAccount[owner]\u001b[33m.\u001b[39munseen)\u001b[33m.\u001b[39mtoEqual([])\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 22 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'navigation.back'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByText(tr[\u001b[32m'secrets.drawNew'\u001b[39m]\u001b[33m,\u001b[39m{exact\u001b[33m:\u001b[39m\u001b[36mtrue\u001b[39m})\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.start'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.page'\u001b[39m))\u001b[33m.\u001b[39mtoHaveAttribute(\u001b[32m'data-screen'\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'insufficient'\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m geometry(page)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m screenshot(page\u001b[33m,\u001b[39m\u001b[32m`${width}-${language}-insufficient`\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.returnFree'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'navigation.back'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'tab.me'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'tab.me'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'account.collection'\u001b[39m))\u001b[33m.\u001b[39mtoContainText(\u001b[32m'1'\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'account.avatar'\u001b[39m)\u001b[33m.\u001b[39mlocator(\u001b[32m'img'\u001b[39m))\u001b[33m.\u001b[39mtoHaveAttribute(\u001b[32m'src'\u001b[39m\u001b[33m,\u001b[39m\u001b[35m/SkyAuroraArt/\u001b[39m)\u001b[33m;\u001b[39mexpect((\u001b[36mawait\u001b[39m raw(page))\u001b[33m.\u001b[39mskySecretsByAccount[owner]\u001b[33m.\u001b[39mdraws)\u001b[33m.\u001b[39mtoHaveLength(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 23 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 24 |\u001b[39m test(\u001b[32m'failed final save retains selection and retry grants once; cold result never re-rolls'\u001b[39m\u001b[33m,\u001b[39m\u001b[36masync\u001b[39m({page\u001b[33m,\u001b[39mcontext})\u001b[33m=>\u001b[39m{\n \u001b[90m 25 |\u001b[39m  \u001b[36mawait\u001b[39m setup(page)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.start'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.slot.0'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39m(window \u001b[36mas\u001b[39m any)\u001b[33m.\u001b[39mchatFail\u001b[33m=\u001b[39m\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.confirm'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'task.error'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mconst\u001b[39m failed\u001b[33m=\u001b[39m\u001b[36mawait\u001b[39m raw(page)\u001b[33m;\u001b[39mexpect(failed\u001b[33m.\u001b[39mskySecretsByAccount[failed\u001b[33m.\u001b[39maccounts[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mid]\u001b[33m.\u001b[39mdraws)\u001b[33m.\u001b[39mtoHaveLength(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39m(window \u001b[36mas\u001b[39m any)\u001b[33m.\u001b[39mchatFail\u001b[33m=\u001b[39m\u001b[36mfalse\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.confirm'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.page'\u001b[39m))\u001b[33m.\u001b[39mtoHaveAttribute(\u001b[32m'data-screen'\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'result'\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mconst\u001b[39m saved\u001b[33m=\u001b[39m\u001b[36mawait\u001b[39m raw(page)\u001b[33m,\u001b[39msecond\u001b[33m=\u001b[39m\u001b[36mawait\u001b[39m context\u001b[33m.\u001b[39mnewPage()\u001b[33m;\u001b[39m\u001b[36mtry\u001b[39m{\u001b[36mawait\u001b[39m setup(second\u001b[33m,\u001b[39m\u001b[35m375\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m,\u001b[39msaved)\u001b[33m;\u001b[39mexpect((\u001b[36mawait\u001b[39m raw(second))\u001b[33m.\u001b[39mskySecretsByAccount[saved\u001b[33m.\u001b[39maccounts[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mid]\u001b[33m.\u001b[39mdraws)\u001b[33m.\u001b[39mtoHaveLength(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(second\u001b[33m.\u001b[39mgetByText(en[\u001b[32m'secrets.result.aurora_muse'\u001b[39m]\u001b[33m,\u001b[39m{exact\u001b[33m:\u001b[39m\u001b[36mtrue\u001b[39m}))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m}\u001b[36mfinally\u001b[39m{\u001b[36mawait\u001b[39m second\u001b[33m.\u001b[39mclose()\u001b[33m;\u001b[39m}"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/sky-secrets-ui.spec.ts",
+                        "column": 470,
+                        "line": 22
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('tab.me')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByTestId('tab.me') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('tab.me')\u001b[22m\n\n\n  20 |  const committed=await raw(page);expect(committed.accounts[0].avatarID).toBe(initial.accounts[0].avatarID);expect(committed.accounts[0].collectedCharacters).toEqual({aurora_muse:1});expect(committed.skySecretsByAccount[owner].draws).toHaveLength(1);expect(committed.moodRecords).toEqual(initial.moodRecords);\n  21 |  await page.getByTestId('sky.resultCollection').click();await expect(page.getByTestId('sky.character.aurora_muse')).toContainText(tr['secrets.new']);await geometry(page);await screenshot(page,`${width}-${language}-collection`);await page.getByTestId('sky.filter.hidden').click();await expect(page.locator('.sky-character-tile')).toHaveCount(3);await page.getByTestId('sky.character.aurora_muse').click();await expect(page.getByTestId('sky.use')).toBeEnabled();await geometry(page);await screenshot(page,`${width}-${language}-detail`);await page.getByTestId('sky.use').click();await expect(page.getByTestId('sky.useSuccess')).toHaveText(tr['secrets.used']);expect((await raw(page)).accounts[0].avatarID).toBe('aurora_muse');expect((await raw(page)).skySecretsByAccount[owner].unseen).toEqual([]);\n> 22 |  await page.getByTestId('navigation.back').click();await page.getByText(tr['secrets.drawNew'],{exact:true}).click();await page.getByTestId('sky.start').click();await expect(page.getByTestId('sky.page')).toHaveAttribute('data-screen','insufficient');await geometry(page);await screenshot(page,`${width}-${language}-insufficient`);await page.getByTestId('sky.returnFree').click();await page.getByTestId('navigation.back').click();await expect(page.getByTestId('tab.me')).toBeVisible();await page.getByTestId('tab.me').click();await expect(page.getByTestId('account.collection')).toContainText('1');await expect(page.getByTestId('account.avatar').locator('img')).toHaveAttribute('src',/SkyAuroraArt/);expect((await raw(page)).skySecretsByAccount[owner].draws).toHaveLength(1);\n     |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      ^\n  23 | });\n  24 | test('failed final save retains selection and retry grants once; cold result never re-rolls',async({page,context})=>{\n  25 |  await setup(page);await page.getByTestId('sky.start').click();await page.getByTestId('sky.slot.0').click();await page.evaluate(()=>(window as any).chatFail=true);await page.getByTestId('sky.confirm').click();await expect(page.getByTestId('task.error')).toBeVisible();const failed=await raw(page);expect(failed.skySecretsByAccount[failed.accounts[0].id].draws).toHaveLength(0);await page.evaluate(()=>(window as any).chatFail=false);await page.getByTestId('sky.confirm').click();await expect(page.getByTestId('sky.page')).toHaveAttribute('data-screen','result');const saved=await raw(page),second=await context.newPage();try{await setup(second,375,'en',saved);expect((await raw(second)).skySecretsByAccount[saved.accounts[0].id].draws).toHaveLength(1);await expect(second.getByText(en['secrets.result.aurora_muse'],{exact:true})).toBeVisible();}finally{await second.close();}\n    at /Users/linqian/Documents/wemua/h5/tests/sky-secrets-ui.spec.ts:22:470"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T14:24:57.001Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/sky-secrets-ui-Sky-Secrets-47369-se-and-insufficient-balance/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/sky-secrets-ui-Sky-Secrets-47369-se-and-insufficient-balance/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/sky-secrets-ui.spec.ts",
+                    "column": 470,
+                    "line": 22
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "ac8ec781fd07d09ec5b7-687df17de10433080fc1",
+          "file": "sky-secrets-ui.spec.ts",
+          "line": 15,
+          "column": 72
+        },
+        {
+          "title": "Sky Secrets 320 th: free, real artwork, collection, use and insufficient balance",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 6558,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('tab.me')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByTestId('tab.me') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('tab.me')\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('tab.me')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByTestId('tab.me') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('tab.me')\u001b[22m\n\n    at /Users/linqian/Documents/wemua/h5/tests/sky-secrets-ui.spec.ts:22:470",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/sky-secrets-ui.spec.ts",
+                      "column": 470,
+                      "line": 22
+                    },
+                    "snippet": " \u001b[90m 20 |\u001b[39m  \u001b[36mconst\u001b[39m committed\u001b[33m=\u001b[39m\u001b[36mawait\u001b[39m raw(page)\u001b[33m;\u001b[39mexpect(committed\u001b[33m.\u001b[39maccounts[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mavatarID)\u001b[33m.\u001b[39mtoBe(initial\u001b[33m.\u001b[39maccounts[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mavatarID)\u001b[33m;\u001b[39mexpect(committed\u001b[33m.\u001b[39maccounts[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mcollectedCharacters)\u001b[33m.\u001b[39mtoEqual({aurora_muse\u001b[33m:\u001b[39m\u001b[35m1\u001b[39m})\u001b[33m;\u001b[39mexpect(committed\u001b[33m.\u001b[39mskySecretsByAccount[owner]\u001b[33m.\u001b[39mdraws)\u001b[33m.\u001b[39mtoHaveLength(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39mexpect(committed\u001b[33m.\u001b[39mmoodRecords)\u001b[33m.\u001b[39mtoEqual(initial\u001b[33m.\u001b[39mmoodRecords)\u001b[33m;\u001b[39m\n \u001b[90m 21 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.resultCollection'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.character.aurora_muse'\u001b[39m))\u001b[33m.\u001b[39mtoContainText(tr[\u001b[32m'secrets.new'\u001b[39m])\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m geometry(page)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m screenshot(page\u001b[33m,\u001b[39m\u001b[32m`${width}-${language}-collection`\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.filter.hidden'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'.sky-character-tile'\u001b[39m))\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m3\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.character.aurora_muse'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.use'\u001b[39m))\u001b[33m.\u001b[39mtoBeEnabled()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m geometry(page)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m screenshot(page\u001b[33m,\u001b[39m\u001b[32m`${width}-${language}-detail`\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.use'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.useSuccess'\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(tr[\u001b[32m'secrets.used'\u001b[39m])\u001b[33m;\u001b[39mexpect((\u001b[36mawait\u001b[39m raw(page))\u001b[33m.\u001b[39maccounts[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mavatarID)\u001b[33m.\u001b[39mtoBe(\u001b[32m'aurora_muse'\u001b[39m)\u001b[33m;\u001b[39mexpect((\u001b[36mawait\u001b[39m raw(page))\u001b[33m.\u001b[39mskySecretsByAccount[owner]\u001b[33m.\u001b[39munseen)\u001b[33m.\u001b[39mtoEqual([])\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 22 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'navigation.back'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByText(tr[\u001b[32m'secrets.drawNew'\u001b[39m]\u001b[33m,\u001b[39m{exact\u001b[33m:\u001b[39m\u001b[36mtrue\u001b[39m})\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.start'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.page'\u001b[39m))\u001b[33m.\u001b[39mtoHaveAttribute(\u001b[32m'data-screen'\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'insufficient'\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m geometry(page)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m screenshot(page\u001b[33m,\u001b[39m\u001b[32m`${width}-${language}-insufficient`\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.returnFree'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'navigation.back'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'tab.me'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'tab.me'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'account.collection'\u001b[39m))\u001b[33m.\u001b[39mtoContainText(\u001b[32m'1'\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'account.avatar'\u001b[39m)\u001b[33m.\u001b[39mlocator(\u001b[32m'img'\u001b[39m))\u001b[33m.\u001b[39mtoHaveAttribute(\u001b[32m'src'\u001b[39m\u001b[33m,\u001b[39m\u001b[35m/SkyAuroraArt/\u001b[39m)\u001b[33m;\u001b[39mexpect((\u001b[36mawait\u001b[39m raw(page))\u001b[33m.\u001b[39mskySecretsByAccount[owner]\u001b[33m.\u001b[39mdraws)\u001b[33m.\u001b[39mtoHaveLength(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 23 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 24 |\u001b[39m test(\u001b[32m'failed final save retains selection and retry grants once; cold result never re-rolls'\u001b[39m\u001b[33m,\u001b[39m\u001b[36masync\u001b[39m({page\u001b[33m,\u001b[39mcontext})\u001b[33m=>\u001b[39m{\n \u001b[90m 25 |\u001b[39m  \u001b[36mawait\u001b[39m setup(page)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.start'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.slot.0'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39m(window \u001b[36mas\u001b[39m any)\u001b[33m.\u001b[39mchatFail\u001b[33m=\u001b[39m\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.confirm'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'task.error'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mconst\u001b[39m failed\u001b[33m=\u001b[39m\u001b[36mawait\u001b[39m raw(page)\u001b[33m;\u001b[39mexpect(failed\u001b[33m.\u001b[39mskySecretsByAccount[failed\u001b[33m.\u001b[39maccounts[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mid]\u001b[33m.\u001b[39mdraws)\u001b[33m.\u001b[39mtoHaveLength(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39m(window \u001b[36mas\u001b[39m any)\u001b[33m.\u001b[39mchatFail\u001b[33m=\u001b[39m\u001b[36mfalse\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.confirm'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.page'\u001b[39m))\u001b[33m.\u001b[39mtoHaveAttribute(\u001b[32m'data-screen'\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'result'\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mconst\u001b[39m saved\u001b[33m=\u001b[39m\u001b[36mawait\u001b[39m raw(page)\u001b[33m,\u001b[39msecond\u001b[33m=\u001b[39m\u001b[36mawait\u001b[39m context\u001b[33m.\u001b[39mnewPage()\u001b[33m;\u001b[39m\u001b[36mtry\u001b[39m{\u001b[36mawait\u001b[39m setup(second\u001b[33m,\u001b[39m\u001b[35m375\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m,\u001b[39msaved)\u001b[33m;\u001b[39mexpect((\u001b[36mawait\u001b[39m raw(second))\u001b[33m.\u001b[39mskySecretsByAccount[saved\u001b[33m.\u001b[39maccounts[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mid]\u001b[33m.\u001b[39mdraws)\u001b[33m.\u001b[39mtoHaveLength(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(second\u001b[33m.\u001b[39mgetByText(en[\u001b[32m'secrets.result.aurora_muse'\u001b[39m]\u001b[33m,\u001b[39m{exact\u001b[33m:\u001b[39m\u001b[36mtrue\u001b[39m}))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m}\u001b[36mfinally\u001b[39m{\u001b[36mawait\u001b[39m second\u001b[33m.\u001b[39mclose()\u001b[33m;\u001b[39m}"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/sky-secrets-ui.spec.ts",
+                        "column": 470,
+                        "line": 22
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('tab.me')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByTestId('tab.me') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('tab.me')\u001b[22m\n\n\n  20 |  const committed=await raw(page);expect(committed.accounts[0].avatarID).toBe(initial.accounts[0].avatarID);expect(committed.accounts[0].collectedCharacters).toEqual({aurora_muse:1});expect(committed.skySecretsByAccount[owner].draws).toHaveLength(1);expect(committed.moodRecords).toEqual(initial.moodRecords);\n  21 |  await page.getByTestId('sky.resultCollection').click();await expect(page.getByTestId('sky.character.aurora_muse')).toContainText(tr['secrets.new']);await geometry(page);await screenshot(page,`${width}-${language}-collection`);await page.getByTestId('sky.filter.hidden').click();await expect(page.locator('.sky-character-tile')).toHaveCount(3);await page.getByTestId('sky.character.aurora_muse').click();await expect(page.getByTestId('sky.use')).toBeEnabled();await geometry(page);await screenshot(page,`${width}-${language}-detail`);await page.getByTestId('sky.use').click();await expect(page.getByTestId('sky.useSuccess')).toHaveText(tr['secrets.used']);expect((await raw(page)).accounts[0].avatarID).toBe('aurora_muse');expect((await raw(page)).skySecretsByAccount[owner].unseen).toEqual([]);\n> 22 |  await page.getByTestId('navigation.back').click();await page.getByText(tr['secrets.drawNew'],{exact:true}).click();await page.getByTestId('sky.start').click();await expect(page.getByTestId('sky.page')).toHaveAttribute('data-screen','insufficient');await geometry(page);await screenshot(page,`${width}-${language}-insufficient`);await page.getByTestId('sky.returnFree').click();await page.getByTestId('navigation.back').click();await expect(page.getByTestId('tab.me')).toBeVisible();await page.getByTestId('tab.me').click();await expect(page.getByTestId('account.collection')).toContainText('1');await expect(page.getByTestId('account.avatar').locator('img')).toHaveAttribute('src',/SkyAuroraArt/);expect((await raw(page)).skySecretsByAccount[owner].draws).toHaveLength(1);\n     |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      ^\n  23 | });\n  24 | test('failed final save retains selection and retry grants once; cold result never re-rolls',async({page,context})=>{\n  25 |  await setup(page);await page.getByTestId('sky.start').click();await page.getByTestId('sky.slot.0').click();await page.evaluate(()=>(window as any).chatFail=true);await page.getByTestId('sky.confirm').click();await expect(page.getByTestId('task.error')).toBeVisible();const failed=await raw(page);expect(failed.skySecretsByAccount[failed.accounts[0].id].draws).toHaveLength(0);await page.evaluate(()=>(window as any).chatFail=false);await page.getByTestId('sky.confirm').click();await expect(page.getByTestId('sky.page')).toHaveAttribute('data-screen','result');const saved=await raw(page),second=await context.newPage();try{await setup(second,375,'en',saved);expect((await raw(second)).skySecretsByAccount[saved.accounts[0].id].draws).toHaveLength(1);await expect(second.getByText(en['secrets.result.aurora_muse'],{exact:true})).toBeVisible();}finally{await second.close();}\n    at /Users/linqian/Documents/wemua/h5/tests/sky-secrets-ui.spec.ts:22:470"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T14:25:04.302Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/sky-secrets-ui-Sky-Secrets-87bf4-se-and-insufficient-balance/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/sky-secrets-ui-Sky-Secrets-87bf4-se-and-insufficient-balance/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/sky-secrets-ui.spec.ts",
+                    "column": 470,
+                    "line": 22
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "ac8ec781fd07d09ec5b7-5ba88fc4a6da630a90a0",
+          "file": "sky-secrets-ui.spec.ts",
+          "line": 15,
+          "column": 72
+        },
+        {
+          "title": "Sky Secrets 375 en: free, real artwork, collection, use and insufficient balance",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 6595,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('tab.me')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByTestId('tab.me') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('tab.me')\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('tab.me')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByTestId('tab.me') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('tab.me')\u001b[22m\n\n    at /Users/linqian/Documents/wemua/h5/tests/sky-secrets-ui.spec.ts:22:470",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/sky-secrets-ui.spec.ts",
+                      "column": 470,
+                      "line": 22
+                    },
+                    "snippet": " \u001b[90m 20 |\u001b[39m  \u001b[36mconst\u001b[39m committed\u001b[33m=\u001b[39m\u001b[36mawait\u001b[39m raw(page)\u001b[33m;\u001b[39mexpect(committed\u001b[33m.\u001b[39maccounts[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mavatarID)\u001b[33m.\u001b[39mtoBe(initial\u001b[33m.\u001b[39maccounts[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mavatarID)\u001b[33m;\u001b[39mexpect(committed\u001b[33m.\u001b[39maccounts[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mcollectedCharacters)\u001b[33m.\u001b[39mtoEqual({aurora_muse\u001b[33m:\u001b[39m\u001b[35m1\u001b[39m})\u001b[33m;\u001b[39mexpect(committed\u001b[33m.\u001b[39mskySecretsByAccount[owner]\u001b[33m.\u001b[39mdraws)\u001b[33m.\u001b[39mtoHaveLength(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39mexpect(committed\u001b[33m.\u001b[39mmoodRecords)\u001b[33m.\u001b[39mtoEqual(initial\u001b[33m.\u001b[39mmoodRecords)\u001b[33m;\u001b[39m\n \u001b[90m 21 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.resultCollection'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.character.aurora_muse'\u001b[39m))\u001b[33m.\u001b[39mtoContainText(tr[\u001b[32m'secrets.new'\u001b[39m])\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m geometry(page)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m screenshot(page\u001b[33m,\u001b[39m\u001b[32m`${width}-${language}-collection`\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.filter.hidden'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'.sky-character-tile'\u001b[39m))\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m3\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.character.aurora_muse'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.use'\u001b[39m))\u001b[33m.\u001b[39mtoBeEnabled()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m geometry(page)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m screenshot(page\u001b[33m,\u001b[39m\u001b[32m`${width}-${language}-detail`\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.use'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.useSuccess'\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(tr[\u001b[32m'secrets.used'\u001b[39m])\u001b[33m;\u001b[39mexpect((\u001b[36mawait\u001b[39m raw(page))\u001b[33m.\u001b[39maccounts[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mavatarID)\u001b[33m.\u001b[39mtoBe(\u001b[32m'aurora_muse'\u001b[39m)\u001b[33m;\u001b[39mexpect((\u001b[36mawait\u001b[39m raw(page))\u001b[33m.\u001b[39mskySecretsByAccount[owner]\u001b[33m.\u001b[39munseen)\u001b[33m.\u001b[39mtoEqual([])\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 22 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'navigation.back'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByText(tr[\u001b[32m'secrets.drawNew'\u001b[39m]\u001b[33m,\u001b[39m{exact\u001b[33m:\u001b[39m\u001b[36mtrue\u001b[39m})\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.start'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.page'\u001b[39m))\u001b[33m.\u001b[39mtoHaveAttribute(\u001b[32m'data-screen'\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'insufficient'\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m geometry(page)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m screenshot(page\u001b[33m,\u001b[39m\u001b[32m`${width}-${language}-insufficient`\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.returnFree'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'navigation.back'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'tab.me'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'tab.me'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'account.collection'\u001b[39m))\u001b[33m.\u001b[39mtoContainText(\u001b[32m'1'\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'account.avatar'\u001b[39m)\u001b[33m.\u001b[39mlocator(\u001b[32m'img'\u001b[39m))\u001b[33m.\u001b[39mtoHaveAttribute(\u001b[32m'src'\u001b[39m\u001b[33m,\u001b[39m\u001b[35m/SkyAuroraArt/\u001b[39m)\u001b[33m;\u001b[39mexpect((\u001b[36mawait\u001b[39m raw(page))\u001b[33m.\u001b[39mskySecretsByAccount[owner]\u001b[33m.\u001b[39mdraws)\u001b[33m.\u001b[39mtoHaveLength(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 23 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 24 |\u001b[39m test(\u001b[32m'failed final save retains selection and retry grants once; cold result never re-rolls'\u001b[39m\u001b[33m,\u001b[39m\u001b[36masync\u001b[39m({page\u001b[33m,\u001b[39mcontext})\u001b[33m=>\u001b[39m{\n \u001b[90m 25 |\u001b[39m  \u001b[36mawait\u001b[39m setup(page)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.start'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.slot.0'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39m(window \u001b[36mas\u001b[39m any)\u001b[33m.\u001b[39mchatFail\u001b[33m=\u001b[39m\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.confirm'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'task.error'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mconst\u001b[39m failed\u001b[33m=\u001b[39m\u001b[36mawait\u001b[39m raw(page)\u001b[33m;\u001b[39mexpect(failed\u001b[33m.\u001b[39mskySecretsByAccount[failed\u001b[33m.\u001b[39maccounts[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mid]\u001b[33m.\u001b[39mdraws)\u001b[33m.\u001b[39mtoHaveLength(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39m(window \u001b[36mas\u001b[39m any)\u001b[33m.\u001b[39mchatFail\u001b[33m=\u001b[39m\u001b[36mfalse\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.confirm'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.page'\u001b[39m))\u001b[33m.\u001b[39mtoHaveAttribute(\u001b[32m'data-screen'\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'result'\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mconst\u001b[39m saved\u001b[33m=\u001b[39m\u001b[36mawait\u001b[39m raw(page)\u001b[33m,\u001b[39msecond\u001b[33m=\u001b[39m\u001b[36mawait\u001b[39m context\u001b[33m.\u001b[39mnewPage()\u001b[33m;\u001b[39m\u001b[36mtry\u001b[39m{\u001b[36mawait\u001b[39m setup(second\u001b[33m,\u001b[39m\u001b[35m375\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m,\u001b[39msaved)\u001b[33m;\u001b[39mexpect((\u001b[36mawait\u001b[39m raw(second))\u001b[33m.\u001b[39mskySecretsByAccount[saved\u001b[33m.\u001b[39maccounts[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mid]\u001b[33m.\u001b[39mdraws)\u001b[33m.\u001b[39mtoHaveLength(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(second\u001b[33m.\u001b[39mgetByText(en[\u001b[32m'secrets.result.aurora_muse'\u001b[39m]\u001b[33m,\u001b[39m{exact\u001b[33m:\u001b[39m\u001b[36mtrue\u001b[39m}))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m}\u001b[36mfinally\u001b[39m{\u001b[36mawait\u001b[39m second\u001b[33m.\u001b[39mclose()\u001b[33m;\u001b[39m}"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/sky-secrets-ui.spec.ts",
+                        "column": 470,
+                        "line": 22
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('tab.me')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByTestId('tab.me') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('tab.me')\u001b[22m\n\n\n  20 |  const committed=await raw(page);expect(committed.accounts[0].avatarID).toBe(initial.accounts[0].avatarID);expect(committed.accounts[0].collectedCharacters).toEqual({aurora_muse:1});expect(committed.skySecretsByAccount[owner].draws).toHaveLength(1);expect(committed.moodRecords).toEqual(initial.moodRecords);\n  21 |  await page.getByTestId('sky.resultCollection').click();await expect(page.getByTestId('sky.character.aurora_muse')).toContainText(tr['secrets.new']);await geometry(page);await screenshot(page,`${width}-${language}-collection`);await page.getByTestId('sky.filter.hidden').click();await expect(page.locator('.sky-character-tile')).toHaveCount(3);await page.getByTestId('sky.character.aurora_muse').click();await expect(page.getByTestId('sky.use')).toBeEnabled();await geometry(page);await screenshot(page,`${width}-${language}-detail`);await page.getByTestId('sky.use').click();await expect(page.getByTestId('sky.useSuccess')).toHaveText(tr['secrets.used']);expect((await raw(page)).accounts[0].avatarID).toBe('aurora_muse');expect((await raw(page)).skySecretsByAccount[owner].unseen).toEqual([]);\n> 22 |  await page.getByTestId('navigation.back').click();await page.getByText(tr['secrets.drawNew'],{exact:true}).click();await page.getByTestId('sky.start').click();await expect(page.getByTestId('sky.page')).toHaveAttribute('data-screen','insufficient');await geometry(page);await screenshot(page,`${width}-${language}-insufficient`);await page.getByTestId('sky.returnFree').click();await page.getByTestId('navigation.back').click();await expect(page.getByTestId('tab.me')).toBeVisible();await page.getByTestId('tab.me').click();await expect(page.getByTestId('account.collection')).toContainText('1');await expect(page.getByTestId('account.avatar').locator('img')).toHaveAttribute('src',/SkyAuroraArt/);expect((await raw(page)).skySecretsByAccount[owner].draws).toHaveLength(1);\n     |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      ^\n  23 | });\n  24 | test('failed final save retains selection and retry grants once; cold result never re-rolls',async({page,context})=>{\n  25 |  await setup(page);await page.getByTestId('sky.start').click();await page.getByTestId('sky.slot.0').click();await page.evaluate(()=>(window as any).chatFail=true);await page.getByTestId('sky.confirm').click();await expect(page.getByTestId('task.error')).toBeVisible();const failed=await raw(page);expect(failed.skySecretsByAccount[failed.accounts[0].id].draws).toHaveLength(0);await page.evaluate(()=>(window as any).chatFail=false);await page.getByTestId('sky.confirm').click();await expect(page.getByTestId('sky.page')).toHaveAttribute('data-screen','result');const saved=await raw(page),second=await context.newPage();try{await setup(second,375,'en',saved);expect((await raw(second)).skySecretsByAccount[saved.accounts[0].id].draws).toHaveLength(1);await expect(second.getByText(en['secrets.result.aurora_muse'],{exact:true})).toBeVisible();}finally{await second.close();}\n    at /Users/linqian/Documents/wemua/h5/tests/sky-secrets-ui.spec.ts:22:470"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T14:25:11.369Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/sky-secrets-ui-Sky-Secrets-5fb12-se-and-insufficient-balance/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/sky-secrets-ui-Sky-Secrets-5fb12-se-and-insufficient-balance/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/sky-secrets-ui.spec.ts",
+                    "column": 470,
+                    "line": 22
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "ac8ec781fd07d09ec5b7-21c0d5b25be78c552a1c",
+          "file": "sky-secrets-ui.spec.ts",
+          "line": 15,
+          "column": 72
+        },
+        {
+          "title": "Sky Secrets 375 th: free, real artwork, collection, use and insufficient balance",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 6637,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('tab.me')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByTestId('tab.me') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('tab.me')\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('tab.me')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByTestId('tab.me') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('tab.me')\u001b[22m\n\n    at /Users/linqian/Documents/wemua/h5/tests/sky-secrets-ui.spec.ts:22:470",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/sky-secrets-ui.spec.ts",
+                      "column": 470,
+                      "line": 22
+                    },
+                    "snippet": " \u001b[90m 20 |\u001b[39m  \u001b[36mconst\u001b[39m committed\u001b[33m=\u001b[39m\u001b[36mawait\u001b[39m raw(page)\u001b[33m;\u001b[39mexpect(committed\u001b[33m.\u001b[39maccounts[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mavatarID)\u001b[33m.\u001b[39mtoBe(initial\u001b[33m.\u001b[39maccounts[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mavatarID)\u001b[33m;\u001b[39mexpect(committed\u001b[33m.\u001b[39maccounts[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mcollectedCharacters)\u001b[33m.\u001b[39mtoEqual({aurora_muse\u001b[33m:\u001b[39m\u001b[35m1\u001b[39m})\u001b[33m;\u001b[39mexpect(committed\u001b[33m.\u001b[39mskySecretsByAccount[owner]\u001b[33m.\u001b[39mdraws)\u001b[33m.\u001b[39mtoHaveLength(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39mexpect(committed\u001b[33m.\u001b[39mmoodRecords)\u001b[33m.\u001b[39mtoEqual(initial\u001b[33m.\u001b[39mmoodRecords)\u001b[33m;\u001b[39m\n \u001b[90m 21 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.resultCollection'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.character.aurora_muse'\u001b[39m))\u001b[33m.\u001b[39mtoContainText(tr[\u001b[32m'secrets.new'\u001b[39m])\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m geometry(page)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m screenshot(page\u001b[33m,\u001b[39m\u001b[32m`${width}-${language}-collection`\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.filter.hidden'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'.sky-character-tile'\u001b[39m))\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m3\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.character.aurora_muse'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.use'\u001b[39m))\u001b[33m.\u001b[39mtoBeEnabled()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m geometry(page)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m screenshot(page\u001b[33m,\u001b[39m\u001b[32m`${width}-${language}-detail`\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.use'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.useSuccess'\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(tr[\u001b[32m'secrets.used'\u001b[39m])\u001b[33m;\u001b[39mexpect((\u001b[36mawait\u001b[39m raw(page))\u001b[33m.\u001b[39maccounts[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mavatarID)\u001b[33m.\u001b[39mtoBe(\u001b[32m'aurora_muse'\u001b[39m)\u001b[33m;\u001b[39mexpect((\u001b[36mawait\u001b[39m raw(page))\u001b[33m.\u001b[39mskySecretsByAccount[owner]\u001b[33m.\u001b[39munseen)\u001b[33m.\u001b[39mtoEqual([])\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 22 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'navigation.back'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByText(tr[\u001b[32m'secrets.drawNew'\u001b[39m]\u001b[33m,\u001b[39m{exact\u001b[33m:\u001b[39m\u001b[36mtrue\u001b[39m})\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.start'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.page'\u001b[39m))\u001b[33m.\u001b[39mtoHaveAttribute(\u001b[32m'data-screen'\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'insufficient'\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m geometry(page)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m screenshot(page\u001b[33m,\u001b[39m\u001b[32m`${width}-${language}-insufficient`\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.returnFree'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'navigation.back'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'tab.me'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'tab.me'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'account.collection'\u001b[39m))\u001b[33m.\u001b[39mtoContainText(\u001b[32m'1'\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'account.avatar'\u001b[39m)\u001b[33m.\u001b[39mlocator(\u001b[32m'img'\u001b[39m))\u001b[33m.\u001b[39mtoHaveAttribute(\u001b[32m'src'\u001b[39m\u001b[33m,\u001b[39m\u001b[35m/SkyAuroraArt/\u001b[39m)\u001b[33m;\u001b[39mexpect((\u001b[36mawait\u001b[39m raw(page))\u001b[33m.\u001b[39mskySecretsByAccount[owner]\u001b[33m.\u001b[39mdraws)\u001b[33m.\u001b[39mtoHaveLength(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 23 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 24 |\u001b[39m test(\u001b[32m'failed final save retains selection and retry grants once; cold result never re-rolls'\u001b[39m\u001b[33m,\u001b[39m\u001b[36masync\u001b[39m({page\u001b[33m,\u001b[39mcontext})\u001b[33m=>\u001b[39m{\n \u001b[90m 25 |\u001b[39m  \u001b[36mawait\u001b[39m setup(page)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.start'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.slot.0'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39m(window \u001b[36mas\u001b[39m any)\u001b[33m.\u001b[39mchatFail\u001b[33m=\u001b[39m\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.confirm'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'task.error'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mconst\u001b[39m failed\u001b[33m=\u001b[39m\u001b[36mawait\u001b[39m raw(page)\u001b[33m;\u001b[39mexpect(failed\u001b[33m.\u001b[39mskySecretsByAccount[failed\u001b[33m.\u001b[39maccounts[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mid]\u001b[33m.\u001b[39mdraws)\u001b[33m.\u001b[39mtoHaveLength(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39m(window \u001b[36mas\u001b[39m any)\u001b[33m.\u001b[39mchatFail\u001b[33m=\u001b[39m\u001b[36mfalse\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.confirm'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.page'\u001b[39m))\u001b[33m.\u001b[39mtoHaveAttribute(\u001b[32m'data-screen'\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'result'\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mconst\u001b[39m saved\u001b[33m=\u001b[39m\u001b[36mawait\u001b[39m raw(page)\u001b[33m,\u001b[39msecond\u001b[33m=\u001b[39m\u001b[36mawait\u001b[39m context\u001b[33m.\u001b[39mnewPage()\u001b[33m;\u001b[39m\u001b[36mtry\u001b[39m{\u001b[36mawait\u001b[39m setup(second\u001b[33m,\u001b[39m\u001b[35m375\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m,\u001b[39msaved)\u001b[33m;\u001b[39mexpect((\u001b[36mawait\u001b[39m raw(second))\u001b[33m.\u001b[39mskySecretsByAccount[saved\u001b[33m.\u001b[39maccounts[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mid]\u001b[33m.\u001b[39mdraws)\u001b[33m.\u001b[39mtoHaveLength(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(second\u001b[33m.\u001b[39mgetByText(en[\u001b[32m'secrets.result.aurora_muse'\u001b[39m]\u001b[33m,\u001b[39m{exact\u001b[33m:\u001b[39m\u001b[36mtrue\u001b[39m}))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m}\u001b[36mfinally\u001b[39m{\u001b[36mawait\u001b[39m second\u001b[33m.\u001b[39mclose()\u001b[33m;\u001b[39m}"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/sky-secrets-ui.spec.ts",
+                        "column": 470,
+                        "line": 22
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('tab.me')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByTestId('tab.me') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('tab.me')\u001b[22m\n\n\n  20 |  const committed=await raw(page);expect(committed.accounts[0].avatarID).toBe(initial.accounts[0].avatarID);expect(committed.accounts[0].collectedCharacters).toEqual({aurora_muse:1});expect(committed.skySecretsByAccount[owner].draws).toHaveLength(1);expect(committed.moodRecords).toEqual(initial.moodRecords);\n  21 |  await page.getByTestId('sky.resultCollection').click();await expect(page.getByTestId('sky.character.aurora_muse')).toContainText(tr['secrets.new']);await geometry(page);await screenshot(page,`${width}-${language}-collection`);await page.getByTestId('sky.filter.hidden').click();await expect(page.locator('.sky-character-tile')).toHaveCount(3);await page.getByTestId('sky.character.aurora_muse').click();await expect(page.getByTestId('sky.use')).toBeEnabled();await geometry(page);await screenshot(page,`${width}-${language}-detail`);await page.getByTestId('sky.use').click();await expect(page.getByTestId('sky.useSuccess')).toHaveText(tr['secrets.used']);expect((await raw(page)).accounts[0].avatarID).toBe('aurora_muse');expect((await raw(page)).skySecretsByAccount[owner].unseen).toEqual([]);\n> 22 |  await page.getByTestId('navigation.back').click();await page.getByText(tr['secrets.drawNew'],{exact:true}).click();await page.getByTestId('sky.start').click();await expect(page.getByTestId('sky.page')).toHaveAttribute('data-screen','insufficient');await geometry(page);await screenshot(page,`${width}-${language}-insufficient`);await page.getByTestId('sky.returnFree').click();await page.getByTestId('navigation.back').click();await expect(page.getByTestId('tab.me')).toBeVisible();await page.getByTestId('tab.me').click();await expect(page.getByTestId('account.collection')).toContainText('1');await expect(page.getByTestId('account.avatar').locator('img')).toHaveAttribute('src',/SkyAuroraArt/);expect((await raw(page)).skySecretsByAccount[owner].draws).toHaveLength(1);\n     |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      ^\n  23 | });\n  24 | test('failed final save retains selection and retry grants once; cold result never re-rolls',async({page,context})=>{\n  25 |  await setup(page);await page.getByTestId('sky.start').click();await page.getByTestId('sky.slot.0').click();await page.evaluate(()=>(window as any).chatFail=true);await page.getByTestId('sky.confirm').click();await expect(page.getByTestId('task.error')).toBeVisible();const failed=await raw(page);expect(failed.skySecretsByAccount[failed.accounts[0].id].draws).toHaveLength(0);await page.evaluate(()=>(window as any).chatFail=false);await page.getByTestId('sky.confirm').click();await expect(page.getByTestId('sky.page')).toHaveAttribute('data-screen','result');const saved=await raw(page),second=await context.newPage();try{await setup(second,375,'en',saved);expect((await raw(second)).skySecretsByAccount[saved.accounts[0].id].draws).toHaveLength(1);await expect(second.getByText(en['secrets.result.aurora_muse'],{exact:true})).toBeVisible();}finally{await second.close();}\n    at /Users/linqian/Documents/wemua/h5/tests/sky-secrets-ui.spec.ts:22:470"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T14:25:18.481Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/sky-secrets-ui-Sky-Secrets-bf773-se-and-insufficient-balance/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/sky-secrets-ui-Sky-Secrets-bf773-se-and-insufficient-balance/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/sky-secrets-ui.spec.ts",
+                    "column": 470,
+                    "line": 22
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "ac8ec781fd07d09ec5b7-4f19b4f579f92cd14dd3",
+          "file": "sky-secrets-ui.spec.ts",
+          "line": 15,
+          "column": 72
+        },
+        {
+          "title": "Sky Secrets 390 en: free, real artwork, collection, use and insufficient balance",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 6662,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('tab.me')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByTestId('tab.me') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('tab.me')\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('tab.me')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByTestId('tab.me') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('tab.me')\u001b[22m\n\n    at /Users/linqian/Documents/wemua/h5/tests/sky-secrets-ui.spec.ts:22:470",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/sky-secrets-ui.spec.ts",
+                      "column": 470,
+                      "line": 22
+                    },
+                    "snippet": " \u001b[90m 20 |\u001b[39m  \u001b[36mconst\u001b[39m committed\u001b[33m=\u001b[39m\u001b[36mawait\u001b[39m raw(page)\u001b[33m;\u001b[39mexpect(committed\u001b[33m.\u001b[39maccounts[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mavatarID)\u001b[33m.\u001b[39mtoBe(initial\u001b[33m.\u001b[39maccounts[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mavatarID)\u001b[33m;\u001b[39mexpect(committed\u001b[33m.\u001b[39maccounts[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mcollectedCharacters)\u001b[33m.\u001b[39mtoEqual({aurora_muse\u001b[33m:\u001b[39m\u001b[35m1\u001b[39m})\u001b[33m;\u001b[39mexpect(committed\u001b[33m.\u001b[39mskySecretsByAccount[owner]\u001b[33m.\u001b[39mdraws)\u001b[33m.\u001b[39mtoHaveLength(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39mexpect(committed\u001b[33m.\u001b[39mmoodRecords)\u001b[33m.\u001b[39mtoEqual(initial\u001b[33m.\u001b[39mmoodRecords)\u001b[33m;\u001b[39m\n \u001b[90m 21 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.resultCollection'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.character.aurora_muse'\u001b[39m))\u001b[33m.\u001b[39mtoContainText(tr[\u001b[32m'secrets.new'\u001b[39m])\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m geometry(page)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m screenshot(page\u001b[33m,\u001b[39m\u001b[32m`${width}-${language}-collection`\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.filter.hidden'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'.sky-character-tile'\u001b[39m))\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m3\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.character.aurora_muse'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.use'\u001b[39m))\u001b[33m.\u001b[39mtoBeEnabled()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m geometry(page)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m screenshot(page\u001b[33m,\u001b[39m\u001b[32m`${width}-${language}-detail`\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.use'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.useSuccess'\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(tr[\u001b[32m'secrets.used'\u001b[39m])\u001b[33m;\u001b[39mexpect((\u001b[36mawait\u001b[39m raw(page))\u001b[33m.\u001b[39maccounts[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mavatarID)\u001b[33m.\u001b[39mtoBe(\u001b[32m'aurora_muse'\u001b[39m)\u001b[33m;\u001b[39mexpect((\u001b[36mawait\u001b[39m raw(page))\u001b[33m.\u001b[39mskySecretsByAccount[owner]\u001b[33m.\u001b[39munseen)\u001b[33m.\u001b[39mtoEqual([])\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 22 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'navigation.back'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByText(tr[\u001b[32m'secrets.drawNew'\u001b[39m]\u001b[33m,\u001b[39m{exact\u001b[33m:\u001b[39m\u001b[36mtrue\u001b[39m})\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.start'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.page'\u001b[39m))\u001b[33m.\u001b[39mtoHaveAttribute(\u001b[32m'data-screen'\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'insufficient'\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m geometry(page)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m screenshot(page\u001b[33m,\u001b[39m\u001b[32m`${width}-${language}-insufficient`\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.returnFree'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'navigation.back'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'tab.me'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'tab.me'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'account.collection'\u001b[39m))\u001b[33m.\u001b[39mtoContainText(\u001b[32m'1'\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'account.avatar'\u001b[39m)\u001b[33m.\u001b[39mlocator(\u001b[32m'img'\u001b[39m))\u001b[33m.\u001b[39mtoHaveAttribute(\u001b[32m'src'\u001b[39m\u001b[33m,\u001b[39m\u001b[35m/SkyAuroraArt/\u001b[39m)\u001b[33m;\u001b[39mexpect((\u001b[36mawait\u001b[39m raw(page))\u001b[33m.\u001b[39mskySecretsByAccount[owner]\u001b[33m.\u001b[39mdraws)\u001b[33m.\u001b[39mtoHaveLength(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 23 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 24 |\u001b[39m test(\u001b[32m'failed final save retains selection and retry grants once; cold result never re-rolls'\u001b[39m\u001b[33m,\u001b[39m\u001b[36masync\u001b[39m({page\u001b[33m,\u001b[39mcontext})\u001b[33m=>\u001b[39m{\n \u001b[90m 25 |\u001b[39m  \u001b[36mawait\u001b[39m setup(page)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.start'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.slot.0'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39m(window \u001b[36mas\u001b[39m any)\u001b[33m.\u001b[39mchatFail\u001b[33m=\u001b[39m\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.confirm'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'task.error'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mconst\u001b[39m failed\u001b[33m=\u001b[39m\u001b[36mawait\u001b[39m raw(page)\u001b[33m;\u001b[39mexpect(failed\u001b[33m.\u001b[39mskySecretsByAccount[failed\u001b[33m.\u001b[39maccounts[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mid]\u001b[33m.\u001b[39mdraws)\u001b[33m.\u001b[39mtoHaveLength(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39m(window \u001b[36mas\u001b[39m any)\u001b[33m.\u001b[39mchatFail\u001b[33m=\u001b[39m\u001b[36mfalse\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.confirm'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.page'\u001b[39m))\u001b[33m.\u001b[39mtoHaveAttribute(\u001b[32m'data-screen'\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'result'\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mconst\u001b[39m saved\u001b[33m=\u001b[39m\u001b[36mawait\u001b[39m raw(page)\u001b[33m,\u001b[39msecond\u001b[33m=\u001b[39m\u001b[36mawait\u001b[39m context\u001b[33m.\u001b[39mnewPage()\u001b[33m;\u001b[39m\u001b[36mtry\u001b[39m{\u001b[36mawait\u001b[39m setup(second\u001b[33m,\u001b[39m\u001b[35m375\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m,\u001b[39msaved)\u001b[33m;\u001b[39mexpect((\u001b[36mawait\u001b[39m raw(second))\u001b[33m.\u001b[39mskySecretsByAccount[saved\u001b[33m.\u001b[39maccounts[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mid]\u001b[33m.\u001b[39mdraws)\u001b[33m.\u001b[39mtoHaveLength(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(second\u001b[33m.\u001b[39mgetByText(en[\u001b[32m'secrets.result.aurora_muse'\u001b[39m]\u001b[33m,\u001b[39m{exact\u001b[33m:\u001b[39m\u001b[36mtrue\u001b[39m}))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m}\u001b[36mfinally\u001b[39m{\u001b[36mawait\u001b[39m second\u001b[33m.\u001b[39mclose()\u001b[33m;\u001b[39m}"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/sky-secrets-ui.spec.ts",
+                        "column": 470,
+                        "line": 22
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('tab.me')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByTestId('tab.me') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('tab.me')\u001b[22m\n\n\n  20 |  const committed=await raw(page);expect(committed.accounts[0].avatarID).toBe(initial.accounts[0].avatarID);expect(committed.accounts[0].collectedCharacters).toEqual({aurora_muse:1});expect(committed.skySecretsByAccount[owner].draws).toHaveLength(1);expect(committed.moodRecords).toEqual(initial.moodRecords);\n  21 |  await page.getByTestId('sky.resultCollection').click();await expect(page.getByTestId('sky.character.aurora_muse')).toContainText(tr['secrets.new']);await geometry(page);await screenshot(page,`${width}-${language}-collection`);await page.getByTestId('sky.filter.hidden').click();await expect(page.locator('.sky-character-tile')).toHaveCount(3);await page.getByTestId('sky.character.aurora_muse').click();await expect(page.getByTestId('sky.use')).toBeEnabled();await geometry(page);await screenshot(page,`${width}-${language}-detail`);await page.getByTestId('sky.use').click();await expect(page.getByTestId('sky.useSuccess')).toHaveText(tr['secrets.used']);expect((await raw(page)).accounts[0].avatarID).toBe('aurora_muse');expect((await raw(page)).skySecretsByAccount[owner].unseen).toEqual([]);\n> 22 |  await page.getByTestId('navigation.back').click();await page.getByText(tr['secrets.drawNew'],{exact:true}).click();await page.getByTestId('sky.start').click();await expect(page.getByTestId('sky.page')).toHaveAttribute('data-screen','insufficient');await geometry(page);await screenshot(page,`${width}-${language}-insufficient`);await page.getByTestId('sky.returnFree').click();await page.getByTestId('navigation.back').click();await expect(page.getByTestId('tab.me')).toBeVisible();await page.getByTestId('tab.me').click();await expect(page.getByTestId('account.collection')).toContainText('1');await expect(page.getByTestId('account.avatar').locator('img')).toHaveAttribute('src',/SkyAuroraArt/);expect((await raw(page)).skySecretsByAccount[owner].draws).toHaveLength(1);\n     |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      ^\n  23 | });\n  24 | test('failed final save retains selection and retry grants once; cold result never re-rolls',async({page,context})=>{\n  25 |  await setup(page);await page.getByTestId('sky.start').click();await page.getByTestId('sky.slot.0').click();await page.evaluate(()=>(window as any).chatFail=true);await page.getByTestId('sky.confirm').click();await expect(page.getByTestId('task.error')).toBeVisible();const failed=await raw(page);expect(failed.skySecretsByAccount[failed.accounts[0].id].draws).toHaveLength(0);await page.evaluate(()=>(window as any).chatFail=false);await page.getByTestId('sky.confirm').click();await expect(page.getByTestId('sky.page')).toHaveAttribute('data-screen','result');const saved=await raw(page),second=await context.newPage();try{await setup(second,375,'en',saved);expect((await raw(second)).skySecretsByAccount[saved.accounts[0].id].draws).toHaveLength(1);await expect(second.getByText(en['secrets.result.aurora_muse'],{exact:true})).toBeVisible();}finally{await second.close();}\n    at /Users/linqian/Documents/wemua/h5/tests/sky-secrets-ui.spec.ts:22:470"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T14:25:25.639Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/sky-secrets-ui-Sky-Secrets-e4211-se-and-insufficient-balance/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/sky-secrets-ui-Sky-Secrets-e4211-se-and-insufficient-balance/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/sky-secrets-ui.spec.ts",
+                    "column": 470,
+                    "line": 22
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "ac8ec781fd07d09ec5b7-3d02c41e2094c72e4376",
+          "file": "sky-secrets-ui.spec.ts",
+          "line": 15,
+          "column": 72
+        },
+        {
+          "title": "Sky Secrets 390 th: free, real artwork, collection, use and insufficient balance",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 6,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 6672,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('tab.me')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByTestId('tab.me') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('tab.me')\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('tab.me')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByTestId('tab.me') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('tab.me')\u001b[22m\n\n    at /Users/linqian/Documents/wemua/h5/tests/sky-secrets-ui.spec.ts:22:470",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/sky-secrets-ui.spec.ts",
+                      "column": 470,
+                      "line": 22
+                    },
+                    "snippet": " \u001b[90m 20 |\u001b[39m  \u001b[36mconst\u001b[39m committed\u001b[33m=\u001b[39m\u001b[36mawait\u001b[39m raw(page)\u001b[33m;\u001b[39mexpect(committed\u001b[33m.\u001b[39maccounts[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mavatarID)\u001b[33m.\u001b[39mtoBe(initial\u001b[33m.\u001b[39maccounts[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mavatarID)\u001b[33m;\u001b[39mexpect(committed\u001b[33m.\u001b[39maccounts[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mcollectedCharacters)\u001b[33m.\u001b[39mtoEqual({aurora_muse\u001b[33m:\u001b[39m\u001b[35m1\u001b[39m})\u001b[33m;\u001b[39mexpect(committed\u001b[33m.\u001b[39mskySecretsByAccount[owner]\u001b[33m.\u001b[39mdraws)\u001b[33m.\u001b[39mtoHaveLength(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39mexpect(committed\u001b[33m.\u001b[39mmoodRecords)\u001b[33m.\u001b[39mtoEqual(initial\u001b[33m.\u001b[39mmoodRecords)\u001b[33m;\u001b[39m\n \u001b[90m 21 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.resultCollection'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.character.aurora_muse'\u001b[39m))\u001b[33m.\u001b[39mtoContainText(tr[\u001b[32m'secrets.new'\u001b[39m])\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m geometry(page)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m screenshot(page\u001b[33m,\u001b[39m\u001b[32m`${width}-${language}-collection`\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.filter.hidden'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'.sky-character-tile'\u001b[39m))\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m3\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.character.aurora_muse'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.use'\u001b[39m))\u001b[33m.\u001b[39mtoBeEnabled()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m geometry(page)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m screenshot(page\u001b[33m,\u001b[39m\u001b[32m`${width}-${language}-detail`\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.use'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.useSuccess'\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(tr[\u001b[32m'secrets.used'\u001b[39m])\u001b[33m;\u001b[39mexpect((\u001b[36mawait\u001b[39m raw(page))\u001b[33m.\u001b[39maccounts[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mavatarID)\u001b[33m.\u001b[39mtoBe(\u001b[32m'aurora_muse'\u001b[39m)\u001b[33m;\u001b[39mexpect((\u001b[36mawait\u001b[39m raw(page))\u001b[33m.\u001b[39mskySecretsByAccount[owner]\u001b[33m.\u001b[39munseen)\u001b[33m.\u001b[39mtoEqual([])\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 22 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'navigation.back'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByText(tr[\u001b[32m'secrets.drawNew'\u001b[39m]\u001b[33m,\u001b[39m{exact\u001b[33m:\u001b[39m\u001b[36mtrue\u001b[39m})\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.start'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.page'\u001b[39m))\u001b[33m.\u001b[39mtoHaveAttribute(\u001b[32m'data-screen'\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'insufficient'\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m geometry(page)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m screenshot(page\u001b[33m,\u001b[39m\u001b[32m`${width}-${language}-insufficient`\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.returnFree'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'navigation.back'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'tab.me'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'tab.me'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'account.collection'\u001b[39m))\u001b[33m.\u001b[39mtoContainText(\u001b[32m'1'\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'account.avatar'\u001b[39m)\u001b[33m.\u001b[39mlocator(\u001b[32m'img'\u001b[39m))\u001b[33m.\u001b[39mtoHaveAttribute(\u001b[32m'src'\u001b[39m\u001b[33m,\u001b[39m\u001b[35m/SkyAuroraArt/\u001b[39m)\u001b[33m;\u001b[39mexpect((\u001b[36mawait\u001b[39m raw(page))\u001b[33m.\u001b[39mskySecretsByAccount[owner]\u001b[33m.\u001b[39mdraws)\u001b[33m.\u001b[39mtoHaveLength(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 23 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 24 |\u001b[39m test(\u001b[32m'failed final save retains selection and retry grants once; cold result never re-rolls'\u001b[39m\u001b[33m,\u001b[39m\u001b[36masync\u001b[39m({page\u001b[33m,\u001b[39mcontext})\u001b[33m=>\u001b[39m{\n \u001b[90m 25 |\u001b[39m  \u001b[36mawait\u001b[39m setup(page)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.start'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.slot.0'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39m(window \u001b[36mas\u001b[39m any)\u001b[33m.\u001b[39mchatFail\u001b[33m=\u001b[39m\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.confirm'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'task.error'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mconst\u001b[39m failed\u001b[33m=\u001b[39m\u001b[36mawait\u001b[39m raw(page)\u001b[33m;\u001b[39mexpect(failed\u001b[33m.\u001b[39mskySecretsByAccount[failed\u001b[33m.\u001b[39maccounts[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mid]\u001b[33m.\u001b[39mdraws)\u001b[33m.\u001b[39mtoHaveLength(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39m(window \u001b[36mas\u001b[39m any)\u001b[33m.\u001b[39mchatFail\u001b[33m=\u001b[39m\u001b[36mfalse\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.confirm'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.page'\u001b[39m))\u001b[33m.\u001b[39mtoHaveAttribute(\u001b[32m'data-screen'\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'result'\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mconst\u001b[39m saved\u001b[33m=\u001b[39m\u001b[36mawait\u001b[39m raw(page)\u001b[33m,\u001b[39msecond\u001b[33m=\u001b[39m\u001b[36mawait\u001b[39m context\u001b[33m.\u001b[39mnewPage()\u001b[33m;\u001b[39m\u001b[36mtry\u001b[39m{\u001b[36mawait\u001b[39m setup(second\u001b[33m,\u001b[39m\u001b[35m375\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m,\u001b[39msaved)\u001b[33m;\u001b[39mexpect((\u001b[36mawait\u001b[39m raw(second))\u001b[33m.\u001b[39mskySecretsByAccount[saved\u001b[33m.\u001b[39maccounts[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mid]\u001b[33m.\u001b[39mdraws)\u001b[33m.\u001b[39mtoHaveLength(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(second\u001b[33m.\u001b[39mgetByText(en[\u001b[32m'secrets.result.aurora_muse'\u001b[39m]\u001b[33m,\u001b[39m{exact\u001b[33m:\u001b[39m\u001b[36mtrue\u001b[39m}))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m}\u001b[36mfinally\u001b[39m{\u001b[36mawait\u001b[39m second\u001b[33m.\u001b[39mclose()\u001b[33m;\u001b[39m}"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/sky-secrets-ui.spec.ts",
+                        "column": 470,
+                        "line": 22
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('tab.me')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByTestId('tab.me') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('tab.me')\u001b[22m\n\n\n  20 |  const committed=await raw(page);expect(committed.accounts[0].avatarID).toBe(initial.accounts[0].avatarID);expect(committed.accounts[0].collectedCharacters).toEqual({aurora_muse:1});expect(committed.skySecretsByAccount[owner].draws).toHaveLength(1);expect(committed.moodRecords).toEqual(initial.moodRecords);\n  21 |  await page.getByTestId('sky.resultCollection').click();await expect(page.getByTestId('sky.character.aurora_muse')).toContainText(tr['secrets.new']);await geometry(page);await screenshot(page,`${width}-${language}-collection`);await page.getByTestId('sky.filter.hidden').click();await expect(page.locator('.sky-character-tile')).toHaveCount(3);await page.getByTestId('sky.character.aurora_muse').click();await expect(page.getByTestId('sky.use')).toBeEnabled();await geometry(page);await screenshot(page,`${width}-${language}-detail`);await page.getByTestId('sky.use').click();await expect(page.getByTestId('sky.useSuccess')).toHaveText(tr['secrets.used']);expect((await raw(page)).accounts[0].avatarID).toBe('aurora_muse');expect((await raw(page)).skySecretsByAccount[owner].unseen).toEqual([]);\n> 22 |  await page.getByTestId('navigation.back').click();await page.getByText(tr['secrets.drawNew'],{exact:true}).click();await page.getByTestId('sky.start').click();await expect(page.getByTestId('sky.page')).toHaveAttribute('data-screen','insufficient');await geometry(page);await screenshot(page,`${width}-${language}-insufficient`);await page.getByTestId('sky.returnFree').click();await page.getByTestId('navigation.back').click();await expect(page.getByTestId('tab.me')).toBeVisible();await page.getByTestId('tab.me').click();await expect(page.getByTestId('account.collection')).toContainText('1');await expect(page.getByTestId('account.avatar').locator('img')).toHaveAttribute('src',/SkyAuroraArt/);expect((await raw(page)).skySecretsByAccount[owner].draws).toHaveLength(1);\n     |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      ^\n  23 | });\n  24 | test('failed final save retains selection and retry grants once; cold result never re-rolls',async({page,context})=>{\n  25 |  await setup(page);await page.getByTestId('sky.start').click();await page.getByTestId('sky.slot.0').click();await page.evaluate(()=>(window as any).chatFail=true);await page.getByTestId('sky.confirm').click();await expect(page.getByTestId('task.error')).toBeVisible();const failed=await raw(page);expect(failed.skySecretsByAccount[failed.accounts[0].id].draws).toHaveLength(0);await page.evaluate(()=>(window as any).chatFail=false);await page.getByTestId('sky.confirm').click();await expect(page.getByTestId('sky.page')).toHaveAttribute('data-screen','result');const saved=await raw(page),second=await context.newPage();try{await setup(second,375,'en',saved);expect((await raw(second)).skySecretsByAccount[saved.accounts[0].id].draws).toHaveLength(1);await expect(second.getByText(en['secrets.result.aurora_muse'],{exact:true})).toBeVisible();}finally{await second.close();}\n    at /Users/linqian/Documents/wemua/h5/tests/sky-secrets-ui.spec.ts:22:470"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T14:25:32.837Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/sky-secrets-ui-Sky-Secrets-9a733-se-and-insufficient-balance/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/sky-secrets-ui-Sky-Secrets-9a733-se-and-insufficient-balance/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/sky-secrets-ui.spec.ts",
+                    "column": 470,
+                    "line": 22
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "ac8ec781fd07d09ec5b7-a137d3fdaa562d2c2812",
+          "file": "sky-secrets-ui.spec.ts",
+          "line": 15,
+          "column": 72
+        },
+        {
+          "title": "Sky Secrets 430 en: free, real artwork, collection, use and insufficient balance",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 7,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 6633,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('tab.me')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByTestId('tab.me') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('tab.me')\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('tab.me')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByTestId('tab.me') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('tab.me')\u001b[22m\n\n    at /Users/linqian/Documents/wemua/h5/tests/sky-secrets-ui.spec.ts:22:470",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/sky-secrets-ui.spec.ts",
+                      "column": 470,
+                      "line": 22
+                    },
+                    "snippet": " \u001b[90m 20 |\u001b[39m  \u001b[36mconst\u001b[39m committed\u001b[33m=\u001b[39m\u001b[36mawait\u001b[39m raw(page)\u001b[33m;\u001b[39mexpect(committed\u001b[33m.\u001b[39maccounts[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mavatarID)\u001b[33m.\u001b[39mtoBe(initial\u001b[33m.\u001b[39maccounts[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mavatarID)\u001b[33m;\u001b[39mexpect(committed\u001b[33m.\u001b[39maccounts[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mcollectedCharacters)\u001b[33m.\u001b[39mtoEqual({aurora_muse\u001b[33m:\u001b[39m\u001b[35m1\u001b[39m})\u001b[33m;\u001b[39mexpect(committed\u001b[33m.\u001b[39mskySecretsByAccount[owner]\u001b[33m.\u001b[39mdraws)\u001b[33m.\u001b[39mtoHaveLength(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39mexpect(committed\u001b[33m.\u001b[39mmoodRecords)\u001b[33m.\u001b[39mtoEqual(initial\u001b[33m.\u001b[39mmoodRecords)\u001b[33m;\u001b[39m\n \u001b[90m 21 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.resultCollection'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.character.aurora_muse'\u001b[39m))\u001b[33m.\u001b[39mtoContainText(tr[\u001b[32m'secrets.new'\u001b[39m])\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m geometry(page)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m screenshot(page\u001b[33m,\u001b[39m\u001b[32m`${width}-${language}-collection`\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.filter.hidden'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'.sky-character-tile'\u001b[39m))\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m3\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.character.aurora_muse'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.use'\u001b[39m))\u001b[33m.\u001b[39mtoBeEnabled()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m geometry(page)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m screenshot(page\u001b[33m,\u001b[39m\u001b[32m`${width}-${language}-detail`\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.use'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.useSuccess'\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(tr[\u001b[32m'secrets.used'\u001b[39m])\u001b[33m;\u001b[39mexpect((\u001b[36mawait\u001b[39m raw(page))\u001b[33m.\u001b[39maccounts[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mavatarID)\u001b[33m.\u001b[39mtoBe(\u001b[32m'aurora_muse'\u001b[39m)\u001b[33m;\u001b[39mexpect((\u001b[36mawait\u001b[39m raw(page))\u001b[33m.\u001b[39mskySecretsByAccount[owner]\u001b[33m.\u001b[39munseen)\u001b[33m.\u001b[39mtoEqual([])\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 22 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'navigation.back'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByText(tr[\u001b[32m'secrets.drawNew'\u001b[39m]\u001b[33m,\u001b[39m{exact\u001b[33m:\u001b[39m\u001b[36mtrue\u001b[39m})\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.start'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.page'\u001b[39m))\u001b[33m.\u001b[39mtoHaveAttribute(\u001b[32m'data-screen'\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'insufficient'\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m geometry(page)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m screenshot(page\u001b[33m,\u001b[39m\u001b[32m`${width}-${language}-insufficient`\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.returnFree'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'navigation.back'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'tab.me'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'tab.me'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'account.collection'\u001b[39m))\u001b[33m.\u001b[39mtoContainText(\u001b[32m'1'\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'account.avatar'\u001b[39m)\u001b[33m.\u001b[39mlocator(\u001b[32m'img'\u001b[39m))\u001b[33m.\u001b[39mtoHaveAttribute(\u001b[32m'src'\u001b[39m\u001b[33m,\u001b[39m\u001b[35m/SkyAuroraArt/\u001b[39m)\u001b[33m;\u001b[39mexpect((\u001b[36mawait\u001b[39m raw(page))\u001b[33m.\u001b[39mskySecretsByAccount[owner]\u001b[33m.\u001b[39mdraws)\u001b[33m.\u001b[39mtoHaveLength(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 23 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 24 |\u001b[39m test(\u001b[32m'failed final save retains selection and retry grants once; cold result never re-rolls'\u001b[39m\u001b[33m,\u001b[39m\u001b[36masync\u001b[39m({page\u001b[33m,\u001b[39mcontext})\u001b[33m=>\u001b[39m{\n \u001b[90m 25 |\u001b[39m  \u001b[36mawait\u001b[39m setup(page)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.start'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.slot.0'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39m(window \u001b[36mas\u001b[39m any)\u001b[33m.\u001b[39mchatFail\u001b[33m=\u001b[39m\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.confirm'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'task.error'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mconst\u001b[39m failed\u001b[33m=\u001b[39m\u001b[36mawait\u001b[39m raw(page)\u001b[33m;\u001b[39mexpect(failed\u001b[33m.\u001b[39mskySecretsByAccount[failed\u001b[33m.\u001b[39maccounts[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mid]\u001b[33m.\u001b[39mdraws)\u001b[33m.\u001b[39mtoHaveLength(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39m(window \u001b[36mas\u001b[39m any)\u001b[33m.\u001b[39mchatFail\u001b[33m=\u001b[39m\u001b[36mfalse\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.confirm'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.page'\u001b[39m))\u001b[33m.\u001b[39mtoHaveAttribute(\u001b[32m'data-screen'\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'result'\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mconst\u001b[39m saved\u001b[33m=\u001b[39m\u001b[36mawait\u001b[39m raw(page)\u001b[33m,\u001b[39msecond\u001b[33m=\u001b[39m\u001b[36mawait\u001b[39m context\u001b[33m.\u001b[39mnewPage()\u001b[33m;\u001b[39m\u001b[36mtry\u001b[39m{\u001b[36mawait\u001b[39m setup(second\u001b[33m,\u001b[39m\u001b[35m375\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m,\u001b[39msaved)\u001b[33m;\u001b[39mexpect((\u001b[36mawait\u001b[39m raw(second))\u001b[33m.\u001b[39mskySecretsByAccount[saved\u001b[33m.\u001b[39maccounts[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mid]\u001b[33m.\u001b[39mdraws)\u001b[33m.\u001b[39mtoHaveLength(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(second\u001b[33m.\u001b[39mgetByText(en[\u001b[32m'secrets.result.aurora_muse'\u001b[39m]\u001b[33m,\u001b[39m{exact\u001b[33m:\u001b[39m\u001b[36mtrue\u001b[39m}))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m}\u001b[36mfinally\u001b[39m{\u001b[36mawait\u001b[39m second\u001b[33m.\u001b[39mclose()\u001b[33m;\u001b[39m}"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/sky-secrets-ui.spec.ts",
+                        "column": 470,
+                        "line": 22
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('tab.me')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByTestId('tab.me') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('tab.me')\u001b[22m\n\n\n  20 |  const committed=await raw(page);expect(committed.accounts[0].avatarID).toBe(initial.accounts[0].avatarID);expect(committed.accounts[0].collectedCharacters).toEqual({aurora_muse:1});expect(committed.skySecretsByAccount[owner].draws).toHaveLength(1);expect(committed.moodRecords).toEqual(initial.moodRecords);\n  21 |  await page.getByTestId('sky.resultCollection').click();await expect(page.getByTestId('sky.character.aurora_muse')).toContainText(tr['secrets.new']);await geometry(page);await screenshot(page,`${width}-${language}-collection`);await page.getByTestId('sky.filter.hidden').click();await expect(page.locator('.sky-character-tile')).toHaveCount(3);await page.getByTestId('sky.character.aurora_muse').click();await expect(page.getByTestId('sky.use')).toBeEnabled();await geometry(page);await screenshot(page,`${width}-${language}-detail`);await page.getByTestId('sky.use').click();await expect(page.getByTestId('sky.useSuccess')).toHaveText(tr['secrets.used']);expect((await raw(page)).accounts[0].avatarID).toBe('aurora_muse');expect((await raw(page)).skySecretsByAccount[owner].unseen).toEqual([]);\n> 22 |  await page.getByTestId('navigation.back').click();await page.getByText(tr['secrets.drawNew'],{exact:true}).click();await page.getByTestId('sky.start').click();await expect(page.getByTestId('sky.page')).toHaveAttribute('data-screen','insufficient');await geometry(page);await screenshot(page,`${width}-${language}-insufficient`);await page.getByTestId('sky.returnFree').click();await page.getByTestId('navigation.back').click();await expect(page.getByTestId('tab.me')).toBeVisible();await page.getByTestId('tab.me').click();await expect(page.getByTestId('account.collection')).toContainText('1');await expect(page.getByTestId('account.avatar').locator('img')).toHaveAttribute('src',/SkyAuroraArt/);expect((await raw(page)).skySecretsByAccount[owner].draws).toHaveLength(1);\n     |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      ^\n  23 | });\n  24 | test('failed final save retains selection and retry grants once; cold result never re-rolls',async({page,context})=>{\n  25 |  await setup(page);await page.getByTestId('sky.start').click();await page.getByTestId('sky.slot.0').click();await page.evaluate(()=>(window as any).chatFail=true);await page.getByTestId('sky.confirm').click();await expect(page.getByTestId('task.error')).toBeVisible();const failed=await raw(page);expect(failed.skySecretsByAccount[failed.accounts[0].id].draws).toHaveLength(0);await page.evaluate(()=>(window as any).chatFail=false);await page.getByTestId('sky.confirm').click();await expect(page.getByTestId('sky.page')).toHaveAttribute('data-screen','result');const saved=await raw(page),second=await context.newPage();try{await setup(second,375,'en',saved);expect((await raw(second)).skySecretsByAccount[saved.accounts[0].id].draws).toHaveLength(1);await expect(second.getByText(en['secrets.result.aurora_muse'],{exact:true})).toBeVisible();}finally{await second.close();}\n    at /Users/linqian/Documents/wemua/h5/tests/sky-secrets-ui.spec.ts:22:470"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T14:25:40.022Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/sky-secrets-ui-Sky-Secrets-a5890-se-and-insufficient-balance/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/sky-secrets-ui-Sky-Secrets-a5890-se-and-insufficient-balance/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/sky-secrets-ui.spec.ts",
+                    "column": 470,
+                    "line": 22
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "ac8ec781fd07d09ec5b7-125ecfb151c8ab0feb68",
+          "file": "sky-secrets-ui.spec.ts",
+          "line": 15,
+          "column": 72
+        },
+        {
+          "title": "Sky Secrets 430 th: free, real artwork, collection, use and insufficient balance",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 8,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 6570,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('tab.me')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByTestId('tab.me') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('tab.me')\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('tab.me')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByTestId('tab.me') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('tab.me')\u001b[22m\n\n    at /Users/linqian/Documents/wemua/h5/tests/sky-secrets-ui.spec.ts:22:470",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/sky-secrets-ui.spec.ts",
+                      "column": 470,
+                      "line": 22
+                    },
+                    "snippet": " \u001b[90m 20 |\u001b[39m  \u001b[36mconst\u001b[39m committed\u001b[33m=\u001b[39m\u001b[36mawait\u001b[39m raw(page)\u001b[33m;\u001b[39mexpect(committed\u001b[33m.\u001b[39maccounts[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mavatarID)\u001b[33m.\u001b[39mtoBe(initial\u001b[33m.\u001b[39maccounts[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mavatarID)\u001b[33m;\u001b[39mexpect(committed\u001b[33m.\u001b[39maccounts[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mcollectedCharacters)\u001b[33m.\u001b[39mtoEqual({aurora_muse\u001b[33m:\u001b[39m\u001b[35m1\u001b[39m})\u001b[33m;\u001b[39mexpect(committed\u001b[33m.\u001b[39mskySecretsByAccount[owner]\u001b[33m.\u001b[39mdraws)\u001b[33m.\u001b[39mtoHaveLength(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39mexpect(committed\u001b[33m.\u001b[39mmoodRecords)\u001b[33m.\u001b[39mtoEqual(initial\u001b[33m.\u001b[39mmoodRecords)\u001b[33m;\u001b[39m\n \u001b[90m 21 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.resultCollection'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.character.aurora_muse'\u001b[39m))\u001b[33m.\u001b[39mtoContainText(tr[\u001b[32m'secrets.new'\u001b[39m])\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m geometry(page)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m screenshot(page\u001b[33m,\u001b[39m\u001b[32m`${width}-${language}-collection`\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.filter.hidden'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'.sky-character-tile'\u001b[39m))\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m3\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.character.aurora_muse'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.use'\u001b[39m))\u001b[33m.\u001b[39mtoBeEnabled()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m geometry(page)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m screenshot(page\u001b[33m,\u001b[39m\u001b[32m`${width}-${language}-detail`\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.use'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.useSuccess'\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(tr[\u001b[32m'secrets.used'\u001b[39m])\u001b[33m;\u001b[39mexpect((\u001b[36mawait\u001b[39m raw(page))\u001b[33m.\u001b[39maccounts[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mavatarID)\u001b[33m.\u001b[39mtoBe(\u001b[32m'aurora_muse'\u001b[39m)\u001b[33m;\u001b[39mexpect((\u001b[36mawait\u001b[39m raw(page))\u001b[33m.\u001b[39mskySecretsByAccount[owner]\u001b[33m.\u001b[39munseen)\u001b[33m.\u001b[39mtoEqual([])\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 22 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'navigation.back'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByText(tr[\u001b[32m'secrets.drawNew'\u001b[39m]\u001b[33m,\u001b[39m{exact\u001b[33m:\u001b[39m\u001b[36mtrue\u001b[39m})\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.start'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.page'\u001b[39m))\u001b[33m.\u001b[39mtoHaveAttribute(\u001b[32m'data-screen'\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'insufficient'\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m geometry(page)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m screenshot(page\u001b[33m,\u001b[39m\u001b[32m`${width}-${language}-insufficient`\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.returnFree'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.page'\u001b[39m))\u001b[33m.\u001b[39mtoHaveAttribute(\u001b[32m'data-screen'\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'home'\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'navigation.back'\u001b[39m))\u001b[33m.\u001b[39mtoBeEnabled()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'navigation.back'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'tab.me'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'tab.me'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'account.collection'\u001b[39m))\u001b[33m.\u001b[39mtoContainText(\u001b[32m'1'\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'account.avatar'\u001b[39m)\u001b[33m.\u001b[39mlocator(\u001b[32m'img'\u001b[39m))\u001b[33m.\u001b[39mtoHaveAttribute(\u001b[32m'src'\u001b[39m\u001b[33m,\u001b[39m\u001b[35m/SkyAuroraArt/\u001b[39m)\u001b[33m;\u001b[39mexpect((\u001b[36mawait\u001b[39m raw(page))\u001b[33m.\u001b[39mskySecretsByAccount[owner]\u001b[33m.\u001b[39mdraws)\u001b[33m.\u001b[39mtoHaveLength(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 23 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 24 |\u001b[39m test(\u001b[32m'failed final save retains selection and retry grants once; cold result never re-rolls'\u001b[39m\u001b[33m,\u001b[39m\u001b[36masync\u001b[39m({page\u001b[33m,\u001b[39mcontext})\u001b[33m=>\u001b[39m{\n \u001b[90m 25 |\u001b[39m  \u001b[36mawait\u001b[39m setup(page)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.start'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.slot.0'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39m(window \u001b[36mas\u001b[39m any)\u001b[33m.\u001b[39mchatFail\u001b[33m=\u001b[39m\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.confirm'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'task.error'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mconst\u001b[39m failed\u001b[33m=\u001b[39m\u001b[36mawait\u001b[39m raw(page)\u001b[33m;\u001b[39mexpect(failed\u001b[33m.\u001b[39mskySecretsByAccount[failed\u001b[33m.\u001b[39maccounts[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mid]\u001b[33m.\u001b[39mdraws)\u001b[33m.\u001b[39mtoHaveLength(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39m(window \u001b[36mas\u001b[39m any)\u001b[33m.\u001b[39mchatFail\u001b[33m=\u001b[39m\u001b[36mfalse\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.confirm'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'sky.page'\u001b[39m))\u001b[33m.\u001b[39mtoHaveAttribute(\u001b[32m'data-screen'\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'result'\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mconst\u001b[39m saved\u001b[33m=\u001b[39m\u001b[36mawait\u001b[39m raw(page)\u001b[33m,\u001b[39msecond\u001b[33m=\u001b[39m\u001b[36mawait\u001b[39m context\u001b[33m.\u001b[39mnewPage()\u001b[33m;\u001b[39m\u001b[36mtry\u001b[39m{\u001b[36mawait\u001b[39m setup(second\u001b[33m,\u001b[39m\u001b[35m375\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m,\u001b[39msaved)\u001b[33m;\u001b[39mexpect((\u001b[36mawait\u001b[39m raw(second))\u001b[33m.\u001b[39mskySecretsByAccount[saved\u001b[33m.\u001b[39maccounts[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mid]\u001b[33m.\u001b[39mdraws)\u001b[33m.\u001b[39mtoHaveLength(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(second\u001b[33m.\u001b[39mgetByText(en[\u001b[32m'secrets.result.aurora_muse'\u001b[39m]\u001b[33m,\u001b[39m{exact\u001b[33m:\u001b[39m\u001b[36mtrue\u001b[39m}))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m}\u001b[36mfinally\u001b[39m{\u001b[36mawait\u001b[39m second\u001b[33m.\u001b[39mclose()\u001b[33m;\u001b[39m}"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/sky-secrets-ui.spec.ts",
+                        "column": 470,
+                        "line": 22
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('tab.me')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByTestId('tab.me') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('tab.me')\u001b[22m\n\n\n  20 |  const committed=await raw(page);expect(committed.accounts[0].avatarID).toBe(initial.accounts[0].avatarID);expect(committed.accounts[0].collectedCharacters).toEqual({aurora_muse:1});expect(committed.skySecretsByAccount[owner].draws).toHaveLength(1);expect(committed.moodRecords).toEqual(initial.moodRecords);\n  21 |  await page.getByTestId('sky.resultCollection').click();await expect(page.getByTestId('sky.character.aurora_muse')).toContainText(tr['secrets.new']);await geometry(page);await screenshot(page,`${width}-${language}-collection`);await page.getByTestId('sky.filter.hidden').click();await expect(page.locator('.sky-character-tile')).toHaveCount(3);await page.getByTestId('sky.character.aurora_muse').click();await expect(page.getByTestId('sky.use')).toBeEnabled();await geometry(page);await screenshot(page,`${width}-${language}-detail`);await page.getByTestId('sky.use').click();await expect(page.getByTestId('sky.useSuccess')).toHaveText(tr['secrets.used']);expect((await raw(page)).accounts[0].avatarID).toBe('aurora_muse');expect((await raw(page)).skySecretsByAccount[owner].unseen).toEqual([]);\n> 22 |  await page.getByTestId('navigation.back').click();await page.getByText(tr['secrets.drawNew'],{exact:true}).click();await page.getByTestId('sky.start').click();await expect(page.getByTestId('sky.page')).toHaveAttribute('data-screen','insufficient');await geometry(page);await screenshot(page,`${width}-${language}-insufficient`);await page.getByTestId('sky.returnFree').click();await expect(page.getByTestId('sky.page')).toHaveAttribute('data-screen','home');await expect(page.getByTestId('navigation.back')).toBeEnabled();await page.getByTestId('navigation.back').click();await expect(page.getByTestId('tab.me')).toBeVisible();await page.getByTestId('tab.me').click();await expect(page.getByTestId('account.collection')).toContainText('1');await expect(page.getByTestId('account.avatar').locator('img')).toHaveAttribute('src',/SkyAuroraArt/);expect((await raw(page)).skySecretsByAccount[owner].draws).toHaveLength(1);\n     |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      ^\n  23 | });\n  24 | test('failed final save retains selection and retry grants once; cold result never re-rolls',async({page,context})=>{\n  25 |  await setup(page);await page.getByTestId('sky.start').click();await page.getByTestId('sky.slot.0').click();await page.evaluate(()=>(window as any).chatFail=true);await page.getByTestId('sky.confirm').click();await expect(page.getByTestId('task.error')).toBeVisible();const failed=await raw(page);expect(failed.skySecretsByAccount[failed.accounts[0].id].draws).toHaveLength(0);await page.evaluate(()=>(window as any).chatFail=false);await page.getByTestId('sky.confirm').click();await expect(page.getByTestId('sky.page')).toHaveAttribute('data-screen','result');const saved=await raw(page),second=await context.newPage();try{await setup(second,375,'en',saved);expect((await raw(second)).skySecretsByAccount[saved.accounts[0].id].draws).toHaveLength(1);await expect(second.getByText(en['secrets.result.aurora_muse'],{exact:true})).toBeVisible();}finally{await second.close();}\n    at /Users/linqian/Documents/wemua/h5/tests/sky-secrets-ui.spec.ts:22:470"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T14:25:47.188Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/sky-secrets-ui-Sky-Secrets-36361-se-and-insufficient-balance/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/sky-secrets-ui-Sky-Secrets-36361-se-and-insufficient-balance/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/sky-secrets-ui.spec.ts",
+                    "column": 470,
+                    "line": 22
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "ac8ec781fd07d09ec5b7-18cff7935d65f6de7b3a",
+          "file": "sky-secrets-ui.spec.ts",
+          "line": 15,
+          "column": 72
+        },
+        {
+          "title": "failed final save retains selection and retry grants once; cold result never re-rolls",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 9,
+                  "parallelIndex": 0,
+                  "status": "timedOut",
+                  "duration": 30325,
+                  "error": {
+                    "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
+                    "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T14:25:54.373Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/sky-secrets-ui-failed-fina-9d632--cold-result-never-re-rolls/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/sky-secrets-ui-failed-fina-9d632--cold-result-never-re-rolls/trace.zip"
+                    }
+                  ]
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "ac8ec781fd07d09ec5b7-ea0d8d994623b9b87d29",
+          "file": "sky-secrets-ui.spec.ts",
+          "line": 24,
+          "column": 1
+        },
+        {
+          "title": "dragging off a card and losing pointer capture never selects or consumes; back cancels only the pending selection",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 10,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 458,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T14:26:25.208Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ac8ec781fd07d09ec5b7-321be6bae1e6eb421403",
+          "file": "sky-secrets-ui.spec.ts",
+          "line": 27,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-11-16T14:24:56.398Z",
+    "duration": 89449.62,
+    "expected": 21,
+    "skipped": 0,
+    "unexpected": 9,
+    "flaky": 0
+  }
+}

@@ -1,0 +1,41 @@
+Attributes: Switch, 0x103fb7db0, {{292.0, 88.0}, {51.0, 31.0}}, label: '减弱动态效果', value: 1
+Element subtree:
+ →Switch, 0x103fb7db0, {{292.0, 88.0}, {51.0, 31.0}}, label: '减弱动态效果', value: 1
+Path to element:
+ →Application, 0x103f71370, pid: 91524, label: '设置'
+  ↳Window, 0x103fb4ce0, {{0.0, 0.0}, {375.0, 667.0}}
+   ↳Other, 0x103fb4e00, {{0.0, 0.0}, {375.0, 667.0}}
+    ↳Other, 0x103fb4f20, {{0.0, 0.0}, {375.0, 667.0}}
+     ↳Other, 0x103fb5040, {{0.0, 0.0}, {375.0, 667.0}}
+      ↳Other, 0x103fb5160, {{0.0, 0.0}, {375.0, 667.0}}
+       ↳Other, 0x103fb5280, {{0.0, 0.0}, {375.0, 667.0}}
+        ↳Other, 0x103fb53a0, {{0.0, 0.0}, {375.0, 667.0}}
+         ↳Other, 0x103fb54c0, {{0.0, 0.0}, {375.0, 667.0}}
+          ↳Other, 0x103fb5880, {{0.0, 0.0}, {375.0, 667.0}}
+           ↳Other, 0x103fb59a0, {{0.0, 0.0}, {375.0, 667.0}}
+            ↳Other, 0x103fb5ac0, {{0.0, 0.0}, {375.0, 667.0}}
+             ↳Table, 0x103fb7b70, {{0.0, 0.0}, {375.0, 667.0}}
+              ↳Cell, 0x103fb7c90, {{16.0, 81.5}, {343.0, 44.0}}, label: '减弱动态效果', value: 1
+               ↳Switch, 0x103fb7db0, {{292.0, 88.0}, {51.0, 31.0}}, label: '减弱动态效果', value: 1
+Query chain:
+ →Find: Application 'com.apple.Preferences'
+  Output: {
+    Application, 0x1040bcd50, pid: 91524, label: '设置'
+  }
+  ↪︎Find: Descendants matching type Switch
+    Output: {
+      Switch, 0x103fea260, {{292.0, 88.0}, {51.0, 31.0}}, label: '减弱动态效果', value: 1
+      Switch, 0x103fed260, {{292.0, 180.0}, {51.0, 31.0}}, label: '首选交叉淡出过渡效果', value: 0
+      Switch, 0x103fefa40, {{292.0, 272.0}, {51.0, 31.0}}, label: '自动播放信息效果', value: 1
+      Switch, 0x1040cd850, {{292.0, 364.0}, {51.0, 31.0}}, label: '自动播放动图', value: 1
+      Switch, 0x1042e3010, {{292.0, 456.0}, {51.0, 31.0}}, label: '调暗闪烁光线', value: 0
+      Switch, 0x1042e36d0, {{292.0, 580.0}, {51.0, 31.0}}, label: '自动播放视频预览', value: 1
+    }
+    ↪︎Find: Elements matching predicate 'label IN {"Reduce Motion", "减弱动态效果"}'
+      Output: {
+        Switch, 0x1040bad10, {{292.0, 88.0}, {51.0, 31.0}}, label: '减弱动态效果', value: 1
+      }
+      ↪︎Find: First Match
+        Output: {
+          Switch, 0x1042dda60, {{292.0, 88.0}, {51.0, 31.0}}, label: '减弱动态效果', value: 1
+        }

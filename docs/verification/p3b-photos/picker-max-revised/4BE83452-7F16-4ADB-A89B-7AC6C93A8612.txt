@@ -1,0 +1,38 @@
+Attributes: TextView, 0x116effd40, {{20.0, 187.0}, {400.0, 250.0}}, label: 'What is on your mind?', placeholderValue: 'What is on your mind?', value: A little weather p..., Focused, Disabled
+Element subtree:
+ →TextView, 0x116effd40, {{20.0, 187.0}, {400.0, 250.0}}, label: 'What is on your mind?', placeholderValue: 'What is on your mind?', value: A little weather p..., Focused, Disabled
+    Other, 0x116effe80, {{38.0, 205.0}, {364.0, 21.0}}
+      StaticText, 0x116eff980, {{38.0, 205.0}, {305.0, 20.0}}, label: 'A little weather photo for a shared moment.', value: A little weather p...
+    StaticText, 0x116effc00, {{38.0, 205.0}, {305.0, 20.0}}, label: 'A little weather photo for a shared moment.', value: A little weather p...
+Path to element:
+ →Application, 0x115488dc0, pid: 67032, label: 'Wemua'
+  ↳Window, 0x116fb2a80, {{0.0, 0.0}, {440.0, 956.0}}
+   ↳Other, 0x116fb3d40, {{0.0, 0.0}, {440.0, 956.0}}
+    ↳Other, 0x116fb2f80, {{0.0, 0.0}, {440.0, 956.0}}
+     ↳Other, 0x116fb3ac0, {{0.0, 0.0}, {440.0, 956.0}}, identifier: 'h5.container'
+      ↳WebView, 0x116fb2bc0, {{0.0, 0.0}, {440.0, 956.0}}
+       ↳WebView, 0x116fb2d00, {{0.0, 0.0}, {440.0, 956.0}}
+        ↳WebView, 0x116fb2e40, {{0.0, 0.0}, {440.0, 956.0}}
+         ↳Other, 0x1156143c0, {{0.0, 0.0}, {440.0, 956.0}}
+          ↳Other, 0x115614280, {{0.0, 0.0}, {440.0, 956.0}}
+           ↳Other, 0x1156161c0, {{0.0, 0.0}, {440.0, 956.0}}
+            ↳Other, 0x115617e80, {{0.0, 0.0}, {440.0, 956.0}}, label: 'Wemua', Focused
+             ↳Other, 0x116efef80, {{0.0, 0.0}, {440.0, 956.0}}, label: '主要', Focused
+              ↳TextView, 0x116effd40, {{20.0, 187.0}, {400.0, 250.0}}, label: 'What is on your mind?', placeholderValue: 'What is on your mind?', value: A little weather p..., Focused, Disabled
+Query chain:
+ →Find: Target Application 'com.lisBuatoia.WemuanoneBed'
+  Output: {
+    Application, 0x11540e6c0, pid: 67032, label: 'Wemua'
+  }
+  ↪︎Find: Descendants matching type TextView
+    Output: {
+      TextView, 0x116fae440, {{20.0, 187.0}, {400.0, 250.0}}, label: 'What is on your mind?', placeholderValue: 'What is on your mind?', value: A little weather p..., Focused, Disabled
+    }
+    ↪︎Find: Elements matching predicate '"What is on your mind?" IN identifiers'
+      Output: {
+        TextView, 0x116f91040, {{20.0, 187.0}, {400.0, 250.0}}, label: 'What is on your mind?', placeholderValue: 'What is on your mind?', value: A little weather p..., Focused, Disabled
+      }
+      ↪︎Find: First Match
+        Output: {
+          TextView, 0x116f74000, {{20.0, 187.0}, {400.0, 250.0}}, label: 'What is on your mind?', placeholderValue: 'What is on your mind?', value: A little weather p..., Focused, Disabled
+        }

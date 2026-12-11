@@ -1,0 +1,27 @@
+import {BusinessRuntime} from '../../src/business/runtime';
+import {bridgeCall,requestID} from '../../src/services/bridge';
+import auth from '../../src/data/local-auth.json' with {type:'json'};
+import qa from './connections.json' with {type:'json'};
+import data from './feedback.json' with {type:'json'};
+(window as any).runFeedbackRuntimeProbe=async()=>{
+ let runtime=new BusinessRuntime(bridgeCall,auth),state=await runtime.execute('bootstrap');
+ const call=async(m:string,p:any={})=>state=await runtime.execute(m,p,state.account?.id??null);
+ const check=(v:unknown,k:string)=>{if(!v)throw new Error('Feedback QA: '+k);};
+ const read=()=>bridgeCall<any>('storage.read',{},state.account?.id??null);
+ const id=()=>requestID().toUpperCase();
+ check(state.account?.id===qa.accountA,'owner A');let raw=await read();check(!Object.hasOwn(raw.document.accounts.find((a:any)=>a.id===qa.accountA),'feedback'),'no initialization');
+ const draft={id:id(),submissionID:id(),revision:1,source:'general',email:data.email,body:data.privateA};
+ await call('feedback.draft',draft);const rev=(await read()).revision;await call('feedback.draft',draft);check((await read()).revision===rev,'draft desired retry');
+ runtime=new BusinessRuntime(bridgeCall,auth);state=await runtime.execute('bootstrap');check(state.account!.feedback!.draft!.body===data.privateA,'fresh runtime draft');
+ await call('logout');await call('login',{email:qa.newEmail,password:qa.password});check(!state.account!.feedback!.draft&&!state.account!.feedback!.receiptCount,'B empty');
+ raw=await read();check(!Object.hasOwn(raw.document.accounts.find((a:any)=>a.id===qa.accountA),'feedback'),'A private projection');
+ const second={id:id(),submissionID:id(),revision:1,source:'general',email:'',body:data.privateB};await call('feedback.draft',second);
+ const p={draftID:second.id,submissionID:second.submissionID,revision:second.revision};await call('feedback.submit',p);const after=(await read()).revision;await call('feedback.submit',p);check((await read()).revision===after,'submit idempotent');
+ check(state.account!.feedback!.receipt!.body===data.privateB&&!state.account!.feedback!.draft,'receipt after save');
+ runtime=new BusinessRuntime(bridgeCall,auth);state=await runtime.execute('bootstrap');check(state.account!.feedback!.receipt!.id===second.submissionID,'fresh runtime receipt');
+ await call('language',{language:'th'});check(state.account!.feedback!.receipt!.body===data.privateB,'user text not translated');
+ await call('logout');await call('login',auth);check(state.account!.feedback!.draft!.body===data.privateA&&!state.account!.feedback!.receiptCount,'A unchanged');raw=await read();check(!Object.hasOwn(raw.document.accounts.find((a:any)=>a.id===qa.accountB),'feedback'),'B private projection');
+ check(!JSON.stringify(state.profiles).includes(data.privateA)&&!JSON.stringify(state.profiles).includes(data.privateB),'not public DTO');
+ (window as any).finishFeedbackRuntimeProbe=async()=>{await call('logout');await call('login',{email:qa.newEmail,password:qa.password});const operationID=id();await call('deletion.begin',{operationID,password:qa.password,confirmed:true});if(state.ownershipRemoval?.phase==='cleanup')await call('deletion.continue',{operationID});check(state.ownershipRemoval?.phase==='complete','native deletion');await call('deletion.ack',{operationID});await call('login',auth);check(state.account!.feedback!.draft!.body===data.privateA,'other feedback preserved');return {actualVueRuntime:true,singleBridge:true,protectedTemporaryStore:true,noEmptyInitialization:true,draftRetryNoWrite:true,freshRuntimeDraft:true,accountBIndependent:true,privateAExcluded:true,privateBExcluded:true,submitIdempotent:true,savedReceiptOnly:true,freshRuntimeReceipt:true,languagePreservesText:true,noPublicLeak:true,nativeOwnerDeletion:true,otherAccountDraftPreserved:true};};
+ return {readyToRemove:true};
+};

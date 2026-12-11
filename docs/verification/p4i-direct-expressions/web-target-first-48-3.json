@@ -1,0 +1,1968 @@
+{
+  "config": {
+    "argv": [
+      "/usr/local/bin/node",
+      "/Users/linqian/Documents/wemua/h5/node_modules/.bin/playwright",
+      "test",
+      "tests/direct-expressions-business.spec.ts",
+      "tests/room-expressions-business.spec.ts",
+      "tests/room-expressions-ui.spec.ts",
+      "tests/direct-ui.spec.ts",
+      "--reporter=json"
+    ],
+    "configFile": "/Users/linqian/Documents/wemua/h5/playwright.config.ts",
+    "rootDir": "/Users/linqian/Documents/wemua/h5/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 2
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/Users/linqian/Documents/wemua/h5/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 2
+        },
+        "id": "",
+        "name": "",
+        "testDir": "/Users/linqian/Documents/wemua/h5/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/Users/linqian/Documents/wemua/h5/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 2
+        },
+        "name": "",
+        "testDir": "/Users/linqian/Documents/wemua/h5/tests",
+        "snapshotDir": "/Users/linqian/Documents/wemua/h5/tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "browserName": "webkit",
+          "baseURL": "http://127.0.0.1:4173",
+          "trace": "retain-on-failure"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.0",
+    "workers": 2,
+    "webServer": {
+      "command": "npm run preview",
+      "url": "http://127.0.0.1:4173",
+      "reuseExistingServer": false
+    }
+  },
+  "suites": [
+    {
+      "title": "direct-expressions-business.spec.ts",
+      "file": "direct-expressions-business.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "optional expression state is not initialized by bootstrap, browsing or weather writes",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 62,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T09:41:13.224Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "01b440056ac831712799-b7851f62c3bd6cda215e",
+          "file": "direct-expressions-business.spec.ts",
+          "line": 22,
+          "column": 1
+        },
+        {
+          "title": "select and cold restore preserve independent text/photo/editor, room membership and messages; B/C see no candidate",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 20,
+                  "error": {
+                    "message": "Error: direct.conflictingSubmission",
+                    "stack": "Error: direct.conflictingSubmission\n    at requireRule (/Users/linqian/Documents/wemua/h5/src/business/rules.ts:14:18)\n    at directExpressionIntent (/Users/linqian/Documents/wemua/h5/src/business/directExpressions.ts:20:2)\n    at BusinessRuntime.apply (/Users/linqian/Documents/wemua/h5/src/business/runtime.ts:725:7)\n    at /Users/linqian/Documents/wemua/h5/src/business/runtime.ts:364:22\n    at call (/Users/linqian/Documents/wemua/h5/tests/direct-expressions-business.spec.ts:13:45)\n    at /Users/linqian/Documents/wemua/h5/tests/direct-expressions-business.spec.ts:26:378",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/src/business/rules.ts",
+                      "column": 18,
+                      "line": 14
+                    },
+                    "snippet": "\u001b[90m   at \u001b[39m../src/business/rules.ts:14\n\n \u001b[90m 12 |\u001b[39m     \u001b[33m.\u001b[39mlength\u001b[33m;\u001b[39m\n \u001b[90m 13 |\u001b[39m \u001b[36mexport\u001b[39m \u001b[36mfunction\u001b[39m requireRule(ok\u001b[33m:\u001b[39m unknown\u001b[33m,\u001b[39m key \u001b[33m=\u001b[39m \u001b[32m\"save.failed\"\u001b[39m)\u001b[33m:\u001b[39m asserts ok {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 14 |\u001b[39m   \u001b[36mif\u001b[39m (\u001b[33m!\u001b[39mok) \u001b[36mthrow\u001b[39m \u001b[36mnew\u001b[39m \u001b[33mBridgeError\u001b[39m(key)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                  \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 15 |\u001b[39m }\n \u001b[90m 16 |\u001b[39m \u001b[90m// Preserve Foundation whitespacesAndNewlines, including NEL / ZERO WIDTH SPACE.\u001b[39m\n \u001b[90m 17 |\u001b[39m \u001b[36mexport\u001b[39m \u001b[36mconst\u001b[39m trimInput \u001b[33m=\u001b[39m (value\u001b[33m:\u001b[39m string) \u001b[33m=>\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/src/business/rules.ts",
+                        "column": 18,
+                        "line": 14
+                      },
+                      "message": "Error: direct.conflictingSubmission\n\n   at ../src/business/rules.ts:14\n\n  12 |     .length;\n  13 | export function requireRule(ok: unknown, key = \"save.failed\"): asserts ok {\n> 14 |   if (!ok) throw new BridgeError(key);\n     |                  ^\n  15 | }\n  16 | // Preserve Foundation whitespacesAndNewlines, including NEL / ZERO WIDTH SPACE.\n  17 | export const trimInput = (value: string) =>\n    at requireRule (/Users/linqian/Documents/wemua/h5/src/business/rules.ts:14:18)\n    at directExpressionIntent (/Users/linqian/Documents/wemua/h5/src/business/directExpressions.ts:20:2)\n    at BusinessRuntime.apply (/Users/linqian/Documents/wemua/h5/src/business/runtime.ts:725:7)\n    at /Users/linqian/Documents/wemua/h5/src/business/runtime.ts:364:22\n    at call (/Users/linqian/Documents/wemua/h5/tests/direct-expressions-business.spec.ts:13:45)\n    at /Users/linqian/Documents/wemua/h5/tests/direct-expressions-business.spec.ts:26:378"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T09:41:13.303Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/direct-expressions-busines-0d416-ssages-B-C-see-no-candidate/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/direct-expressions-busines-0d416-ssages-B-C-see-no-candidate/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/src/business/rules.ts",
+                    "column": 18,
+                    "line": 14
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "01b440056ac831712799-c93f819cf358ab90b275",
+          "file": "direct-expressions-business.spec.ts",
+          "line": 25,
+          "column": 1
+        },
+        {
+          "title": "failed select/send remain atomic; concurrent sends save exactly one typed message and keep text",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 80,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T09:41:13.588Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "01b440056ac831712799-5f9ff577a73ac9653c1d",
+          "file": "direct-expressions-business.spec.ts",
+          "line": 30,
+          "column": 1
+        },
+        {
+          "title": "late saved retries never clear a newer candidate; emoji/target changes and saved discard are rejected",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 38,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T09:41:13.695Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "01b440056ac831712799-7d949342d783b5322620",
+          "file": "direct-expressions-business.spec.ts",
+          "line": 34,
+          "column": 1
+        },
+        {
+          "title": "strict parameter fields, stable catalog IDs and participant target are required at the service boundary",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 15,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T09:41:13.752Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "01b440056ac831712799-9917c6707086a4b1891d",
+          "file": "direct-expressions-business.spec.ts",
+          "line": 37,
+          "column": 1
+        },
+        {
+          "title": "either direction block denies new select/send but allows own discard and immutable saved-result replay",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 25,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T09:41:13.772Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "01b440056ac831712799-1bb97f0e4617b0c22076",
+          "file": "direct-expressions-business.spec.ts",
+          "line": 40,
+          "column": 1
+        },
+        {
+          "title": "new expression IDs cannot reuse text, photo, voice-editor or own publishing/room intents",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 18,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T09:41:13.802Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "01b440056ac831712799-d1cc917d3aea82c91001",
+          "file": "direct-expressions-business.spec.ts",
+          "line": 43,
+          "column": 1
+        },
+        {
+          "title": "pending expression IDs symmetrically reserve new text, photos, voice editor and voice selections",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 15,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T09:41:13.827Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "01b440056ac831712799-3b54ca20d4f710fb63d3",
+          "file": "direct-expressions-business.spec.ts",
+          "line": 46,
+          "column": 1
+        },
+        {
+          "title": "A/B candidates and unread/read are independent; language only changes display, never emoji or message identity",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 32,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 1\u001b[39m\n\n\u001b[2m  Array [\u001b[22m\n\u001b[32m-   \"weather-expression-01\",\u001b[39m\n\u001b[2m    \"weather-expression-06\",\u001b[22m\n\u001b[31m+   \"weather-expression-01\",\u001b[39m\n\u001b[2m  ]\u001b[22m",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 1\u001b[39m\n\n\u001b[2m  Array [\u001b[22m\n\u001b[32m-   \"weather-expression-01\",\u001b[39m\n\u001b[2m    \"weather-expression-06\",\u001b[22m\n\u001b[31m+   \"weather-expression-01\",\u001b[39m\n\u001b[2m  ]\u001b[22m\n    at /Users/linqian/Documents/wemua/h5/tests/direct-expressions-business.spec.ts:50:531",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/direct-expressions-business.spec.ts",
+                      "column": 531,
+                      "line": 50
+                    },
+                    "snippet": " \u001b[90m 48 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 49 |\u001b[39m test(\u001b[32m'A/B candidates and unread/read are independent; language only changes display, never emoji or message identity'\u001b[39m\u001b[33m,\u001b[39m\u001b[36masync\u001b[39m()\u001b[33m=>\u001b[39m{\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 50 |\u001b[39m  \u001b[36mconst\u001b[39m s\u001b[33m=\u001b[39m\u001b[36mawait\u001b[39m setup()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m s\u001b[33m.\u001b[39mselect()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m s\u001b[33m.\u001b[39mlogin(s\u001b[33m.\u001b[39mb)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m s\u001b[33m.\u001b[39mselect({submissionID\u001b[33m:\u001b[39me\u001b[33m.\u001b[39mnextID\u001b[33m,\u001b[39memojiID\u001b[33m:\u001b[39me\u001b[33m.\u001b[39motherEmojiID})\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m s\u001b[33m.\u001b[39mcall(\u001b[32m'language'\u001b[39m\u001b[33m,\u001b[39m{language\u001b[33m:\u001b[39m\u001b[32m'th'\u001b[39m})\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m s\u001b[33m.\u001b[39msend({submissionID\u001b[33m:\u001b[39me\u001b[33m.\u001b[39mnextID\u001b[33m,\u001b[39memojiID\u001b[33m:\u001b[39me\u001b[33m.\u001b[39motherEmojiID})\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m s\u001b[33m.\u001b[39mlogin(s\u001b[33m.\u001b[39ma)\u001b[33m;\u001b[39mexpect(s\u001b[33m.\u001b[39mthread()\u001b[33m.\u001b[39mexpressionSelection\u001b[33m?.\u001b[39msubmissionID)\u001b[33m.\u001b[39mtoBe(e\u001b[33m.\u001b[39msubmissionID)\u001b[33m;\u001b[39mexpect(s\u001b[33m.\u001b[39mthread()\u001b[33m.\u001b[39munread)\u001b[33m.\u001b[39mtoBe(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m s\u001b[33m.\u001b[39mcall(\u001b[32m'direct.read'\u001b[39m\u001b[33m,\u001b[39m{conversationID\u001b[33m:\u001b[39mf\u001b[33m.\u001b[39mconversationAB\u001b[33m,\u001b[39mmessageIDs\u001b[33m:\u001b[39m[e\u001b[33m.\u001b[39mnextID]})\u001b[33m;\u001b[39mexpect(s\u001b[33m.\u001b[39mthread()\u001b[33m.\u001b[39munread)\u001b[33m.\u001b[39mtoBe(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m s\u001b[33m.\u001b[39msend()\u001b[33m;\u001b[39mexpect(s\u001b[33m.\u001b[39mthread()\u001b[33m.\u001b[39mmessages\u001b[33m.\u001b[39mmap(m\u001b[33m=>\u001b[39mm\u001b[33m.\u001b[39memojiID))\u001b[33m.\u001b[39mtoEqual([e\u001b[33m.\u001b[39motherEmojiID\u001b[33m,\u001b[39me\u001b[33m.\u001b[39memojiID])\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m s\u001b[33m.\u001b[39mlogin(s\u001b[33m.\u001b[39mb)\u001b[33m;\u001b[39mexpect(s\u001b[33m.\u001b[39mthread()\u001b[33m.\u001b[39munread)\u001b[33m.\u001b[39mtoBe(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 51 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 52 |\u001b[39m test(\u001b[32m'lost saved outcome reconciles through a fresh runtime without another message or clearing a newer candidate'\u001b[39m\u001b[33m,\u001b[39m\u001b[36masync\u001b[39m()\u001b[33m=>\u001b[39m{\n \u001b[90m 53 |\u001b[39m  \u001b[36mconst\u001b[39m s\u001b[33m=\u001b[39m\u001b[36mawait\u001b[39m setup()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m s\u001b[33m.\u001b[39mselect()\u001b[33m;\u001b[39m\u001b[36mlet\u001b[39m once\u001b[33m=\u001b[39m\u001b[36mtrue\u001b[39m\u001b[33m;\u001b[39m\u001b[36mconst\u001b[39m r\u001b[33m=\u001b[39m\u001b[36mnew\u001b[39m \u001b[33mBusinessRuntime\u001b[39m(\u001b[36masync\u001b[39m(m\u001b[33m,\u001b[39mp)\u001b[33m=>\u001b[39m{\u001b[36mconst\u001b[39m result\u001b[33m=\u001b[39m\u001b[36mawait\u001b[39m s\u001b[33m.\u001b[39mplatform\u001b[33m.\u001b[39mcall(m\u001b[33m,\u001b[39mp)\u001b[33m;\u001b[39m\u001b[36mif\u001b[39m(m\u001b[33m===\u001b[39m\u001b[32m'storage.commit'\u001b[39m\u001b[33m&&\u001b[39monce){once\u001b[33m=\u001b[39m\u001b[36mfalse\u001b[39m\u001b[33m;\u001b[39m\u001b[36mthrow\u001b[39m \u001b[33mError\u001b[39m(\u001b[32m'lost after save'\u001b[39m)\u001b[33m;\u001b[39m}\u001b[36mreturn\u001b[39m result\u001b[33m;\u001b[39m}\u001b[33m,\u001b[39mauth\u001b[33m,\u001b[39ms\u001b[33m.\u001b[39mplatform\u001b[33m.\u001b[39mclock)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(r\u001b[33m.\u001b[39mexecute(\u001b[32m'direct.expression.send'\u001b[39m\u001b[33m,\u001b[39ms\u001b[33m.\u001b[39mparams\u001b[33m,\u001b[39ms\u001b[33m.\u001b[39ma))\u001b[33m.\u001b[39mrejects\u001b[33m.\u001b[39mtoThrow(\u001b[32m'lost after save'\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m \u001b[36mnew\u001b[39m \u001b[33mBusinessRuntime\u001b[39m(s\u001b[33m.\u001b[39mplatform\u001b[33m.\u001b[39mcall\u001b[33m,\u001b[39mauth\u001b[33m,\u001b[39ms\u001b[33m.\u001b[39mplatform\u001b[33m.\u001b[39mclock)\u001b[33m.\u001b[39mexecute(\u001b[32m'direct.expression.send'\u001b[39m\u001b[33m,\u001b[39ms\u001b[33m.\u001b[39mparams\u001b[33m,\u001b[39ms\u001b[33m.\u001b[39ma)\u001b[33m;\u001b[39mexpect(s\u001b[33m.\u001b[39mplatform\u001b[33m.\u001b[39mdocument\u001b[33m.\u001b[39mdirectMessages\u001b[33m!\u001b[39m\u001b[33m.\u001b[39mmessages)\u001b[33m.\u001b[39mtoHaveLength(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/direct-expressions-business.spec.ts",
+                        "column": 531,
+                        "line": 50
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 1\u001b[39m\n\n\u001b[2m  Array [\u001b[22m\n\u001b[32m-   \"weather-expression-01\",\u001b[39m\n\u001b[2m    \"weather-expression-06\",\u001b[22m\n\u001b[31m+   \"weather-expression-01\",\u001b[39m\n\u001b[2m  ]\u001b[22m\n\n  48 | });\n  49 | test('A/B candidates and unread/read are independent; language only changes display, never emoji or message identity',async()=>{\n> 50 |  const s=await setup();await s.select();await s.login(s.b);await s.select({submissionID:e.nextID,emojiID:e.otherEmojiID});await s.call('language',{language:'th'});await s.send({submissionID:e.nextID,emojiID:e.otherEmojiID});await s.login(s.a);expect(s.thread().expressionSelection?.submissionID).toBe(e.submissionID);expect(s.thread().unread).toBe(1);await s.call('direct.read',{conversationID:f.conversationAB,messageIDs:[e.nextID]});expect(s.thread().unread).toBe(0);await s.send();expect(s.thread().messages.map(m=>m.emojiID)).toEqual([e.otherEmojiID,e.emojiID]);await s.login(s.b);expect(s.thread().unread).toBe(1);\n     |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   ^\n  51 | });\n  52 | test('lost saved outcome reconciles through a fresh runtime without another message or clearing a newer candidate',async()=>{\n  53 |  const s=await setup();await s.select();let once=true;const r=new BusinessRuntime(async(m,p)=>{const result=await s.platform.call(m,p);if(m==='storage.commit'&&once){once=false;throw Error('lost after save');}return result;},auth,s.platform.clock);await expect(r.execute('direct.expression.send',s.params,s.a)).rejects.toThrow('lost after save');await new BusinessRuntime(s.platform.call,auth,s.platform.clock).execute('direct.expression.send',s.params,s.a);expect(s.platform.document.directMessages!.messages).toHaveLength(1);\n    at /Users/linqian/Documents/wemua/h5/tests/direct-expressions-business.spec.ts:50:531"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T09:41:13.847Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/direct-expressions-busines-4b108-r-emoji-or-message-identity/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/direct-expressions-busines-4b108-r-emoji-or-message-identity/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/direct-expressions-business.spec.ts",
+                    "column": 531,
+                    "line": 50
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "01b440056ac831712799-585d93f82a6126287cde",
+          "file": "direct-expressions-business.spec.ts",
+          "line": 49,
+          "column": 1
+        },
+        {
+          "title": "lost saved outcome reconciles through a fresh runtime without another message or clearing a newer candidate",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 31,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T09:41:14.120Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "01b440056ac831712799-fa745a20f516c36942c7",
+          "file": "direct-expressions-business.spec.ts",
+          "line": 52,
+          "column": 1
+        },
+        {
+          "title": "corrupt optional candidate shows a load error and unrelated weather preserves it without initialization/reset",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 10,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T09:41:14.174Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "01b440056ac831712799-55878c70c76172d35757",
+          "file": "direct-expressions-business.spec.ts",
+          "line": 55,
+          "column": 1
+        },
+        {
+          "title": "one ownership policy clears deleted sender messages and invalid peer candidate in main/backup while preserving peer authorship",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 17,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T09:41:14.189Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "01b440056ac831712799-1a79c8e9517db7d08081",
+          "file": "direct-expressions-business.spec.ts",
+          "line": 58,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "direct-ui.spec.ts",
+      "file": "direct-ui.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "direct 320 en: real history, local assets, mutual guard, draft and saved send",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 1579,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T09:41:13.226Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d6a8f594f51946886762-6e1697fd95a9ea771d50",
+          "file": "direct-ui.spec.ts",
+          "line": 18,
+          "column": 72
+        },
+        {
+          "title": "direct 320 th: real history, local assets, mutual guard, draft and saved send",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 990,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T09:41:15.752Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d6a8f594f51946886762-14bb4d2c6886c216cb3a",
+          "file": "direct-ui.spec.ts",
+          "line": 18,
+          "column": 72
+        },
+        {
+          "title": "direct 375 en: real history, local assets, mutual guard, draft and saved send",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 851,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T09:41:16.749Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d6a8f594f51946886762-91a7270969dc7cc3c9e3",
+          "file": "direct-ui.spec.ts",
+          "line": 18,
+          "column": 72
+        },
+        {
+          "title": "direct 375 th: real history, local assets, mutual guard, draft and saved send",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 1006,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T09:41:17.606Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d6a8f594f51946886762-52ac1a0b72037e88b0da",
+          "file": "direct-ui.spec.ts",
+          "line": 18,
+          "column": 72
+        },
+        {
+          "title": "direct 390 en: real history, local assets, mutual guard, draft and saved send",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 1026,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T09:41:18.621Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d6a8f594f51946886762-260672aa19e3a9fa3606",
+          "file": "direct-ui.spec.ts",
+          "line": 18,
+          "column": 72
+        },
+        {
+          "title": "direct 390 th: real history, local assets, mutual guard, draft and saved send",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 870,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T09:41:19.658Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d6a8f594f51946886762-c83c96a48b024cae8a28",
+          "file": "direct-ui.spec.ts",
+          "line": 18,
+          "column": 72
+        },
+        {
+          "title": "direct 430 en: real history, local assets, mutual guard, draft and saved send",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 953,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T09:41:20.536Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d6a8f594f51946886762-34bd7e0e8c0ff1b4ef75",
+          "file": "direct-ui.spec.ts",
+          "line": 18,
+          "column": 72
+        },
+        {
+          "title": "direct 430 th: real history, local assets, mutual guard, draft and saved send",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 1225,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T09:41:21.498Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d6a8f594f51946886762-4bf603e161a9fade2416",
+          "file": "direct-ui.spec.ts",
+          "line": 18,
+          "column": 72
+        },
+        {
+          "title": "send failure keeps input and saved draft; real retry sends once, then inbox contains actual last body",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 624,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T09:41:22.734Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d6a8f594f51946886762-586cfcbf2dc2c27f0a3f",
+          "file": "direct-ui.spec.ts",
+          "line": 32,
+          "column": 1
+        },
+        {
+          "title": "draft save failure prevents leaving, explicit retry keeps content and then restores source",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 556,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T09:41:23.369Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d6a8f594f51946886762-ca86e03e68048015e806",
+          "file": "direct-ui.spec.ts",
+          "line": 37,
+          "column": 1
+        },
+        {
+          "title": "visible incoming IDs are read without changing offscreen unread messages",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 816,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T09:41:23.934Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d6a8f594f51946886762-aa9c310b33a78e2666fb",
+          "file": "direct-ui.spec.ts",
+          "line": 41,
+          "column": 1
+        },
+        {
+          "title": "blocked/deleted peer history remains readable with neutral identity and no editable input",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 382,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T09:41:24.756Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d6a8f594f51946886762-727745d8246972e9f12f",
+          "file": "direct-ui.spec.ts",
+          "line": 46,
+          "column": 1
+        },
+        {
+          "title": "prompt dismiss is saved, media feedback never changes text or messages, long Thai remains scrollable",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "timedOut",
+                  "duration": 30179,
+                  "error": {
+                    "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
+                    "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                    },
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/direct-ui.spec.ts",
+                        "column": 202,
+                        "line": 52
+                      },
+                      "message": "Error: locator.click: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByTestId('notice.close')\u001b[22m\n\n\n  50 | test('prompt dismiss is saved, media feedback never changes text or messages, long Thai remains scrollable',async({page})=>{\n  51 |  await setup(page,320,'th',d=>d.directMessages.messages[0].body='ข้อความยาวสำหรับตรวจสอบการตัดบรรทัด'.repeat(40));await page.getByTestId('direct.prompt.close').scrollIntoViewIfNeeded();await page.getByTestId('direct.prompt.close').click();await expect(page.getByTestId('direct.prompt')).toHaveCount(0);\n> 52 |  await page.getByTestId('direct.input').fill(f.privateA);await page.getByTestId('direct.attachments').click();await page.getByTestId('direct.expression').click();await page.getByTestId('notice.close').click();await expect(page.getByTestId('direct.input')).toHaveValue(f.privateA);expect((await state(page)).directMessages.messages).toHaveLength(2);expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);\n     |                                                                                                                                                                                                          ^\n  53 | });\n  54 | test('invalid conversation routes show a usable source return without authorizing another pair',async({page})=>{\n  55 |  const d:any=structuredClone(seed),owner=d.accounts[0].id;d.h5NavigationByAccount={[owner]:{selectedTab:'messages',directory:'room',feed:'forYou',stacks:{messages:[{page:'direct',id:f.alternativeID}]},offsets:{},search:{}}};d.directMessages={version:1,conversations:[],messages:[]};await chatFixture(page,375,'en',d);await expect(page.getByText(en['direct.missing'],{exact:true})).toBeVisible();await page.getByTestId('navigation.back').click();await expect(page.getByTestId('tab.messages')).toBeVisible();\n    at /Users/linqian/Documents/wemua/h5/tests/direct-ui.spec.ts:52:202"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T09:41:25.147Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/direct-ui-prompt-dismiss-i-a17a0-ong-Thai-remains-scrollable/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/direct-ui-prompt-dismiss-i-a17a0-ong-Thai-remains-scrollable/trace.zip"
+                    }
+                  ]
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "d6a8f594f51946886762-b904ed63c6377f5bad97",
+          "file": "direct-ui.spec.ts",
+          "line": 50,
+          "column": 1
+        },
+        {
+          "title": "invalid conversation routes show a usable source return without authorizing another pair",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 790,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T09:41:55.717Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d6a8f594f51946886762-d98d9ae83f4ce38f2486",
+          "file": "direct-ui.spec.ts",
+          "line": 54,
+          "column": 1
+        },
+        {
+          "title": "a fresh view restores saved conversation, draft and prompt without duplicate messages",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 600,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T09:41:57.207Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d6a8f594f51946886762-0af59de59a1a34172b7c",
+          "file": "direct-ui.spec.ts",
+          "line": 57,
+          "column": 1
+        },
+        {
+          "title": "cancelled send reconciles a late saved message and cannot submit it twice",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 390,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T09:41:57.817Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d6a8f594f51946886762-97805324c2a6d033486a",
+          "file": "direct-ui.spec.ts",
+          "line": 61,
+          "column": 1
+        },
+        {
+          "title": "corrupt private feature retries without reset and inbox reports failure instead of a fabricated empty state",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 342,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T09:41:58.212Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d6a8f594f51946886762-519975345c8b8e7157b5",
+          "file": "direct-ui.spec.ts",
+          "line": 66,
+          "column": 1
+        },
+        {
+          "title": "375 original anchors and font properties preserve L26 geometry at common content",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 301,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T09:41:58.559Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d6a8f594f51946886762-d45ff16bb679f95e7387",
+          "file": "direct-ui.spec.ts",
+          "line": 69,
+          "column": 1
+        },
+        {
+          "title": "direct safety report can navigate from the isolated menu and return with its draft and stable partner",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 442,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T09:41:58.865Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d6a8f594f51946886762-f13222149dc9eb0b3c13",
+          "file": "direct-ui.spec.ts",
+          "line": 74,
+          "column": 1
+        },
+        {
+          "title": "long Thai nickname and over-limit save failure keep header, input and primary control reachable at compact height",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 347,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T09:41:59.314Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d6a8f594f51946886762-d12ecc21e6c2e380eae9",
+          "file": "direct-ui.spec.ts",
+          "line": 78,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "room-expressions-business.spec.ts",
+      "file": "room-expressions-business.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "twelve stable local resources use the actual packed rectangles and no display text IDs",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T09:41:14.213Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "45dba7b08da913645336-79a1cbd072abdd6479d4",
+          "file": "room-expressions-business.spec.ts",
+          "line": 37,
+          "column": 1
+        },
+        {
+          "title": "select alone never joins or sends, cold restore keeps candidate and independent text/photo drafts",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 8,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T09:41:14.221Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "45dba7b08da913645336-239ff433e1b1f100dae3",
+          "file": "room-expressions-business.spec.ts",
+          "line": 46,
+          "column": 1
+        },
+        {
+          "title": "first send requires join, atomic failure preserves candidate, retry and old retry each create only one message",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 27,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T09:41:14.233Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "45dba7b08da913645336-cdbe9e7e726fc8bf4d54",
+          "file": "room-expressions-business.spec.ts",
+          "line": 67,
+          "column": 1
+        },
+        {
+          "title": "discard is explicit, no send without candidate, invalid resource and conflicting IDs cannot change state",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 9,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T09:41:14.265Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "45dba7b08da913645336-7feb9204eb3190024876",
+          "file": "room-expressions-business.spec.ts",
+          "line": 99,
+          "column": 1
+        },
+        {
+          "title": "EN/TH keeps identical message IDs, hidden expression strips payload, removal deletes only own messages and candidates",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 10,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T09:41:14.290Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "45dba7b08da913645336-0cfe47703bdc1ccfacb9",
+          "file": "room-expressions-business.spec.ts",
+          "line": 120,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "room-expressions-ui.spec.ts",
+      "file": "room-expressions-ui.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "expressions 320 en: original grid, explicit join, static Reduce Motion, replay and private draft",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1193,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T09:41:14.310Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "1eb1f5ba9ee6c4307c7f-e2de3cabfc190b750163",
+          "file": "room-expressions-ui.spec.ts",
+          "line": 13,
+          "column": 5
+        },
+        {
+          "title": "expressions 320 th: original grid, explicit join, static Reduce Motion, replay and private draft",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 886,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T09:41:15.709Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "1eb1f5ba9ee6c4307c7f-33311d2d71f10f638234",
+          "file": "room-expressions-ui.spec.ts",
+          "line": 13,
+          "column": 5
+        },
+        {
+          "title": "expressions 375 en: original grid, explicit join, static Reduce Motion, replay and private draft",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 875,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T09:41:16.606Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "1eb1f5ba9ee6c4307c7f-dcce307fd07dc1198157",
+          "file": "room-expressions-ui.spec.ts",
+          "line": 13,
+          "column": 5
+        },
+        {
+          "title": "expressions 375 th: original grid, explicit join, static Reduce Motion, replay and private draft",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 971,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T09:41:17.491Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "1eb1f5ba9ee6c4307c7f-dcf76ddbed73d1d524a4",
+          "file": "room-expressions-ui.spec.ts",
+          "line": 13,
+          "column": 5
+        },
+        {
+          "title": "expressions 390 en: original grid, explicit join, static Reduce Motion, replay and private draft",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 928,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T09:41:18.467Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "1eb1f5ba9ee6c4307c7f-5786b81d4444571c40ee",
+          "file": "room-expressions-ui.spec.ts",
+          "line": 13,
+          "column": 5
+        },
+        {
+          "title": "expressions 390 th: original grid, explicit join, static Reduce Motion, replay and private draft",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 840,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T09:41:19.403Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "1eb1f5ba9ee6c4307c7f-788a819b2d6a9c990886",
+          "file": "room-expressions-ui.spec.ts",
+          "line": 13,
+          "column": 5
+        },
+        {
+          "title": "expressions 430 en: original grid, explicit join, static Reduce Motion, replay and private draft",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 925,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T09:41:20.250Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "1eb1f5ba9ee6c4307c7f-96a364ab5986a6c8dec4",
+          "file": "room-expressions-ui.spec.ts",
+          "line": 13,
+          "column": 5
+        },
+        {
+          "title": "expressions 430 th: original grid, explicit join, static Reduce Motion, replay and private draft",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 976,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T09:41:21.183Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "1eb1f5ba9ee6c4307c7f-2b809f126bead4371cf8",
+          "file": "room-expressions-ui.spec.ts",
+          "line": 13,
+          "column": 5
+        },
+        {
+          "title": "failed commit keeps selection and join unchanged; explicit retry sends once; dragging a cell does not select",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 802,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T09:41:22.166Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "1eb1f5ba9ee6c4307c7f-59f715ba26c166de1310",
+          "file": "room-expressions-ui.spec.ts",
+          "line": 121,
+          "column": 1
+        },
+        {
+          "title": "local packed video actually animates then ends without replay generating another message",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3273,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T09:41:22.976Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "1eb1f5ba9ee6c4307c7f-1b7b5863e54a4e74c093",
+          "file": "room-expressions-ui.spec.ts",
+          "line": 151,
+          "column": 1
+        },
+        {
+          "title": "GPU setup failure can retry with a fresh canvas, then close without sending again",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 647,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T09:41:26.268Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "1eb1f5ba9ee6c4307c7f-ee55cedc68a479715622",
+          "file": "room-expressions-ui.spec.ts",
+          "line": 175,
+          "column": 1
+        },
+        {
+          "title": "reduced-motion image failure shows retry, refetches genuine local PNG and never plays or resends",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 543,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T09:41:26.931Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "1eb1f5ba9ee6c4307c7f-312f1633ab83d42c1c96",
+          "file": "room-expressions-ui.spec.ts",
+          "line": 216,
+          "column": 1
+        },
+        {
+          "title": "375×812 L52 grid matches original vertical anchors with its 16pt source gutter",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 486,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T09:41:27.481Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "1eb1f5ba9ee6c4307c7f-2a679211dbccc2d4082f",
+          "file": "room-expressions-ui.spec.ts",
+          "line": 250,
+          "column": 1
+        },
+        {
+          "title": "live motion preference stops animation, shows genuine poster and resumes on a fresh canvas without business writes",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 809,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T09:41:27.973Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "1eb1f5ba9ee6c4307c7f-8d790b785c7a2ece179a",
+          "file": "room-expressions-ui.spec.ts",
+          "line": 268,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-11-16T09:41:12.344Z",
+    "duration": 47362.442,
+    "expected": 48,
+    "skipped": 0,
+    "unexpected": 3,
+    "flaky": 0
+  }
+}

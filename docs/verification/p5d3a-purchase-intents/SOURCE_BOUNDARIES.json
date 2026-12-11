@@ -1,0 +1,76 @@
+{
+  "date": "2026-11-17",
+  "sourceSHA256": {
+    "h5/src/business/purchases.ts": "109766983480afe528704ef5817b3374e3896b48243f26de30370fdeaa34846e",
+    "h5/src/business/runtime.ts": "bbfa0303f1536c29f298253c91b2d0f4d94c128cc062b98247f7f946435530b6",
+    "h5/src/business/models.ts": "e30a2cba73ffb16e55c0c81687b4d80b277e6c4abecd9061467f10e09e857d19",
+    "h5/src/services/state.ts": "9a415eb50a3f115c063fdcc0d4061a354d1650922efd6180e3917bb42150015e",
+    "h5/src/data/ownership-schema-v1.json": "6c3c16c26ce9c34e0f19a825693f6f004afd84aae46fc099a64b0d9dfc79113c",
+    "h5/src/locales/en.json": "eca4126554d351ac2f36465e388b4833d4b548a6f885ef0c80168e1a4c9e4bcd",
+    "h5/src/locales/th.json": "dfef09d18c423edf2392eea178195de4eb22635ba5b9a541af4322fbd26af973",
+    "WemuanoneBed/WemuanoneBed/NativeStoreKitFoundation.swift": "58789af2d04551fcbb47d4a70bfbf9f6f66b65c143d8340d2f154ac366153908",
+    "WemuanoneBed/WemuanoneBed/NativeStore.swift": "dad27ab5cef96c13f44d4793057efd9e0ef984dd6717a85deb6f7c090fff6c0e",
+    "WemuanoneBed/WemuaStoreTests/WemuaStoreTests.swift": "e0b08e6fb1af15e00e82d1da9cb030f5ad4f90497291934999a73eb7f72373c6",
+    "h5/tests/purchase-intents.spec.ts": "d319835b38a6125e4552e3291ec4a36d0d9c7aa18d0c22463dd1d0a5d8bf7647",
+    "h5/tests/memory-platform.ts": "a7081aad68d947c69d8968c827a3218bd645d1906749104f4a2b6a3b8def36b5",
+    "h5/tests/wallet-ui.spec.ts": "63fdfa59a0e814c6d9c812738301edb2de94fe3b5b7f11d43740434fecba01ec",
+    "h5/tests/fixtures/purchase-intents.json": "059fd0b84fe1b8f11f19a9b92edac6f2cc6468c6680a2cfbbea93e9385d5ef40",
+    "h5/tests/fixtures/purchase-runtime-probe.ts": "c5a4841aeb3ef4bf4284916095efb6e379fdcd60fc8e8db0b247d30baa8674dd",
+    "h5/tests/fixtures/generate-purchase-intent-probe.mjs": "f388da88f1d149b5022e3a667edc92024338a5e68ca94a882f4a3e67d6979c0c",
+    "h5/tests/fixtures/platform.json": "adcc3db0736ca1efe54bb8104177ccaa211350bde1bdf3c8ce776d4f3c48dc77",
+    "docs/h5-migration/contracts.json": "7bd0c08876b332805a1e7446d1243eb66b76510907456efd2859bb930f264da7",
+    "docs/h5-migration/iap-product-catalog.json": "30d59c264b2bdb99d0a6a0a5dc675285a96d106dbccbaf139339da5d8f6f3a0b"
+  },
+  "schema": 1,
+  "bridgeMethods": 22,
+  "systemPurchaseEntryEnabled": false,
+  "actualUserIntentsCreated": false,
+  "testsNotProductUIOrStoreKit": true,
+  "regeneratedCurrentRuntimeProbes": 11,
+  "preciseRegeneratedProbes": [
+    "generate-connections-probe.mjs",
+    "generate-direct-expression-probe.mjs",
+    "generate-direct-location-probe.mjs",
+    "generate-direct-photo-probe.mjs",
+    "generate-direct-probe.mjs",
+    "generate-direct-voice-probe.mjs",
+    "generate-purchase-intent-probe.mjs",
+    "generate-room-location-probe.mjs",
+    "generate-room-voice-probe.mjs",
+    "generate-sky-secrets-probe.mjs",
+    "generate-video-probe.mjs"
+  ],
+  "selectedCore": {
+    "se": {
+      "passed": 190,
+      "excluded": [
+        "testLocationActualSimulatorOneShotWithExplicitSetup",
+        "testLocationSystemMapSearchReverseUseActualProviderAndLeaveBusinessUntouched"
+      ],
+      "resultBundle": "/tmp/wemua-p5d3a-se-core.xcresult"
+    },
+    "max17": {
+      "passed": 190,
+      "excluded": [
+        "testLocationActualSimulatorOneShotWithExplicitSetup",
+        "testLocationSystemMapSearchReverseUseActualProviderAndLeaveBusinessUntouched"
+      ],
+      "resultBundle": "/tmp/wemua-p5d3a-max17-core.xcresult"
+    },
+    "max26": {
+      "passed": 186,
+      "excluded": [
+        "testLocationActualSimulatorOneShotWithExplicitSetup",
+        "testLocationSystemMapSearchReverseUseActualProviderAndLeaveBusinessUntouched",
+        "testStoreKitLocalSevenProductsVerifiedAtomicCreditsRecoveryAndDeletedOwnerReplay",
+        "testStoreKitSDKLoadFailureCancellationPendingApprovalAndDeclinePreserveAtomicWallet",
+        "testStoreKitSDKVerificationFailureQuantityTwoWrongBundleAndRevokedBeforeGrant",
+        "testStoreKitCatalogActualSDKThroughUniqueBridgeReadOnlyWalletENAndTH"
+      ],
+      "resultBundle": "/tmp/wemua-p5d3a-max26-core.xcresult"
+    }
+  },
+  "relatedWebPassed": 262,
+  "earlier11And79AreOverlappingNotAdditional": true,
+  "dataAudit": "final-data-install-audit.json"
+}

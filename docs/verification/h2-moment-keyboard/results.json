@@ -1,0 +1,188 @@
+{
+  "date": "2026-11-11",
+  "scope": [
+    "L10 photo detail",
+    "L17 text detail",
+    "L18 poll detail",
+    "shared reply keyboard/focus"
+  ],
+  "web": {
+    "fullRegression": {
+      "cases": 312,
+      "results": "web-final/results.json"
+    },
+    "photoSupplement": {
+      "cases": 8,
+      "results": "photo-browser/results.json"
+    },
+    "failureRetrySupplement": {
+      "cases": 2,
+      "results": "reply-failure-browser/results.json"
+    },
+    "distinctVerifiedCases": 322,
+    "widths": [
+      320,
+      375,
+      390,
+      430
+    ],
+    "languages": [
+      "en",
+      "th"
+    ],
+    "notASingle322CaseBatch": true
+  },
+  "batches": [
+    {
+      "name": "max-final-summary",
+      "summary": "max-final-summary.json",
+      "result": "Passed",
+      "total": 2,
+      "passed": 2,
+      "failed": 0,
+      "skipped": 0,
+      "failures": []
+    },
+    {
+      "name": "max-first-summary",
+      "summary": "max-first-summary.json",
+      "result": "Failed",
+      "total": 2,
+      "passed": 1,
+      "failed": 1,
+      "skipped": 0,
+      "failures": [
+        {
+          "failureText": "XCTAssertEqual failed: (\"Optional(\"A quiet draft kept after restarting.\")\") is not equal to (\"Optional(\"A quiet draft kept after restarting\")\")",
+          "targetName": "WemuaAuthUITests",
+          "testIdentifier": 2,
+          "testIdentifierString": "WemuaH5UITests/test05MomentKeyboardSafeAreaEnglishThaiTextAndPoll()",
+          "testIdentifierURL": "test://com.apple.xcode/WemuanoneBed/WemuaAuthUITests/WemuaH5UITests/test05MomentKeyboardSafeAreaEnglishThaiTextAndPoll",
+          "testName": "test05MomentKeyboardSafeAreaEnglishThaiTextAndPoll()"
+        }
+      ]
+    },
+    {
+      "name": "max-preparation-summary",
+      "summary": "max-preparation-summary.json",
+      "result": "Failed",
+      "total": 1,
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "failures": [
+        {
+          "failureText": "XCTAssertTrue failed",
+          "targetName": "WemuaAuthUITests",
+          "testIdentifier": 1,
+          "testIdentifierString": "WemuaH5UITests/test05MomentKeyboardSafeAreaEnglishThaiTextAndPoll()",
+          "testIdentifierURL": "test://com.apple.xcode/WemuanoneBed/WemuaAuthUITests/WemuaH5UITests/test05MomentKeyboardSafeAreaEnglishThaiTextAndPoll",
+          "testName": "test05MomentKeyboardSafeAreaEnglishThaiTextAndPoll()"
+        }
+      ]
+    },
+    {
+      "name": "max-ready-summary",
+      "summary": "max-ready-summary.json",
+      "result": "Failed",
+      "total": 2,
+      "passed": 0,
+      "failed": 2,
+      "skipped": 0,
+      "failures": [
+        {
+          "failureText": "XCTAssertTrue failed",
+          "targetName": "WemuaAuthUITests",
+          "testIdentifier": 1,
+          "testIdentifierString": "WemuaH5UITests/test05MomentKeyboardSafeAreaEnglishThaiTextAndPoll()",
+          "testIdentifierURL": "test://com.apple.xcode/WemuanoneBed/WemuaAuthUITests/WemuaH5UITests/test05MomentKeyboardSafeAreaEnglishThaiTextAndPoll",
+          "testName": "test05MomentKeyboardSafeAreaEnglishThaiTextAndPoll()"
+        },
+        {
+          "failureText": "XCTAssertTrue failed",
+          "targetName": "WemuaAuthUITests",
+          "testIdentifier": 2,
+          "testIdentifierString": "WemuaH5UITests/test06PhotoDetailKeyboardAndViewerEnglishThai()",
+          "testIdentifierURL": "test://com.apple.xcode/WemuanoneBed/WemuaAuthUITests/WemuaH5UITests/test06PhotoDetailKeyboardAndViewerEnglishThai",
+          "testName": "test06PhotoDetailKeyboardAndViewerEnglishThai()"
+        }
+      ]
+    },
+    {
+      "name": "photo-se-summary",
+      "summary": "photo-se-summary.json",
+      "result": "Passed",
+      "total": 1,
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "failures": []
+    },
+    {
+      "name": "se-final-summary",
+      "summary": "se-final-summary.json",
+      "result": "Passed",
+      "total": 1,
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "failures": []
+    },
+    {
+      "name": "se-first-summary",
+      "summary": "se-first-summary.json",
+      "result": "Failed",
+      "total": 2,
+      "passed": 1,
+      "failed": 1,
+      "skipped": 0,
+      "failures": [
+        {
+          "failureText": "XCTAssertEqual failed: (\"Optional(\"A quiet draft kept after restarting.\")\") is not equal to (\"Optional(\"A q\")\")",
+          "targetName": "WemuaAuthUITests",
+          "testIdentifier": 2,
+          "testIdentifierString": "WemuaH5UITests/test05MomentKeyboardSafeAreaEnglishThaiTextAndPoll()",
+          "testIdentifierURL": "test://com.apple.xcode/WemuanoneBed/WemuaAuthUITests/WemuaH5UITests/test05MomentKeyboardSafeAreaEnglishThaiTextAndPoll",
+          "testName": "test05MomentKeyboardSafeAreaEnglishThaiTextAndPoll()"
+        }
+      ]
+    }
+  ],
+  "effectiveUI": {
+    "SE": [
+      "se-first test00A passed",
+      "se-final test05 passed",
+      "photo-se test06 passed"
+    ],
+    "Max": [
+      "max-first test00A passed",
+      "max-final test05 and test06 passed"
+    ]
+  },
+  "build": {
+    "production": "build.log",
+    "sync": "sync.log",
+    "debug": "debug-build.log",
+    "release": "release-build.log"
+  },
+  "data": "data-integrity.json",
+  "bundles": "bundle-consistency.json",
+  "motion": "system-motion.json",
+  "visual": {
+    "twoRequestedDefectsClosed": true,
+    "fullH2NotMarkedComplete": true,
+    "remaining": [
+      "full Lanhu Schema unavailable",
+      "L17 independent slices unresolved",
+      "exact design font version/gradients from prior stages",
+      "existing design photo versus local weather demo illustration"
+    ]
+  },
+  "notVerified": [
+    "physical iPhone",
+    "iOS17.0 boundary",
+    "Release runtime UI",
+    "native copy/paste menu separately",
+    "fresh registration end-to-end on device this round (WebKit states covered)"
+  ]
+}

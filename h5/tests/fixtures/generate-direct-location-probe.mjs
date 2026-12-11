@@ -1,0 +1,11 @@
+import fs from 'node:fs';
+import {fileURLToPath} from 'node:url';
+import {build} from 'vite';
+const here=new URL('./',import.meta.url),path=new URL('platform.json',here),fixture=JSON.parse(fs.readFileSync(path,'utf8'));
+const l=JSON.parse(fs.readFileSync(new URL('direct-locations.json',here),'utf8')),f=JSON.parse(fs.readFileSync(new URL('direct-messages.json',here),'utf8'));
+const built=await build({configFile:false,root:fileURLToPath(new URL('../../',here)),publicDir:false,logLevel:'silent',build:{write:false,minify:true,target:'es2022',lib:{entry:fileURLToPath(new URL('direct-location-runtime-probe.ts',here)),name:'WemuaPrivateLocationQA',formats:['iife']}}});
+const chunk=(Array.isArray(built)?built[0]:built).output.find(x=>x.type==='chunk');if(!chunk)throw Error('Missing location probe');
+fixture.directLocationPlatform={...l,messageTemplate:{id:l.submissionID,conversationID:f.conversationAB,authorID:fixture.accountA,kind:'location',location:l.location,createdAt:820000300},runtimeJavascript:chunk.code,expectedFlags:['actualCurrentVue','uniqueBridge','temporaryProtectedStore','coldPrivateCandidate','draftPreserved','noAutomaticMessage','explicitSingleSend','idempotentReplay','recipientCandidateIndependent','thirdPartyExcluded','languageIDsStable','typedLocationPayload','blockedSendDenied','ownDiscardAllowed']};
+const photo=fixture.directPhotoProductUI,spec={emailA:photo.emailA,emailB:photo.emailB,nameA:photo.nameA,nameB:photo.nameB,draft:'QA private location draft.'};
+for(const [lang,suffix] of [['en','EN'],['th','TH']]){const words=JSON.parse(fs.readFileSync(new URL(`../../src/locales/${lang}.json`,here),'utf8'));for(const key of ['back','close','settings','tab.me','tab.messages','chat.placeholder','chat.attachments','chat.location','chat.location.selected','location.locate','direct.location.title','direct.location.send','location.sendSelected','location.discard','location.view','chat.photo.keep','location.permissionDenied']){if(typeof words[key]!=='string')throw Error('Missing location QA label '+key+':'+lang);spec[key+suffix]=words[key];}spec['location.continue'+suffix]=words['location.pending'];}
+fixture.directLocationProductUI=spec;fs.writeFileSync(path,JSON.stringify(fixture,null,2)+'\n');console.log('Generated current Vue private location probe and H5-owned labels');

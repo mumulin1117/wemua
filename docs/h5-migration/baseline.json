@@ -1,0 +1,46 @@
+{
+  "date": "2026-11-10",
+  "nativeBuild": {
+    "status": "passed",
+    "log": "/tmp/wemua-h5-baseline.log",
+    "configuration": "Debug / generic iOS Simulator",
+    "deployment": "iOS 17.0"
+  },
+  "beforeMigration": {
+    "vueProjects": 0,
+    "appNativeBridges": 0,
+    "languages": [
+      "en",
+      "th"
+    ],
+    "designCount": 86,
+    "designSliceVersion": "版本2",
+    "existingCompleteBusiness": [
+      "authentication/registration",
+      "daily weather",
+      "moments/likes/replies/polls",
+      "rooms/search/shell",
+      "private Mind Test/results/recommendations"
+    ],
+    "existingIncompleteBusiness": [
+      "full publishing",
+      "room/direct chat and calls",
+      "collection/draw/wallet/StoreKit",
+      "report/block/account deletion"
+    ]
+  },
+  "qaDevices": {
+    "se": {
+      "id": "87CBF26C-BD3B-41DD-B4B1-64AD08991C70",
+      "name": "Wemua H5 QA SE",
+      "runtime": "iOS 17.5"
+    },
+    "max": {
+      "id": "00119EE4-D55D-4B60-AEFE-255C5F604403",
+      "name": "Wemua H5 QA Max",
+      "runtime": "iOS 26.5"
+    }
+  },
+  "originalSimulatorDataTouched": false,
+  "originalStagedChangesPreserved": true
+}

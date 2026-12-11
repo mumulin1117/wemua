@@ -1,0 +1,181 @@
+{
+  "config": {
+    "argv": [
+      "/usr/local/bin/node",
+      "/Users/linqian/Documents/wemua/h5/node_modules/.bin/playwright",
+      "test",
+      "tests/connections-business.spec.ts",
+      "-g",
+      "missing demo speakers",
+      "--reporter=json"
+    ],
+    "configFile": "/Users/linqian/Documents/wemua/h5/playwright.config.ts",
+    "rootDir": "/Users/linqian/Documents/wemua/h5/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/Users/linqian/Documents/wemua/h5/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "/Users/linqian/Documents/wemua/h5/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/Users/linqian/Documents/wemua/h5/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "",
+        "testDir": "/Users/linqian/Documents/wemua/h5/tests",
+        "snapshotDir": "/Users/linqian/Documents/wemua/h5/tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "browserName": "webkit",
+          "baseURL": "http://127.0.0.1:4173",
+          "trace": "retain-on-failure"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.0",
+    "workers": 2,
+    "webServer": {
+      "command": "npm run preview",
+      "url": "http://127.0.0.1:4173",
+      "reuseExistingServer": false
+    }
+  },
+  "suites": [
+    {
+      "title": "connections-business.spec.ts",
+      "file": "connections-business.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "legacy identity catalogue missing demo speakers cannot seed phantom room messages or reset existing authors",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 53,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  -   1\u001b[39m\n\u001b[31m+ Received  + 156\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"authorID\": \"D2000000-0000-4000-8000-000000000001\",\u001b[39m\n\u001b[31m+     \"body\": Object {\u001b[39m\n\u001b[31m+       \"en\": \"What made your day a little brighter?\",\u001b[39m\n\u001b[31m+       \"th\": \"อะไรทำให้วันนี้ของคุณสดใสขึ้นเล็กน้อย?\",\u001b[39m\n\u001b[31m+     },\u001b[39m\n\u001b[31m+     \"createdAt\": 821691900,\u001b[39m\n\u001b[31m+     \"id\": \"D4A00000-0000-4000-8000-000000000001\",\u001b[39m\n\u001b[31m+     \"kind\": \"text\",\u001b[39m\n\u001b[31m+     \"roomID\": \"D2B00000-0000-4000-8000-000000000001\",\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"authorID\": \"D2000000-0000-4000-8000-000000000002\",\u001b[39m\n\u001b[31m+     \"body\": Object {\u001b[39m\n\u001b[31m+       \"en\": \"I enjoyed a quiet cup of tea.\",\u001b[39m\n\u001b[31m+       \"th\": \"ฉันมีความสุขกับชาสักถ้วยในบรรยากาศเงียบสงบ\",\u001b[39m\n\u001b[31m+     },\u001b[39m\n\u001b[31m+     \"createdAt\": 821691930,\u001b[39m\n\u001b[31m+     \"id\": \"D4A00000-0000-4000-8000-000000000002\",\u001b[39m\n\u001b[31m+     \"kind\": \"text\",\u001b[39m\n\u001b[31m+     \"roomID\": \"D2B00000-0000-4000-8000-000000000001\",\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"authorID\": \"D2000000-0000-4000-8000-000000000001\",\u001b[39m\n\u001b[31m+     \"body\": Object {\u001b[39m\n\u001b[31m+       \"en\": \"You can share at your own pace.\",\u001b[39m\n\u001b[31m+       \"th\": \"คุณแบ่งปันได้ตามจังหวะของตัวเอง\",\u001b[39m\n\u001b[31m+     },\u001b[39m\n\u001b[31m+     \"createdAt\": 821691960,\u001b[39m\n\u001b[31m+     \"id\": \"D4A00000-0000-4000-8000-000000000003\",\u001b[39m\n\u001b[31m+     \"kind\": \"text\",\u001b[39m\n\u001b[31m+     \"roomID\": \"D2B00000-0000-4000-8000-000000000002\",\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"authorID\": \"D2000000-0000-4000-8000-000000000003\",\u001b[39m\n\u001b[31m+     \"body\": Object {\u001b[39m\n\u001b[31m+       \"en\": \"A small walk helped me today.\",\u001b[39m\n\u001b[31m+       \"th\": \"วันนี้การเดินเล่นสั้น ๆ ช่วยให้ฉันรู้สึกดีขึ้น\",\u001b[39m\n\u001b[31m+     },\u001b[39m\n\u001b[31m+     \"createdAt\": 821691990,\u001b[39m\n\u001b[31m+     \"id\": \"D4A00000-0000-4000-8000-000000000004\",\u001b[39m\n\u001b[31m+     \"kind\": \"text\",\u001b[39m\n\u001b[31m+     \"roomID\": \"D2B00000-0000-4000-8000-000000000002\",\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"authorID\": \"D2000000-0000-4000-8000-000000000002\",\u001b[39m\n\u001b[31m+     \"body\": Object {\u001b[39m\n\u001b[31m+       \"en\": \"What is one little hope for tomorrow?\",\u001b[39m\n\u001b[31m+       \"th\": \"พรุ่งนี้คุณมีความหวังเล็ก ๆ อะไรบ้าง?\",\u001b[39m\n\u001b[31m+     },\u001b[39m\n\u001b[31m+     \"createdAt\": 821692020,\u001b[39m\n\u001b[31m+     \"id\": \"D4A00000-0000-4000-8000-000000000005\",\u001b[39m\n\u001b[31m+     \"kind\": \"text\",\u001b[39m\n\u001b[31m+     \"roomID\": \"D2B00000-0000-4000-8000-000000000003\",\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"authorID\": \"D2000000-0000-4000-8000-000000000003\",\u001b[39m\n\u001b[31m+     \"body\": Object {\u001b[39m\n\u001b[31m+       \"en\": \"I hope for a calm morning.\",\u001b[39m\n\u001b[31m+       \"th\": \"ฉันหวังว่าจะได้มีเช้าที่สงบ\",\u001b[39m\n\u001b[31m+     },\u001b[39m\n\u001b[31m+     \"createdAt\": 821692050,\u001b[39m\n\u001b[31m+     \"id\": \"D4A00000-0000-4000-8000-000000000006\",\u001b[39m\n\u001b[31m+     \"kind\": \"text\",\u001b[39m\n\u001b[31m+     \"roomID\": \"D2B00000-0000-4000-8000-000000000003\",\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"authorID\": \"D2000000-0000-4000-8000-000000000001\",\u001b[39m\n\u001b[31m+     \"body\": Object {\u001b[39m\n\u001b[31m+       \"en\": \"Some days, being here is enough.\",\u001b[39m\n\u001b[31m+       \"th\": \"บางวัน แค่ได้อยู่ตรงนี้ก็เพียงพอแล้ว\",\u001b[39m\n\u001b[31m+     },\u001b[39m\n\u001b[31m+     \"createdAt\": 821692080,\u001b[39m\n\u001b[31m+     \"id\": \"D4A00000-0000-4000-8000-000000000007\",\u001b[39m\n\u001b[31m+     \"kind\": \"text\",\u001b[39m\n\u001b[31m+     \"roomID\": \"D2B00000-0000-4000-8000-000000000004\",\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"authorID\": \"D2000000-0000-4000-8000-000000000002\",\u001b[39m\n\u001b[31m+     \"body\": Object {\u001b[39m\n\u001b[31m+       \"en\": \"A little kindness goes a long way.\",\u001b[39m\n\u001b[31m+       \"th\": \"ความเมตตาเล็ก ๆ มีความหมายมาก\",\u001b[39m\n\u001b[31m+     },\u001b[39m\n\u001b[31m+     \"createdAt\": 821692110,\u001b[39m\n\u001b[31m+     \"id\": \"D4A00000-0000-4000-8000-000000000008\",\u001b[39m\n\u001b[31m+     \"kind\": \"text\",\u001b[39m\n\u001b[31m+     \"roomID\": \"D2B00000-0000-4000-8000-000000000004\",\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"authorID\": \"D2000000-0000-4000-8000-000000000001\",\u001b[39m\n\u001b[31m+     \"body\": Object {\u001b[39m\n\u001b[31m+       \"en\": \"What was your small win today?\",\u001b[39m\n\u001b[31m+       \"th\": \"วันนี้คุณมีความสำเร็จเล็ก ๆ อะไรบ้าง?\",\u001b[39m\n\u001b[31m+     },\u001b[39m\n\u001b[31m+     \"createdAt\": 821692140,\u001b[39m\n\u001b[31m+     \"id\": \"D4A00000-0000-4000-8000-000000000009\",\u001b[39m\n\u001b[31m+     \"kind\": \"text\",\u001b[39m\n\u001b[31m+     \"roomID\": \"D2B00000-0000-4000-8000-000000000005\",\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"authorID\": \"D2000000-0000-4000-8000-000000000002\",\u001b[39m\n\u001b[31m+     \"body\": Object {\u001b[39m\n\u001b[31m+       \"en\": \"I finished a page of my book.\",\u001b[39m\n\u001b[31m+       \"th\": \"ฉันอ่านหนังสือจบไปหนึ่งหน้า\",\u001b[39m\n\u001b[31m+     },\u001b[39m\n\u001b[31m+     \"createdAt\": 821692170,\u001b[39m\n\u001b[31m+     \"id\": \"D4A00000-0000-4000-8000-000000000010\",\u001b[39m\n\u001b[31m+     \"kind\": \"text\",\u001b[39m\n\u001b[31m+     \"roomID\": \"D2B00000-0000-4000-8000-000000000005\",\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"authorID\": \"D2000000-0000-4000-8000-000000000001\",\u001b[39m\n\u001b[31m+     \"body\": Object {\u001b[39m\n\u001b[31m+       \"en\": \"How is your inner sky tonight?\",\u001b[39m\n\u001b[31m+       \"th\": \"คืนนี้ท้องฟ้าในใจของคุณเป็นอย่างไร?\",\u001b[39m\n\u001b[31m+     },\u001b[39m\n\u001b[31m+     \"createdAt\": 821692200,\u001b[39m\n\u001b[31m+     \"id\": \"D4A00000-0000-4000-8000-000000000011\",\u001b[39m\n\u001b[31m+     \"kind\": \"text\",\u001b[39m\n\u001b[31m+     \"roomID\": \"D2B00000-0000-4000-8000-000000000006\",\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"authorID\": \"D2000000-0000-4000-8000-000000000003\",\u001b[39m\n\u001b[31m+     \"body\": Object {\u001b[39m\n\u001b[31m+       \"en\": \"Quiet, with room to breathe.\",\u001b[39m\n\u001b[31m+       \"th\": \"เงียบสงบและมีพื้นที่ให้หายใจ\",\u001b[39m\n\u001b[31m+     },\u001b[39m\n\u001b[31m+     \"createdAt\": 821692230,\u001b[39m\n\u001b[31m+     \"id\": \"D4A00000-0000-4000-8000-000000000012\",\u001b[39m\n\u001b[31m+     \"kind\": \"text\",\u001b[39m\n\u001b[31m+     \"roomID\": \"D2B00000-0000-4000-8000-000000000006\",\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"authorID\": \"D2000000-0000-4000-8000-000000000002\",\u001b[39m\n\u001b[31m+     \"body\": Object {\u001b[39m\n\u001b[31m+       \"en\": \"What is one small thing you did for yourself today?\",\u001b[39m\n\u001b[31m+       \"th\": \"วันนี้คุณได้ทำสิ่งเล็ก ๆ อะไรเพื่อตัวเองบ้าง?\",\u001b[39m\n\u001b[31m+     },\u001b[39m\n\u001b[31m+     \"createdAt\": 821692260,\u001b[39m\n\u001b[31m+     \"id\": \"D4A00000-0000-4000-8000-000000000013\",\u001b[39m\n\u001b[31m+     \"kind\": \"text\",\u001b[39m\n\u001b[31m+     \"roomID\": \"D2B00000-0000-4000-8000-000000000007\",\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"authorID\": \"D2000000-0000-4000-8000-000000000001\",\u001b[39m\n\u001b[31m+     \"body\": Object {\u001b[39m\n\u001b[31m+       \"en\": \"That absolutely counts. I made myself a proper lunch.\",\u001b[39m\n\u001b[31m+       \"th\": \"นั่นก็นับแล้วนะ ฉันเตรียมมื้อกลางวันดี ๆ ให้ตัวเอง\",\u001b[39m\n\u001b[31m+     },\u001b[39m\n\u001b[31m+     \"createdAt\": 821692290,\u001b[39m\n\u001b[31m+     \"id\": \"D4A00000-0000-4000-8000-000000000014\",\u001b[39m\n\u001b[31m+     \"kind\": \"text\",\u001b[39m\n\u001b[31m+     \"roomID\": \"D2B00000-0000-4000-8000-000000000007\",\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+ ]\u001b[39m",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  -   1\u001b[39m\n\u001b[31m+ Received  + 156\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"authorID\": \"D2000000-0000-4000-8000-000000000001\",\u001b[39m\n\u001b[31m+     \"body\": Object {\u001b[39m\n\u001b[31m+       \"en\": \"What made your day a little brighter?\",\u001b[39m\n\u001b[31m+       \"th\": \"อะไรทำให้วันนี้ของคุณสดใสขึ้นเล็กน้อย?\",\u001b[39m\n\u001b[31m+     },\u001b[39m\n\u001b[31m+     \"createdAt\": 821691900,\u001b[39m\n\u001b[31m+     \"id\": \"D4A00000-0000-4000-8000-000000000001\",\u001b[39m\n\u001b[31m+     \"kind\": \"text\",\u001b[39m\n\u001b[31m+     \"roomID\": \"D2B00000-0000-4000-8000-000000000001\",\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"authorID\": \"D2000000-0000-4000-8000-000000000002\",\u001b[39m\n\u001b[31m+     \"body\": Object {\u001b[39m\n\u001b[31m+       \"en\": \"I enjoyed a quiet cup of tea.\",\u001b[39m\n\u001b[31m+       \"th\": \"ฉันมีความสุขกับชาสักถ้วยในบรรยากาศเงียบสงบ\",\u001b[39m\n\u001b[31m+     },\u001b[39m\n\u001b[31m+     \"createdAt\": 821691930,\u001b[39m\n\u001b[31m+     \"id\": \"D4A00000-0000-4000-8000-000000000002\",\u001b[39m\n\u001b[31m+     \"kind\": \"text\",\u001b[39m\n\u001b[31m+     \"roomID\": \"D2B00000-0000-4000-8000-000000000001\",\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"authorID\": \"D2000000-0000-4000-8000-000000000001\",\u001b[39m\n\u001b[31m+     \"body\": Object {\u001b[39m\n\u001b[31m+       \"en\": \"You can share at your own pace.\",\u001b[39m\n\u001b[31m+       \"th\": \"คุณแบ่งปันได้ตามจังหวะของตัวเอง\",\u001b[39m\n\u001b[31m+     },\u001b[39m\n\u001b[31m+     \"createdAt\": 821691960,\u001b[39m\n\u001b[31m+     \"id\": \"D4A00000-0000-4000-8000-000000000003\",\u001b[39m\n\u001b[31m+     \"kind\": \"text\",\u001b[39m\n\u001b[31m+     \"roomID\": \"D2B00000-0000-4000-8000-000000000002\",\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"authorID\": \"D2000000-0000-4000-8000-000000000003\",\u001b[39m\n\u001b[31m+     \"body\": Object {\u001b[39m\n\u001b[31m+       \"en\": \"A small walk helped me today.\",\u001b[39m\n\u001b[31m+       \"th\": \"วันนี้การเดินเล่นสั้น ๆ ช่วยให้ฉันรู้สึกดีขึ้น\",\u001b[39m\n\u001b[31m+     },\u001b[39m\n\u001b[31m+     \"createdAt\": 821691990,\u001b[39m\n\u001b[31m+     \"id\": \"D4A00000-0000-4000-8000-000000000004\",\u001b[39m\n\u001b[31m+     \"kind\": \"text\",\u001b[39m\n\u001b[31m+     \"roomID\": \"D2B00000-0000-4000-8000-000000000002\",\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"authorID\": \"D2000000-0000-4000-8000-000000000002\",\u001b[39m\n\u001b[31m+     \"body\": Object {\u001b[39m\n\u001b[31m+       \"en\": \"What is one little hope for tomorrow?\",\u001b[39m\n\u001b[31m+       \"th\": \"พรุ่งนี้คุณมีความหวังเล็ก ๆ อะไรบ้าง?\",\u001b[39m\n\u001b[31m+     },\u001b[39m\n\u001b[31m+     \"createdAt\": 821692020,\u001b[39m\n\u001b[31m+     \"id\": \"D4A00000-0000-4000-8000-000000000005\",\u001b[39m\n\u001b[31m+     \"kind\": \"text\",\u001b[39m\n\u001b[31m+     \"roomID\": \"D2B00000-0000-4000-8000-000000000003\",\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"authorID\": \"D2000000-0000-4000-8000-000000000003\",\u001b[39m\n\u001b[31m+     \"body\": Object {\u001b[39m\n\u001b[31m+       \"en\": \"I hope for a calm morning.\",\u001b[39m\n\u001b[31m+       \"th\": \"ฉันหวังว่าจะได้มีเช้าที่สงบ\",\u001b[39m\n\u001b[31m+     },\u001b[39m\n\u001b[31m+     \"createdAt\": 821692050,\u001b[39m\n\u001b[31m+     \"id\": \"D4A00000-0000-4000-8000-000000000006\",\u001b[39m\n\u001b[31m+     \"kind\": \"text\",\u001b[39m\n\u001b[31m+     \"roomID\": \"D2B00000-0000-4000-8000-000000000003\",\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"authorID\": \"D2000000-0000-4000-8000-000000000001\",\u001b[39m\n\u001b[31m+     \"body\": Object {\u001b[39m\n\u001b[31m+       \"en\": \"Some days, being here is enough.\",\u001b[39m\n\u001b[31m+       \"th\": \"บางวัน แค่ได้อยู่ตรงนี้ก็เพียงพอแล้ว\",\u001b[39m\n\u001b[31m+     },\u001b[39m\n\u001b[31m+     \"createdAt\": 821692080,\u001b[39m\n\u001b[31m+     \"id\": \"D4A00000-0000-4000-8000-000000000007\",\u001b[39m\n\u001b[31m+     \"kind\": \"text\",\u001b[39m\n\u001b[31m+     \"roomID\": \"D2B00000-0000-4000-8000-000000000004\",\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"authorID\": \"D2000000-0000-4000-8000-000000000002\",\u001b[39m\n\u001b[31m+     \"body\": Object {\u001b[39m\n\u001b[31m+       \"en\": \"A little kindness goes a long way.\",\u001b[39m\n\u001b[31m+       \"th\": \"ความเมตตาเล็ก ๆ มีความหมายมาก\",\u001b[39m\n\u001b[31m+     },\u001b[39m\n\u001b[31m+     \"createdAt\": 821692110,\u001b[39m\n\u001b[31m+     \"id\": \"D4A00000-0000-4000-8000-000000000008\",\u001b[39m\n\u001b[31m+     \"kind\": \"text\",\u001b[39m\n\u001b[31m+     \"roomID\": \"D2B00000-0000-4000-8000-000000000004\",\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"authorID\": \"D2000000-0000-4000-8000-000000000001\",\u001b[39m\n\u001b[31m+     \"body\": Object {\u001b[39m\n\u001b[31m+       \"en\": \"What was your small win today?\",\u001b[39m\n\u001b[31m+       \"th\": \"วันนี้คุณมีความสำเร็จเล็ก ๆ อะไรบ้าง?\",\u001b[39m\n\u001b[31m+     },\u001b[39m\n\u001b[31m+     \"createdAt\": 821692140,\u001b[39m\n\u001b[31m+     \"id\": \"D4A00000-0000-4000-8000-000000000009\",\u001b[39m\n\u001b[31m+     \"kind\": \"text\",\u001b[39m\n\u001b[31m+     \"roomID\": \"D2B00000-0000-4000-8000-000000000005\",\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"authorID\": \"D2000000-0000-4000-8000-000000000002\",\u001b[39m\n\u001b[31m+     \"body\": Object {\u001b[39m\n\u001b[31m+       \"en\": \"I finished a page of my book.\",\u001b[39m\n\u001b[31m+       \"th\": \"ฉันอ่านหนังสือจบไปหนึ่งหน้า\",\u001b[39m\n\u001b[31m+     },\u001b[39m\n\u001b[31m+     \"createdAt\": 821692170,\u001b[39m\n\u001b[31m+     \"id\": \"D4A00000-0000-4000-8000-000000000010\",\u001b[39m\n\u001b[31m+     \"kind\": \"text\",\u001b[39m\n\u001b[31m+     \"roomID\": \"D2B00000-0000-4000-8000-000000000005\",\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"authorID\": \"D2000000-0000-4000-8000-000000000001\",\u001b[39m\n\u001b[31m+     \"body\": Object {\u001b[39m\n\u001b[31m+       \"en\": \"How is your inner sky tonight?\",\u001b[39m\n\u001b[31m+       \"th\": \"คืนนี้ท้องฟ้าในใจของคุณเป็นอย่างไร?\",\u001b[39m\n\u001b[31m+     },\u001b[39m\n\u001b[31m+     \"createdAt\": 821692200,\u001b[39m\n\u001b[31m+     \"id\": \"D4A00000-0000-4000-8000-000000000011\",\u001b[39m\n\u001b[31m+     \"kind\": \"text\",\u001b[39m\n\u001b[31m+     \"roomID\": \"D2B00000-0000-4000-8000-000000000006\",\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"authorID\": \"D2000000-0000-4000-8000-000000000003\",\u001b[39m\n\u001b[31m+     \"body\": Object {\u001b[39m\n\u001b[31m+       \"en\": \"Quiet, with room to breathe.\",\u001b[39m\n\u001b[31m+       \"th\": \"เงียบสงบและมีพื้นที่ให้หายใจ\",\u001b[39m\n\u001b[31m+     },\u001b[39m\n\u001b[31m+     \"createdAt\": 821692230,\u001b[39m\n\u001b[31m+     \"id\": \"D4A00000-0000-4000-8000-000000000012\",\u001b[39m\n\u001b[31m+     \"kind\": \"text\",\u001b[39m\n\u001b[31m+     \"roomID\": \"D2B00000-0000-4000-8000-000000000006\",\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"authorID\": \"D2000000-0000-4000-8000-000000000002\",\u001b[39m\n\u001b[31m+     \"body\": Object {\u001b[39m\n\u001b[31m+       \"en\": \"What is one small thing you did for yourself today?\",\u001b[39m\n\u001b[31m+       \"th\": \"วันนี้คุณได้ทำสิ่งเล็ก ๆ อะไรเพื่อตัวเองบ้าง?\",\u001b[39m\n\u001b[31m+     },\u001b[39m\n\u001b[31m+     \"createdAt\": 821692260,\u001b[39m\n\u001b[31m+     \"id\": \"D4A00000-0000-4000-8000-000000000013\",\u001b[39m\n\u001b[31m+     \"kind\": \"text\",\u001b[39m\n\u001b[31m+     \"roomID\": \"D2B00000-0000-4000-8000-000000000007\",\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"authorID\": \"D2000000-0000-4000-8000-000000000001\",\u001b[39m\n\u001b[31m+     \"body\": Object {\u001b[39m\n\u001b[31m+       \"en\": \"That absolutely counts. I made myself a proper lunch.\",\u001b[39m\n\u001b[31m+       \"th\": \"นั่นก็นับแล้วนะ ฉันเตรียมมื้อกลางวันดี ๆ ให้ตัวเอง\",\u001b[39m\n\u001b[31m+     },\u001b[39m\n\u001b[31m+     \"createdAt\": 821692290,\u001b[39m\n\u001b[31m+     \"id\": \"D4A00000-0000-4000-8000-000000000014\",\u001b[39m\n\u001b[31m+     \"kind\": \"text\",\u001b[39m\n\u001b[31m+     \"roomID\": \"D2B00000-0000-4000-8000-000000000007\",\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+ ]\u001b[39m\n    at /Users/linqian/Documents/wemua/h5/tests/connections-business.spec.ts:87:77",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/connections-business.spec.ts",
+                      "column": 77,
+                      "line": 87
+                    },
+                    "snippet": " \u001b[90m 85 |\u001b[39m test(\u001b[32m'legacy identity catalogue missing demo speakers cannot seed phantom room messages or reset existing authors'\u001b[39m\u001b[33m,\u001b[39m\u001b[36masync\u001b[39m()\u001b[33m=>\u001b[39m{\n \u001b[90m 86 |\u001b[39m   \u001b[36mconst\u001b[39m s\u001b[33m=\u001b[39m\u001b[36mawait\u001b[39m setup()\u001b[33m;\u001b[39ms\u001b[33m.\u001b[39mplatform\u001b[33m.\u001b[39mdocument\u001b[33m.\u001b[39mcommunity\u001b[33m!\u001b[39m\u001b[33m.\u001b[39mauthors\u001b[33m=\u001b[39m[]\u001b[33m;\u001b[39m\u001b[36mdelete\u001b[39m s\u001b[33m.\u001b[39mplatform\u001b[33m.\u001b[39mdocument\u001b[33m.\u001b[39mroomChats\u001b[33m;\u001b[39m\u001b[36mconst\u001b[39m before\u001b[33m=\u001b[39mstructuredClone(s\u001b[33m.\u001b[39mplatform\u001b[33m.\u001b[39mdocument\u001b[33m.\u001b[39mcommunity)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 87 |\u001b[39m   \u001b[36mawait\u001b[39m s\u001b[33m.\u001b[39mcall(\u001b[32m'bootstrap'\u001b[39m)\u001b[33m;\u001b[39mexpect(s\u001b[33m.\u001b[39mplatform\u001b[33m.\u001b[39mdocument\u001b[33m.\u001b[39mroomChats\u001b[33m!\u001b[39m\u001b[33m.\u001b[39mmessages)\u001b[33m.\u001b[39mtoEqual([])\u001b[33m;\u001b[39mexpect(s\u001b[33m.\u001b[39mplatform\u001b[33m.\u001b[39mdocument\u001b[33m.\u001b[39mcommunity)\u001b[33m.\u001b[39mtoEqual(before)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 88 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 89 |\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/connections-business.spec.ts",
+                        "column": 77,
+                        "line": 87
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  -   1\u001b[39m\n\u001b[31m+ Received  + 156\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"authorID\": \"D2000000-0000-4000-8000-000000000001\",\u001b[39m\n\u001b[31m+     \"body\": Object {\u001b[39m\n\u001b[31m+       \"en\": \"What made your day a little brighter?\",\u001b[39m\n\u001b[31m+       \"th\": \"อะไรทำให้วันนี้ของคุณสดใสขึ้นเล็กน้อย?\",\u001b[39m\n\u001b[31m+     },\u001b[39m\n\u001b[31m+     \"createdAt\": 821691900,\u001b[39m\n\u001b[31m+     \"id\": \"D4A00000-0000-4000-8000-000000000001\",\u001b[39m\n\u001b[31m+     \"kind\": \"text\",\u001b[39m\n\u001b[31m+     \"roomID\": \"D2B00000-0000-4000-8000-000000000001\",\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"authorID\": \"D2000000-0000-4000-8000-000000000002\",\u001b[39m\n\u001b[31m+     \"body\": Object {\u001b[39m\n\u001b[31m+       \"en\": \"I enjoyed a quiet cup of tea.\",\u001b[39m\n\u001b[31m+       \"th\": \"ฉันมีความสุขกับชาสักถ้วยในบรรยากาศเงียบสงบ\",\u001b[39m\n\u001b[31m+     },\u001b[39m\n\u001b[31m+     \"createdAt\": 821691930,\u001b[39m\n\u001b[31m+     \"id\": \"D4A00000-0000-4000-8000-000000000002\",\u001b[39m\n\u001b[31m+     \"kind\": \"text\",\u001b[39m\n\u001b[31m+     \"roomID\": \"D2B00000-0000-4000-8000-000000000001\",\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"authorID\": \"D2000000-0000-4000-8000-000000000001\",\u001b[39m\n\u001b[31m+     \"body\": Object {\u001b[39m\n\u001b[31m+       \"en\": \"You can share at your own pace.\",\u001b[39m\n\u001b[31m+       \"th\": \"คุณแบ่งปันได้ตามจังหวะของตัวเอง\",\u001b[39m\n\u001b[31m+     },\u001b[39m\n\u001b[31m+     \"createdAt\": 821691960,\u001b[39m\n\u001b[31m+     \"id\": \"D4A00000-0000-4000-8000-000000000003\",\u001b[39m\n\u001b[31m+     \"kind\": \"text\",\u001b[39m\n\u001b[31m+     \"roomID\": \"D2B00000-0000-4000-8000-000000000002\",\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"authorID\": \"D2000000-0000-4000-8000-000000000003\",\u001b[39m\n\u001b[31m+     \"body\": Object {\u001b[39m\n\u001b[31m+       \"en\": \"A small walk helped me today.\",\u001b[39m\n\u001b[31m+       \"th\": \"วันนี้การเดินเล่นสั้น ๆ ช่วยให้ฉันรู้สึกดีขึ้น\",\u001b[39m\n\u001b[31m+     },\u001b[39m\n\u001b[31m+     \"createdAt\": 821691990,\u001b[39m\n\u001b[31m+     \"id\": \"D4A00000-0000-4000-8000-000000000004\",\u001b[39m\n\u001b[31m+     \"kind\": \"text\",\u001b[39m\n\u001b[31m+     \"roomID\": \"D2B00000-0000-4000-8000-000000000002\",\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"authorID\": \"D2000000-0000-4000-8000-000000000002\",\u001b[39m\n\u001b[31m+     \"body\": Object {\u001b[39m\n\u001b[31m+       \"en\": \"What is one little hope for tomorrow?\",\u001b[39m\n\u001b[31m+       \"th\": \"พรุ่งนี้คุณมีความหวังเล็ก ๆ อะไรบ้าง?\",\u001b[39m\n\u001b[31m+     },\u001b[39m\n\u001b[31m+     \"createdAt\": 821692020,\u001b[39m\n\u001b[31m+     \"id\": \"D4A00000-0000-4000-8000-000000000005\",\u001b[39m\n\u001b[31m+     \"kind\": \"text\",\u001b[39m\n\u001b[31m+     \"roomID\": \"D2B00000-0000-4000-8000-000000000003\",\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"authorID\": \"D2000000-0000-4000-8000-000000000003\",\u001b[39m\n\u001b[31m+     \"body\": Object {\u001b[39m\n\u001b[31m+       \"en\": \"I hope for a calm morning.\",\u001b[39m\n\u001b[31m+       \"th\": \"ฉันหวังว่าจะได้มีเช้าที่สงบ\",\u001b[39m\n\u001b[31m+     },\u001b[39m\n\u001b[31m+     \"createdAt\": 821692050,\u001b[39m\n\u001b[31m+     \"id\": \"D4A00000-0000-4000-8000-000000000006\",\u001b[39m\n\u001b[31m+     \"kind\": \"text\",\u001b[39m\n\u001b[31m+     \"roomID\": \"D2B00000-0000-4000-8000-000000000003\",\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"authorID\": \"D2000000-0000-4000-8000-000000000001\",\u001b[39m\n\u001b[31m+     \"body\": Object {\u001b[39m\n\u001b[31m+       \"en\": \"Some days, being here is enough.\",\u001b[39m\n\u001b[31m+       \"th\": \"บางวัน แค่ได้อยู่ตรงนี้ก็เพียงพอแล้ว\",\u001b[39m\n\u001b[31m+     },\u001b[39m\n\u001b[31m+     \"createdAt\": 821692080,\u001b[39m\n\u001b[31m+     \"id\": \"D4A00000-0000-4000-8000-000000000007\",\u001b[39m\n\u001b[31m+     \"kind\": \"text\",\u001b[39m\n\u001b[31m+     \"roomID\": \"D2B00000-0000-4000-8000-000000000004\",\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"authorID\": \"D2000000-0000-4000-8000-000000000002\",\u001b[39m\n\u001b[31m+     \"body\": Object {\u001b[39m\n\u001b[31m+       \"en\": \"A little kindness goes a long way.\",\u001b[39m\n\u001b[31m+       \"th\": \"ความเมตตาเล็ก ๆ มีความหมายมาก\",\u001b[39m\n\u001b[31m+     },\u001b[39m\n\u001b[31m+     \"createdAt\": 821692110,\u001b[39m\n\u001b[31m+     \"id\": \"D4A00000-0000-4000-8000-000000000008\",\u001b[39m\n\u001b[31m+     \"kind\": \"text\",\u001b[39m\n\u001b[31m+     \"roomID\": \"D2B00000-0000-4000-8000-000000000004\",\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"authorID\": \"D2000000-0000-4000-8000-000000000001\",\u001b[39m\n\u001b[31m+     \"body\": Object {\u001b[39m\n\u001b[31m+       \"en\": \"What was your small win today?\",\u001b[39m\n\u001b[31m+       \"th\": \"วันนี้คุณมีความสำเร็จเล็ก ๆ อะไรบ้าง?\",\u001b[39m\n\u001b[31m+     },\u001b[39m\n\u001b[31m+     \"createdAt\": 821692140,\u001b[39m\n\u001b[31m+     \"id\": \"D4A00000-0000-4000-8000-000000000009\",\u001b[39m\n\u001b[31m+     \"kind\": \"text\",\u001b[39m\n\u001b[31m+     \"roomID\": \"D2B00000-0000-4000-8000-000000000005\",\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"authorID\": \"D2000000-0000-4000-8000-000000000002\",\u001b[39m\n\u001b[31m+     \"body\": Object {\u001b[39m\n\u001b[31m+       \"en\": \"I finished a page of my book.\",\u001b[39m\n\u001b[31m+       \"th\": \"ฉันอ่านหนังสือจบไปหนึ่งหน้า\",\u001b[39m\n\u001b[31m+     },\u001b[39m\n\u001b[31m+     \"createdAt\": 821692170,\u001b[39m\n\u001b[31m+     \"id\": \"D4A00000-0000-4000-8000-000000000010\",\u001b[39m\n\u001b[31m+     \"kind\": \"text\",\u001b[39m\n\u001b[31m+     \"roomID\": \"D2B00000-0000-4000-8000-000000000005\",\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"authorID\": \"D2000000-0000-4000-8000-000000000001\",\u001b[39m\n\u001b[31m+     \"body\": Object {\u001b[39m\n\u001b[31m+       \"en\": \"How is your inner sky tonight?\",\u001b[39m\n\u001b[31m+       \"th\": \"คืนนี้ท้องฟ้าในใจของคุณเป็นอย่างไร?\",\u001b[39m\n\u001b[31m+     },\u001b[39m\n\u001b[31m+     \"createdAt\": 821692200,\u001b[39m\n\u001b[31m+     \"id\": \"D4A00000-0000-4000-8000-000000000011\",\u001b[39m\n\u001b[31m+     \"kind\": \"text\",\u001b[39m\n\u001b[31m+     \"roomID\": \"D2B00000-0000-4000-8000-000000000006\",\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"authorID\": \"D2000000-0000-4000-8000-000000000003\",\u001b[39m\n\u001b[31m+     \"body\": Object {\u001b[39m\n\u001b[31m+       \"en\": \"Quiet, with room to breathe.\",\u001b[39m\n\u001b[31m+       \"th\": \"เงียบสงบและมีพื้นที่ให้หายใจ\",\u001b[39m\n\u001b[31m+     },\u001b[39m\n\u001b[31m+     \"createdAt\": 821692230,\u001b[39m\n\u001b[31m+     \"id\": \"D4A00000-0000-4000-8000-000000000012\",\u001b[39m\n\u001b[31m+     \"kind\": \"text\",\u001b[39m\n\u001b[31m+     \"roomID\": \"D2B00000-0000-4000-8000-000000000006\",\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"authorID\": \"D2000000-0000-4000-8000-000000000002\",\u001b[39m\n\u001b[31m+     \"body\": Object {\u001b[39m\n\u001b[31m+       \"en\": \"What is one small thing you did for yourself today?\",\u001b[39m\n\u001b[31m+       \"th\": \"วันนี้คุณได้ทำสิ่งเล็ก ๆ อะไรเพื่อตัวเองบ้าง?\",\u001b[39m\n\u001b[31m+     },\u001b[39m\n\u001b[31m+     \"createdAt\": 821692260,\u001b[39m\n\u001b[31m+     \"id\": \"D4A00000-0000-4000-8000-000000000013\",\u001b[39m\n\u001b[31m+     \"kind\": \"text\",\u001b[39m\n\u001b[31m+     \"roomID\": \"D2B00000-0000-4000-8000-000000000007\",\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"authorID\": \"D2000000-0000-4000-8000-000000000001\",\u001b[39m\n\u001b[31m+     \"body\": Object {\u001b[39m\n\u001b[31m+       \"en\": \"That absolutely counts. I made myself a proper lunch.\",\u001b[39m\n\u001b[31m+       \"th\": \"นั่นก็นับแล้วนะ ฉันเตรียมมื้อกลางวันดี ๆ ให้ตัวเอง\",\u001b[39m\n\u001b[31m+     },\u001b[39m\n\u001b[31m+     \"createdAt\": 821692290,\u001b[39m\n\u001b[31m+     \"id\": \"D4A00000-0000-4000-8000-000000000014\",\u001b[39m\n\u001b[31m+     \"kind\": \"text\",\u001b[39m\n\u001b[31m+     \"roomID\": \"D2B00000-0000-4000-8000-000000000007\",\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+ ]\u001b[39m\n\n  85 | test('legacy identity catalogue missing demo speakers cannot seed phantom room messages or reset existing authors',async()=>{\n  86 |   const s=await setup();s.platform.document.community!.authors=[];delete s.platform.document.roomChats;const before=structuredClone(s.platform.document.community);\n> 87 |   await s.call('bootstrap');expect(s.platform.document.roomChats!.messages).toEqual([]);expect(s.platform.document.community).toEqual(before);\n     |                                                                             ^\n  88 | });\n  89 |\n    at /Users/linqian/Documents/wemua/h5/tests/connections-business.spec.ts:87:77"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-13T11:13:31.679Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/connections-business-legac-928d0-s-or-reset-existing-authors/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/connections-business-legac-928d0-s-or-reset-existing-authors/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/connections-business.spec.ts",
+                    "column": 77,
+                    "line": 87
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "2277055924498bef3ba5-7713f7dec5629d7f3d91",
+          "file": "connections-business.spec.ts",
+          "line": 85,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-11-13T11:13:30.461Z",
+    "duration": 1310.714,
+    "expected": 0,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}

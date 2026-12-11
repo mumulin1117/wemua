@@ -1,0 +1,2700 @@
+{
+  "date": "2026-11-03",
+  "devices": {
+    "se": {
+      "runs": [
+        {
+          "stage": "regression",
+          "resultBundle": "/tmp/wemua-p2c-se-final/Tests.xcresult",
+          "acceptedCount": 6,
+          "aggregateStatus": "Only individually passed relevant cases accepted; failed/superseded cases are explicitly excluded",
+          "excludedIntermediateCases": [
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testAccountIsolationAndStaleSession",
+              "status": "passed"
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testBundledFontsAreActuallySelected",
+              "status": "passed"
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testConsentSessionAndLanguageSurviveReopen",
+              "status": "passed"
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testCredentialErrorsDoNotModifySession",
+              "status": "passed"
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testDailyWeatherAndNavigationWritesAreAtomicAndLogoutDiscardsOnlyNavigation",
+              "status": "passed"
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testDailyWeatherControllerRetriesSameChoiceAfterWriteFailure",
+              "status": "passed"
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testDailyWeatherMidnightAndTimeZoneAreIndependentOfFirstMood",
+              "status": "passed"
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testLegacyAuthFileAndFirstFormCanResume",
+              "status": "passed"
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testLegacyFirstMoodMigratesOnceAtOriginalDayAndDoesNotCheckInSeed",
+              "status": "passed"
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMainResourcesAndNamedFontsLoadAtRuntime",
+              "status": "passed"
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindAccountIsolationAndPublicDataUnchanged",
+              "status": "passed"
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindAll256AnswerPatternsAndReverseTieRule",
+              "status": "passed"
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindCatalogueMatchesProductAndStableIDs",
+              "status": "passed"
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindCompletionIdempotentAndRestartRetainsOldResult",
+              "status": "passed"
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindNativeAssetsAndThaiFlexibleGeometry",
+              "status": "passed"
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindProgressSurvivesLogoutAndColdStartAndLanguage",
+              "status": "passed"
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindRecommendationMetadataPreservesDirectoryAndSearch",
+              "status": "passed"
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindRecommendationReadFailureAndEmptyAreNotReseeded",
+              "status": "passed"
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindWriteFailuresRetainDraftAndOldCompletion",
+              "status": "passed"
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMomentDecorationDoesNotDetermineContentHeight",
+              "status": "passed"
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMomentFollowingUsesPersistedRelationshipsAndFirstMoodIsImmutable",
+              "status": "passed"
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMomentLikeTogglePersistsAndAccountIsolation",
+              "status": "passed"
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMomentPollZeroVoteDuplicateExpiryAndRounding",
+              "status": "passed"
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMomentReplyDraftAndIdempotentSubmission",
+              "status": "passed"
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMomentReplyDraftsRemainPrivateAcrossAccounts",
+              "status": "passed"
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMomentsSeedOnceAndPreserveExistingAccount",
+              "status": "passed"
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMomentWriteFailureKeepsDraftAndAllowsExactlyOneRetry",
+              "status": "passed"
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRegistrationCompletionAndAccountIsolation",
+              "status": "passed"
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRegistrationValidationAndPersistedDeadlines",
+              "status": "passed"
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRegistrationWriteFailuresKeepPreviousData",
+              "status": "passed"
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRoomsAssetsAndAdaptiveNativeCardSizes",
+              "status": "passed"
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRoomsBrowseIsReadOnlyAndCountsComeFromExistingMembers",
+              "status": "passed"
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRoomsInvalidDataAndRecoveryAreExplicit",
+              "status": "passed"
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRoomsMigrateOnceWithoutResettingAccountsOrMoments",
+              "status": "passed"
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRoomsSaveFailureKeepsPreviousSnapshotAndRetry",
+              "status": "passed"
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRoomsSearchEnglishThaiWhitespaceTopicsAndScope",
+              "status": "passed"
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRoomsSearchRoutingAccountOriginIsolationAndLogout",
+              "status": "passed"
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testSeedIsNotRecreatedAndCorruptionIsNotOverwritten",
+              "status": "passed"
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testUnfinishedRegistrationDraftsRemainAccountIsolated",
+              "status": "passed"
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testWriteFailureNeverPublishesSuccess",
+              "status": "passed"
+            },
+            {
+              "class": "WemuaAuthUITests.WemuaSkyMindUITests",
+              "name": "test20QuestionsResumeAndDeterministicResults",
+              "status": "failed"
+            },
+            {
+              "class": "WemuaAuthUITests.WemuaSkyMindUITests",
+              "name": "test21FailureRetryPreviousResultAndRestartCancellation",
+              "status": "failed"
+            },
+            {
+              "class": "WemuaAuthUITests.WemuaSkyMindUITests",
+              "name": "test22ThaiAnswersAndAccountIsolation",
+              "status": "failed"
+            },
+            {
+              "class": "WemuaAuthUITests.WemuaSkyMindUITests",
+              "name": "test23RecommendationsEmptyFailureRetryAndInvalidRoutes",
+              "status": "failed"
+            },
+            {
+              "class": "WemuaAuthUITests.WemuaSkyMindUITests",
+              "name": "test24RealSystemReduceMotionMainFlow",
+              "status": "passed"
+            }
+          ],
+          "cases": [
+            {
+              "class": "WemuaAuthUITests.WemuaMomentsUITests",
+              "name": "test00AuthenticationRegression",
+              "status": "passed",
+              "seconds": 50.411
+            },
+            {
+              "class": "WemuaAuthUITests.WemuaMomentsUITests",
+              "name": "test01BrowseReplyFailureDraftAndColdRecovery",
+              "status": "passed",
+              "seconds": 78.811
+            },
+            {
+              "class": "WemuaAuthUITests.WemuaMomentsUITests",
+              "name": "test02PollVoteExpiredAndRestored",
+              "status": "passed",
+              "seconds": 54.738
+            },
+            {
+              "class": "WemuaAuthUITests.WemuaRoomsUITests",
+              "name": "test10DirectorySearchAndRouteRecovery",
+              "status": "passed",
+              "seconds": 134.317
+            },
+            {
+              "class": "WemuaAuthUITests.WemuaRoomsUITests",
+              "name": "test11ThaiAccountIsolationAndSettingsWeatherRegression",
+              "status": "passed",
+              "seconds": 184.107
+            },
+            {
+              "class": "WemuaAuthUITests.WemuaRoomsUITests",
+              "name": "test12DirectoryFailureRetryAndMissingRoom",
+              "status": "passed",
+              "seconds": 51.029
+            }
+          ],
+          "sourceSnapshot": "source-snapshot-full-flow.json"
+        },
+        {
+          "stage": "accepted",
+          "resultBundle": "/tmp/wemua-p2c-se-accepted/Tests.xcresult",
+          "acceptedCount": 47,
+          "aggregateStatus": "passed",
+          "excludedIntermediateCases": [],
+          "cases": [
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testAccountIsolationAndStaleSession",
+              "status": "passed",
+              "seconds": 0.083
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testBundledFontsAreActuallySelected",
+              "status": "passed",
+              "seconds": 0.023
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testConsentSessionAndLanguageSurviveReopen",
+              "status": "passed",
+              "seconds": 0.064
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testCredentialErrorsDoNotModifySession",
+              "status": "passed",
+              "seconds": 0.037
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testDailyWeatherAndNavigationWritesAreAtomicAndLogoutDiscardsOnlyNavigation",
+              "status": "passed",
+              "seconds": 0.076
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testDailyWeatherControllerRetriesSameChoiceAfterWriteFailure",
+              "status": "passed",
+              "seconds": 0.058
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testDailyWeatherMidnightAndTimeZoneAreIndependentOfFirstMood",
+              "status": "passed",
+              "seconds": 0.065
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testLegacyAuthFileAndFirstFormCanResume",
+              "status": "passed",
+              "seconds": 0.037
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testLegacyFirstMoodMigratesOnceAtOriginalDayAndDoesNotCheckInSeed",
+              "status": "passed",
+              "seconds": 0.036
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMainResourcesAndNamedFontsLoadAtRuntime",
+              "status": "passed",
+              "seconds": 0.029
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindAccountIsolationAndPublicDataUnchanged",
+              "status": "passed",
+              "seconds": 0.081
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindAll256AnswerPatternsAndReverseTieRule",
+              "status": "passed",
+              "seconds": 0.014
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindCatalogueMatchesProductAndStableIDs",
+              "status": "passed",
+              "seconds": 0.003
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindCompletionIdempotentAndRestartRetainsOldResult",
+              "status": "passed",
+              "seconds": 0.042
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindNativeAssetsAndThaiFlexibleGeometry",
+              "status": "passed",
+              "seconds": 0.252
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindProgressSurvivesLogoutAndColdStartAndLanguage",
+              "status": "passed",
+              "seconds": 0.052
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindRecommendationMetadataPreservesDirectoryAndSearch",
+              "status": "passed",
+              "seconds": 0.044
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindRecommendationReadFailureAndEmptyAreNotReseeded",
+              "status": "passed",
+              "seconds": 0.039
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindWriteFailuresRetainDraftAndOldCompletion",
+              "status": "passed",
+              "seconds": 0.038
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMomentDecorationDoesNotDetermineContentHeight",
+              "status": "passed",
+              "seconds": 0.043
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMomentFollowingUsesPersistedRelationshipsAndFirstMoodIsImmutable",
+              "status": "passed",
+              "seconds": 0.036
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMomentLikeTogglePersistsAndAccountIsolation",
+              "status": "passed",
+              "seconds": 0.069
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMomentPollZeroVoteDuplicateExpiryAndRounding",
+              "status": "passed",
+              "seconds": 0.035
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMomentReplyDraftAndIdempotentSubmission",
+              "status": "passed",
+              "seconds": 0.072
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMomentReplyDraftsRemainPrivateAcrossAccounts",
+              "status": "passed",
+              "seconds": 0.068
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMomentsSeedOnceAndPreserveExistingAccount",
+              "status": "passed",
+              "seconds": 0.034
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMomentWriteFailureKeepsDraftAndAllowsExactlyOneRetry",
+              "status": "passed",
+              "seconds": 0.035
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRegistrationCompletionAndAccountIsolation",
+              "status": "passed",
+              "seconds": 0.086
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRegistrationValidationAndPersistedDeadlines",
+              "status": "passed",
+              "seconds": 0.084
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRegistrationWriteFailuresKeepPreviousData",
+              "status": "passed",
+              "seconds": 0.053
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRoomsAssetsAndAdaptiveNativeCardSizes",
+              "status": "passed",
+              "seconds": 0.069
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRoomsBrowseIsReadOnlyAndCountsComeFromExistingMembers",
+              "status": "passed",
+              "seconds": 0.037
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRoomsInvalidDataAndRecoveryAreExplicit",
+              "status": "passed",
+              "seconds": 0.063
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRoomsMigrateOnceWithoutResettingAccountsOrMoments",
+              "status": "passed",
+              "seconds": 0.049
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRoomsSaveFailureKeepsPreviousSnapshotAndRetry",
+              "status": "passed",
+              "seconds": 0.039
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRoomsSearchEnglishThaiWhitespaceTopicsAndScope",
+              "status": "passed",
+              "seconds": 0.039
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRoomsSearchRoutingAccountOriginIsolationAndLogout",
+              "status": "passed",
+              "seconds": 0.068
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testSeedIsNotRecreatedAndCorruptionIsNotOverwritten",
+              "status": "passed",
+              "seconds": 0.02
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testUnfinishedRegistrationDraftsRemainAccountIsolated",
+              "status": "passed",
+              "seconds": 0.104
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testWriteFailureNeverPublishesSuccess",
+              "status": "passed",
+              "seconds": 0.051
+            },
+            {
+              "class": "WemuaAuthUITests.WemuaSkyMindUITests",
+              "name": "test20QuestionsResumeAndDeterministicResults",
+              "status": "passed",
+              "seconds": 273.965
+            },
+            {
+              "class": "WemuaAuthUITests.WemuaSkyMindUITests",
+              "name": "test21FailureRetryPreviousResultAndRestartCancellation",
+              "status": "passed",
+              "seconds": 92.917
+            },
+            {
+              "class": "WemuaAuthUITests.WemuaSkyMindUITests",
+              "name": "test22ThaiAnswersAndAccountIsolation",
+              "status": "passed",
+              "seconds": 155.77
+            },
+            {
+              "class": "WemuaAuthUITests.WemuaSkyMindUITests",
+              "name": "test23RecommendationsEmptyFailureRetryAndInvalidRoutes",
+              "status": "passed",
+              "seconds": 88.615
+            },
+            {
+              "class": "WemuaAuthUITests.WemuaSkyMindUITests",
+              "name": "test24RealSystemReduceMotionMainFlow",
+              "status": "passed",
+              "seconds": 78.442
+            },
+            {
+              "class": "WemuaAuthUITests.WemuaSkyMindUITests",
+              "name": "test25ComparableEnglishThaiStates",
+              "status": "passed",
+              "seconds": 110.522
+            },
+            {
+              "class": "WemuaAuthUITests.WemuaSkyMindUITests",
+              "name": "test26RapidEntryTransitionsStayOnCorrectStack",
+              "status": "passed",
+              "seconds": 79.509
+            }
+          ],
+          "sourceSnapshot": "source-snapshot-main-accepted.json"
+        },
+        {
+          "stage": "visual",
+          "resultBundle": "/tmp/wemua-p2c-se-nonempty-visual/Tests.xcresult",
+          "acceptedCount": 41,
+          "aggregateStatus": "passed",
+          "excludedIntermediateCases": [],
+          "cases": [
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testAccountIsolationAndStaleSession",
+              "status": "passed",
+              "seconds": 0.059
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testBundledFontsAreActuallySelected",
+              "status": "passed",
+              "seconds": 0.005
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testConsentSessionAndLanguageSurviveReopen",
+              "status": "passed",
+              "seconds": 0.051
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testCredentialErrorsDoNotModifySession",
+              "status": "passed",
+              "seconds": 0.033
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testDailyWeatherAndNavigationWritesAreAtomicAndLogoutDiscardsOnlyNavigation",
+              "status": "passed",
+              "seconds": 0.054
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testDailyWeatherControllerRetriesSameChoiceAfterWriteFailure",
+              "status": "passed",
+              "seconds": 0.047
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testDailyWeatherMidnightAndTimeZoneAreIndependentOfFirstMood",
+              "status": "passed",
+              "seconds": 0.045
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testLegacyAuthFileAndFirstFormCanResume",
+              "status": "passed",
+              "seconds": 0.037
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testLegacyFirstMoodMigratesOnceAtOriginalDayAndDoesNotCheckInSeed",
+              "status": "passed",
+              "seconds": 0.035
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMainResourcesAndNamedFontsLoadAtRuntime",
+              "status": "passed",
+              "seconds": 0.018
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindAccountIsolationAndPublicDataUnchanged",
+              "status": "passed",
+              "seconds": 0.081
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindAll256AnswerPatternsAndReverseTieRule",
+              "status": "passed",
+              "seconds": 0.014
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindCatalogueMatchesProductAndStableIDs",
+              "status": "passed",
+              "seconds": 0.001
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindCompletionIdempotentAndRestartRetainsOldResult",
+              "status": "passed",
+              "seconds": 0.036
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindNativeAssetsAndThaiFlexibleGeometry",
+              "status": "passed",
+              "seconds": 0.174
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindProgressSurvivesLogoutAndColdStartAndLanguage",
+              "status": "passed",
+              "seconds": 0.05
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindRecommendationMetadataPreservesDirectoryAndSearch",
+              "status": "passed",
+              "seconds": 0.035
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindRecommendationReadFailureAndEmptyAreNotReseeded",
+              "status": "passed",
+              "seconds": 0.037
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindWriteFailuresRetainDraftAndOldCompletion",
+              "status": "passed",
+              "seconds": 0.037
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMomentDecorationDoesNotDetermineContentHeight",
+              "status": "passed",
+              "seconds": 0.041
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMomentFollowingUsesPersistedRelationshipsAndFirstMoodIsImmutable",
+              "status": "passed",
+              "seconds": 0.035
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMomentLikeTogglePersistsAndAccountIsolation",
+              "status": "passed",
+              "seconds": 0.067
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMomentPollZeroVoteDuplicateExpiryAndRounding",
+              "status": "passed",
+              "seconds": 0.034
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMomentReplyDraftAndIdempotentSubmission",
+              "status": "passed",
+              "seconds": 0.035
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMomentReplyDraftsRemainPrivateAcrossAccounts",
+              "status": "passed",
+              "seconds": 0.064
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMomentsSeedOnceAndPreserveExistingAccount",
+              "status": "passed",
+              "seconds": 0.033
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMomentWriteFailureKeepsDraftAndAllowsExactlyOneRetry",
+              "status": "passed",
+              "seconds": 0.035
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRegistrationCompletionAndAccountIsolation",
+              "status": "passed",
+              "seconds": 0.085
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRegistrationValidationAndPersistedDeadlines",
+              "status": "passed",
+              "seconds": 0.082
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRegistrationWriteFailuresKeepPreviousData",
+              "status": "passed",
+              "seconds": 0.049
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRoomsAssetsAndAdaptiveNativeCardSizes",
+              "status": "passed",
+              "seconds": 0.058
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRoomsBrowseIsReadOnlyAndCountsComeFromExistingMembers",
+              "status": "passed",
+              "seconds": 0.034
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRoomsInvalidDataAndRecoveryAreExplicit",
+              "status": "passed",
+              "seconds": 0.033
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRoomsMigrateOnceWithoutResettingAccountsOrMoments",
+              "status": "passed",
+              "seconds": 0.036
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRoomsSaveFailureKeepsPreviousSnapshotAndRetry",
+              "status": "passed",
+              "seconds": 0.036
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRoomsSearchEnglishThaiWhitespaceTopicsAndScope",
+              "status": "passed",
+              "seconds": 0.036
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRoomsSearchRoutingAccountOriginIsolationAndLogout",
+              "status": "passed",
+              "seconds": 0.067
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testSeedIsNotRecreatedAndCorruptionIsNotOverwritten",
+              "status": "passed",
+              "seconds": 0.018
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testUnfinishedRegistrationDraftsRemainAccountIsolated",
+              "status": "passed",
+              "seconds": 0.094
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testWriteFailureNeverPublishesSuccess",
+              "status": "passed",
+              "seconds": 0.046
+            },
+            {
+              "class": "WemuaAuthUITests.WemuaSkyMindUITests",
+              "name": "test25ComparableEnglishThaiStates",
+              "status": "passed",
+              "seconds": 110.133
+            }
+          ],
+          "sourceSnapshot": "source-snapshot-nonempty-visual.json"
+        },
+        {
+          "stage": "catalogue",
+          "resultBundle": "/tmp/wemua-p2c-se-catalogue-accepted/Tests.xcresult",
+          "acceptedCount": 41,
+          "aggregateStatus": "passed",
+          "excludedIntermediateCases": [],
+          "cases": [
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testAccountIsolationAndStaleSession",
+              "status": "passed",
+              "seconds": 0.057
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testBundledFontsAreActuallySelected",
+              "status": "passed",
+              "seconds": 0.006
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testConsentSessionAndLanguageSurviveReopen",
+              "status": "passed",
+              "seconds": 0.052
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testCredentialErrorsDoNotModifySession",
+              "status": "passed",
+              "seconds": 0.033
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testDailyWeatherAndNavigationWritesAreAtomicAndLogoutDiscardsOnlyNavigation",
+              "status": "passed",
+              "seconds": 0.053
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testDailyWeatherControllerRetriesSameChoiceAfterWriteFailure",
+              "status": "passed",
+              "seconds": 0.049
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testDailyWeatherMidnightAndTimeZoneAreIndependentOfFirstMood",
+              "status": "passed",
+              "seconds": 0.045
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testLegacyAuthFileAndFirstFormCanResume",
+              "status": "passed",
+              "seconds": 0.036
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testLegacyFirstMoodMigratesOnceAtOriginalDayAndDoesNotCheckInSeed",
+              "status": "passed",
+              "seconds": 0.036
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMainResourcesAndNamedFontsLoadAtRuntime",
+              "status": "passed",
+              "seconds": 0.013
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindAccountIsolationAndPublicDataUnchanged",
+              "status": "passed",
+              "seconds": 0.071
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindAll256AnswerPatternsAndReverseTieRule",
+              "status": "passed",
+              "seconds": 0.013
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindCatalogueMatchesProductAndStableIDs",
+              "status": "passed",
+              "seconds": 0.0
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindCompletionIdempotentAndRestartRetainsOldResult",
+              "status": "passed",
+              "seconds": 0.039
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindNativeAssetsAndThaiFlexibleGeometry",
+              "status": "passed",
+              "seconds": 0.13
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindProgressSurvivesLogoutAndColdStartAndLanguage",
+              "status": "passed",
+              "seconds": 0.051
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindRecommendationMetadataPreservesDirectoryAndSearch",
+              "status": "passed",
+              "seconds": 0.035
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindRecommendationReadFailureAndEmptyAreNotReseeded",
+              "status": "passed",
+              "seconds": 0.036
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindWriteFailuresRetainDraftAndOldCompletion",
+              "status": "passed",
+              "seconds": 0.036
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMomentDecorationDoesNotDetermineContentHeight",
+              "status": "passed",
+              "seconds": 0.042
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMomentFollowingUsesPersistedRelationshipsAndFirstMoodIsImmutable",
+              "status": "passed",
+              "seconds": 0.046
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMomentLikeTogglePersistsAndAccountIsolation",
+              "status": "passed",
+              "seconds": 0.068
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMomentPollZeroVoteDuplicateExpiryAndRounding",
+              "status": "passed",
+              "seconds": 0.035
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMomentReplyDraftAndIdempotentSubmission",
+              "status": "passed",
+              "seconds": 0.035
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMomentReplyDraftsRemainPrivateAcrossAccounts",
+              "status": "passed",
+              "seconds": 0.073
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMomentsSeedOnceAndPreserveExistingAccount",
+              "status": "passed",
+              "seconds": 0.032
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMomentWriteFailureKeepsDraftAndAllowsExactlyOneRetry",
+              "status": "passed",
+              "seconds": 0.033
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRegistrationCompletionAndAccountIsolation",
+              "status": "passed",
+              "seconds": 0.082
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRegistrationValidationAndPersistedDeadlines",
+              "status": "passed",
+              "seconds": 0.078
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRegistrationWriteFailuresKeepPreviousData",
+              "status": "passed",
+              "seconds": 0.049
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRoomsAssetsAndAdaptiveNativeCardSizes",
+              "status": "passed",
+              "seconds": 0.059
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRoomsBrowseIsReadOnlyAndCountsComeFromExistingMembers",
+              "status": "passed",
+              "seconds": 0.035
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRoomsInvalidDataAndRecoveryAreExplicit",
+              "status": "passed",
+              "seconds": 0.033
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRoomsMigrateOnceWithoutResettingAccountsOrMoments",
+              "status": "passed",
+              "seconds": 0.034
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRoomsSaveFailureKeepsPreviousSnapshotAndRetry",
+              "status": "passed",
+              "seconds": 0.033
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRoomsSearchEnglishThaiWhitespaceTopicsAndScope",
+              "status": "passed",
+              "seconds": 0.036
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRoomsSearchRoutingAccountOriginIsolationAndLogout",
+              "status": "passed",
+              "seconds": 0.064
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testSeedIsNotRecreatedAndCorruptionIsNotOverwritten",
+              "status": "passed",
+              "seconds": 0.018
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testUnfinishedRegistrationDraftsRemainAccountIsolated",
+              "status": "passed",
+              "seconds": 0.094
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testWriteFailureNeverPublishesSuccess",
+              "status": "passed",
+              "seconds": 0.048
+            },
+            {
+              "class": "WemuaAuthUITests.WemuaSkyMindUITests",
+              "name": "test23RecommendationsEmptyFailureRetryAndInvalidRoutes",
+              "status": "passed",
+              "seconds": 90.996
+            }
+          ],
+          "sourceSnapshot": "source-snapshot-catalogue.json"
+        },
+        {
+          "stage": "initial",
+          "resultBundle": "/tmp/wemua-p2c-se-initial-final/Tests.xcresult",
+          "acceptedCount": 41,
+          "aggregateStatus": "passed",
+          "excludedIntermediateCases": [],
+          "cases": [
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testAccountIsolationAndStaleSession",
+              "status": "passed",
+              "seconds": 0.066
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testBundledFontsAreActuallySelected",
+              "status": "passed",
+              "seconds": 0.006
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testConsentSessionAndLanguageSurviveReopen",
+              "status": "passed",
+              "seconds": 0.063
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testCredentialErrorsDoNotModifySession",
+              "status": "passed",
+              "seconds": 0.033
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testDailyWeatherAndNavigationWritesAreAtomicAndLogoutDiscardsOnlyNavigation",
+              "status": "passed",
+              "seconds": 0.053
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testDailyWeatherControllerRetriesSameChoiceAfterWriteFailure",
+              "status": "passed",
+              "seconds": 0.049
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testDailyWeatherMidnightAndTimeZoneAreIndependentOfFirstMood",
+              "status": "passed",
+              "seconds": 0.045
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testLegacyAuthFileAndFirstFormCanResume",
+              "status": "passed",
+              "seconds": 0.036
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testLegacyFirstMoodMigratesOnceAtOriginalDayAndDoesNotCheckInSeed",
+              "status": "passed",
+              "seconds": 0.047
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMainResourcesAndNamedFontsLoadAtRuntime",
+              "status": "passed",
+              "seconds": 0.016
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindAccountIsolationAndPublicDataUnchanged",
+              "status": "passed",
+              "seconds": 0.071
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindAll256AnswerPatternsAndReverseTieRule",
+              "status": "passed",
+              "seconds": 0.013
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindCatalogueMatchesProductAndStableIDs",
+              "status": "passed",
+              "seconds": 0.001
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindCompletionIdempotentAndRestartRetainsOldResult",
+              "status": "passed",
+              "seconds": 0.038
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindNativeAssetsAndThaiFlexibleGeometry",
+              "status": "passed",
+              "seconds": 0.117
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindProgressSurvivesLogoutAndColdStartAndLanguage",
+              "status": "passed",
+              "seconds": 0.05
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindRecommendationMetadataPreservesDirectoryAndSearch",
+              "status": "passed",
+              "seconds": 0.034
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindRecommendationReadFailureAndEmptyAreNotReseeded",
+              "status": "passed",
+              "seconds": 0.036
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindWriteFailuresRetainDraftAndOldCompletion",
+              "status": "passed",
+              "seconds": 0.035
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMomentDecorationDoesNotDetermineContentHeight",
+              "status": "passed",
+              "seconds": 0.039
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMomentFollowingUsesPersistedRelationshipsAndFirstMoodIsImmutable",
+              "status": "passed",
+              "seconds": 0.033
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMomentLikeTogglePersistsAndAccountIsolation",
+              "status": "passed",
+              "seconds": 0.064
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMomentPollZeroVoteDuplicateExpiryAndRounding",
+              "status": "passed",
+              "seconds": 0.032
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMomentReplyDraftAndIdempotentSubmission",
+              "status": "passed",
+              "seconds": 0.032
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMomentReplyDraftsRemainPrivateAcrossAccounts",
+              "status": "passed",
+              "seconds": 0.062
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMomentsSeedOnceAndPreserveExistingAccount",
+              "status": "passed",
+              "seconds": 0.031
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMomentWriteFailureKeepsDraftAndAllowsExactlyOneRetry",
+              "status": "passed",
+              "seconds": 0.032
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRegistrationCompletionAndAccountIsolation",
+              "status": "passed",
+              "seconds": 0.082
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRegistrationValidationAndPersistedDeadlines",
+              "status": "passed",
+              "seconds": 0.079
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRegistrationWriteFailuresKeepPreviousData",
+              "status": "passed",
+              "seconds": 0.049
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRoomsAssetsAndAdaptiveNativeCardSizes",
+              "status": "passed",
+              "seconds": 0.052
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRoomsBrowseIsReadOnlyAndCountsComeFromExistingMembers",
+              "status": "passed",
+              "seconds": 0.035
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRoomsInvalidDataAndRecoveryAreExplicit",
+              "status": "passed",
+              "seconds": 0.035
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRoomsMigrateOnceWithoutResettingAccountsOrMoments",
+              "status": "passed",
+              "seconds": 0.037
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRoomsSaveFailureKeepsPreviousSnapshotAndRetry",
+              "status": "passed",
+              "seconds": 0.034
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRoomsSearchEnglishThaiWhitespaceTopicsAndScope",
+              "status": "passed",
+              "seconds": 0.034
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRoomsSearchRoutingAccountOriginIsolationAndLogout",
+              "status": "passed",
+              "seconds": 0.064
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testSeedIsNotRecreatedAndCorruptionIsNotOverwritten",
+              "status": "passed",
+              "seconds": 0.018
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testUnfinishedRegistrationDraftsRemainAccountIsolated",
+              "status": "passed",
+              "seconds": 0.094
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testWriteFailureNeverPublishesSuccess",
+              "status": "passed",
+              "seconds": 0.048
+            },
+            {
+              "class": "WemuaAuthUITests.WemuaSkyMindUITests",
+              "name": "test27InitialDesignComparableStates",
+              "status": "passed",
+              "seconds": 29.803
+            }
+          ],
+          "sourceSnapshot": "source-snapshot-initial-visual.json"
+        }
+      ],
+      "distinctDeviceCases": 54,
+      "acceptedExecutions": 176
+    },
+    "max": {
+      "runs": [
+        {
+          "stage": "regression",
+          "resultBundle": "/tmp/wemua-p2c-max-final/Tests.xcresult",
+          "acceptedCount": 6,
+          "aggregateStatus": "Only individually passed relevant cases accepted; failed/superseded cases are explicitly excluded",
+          "excludedIntermediateCases": [
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testAccountIsolationAndStaleSession",
+              "status": "passed"
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testBundledFontsAreActuallySelected",
+              "status": "passed"
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testConsentSessionAndLanguageSurviveReopen",
+              "status": "passed"
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testCredentialErrorsDoNotModifySession",
+              "status": "passed"
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testDailyWeatherAndNavigationWritesAreAtomicAndLogoutDiscardsOnlyNavigation",
+              "status": "passed"
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testDailyWeatherControllerRetriesSameChoiceAfterWriteFailure",
+              "status": "passed"
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testDailyWeatherMidnightAndTimeZoneAreIndependentOfFirstMood",
+              "status": "passed"
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testLegacyAuthFileAndFirstFormCanResume",
+              "status": "passed"
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testLegacyFirstMoodMigratesOnceAtOriginalDayAndDoesNotCheckInSeed",
+              "status": "passed"
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMainResourcesAndNamedFontsLoadAtRuntime",
+              "status": "passed"
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindAccountIsolationAndPublicDataUnchanged",
+              "status": "passed"
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindAll256AnswerPatternsAndReverseTieRule",
+              "status": "passed"
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindCatalogueMatchesProductAndStableIDs",
+              "status": "passed"
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindCompletionIdempotentAndRestartRetainsOldResult",
+              "status": "passed"
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindNativeAssetsAndThaiFlexibleGeometry",
+              "status": "passed"
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindProgressSurvivesLogoutAndColdStartAndLanguage",
+              "status": "passed"
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindRecommendationMetadataPreservesDirectoryAndSearch",
+              "status": "passed"
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindRecommendationReadFailureAndEmptyAreNotReseeded",
+              "status": "passed"
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindWriteFailuresRetainDraftAndOldCompletion",
+              "status": "passed"
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMomentDecorationDoesNotDetermineContentHeight",
+              "status": "passed"
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMomentFollowingUsesPersistedRelationshipsAndFirstMoodIsImmutable",
+              "status": "passed"
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMomentLikeTogglePersistsAndAccountIsolation",
+              "status": "passed"
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMomentPollZeroVoteDuplicateExpiryAndRounding",
+              "status": "passed"
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMomentReplyDraftAndIdempotentSubmission",
+              "status": "passed"
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMomentReplyDraftsRemainPrivateAcrossAccounts",
+              "status": "passed"
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMomentsSeedOnceAndPreserveExistingAccount",
+              "status": "passed"
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMomentWriteFailureKeepsDraftAndAllowsExactlyOneRetry",
+              "status": "passed"
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRegistrationCompletionAndAccountIsolation",
+              "status": "passed"
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRegistrationValidationAndPersistedDeadlines",
+              "status": "passed"
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRegistrationWriteFailuresKeepPreviousData",
+              "status": "passed"
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRoomsAssetsAndAdaptiveNativeCardSizes",
+              "status": "passed"
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRoomsBrowseIsReadOnlyAndCountsComeFromExistingMembers",
+              "status": "passed"
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRoomsInvalidDataAndRecoveryAreExplicit",
+              "status": "passed"
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRoomsMigrateOnceWithoutResettingAccountsOrMoments",
+              "status": "passed"
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRoomsSaveFailureKeepsPreviousSnapshotAndRetry",
+              "status": "passed"
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRoomsSearchEnglishThaiWhitespaceTopicsAndScope",
+              "status": "passed"
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRoomsSearchRoutingAccountOriginIsolationAndLogout",
+              "status": "passed"
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testSeedIsNotRecreatedAndCorruptionIsNotOverwritten",
+              "status": "passed"
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testUnfinishedRegistrationDraftsRemainAccountIsolated",
+              "status": "passed"
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testWriteFailureNeverPublishesSuccess",
+              "status": "passed"
+            },
+            {
+              "class": "WemuaAuthUITests.WemuaSkyMindUITests",
+              "name": "test20QuestionsResumeAndDeterministicResults",
+              "status": "passed"
+            },
+            {
+              "class": "WemuaAuthUITests.WemuaSkyMindUITests",
+              "name": "test21FailureRetryPreviousResultAndRestartCancellation",
+              "status": "passed"
+            },
+            {
+              "class": "WemuaAuthUITests.WemuaSkyMindUITests",
+              "name": "test22ThaiAnswersAndAccountIsolation",
+              "status": "passed"
+            },
+            {
+              "class": "WemuaAuthUITests.WemuaSkyMindUITests",
+              "name": "test23RecommendationsEmptyFailureRetryAndInvalidRoutes",
+              "status": "failed"
+            },
+            {
+              "class": "WemuaAuthUITests.WemuaSkyMindUITests",
+              "name": "test24RealSystemReduceMotionMainFlow",
+              "status": "failed"
+            }
+          ],
+          "cases": [
+            {
+              "class": "WemuaAuthUITests.WemuaMomentsUITests",
+              "name": "test00AuthenticationRegression",
+              "status": "passed",
+              "seconds": 44.491
+            },
+            {
+              "class": "WemuaAuthUITests.WemuaMomentsUITests",
+              "name": "test01BrowseReplyFailureDraftAndColdRecovery",
+              "status": "passed",
+              "seconds": 81.647
+            },
+            {
+              "class": "WemuaAuthUITests.WemuaMomentsUITests",
+              "name": "test02PollVoteExpiredAndRestored",
+              "status": "passed",
+              "seconds": 50.217
+            },
+            {
+              "class": "WemuaAuthUITests.WemuaRoomsUITests",
+              "name": "test10DirectorySearchAndRouteRecovery",
+              "status": "passed",
+              "seconds": 124.04
+            },
+            {
+              "class": "WemuaAuthUITests.WemuaRoomsUITests",
+              "name": "test11ThaiAccountIsolationAndSettingsWeatherRegression",
+              "status": "passed",
+              "seconds": 143.195
+            },
+            {
+              "class": "WemuaAuthUITests.WemuaRoomsUITests",
+              "name": "test12DirectoryFailureRetryAndMissingRoom",
+              "status": "passed",
+              "seconds": 57.886
+            }
+          ],
+          "sourceSnapshot": "source-snapshot-full-flow.json"
+        },
+        {
+          "stage": "accepted",
+          "resultBundle": "/tmp/wemua-p2c-max-accepted/Tests.xcresult",
+          "acceptedCount": 47,
+          "aggregateStatus": "passed",
+          "excludedIntermediateCases": [],
+          "cases": [
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testAccountIsolationAndStaleSession",
+              "status": "passed",
+              "seconds": 0.055
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testBundledFontsAreActuallySelected",
+              "status": "passed",
+              "seconds": 0.003
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testConsentSessionAndLanguageSurviveReopen",
+              "status": "passed",
+              "seconds": 0.054
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testCredentialErrorsDoNotModifySession",
+              "status": "passed",
+              "seconds": 0.034
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testDailyWeatherAndNavigationWritesAreAtomicAndLogoutDiscardsOnlyNavigation",
+              "status": "passed",
+              "seconds": 0.054
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testDailyWeatherControllerRetriesSameChoiceAfterWriteFailure",
+              "status": "passed",
+              "seconds": 0.046
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testDailyWeatherMidnightAndTimeZoneAreIndependentOfFirstMood",
+              "status": "passed",
+              "seconds": 0.048
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testLegacyAuthFileAndFirstFormCanResume",
+              "status": "passed",
+              "seconds": 0.036
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testLegacyFirstMoodMigratesOnceAtOriginalDayAndDoesNotCheckInSeed",
+              "status": "passed",
+              "seconds": 0.035
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMainResourcesAndNamedFontsLoadAtRuntime",
+              "status": "passed",
+              "seconds": 0.003
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindAccountIsolationAndPublicDataUnchanged",
+              "status": "passed",
+              "seconds": 0.075
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindAll256AnswerPatternsAndReverseTieRule",
+              "status": "passed",
+              "seconds": 0.015
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindCatalogueMatchesProductAndStableIDs",
+              "status": "passed",
+              "seconds": 0.001
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindCompletionIdempotentAndRestartRetainsOldResult",
+              "status": "passed",
+              "seconds": 0.039
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindNativeAssetsAndThaiFlexibleGeometry",
+              "status": "passed",
+              "seconds": 0.24
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindProgressSurvivesLogoutAndColdStartAndLanguage",
+              "status": "passed",
+              "seconds": 0.052
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindRecommendationMetadataPreservesDirectoryAndSearch",
+              "status": "passed",
+              "seconds": 0.038
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindRecommendationReadFailureAndEmptyAreNotReseeded",
+              "status": "passed",
+              "seconds": 0.037
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindWriteFailuresRetainDraftAndOldCompletion",
+              "status": "passed",
+              "seconds": 0.038
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMomentDecorationDoesNotDetermineContentHeight",
+              "status": "passed",
+              "seconds": 0.04
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMomentFollowingUsesPersistedRelationshipsAndFirstMoodIsImmutable",
+              "status": "passed",
+              "seconds": 0.036
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMomentLikeTogglePersistsAndAccountIsolation",
+              "status": "passed",
+              "seconds": 0.071
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMomentPollZeroVoteDuplicateExpiryAndRounding",
+              "status": "passed",
+              "seconds": 0.036
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMomentReplyDraftAndIdempotentSubmission",
+              "status": "passed",
+              "seconds": 0.037
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMomentReplyDraftsRemainPrivateAcrossAccounts",
+              "status": "passed",
+              "seconds": 0.067
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMomentsSeedOnceAndPreserveExistingAccount",
+              "status": "passed",
+              "seconds": 0.034
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMomentWriteFailureKeepsDraftAndAllowsExactlyOneRetry",
+              "status": "passed",
+              "seconds": 0.035
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRegistrationCompletionAndAccountIsolation",
+              "status": "passed",
+              "seconds": 0.086
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRegistrationValidationAndPersistedDeadlines",
+              "status": "passed",
+              "seconds": 0.083
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRegistrationWriteFailuresKeepPreviousData",
+              "status": "passed",
+              "seconds": 0.052
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRoomsAssetsAndAdaptiveNativeCardSizes",
+              "status": "passed",
+              "seconds": 0.055
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRoomsBrowseIsReadOnlyAndCountsComeFromExistingMembers",
+              "status": "passed",
+              "seconds": 0.049
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRoomsInvalidDataAndRecoveryAreExplicit",
+              "status": "passed",
+              "seconds": 0.039
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRoomsMigrateOnceWithoutResettingAccountsOrMoments",
+              "status": "passed",
+              "seconds": 0.083
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRoomsSaveFailureKeepsPreviousSnapshotAndRetry",
+              "status": "passed",
+              "seconds": 0.053
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRoomsSearchEnglishThaiWhitespaceTopicsAndScope",
+              "status": "passed",
+              "seconds": 0.063
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRoomsSearchRoutingAccountOriginIsolationAndLogout",
+              "status": "passed",
+              "seconds": 0.071
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testSeedIsNotRecreatedAndCorruptionIsNotOverwritten",
+              "status": "passed",
+              "seconds": 0.024
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testUnfinishedRegistrationDraftsRemainAccountIsolated",
+              "status": "passed",
+              "seconds": 0.112
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testWriteFailureNeverPublishesSuccess",
+              "status": "passed",
+              "seconds": 0.051
+            },
+            {
+              "class": "WemuaAuthUITests.WemuaSkyMindUITests",
+              "name": "test20QuestionsResumeAndDeterministicResults",
+              "status": "passed",
+              "seconds": 476.372
+            },
+            {
+              "class": "WemuaAuthUITests.WemuaSkyMindUITests",
+              "name": "test21FailureRetryPreviousResultAndRestartCancellation",
+              "status": "passed",
+              "seconds": 84.637
+            },
+            {
+              "class": "WemuaAuthUITests.WemuaSkyMindUITests",
+              "name": "test22ThaiAnswersAndAccountIsolation",
+              "status": "passed",
+              "seconds": 139.957
+            },
+            {
+              "class": "WemuaAuthUITests.WemuaSkyMindUITests",
+              "name": "test23RecommendationsEmptyFailureRetryAndInvalidRoutes",
+              "status": "passed",
+              "seconds": 93.47
+            },
+            {
+              "class": "WemuaAuthUITests.WemuaSkyMindUITests",
+              "name": "test24RealSystemReduceMotionMainFlow",
+              "status": "passed",
+              "seconds": 75.365
+            },
+            {
+              "class": "WemuaAuthUITests.WemuaSkyMindUITests",
+              "name": "test25ComparableEnglishThaiStates",
+              "status": "passed",
+              "seconds": 106.409
+            },
+            {
+              "class": "WemuaAuthUITests.WemuaSkyMindUITests",
+              "name": "test26RapidEntryTransitionsStayOnCorrectStack",
+              "status": "passed",
+              "seconds": 71.053
+            }
+          ],
+          "sourceSnapshot": "source-snapshot-main-accepted.json"
+        },
+        {
+          "stage": "visual",
+          "resultBundle": "/tmp/wemua-p2c-max-nonempty-visual/Tests.xcresult",
+          "acceptedCount": 41,
+          "aggregateStatus": "passed",
+          "excludedIntermediateCases": [],
+          "cases": [
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testAccountIsolationAndStaleSession",
+              "status": "passed",
+              "seconds": 0.052
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testBundledFontsAreActuallySelected",
+              "status": "passed",
+              "seconds": 0.002
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testConsentSessionAndLanguageSurviveReopen",
+              "status": "passed",
+              "seconds": 0.052
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testCredentialErrorsDoNotModifySession",
+              "status": "passed",
+              "seconds": 0.032
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testDailyWeatherAndNavigationWritesAreAtomicAndLogoutDiscardsOnlyNavigation",
+              "status": "passed",
+              "seconds": 0.053
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testDailyWeatherControllerRetriesSameChoiceAfterWriteFailure",
+              "status": "passed",
+              "seconds": 0.058
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testDailyWeatherMidnightAndTimeZoneAreIndependentOfFirstMood",
+              "status": "passed",
+              "seconds": 0.041
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testLegacyAuthFileAndFirstFormCanResume",
+              "status": "passed",
+              "seconds": 0.035
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testLegacyFirstMoodMigratesOnceAtOriginalDayAndDoesNotCheckInSeed",
+              "status": "passed",
+              "seconds": 0.036
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMainResourcesAndNamedFontsLoadAtRuntime",
+              "status": "passed",
+              "seconds": 0.004
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindAccountIsolationAndPublicDataUnchanged",
+              "status": "passed",
+              "seconds": 0.07
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindAll256AnswerPatternsAndReverseTieRule",
+              "status": "passed",
+              "seconds": 0.013
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindCatalogueMatchesProductAndStableIDs",
+              "status": "passed",
+              "seconds": 0.001
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindCompletionIdempotentAndRestartRetainsOldResult",
+              "status": "passed",
+              "seconds": 0.035
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindNativeAssetsAndThaiFlexibleGeometry",
+              "status": "passed",
+              "seconds": 0.165
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindProgressSurvivesLogoutAndColdStartAndLanguage",
+              "status": "passed",
+              "seconds": 0.046
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindRecommendationMetadataPreservesDirectoryAndSearch",
+              "status": "passed",
+              "seconds": 0.034
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindRecommendationReadFailureAndEmptyAreNotReseeded",
+              "status": "passed",
+              "seconds": 0.036
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindWriteFailuresRetainDraftAndOldCompletion",
+              "status": "passed",
+              "seconds": 0.036
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMomentDecorationDoesNotDetermineContentHeight",
+              "status": "passed",
+              "seconds": 0.04
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMomentFollowingUsesPersistedRelationshipsAndFirstMoodIsImmutable",
+              "status": "passed",
+              "seconds": 0.034
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMomentLikeTogglePersistsAndAccountIsolation",
+              "status": "passed",
+              "seconds": 0.064
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMomentPollZeroVoteDuplicateExpiryAndRounding",
+              "status": "passed",
+              "seconds": 0.032
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMomentReplyDraftAndIdempotentSubmission",
+              "status": "passed",
+              "seconds": 0.032
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMomentReplyDraftsRemainPrivateAcrossAccounts",
+              "status": "passed",
+              "seconds": 0.063
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMomentsSeedOnceAndPreserveExistingAccount",
+              "status": "passed",
+              "seconds": 0.033
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMomentWriteFailureKeepsDraftAndAllowsExactlyOneRetry",
+              "status": "passed",
+              "seconds": 0.034
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRegistrationCompletionAndAccountIsolation",
+              "status": "passed",
+              "seconds": 0.098
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRegistrationValidationAndPersistedDeadlines",
+              "status": "passed",
+              "seconds": 0.081
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRegistrationWriteFailuresKeepPreviousData",
+              "status": "passed",
+              "seconds": 0.051
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRoomsAssetsAndAdaptiveNativeCardSizes",
+              "status": "passed",
+              "seconds": 0.055
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRoomsBrowseIsReadOnlyAndCountsComeFromExistingMembers",
+              "status": "passed",
+              "seconds": 0.035
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRoomsInvalidDataAndRecoveryAreExplicit",
+              "status": "passed",
+              "seconds": 0.038
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRoomsMigrateOnceWithoutResettingAccountsOrMoments",
+              "status": "passed",
+              "seconds": 0.038
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRoomsSaveFailureKeepsPreviousSnapshotAndRetry",
+              "status": "passed",
+              "seconds": 0.036
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRoomsSearchEnglishThaiWhitespaceTopicsAndScope",
+              "status": "passed",
+              "seconds": 0.036
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRoomsSearchRoutingAccountOriginIsolationAndLogout",
+              "status": "passed",
+              "seconds": 0.067
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testSeedIsNotRecreatedAndCorruptionIsNotOverwritten",
+              "status": "passed",
+              "seconds": 0.019
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testUnfinishedRegistrationDraftsRemainAccountIsolated",
+              "status": "passed",
+              "seconds": 0.097
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testWriteFailureNeverPublishesSuccess",
+              "status": "passed",
+              "seconds": 0.05
+            },
+            {
+              "class": "WemuaAuthUITests.WemuaSkyMindUITests",
+              "name": "test25ComparableEnglishThaiStates",
+              "status": "passed",
+              "seconds": 106.276
+            }
+          ],
+          "sourceSnapshot": "source-snapshot-nonempty-visual.json"
+        },
+        {
+          "stage": "catalogue",
+          "resultBundle": "/tmp/wemua-p2c-max-catalogue-accepted/Tests.xcresult",
+          "acceptedCount": 41,
+          "aggregateStatus": "passed",
+          "excludedIntermediateCases": [],
+          "cases": [
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testAccountIsolationAndStaleSession",
+              "status": "passed",
+              "seconds": 0.053
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testBundledFontsAreActuallySelected",
+              "status": "passed",
+              "seconds": 0.003
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testConsentSessionAndLanguageSurviveReopen",
+              "status": "passed",
+              "seconds": 0.051
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testCredentialErrorsDoNotModifySession",
+              "status": "passed",
+              "seconds": 0.033
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testDailyWeatherAndNavigationWritesAreAtomicAndLogoutDiscardsOnlyNavigation",
+              "status": "passed",
+              "seconds": 0.059
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testDailyWeatherControllerRetriesSameChoiceAfterWriteFailure",
+              "status": "passed",
+              "seconds": 0.049
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testDailyWeatherMidnightAndTimeZoneAreIndependentOfFirstMood",
+              "status": "passed",
+              "seconds": 0.042
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testLegacyAuthFileAndFirstFormCanResume",
+              "status": "passed",
+              "seconds": 0.036
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testLegacyFirstMoodMigratesOnceAtOriginalDayAndDoesNotCheckInSeed",
+              "status": "passed",
+              "seconds": 0.04
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMainResourcesAndNamedFontsLoadAtRuntime",
+              "status": "passed",
+              "seconds": 0.003
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindAccountIsolationAndPublicDataUnchanged",
+              "status": "passed",
+              "seconds": 0.067
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindAll256AnswerPatternsAndReverseTieRule",
+              "status": "passed",
+              "seconds": 0.013
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindCatalogueMatchesProductAndStableIDs",
+              "status": "passed",
+              "seconds": 0.001
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindCompletionIdempotentAndRestartRetainsOldResult",
+              "status": "passed",
+              "seconds": 0.035
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindNativeAssetsAndThaiFlexibleGeometry",
+              "status": "passed",
+              "seconds": 0.135
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindProgressSurvivesLogoutAndColdStartAndLanguage",
+              "status": "passed",
+              "seconds": 0.048
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindRecommendationMetadataPreservesDirectoryAndSearch",
+              "status": "passed",
+              "seconds": 0.033
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindRecommendationReadFailureAndEmptyAreNotReseeded",
+              "status": "passed",
+              "seconds": 0.034
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindWriteFailuresRetainDraftAndOldCompletion",
+              "status": "passed",
+              "seconds": 0.035
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMomentDecorationDoesNotDetermineContentHeight",
+              "status": "passed",
+              "seconds": 0.037
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMomentFollowingUsesPersistedRelationshipsAndFirstMoodIsImmutable",
+              "status": "passed",
+              "seconds": 0.033
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMomentLikeTogglePersistsAndAccountIsolation",
+              "status": "passed",
+              "seconds": 0.064
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMomentPollZeroVoteDuplicateExpiryAndRounding",
+              "status": "passed",
+              "seconds": 0.032
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMomentReplyDraftAndIdempotentSubmission",
+              "status": "passed",
+              "seconds": 0.032
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMomentReplyDraftsRemainPrivateAcrossAccounts",
+              "status": "passed",
+              "seconds": 0.062
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMomentsSeedOnceAndPreserveExistingAccount",
+              "status": "passed",
+              "seconds": 0.031
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMomentWriteFailureKeepsDraftAndAllowsExactlyOneRetry",
+              "status": "passed",
+              "seconds": 0.032
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRegistrationCompletionAndAccountIsolation",
+              "status": "passed",
+              "seconds": 0.089
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRegistrationValidationAndPersistedDeadlines",
+              "status": "passed",
+              "seconds": 0.076
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRegistrationWriteFailuresKeepPreviousData",
+              "status": "passed",
+              "seconds": 0.047
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRoomsAssetsAndAdaptiveNativeCardSizes",
+              "status": "passed",
+              "seconds": 0.047
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRoomsBrowseIsReadOnlyAndCountsComeFromExistingMembers",
+              "status": "passed",
+              "seconds": 0.033
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRoomsInvalidDataAndRecoveryAreExplicit",
+              "status": "passed",
+              "seconds": 0.034
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRoomsMigrateOnceWithoutResettingAccountsOrMoments",
+              "status": "passed",
+              "seconds": 0.036
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRoomsSaveFailureKeepsPreviousSnapshotAndRetry",
+              "status": "passed",
+              "seconds": 0.037
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRoomsSearchEnglishThaiWhitespaceTopicsAndScope",
+              "status": "passed",
+              "seconds": 0.036
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRoomsSearchRoutingAccountOriginIsolationAndLogout",
+              "status": "passed",
+              "seconds": 0.068
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testSeedIsNotRecreatedAndCorruptionIsNotOverwritten",
+              "status": "passed",
+              "seconds": 0.023
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testUnfinishedRegistrationDraftsRemainAccountIsolated",
+              "status": "passed",
+              "seconds": 0.1
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testWriteFailureNeverPublishesSuccess",
+              "status": "passed",
+              "seconds": 0.049
+            },
+            {
+              "class": "WemuaAuthUITests.WemuaSkyMindUITests",
+              "name": "test23RecommendationsEmptyFailureRetryAndInvalidRoutes",
+              "status": "passed",
+              "seconds": 92.66
+            }
+          ],
+          "sourceSnapshot": "source-snapshot-catalogue.json"
+        },
+        {
+          "stage": "initial",
+          "resultBundle": "/tmp/wemua-p2c-max-initial-final/Tests.xcresult",
+          "acceptedCount": 41,
+          "aggregateStatus": "passed",
+          "excludedIntermediateCases": [],
+          "cases": [
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testAccountIsolationAndStaleSession",
+              "status": "passed",
+              "seconds": 0.053
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testBundledFontsAreActuallySelected",
+              "status": "passed",
+              "seconds": 0.002
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testConsentSessionAndLanguageSurviveReopen",
+              "status": "passed",
+              "seconds": 0.051
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testCredentialErrorsDoNotModifySession",
+              "status": "passed",
+              "seconds": 0.033
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testDailyWeatherAndNavigationWritesAreAtomicAndLogoutDiscardsOnlyNavigation",
+              "status": "passed",
+              "seconds": 0.055
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testDailyWeatherControllerRetriesSameChoiceAfterWriteFailure",
+              "status": "passed",
+              "seconds": 0.053
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testDailyWeatherMidnightAndTimeZoneAreIndependentOfFirstMood",
+              "status": "passed",
+              "seconds": 0.042
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testLegacyAuthFileAndFirstFormCanResume",
+              "status": "passed",
+              "seconds": 0.035
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testLegacyFirstMoodMigratesOnceAtOriginalDayAndDoesNotCheckInSeed",
+              "status": "passed",
+              "seconds": 0.034
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMainResourcesAndNamedFontsLoadAtRuntime",
+              "status": "passed",
+              "seconds": 0.004
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindAccountIsolationAndPublicDataUnchanged",
+              "status": "passed",
+              "seconds": 0.068
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindAll256AnswerPatternsAndReverseTieRule",
+              "status": "passed",
+              "seconds": 0.012
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindCatalogueMatchesProductAndStableIDs",
+              "status": "passed",
+              "seconds": 0.001
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindCompletionIdempotentAndRestartRetainsOldResult",
+              "status": "passed",
+              "seconds": 0.034
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindNativeAssetsAndThaiFlexibleGeometry",
+              "status": "passed",
+              "seconds": 0.142
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindProgressSurvivesLogoutAndColdStartAndLanguage",
+              "status": "passed",
+              "seconds": 0.047
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindRecommendationMetadataPreservesDirectoryAndSearch",
+              "status": "passed",
+              "seconds": 0.033
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindRecommendationReadFailureAndEmptyAreNotReseeded",
+              "status": "passed",
+              "seconds": 0.033
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMindWriteFailuresRetainDraftAndOldCompletion",
+              "status": "passed",
+              "seconds": 0.035
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMomentDecorationDoesNotDetermineContentHeight",
+              "status": "passed",
+              "seconds": 0.039
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMomentFollowingUsesPersistedRelationshipsAndFirstMoodIsImmutable",
+              "status": "passed",
+              "seconds": 0.033
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMomentLikeTogglePersistsAndAccountIsolation",
+              "status": "passed",
+              "seconds": 0.064
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMomentPollZeroVoteDuplicateExpiryAndRounding",
+              "status": "passed",
+              "seconds": 0.032
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMomentReplyDraftAndIdempotentSubmission",
+              "status": "passed",
+              "seconds": 0.034
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMomentReplyDraftsRemainPrivateAcrossAccounts",
+              "status": "passed",
+              "seconds": 0.066
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMomentsSeedOnceAndPreserveExistingAccount",
+              "status": "passed",
+              "seconds": 0.034
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testMomentWriteFailureKeepsDraftAndAllowsExactlyOneRetry",
+              "status": "passed",
+              "seconds": 0.034
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRegistrationCompletionAndAccountIsolation",
+              "status": "passed",
+              "seconds": 0.08
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRegistrationValidationAndPersistedDeadlines",
+              "status": "passed",
+              "seconds": 0.078
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRegistrationWriteFailuresKeepPreviousData",
+              "status": "passed",
+              "seconds": 0.047
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRoomsAssetsAndAdaptiveNativeCardSizes",
+              "status": "passed",
+              "seconds": 0.048
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRoomsBrowseIsReadOnlyAndCountsComeFromExistingMembers",
+              "status": "passed",
+              "seconds": 0.034
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRoomsInvalidDataAndRecoveryAreExplicit",
+              "status": "passed",
+              "seconds": 0.036
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRoomsMigrateOnceWithoutResettingAccountsOrMoments",
+              "status": "passed",
+              "seconds": 0.035
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRoomsSaveFailureKeepsPreviousSnapshotAndRetry",
+              "status": "passed",
+              "seconds": 0.034
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRoomsSearchEnglishThaiWhitespaceTopicsAndScope",
+              "status": "passed",
+              "seconds": 0.034
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testRoomsSearchRoutingAccountOriginIsolationAndLogout",
+              "status": "passed",
+              "seconds": 0.066
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testSeedIsNotRecreatedAndCorruptionIsNotOverwritten",
+              "status": "passed",
+              "seconds": 0.018
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testUnfinishedRegistrationDraftsRemainAccountIsolated",
+              "status": "passed",
+              "seconds": 0.096
+            },
+            {
+              "class": "WemuaStoreTests.WemuaStoreTests",
+              "name": "testWriteFailureNeverPublishesSuccess",
+              "status": "passed",
+              "seconds": 0.05
+            },
+            {
+              "class": "WemuaAuthUITests.WemuaSkyMindUITests",
+              "name": "test27InitialDesignComparableStates",
+              "status": "passed",
+              "seconds": 27.953
+            }
+          ],
+          "sourceSnapshot": "source-snapshot-initial-visual.json"
+        }
+      ],
+      "distinctDeviceCases": 54,
+      "acceptedExecutions": 176
+    }
+  },
+  "wholeP1Complete": false,
+  "wholeP2Complete": false,
+  "wholeP4Complete": false,
+  "countPolicy": "Only accepted current Mind Test batches plus the six previously passed, unaffected legacy UI scenarios per device. Intermediate Mind failures are explicitly excluded and superseded, never counted as passes.",
+  "distinctDeviceCases": 108,
+  "compile": {
+    "debug": "Passed on both actual dedicated QA simulators",
+    "release": "Passed generic iOS Simulator arm64/x86_64",
+    "minimumDeployment": "iOS 17.0; actual boundary tested iOS 17.5 and 26.5, not 17.0"
+  },
+  "screenshotCount": 150,
+  "comparisonCount": 8,
+  "visualStatus": "reviewed with explicit remaining differences; not pixel-exact acceptance",
+  "dataIntegrity": "read-only business hashes equal; protected visual captures restored entire QA file byte-for-byte",
+  "runtimeLayout": {
+    "seEvents": 0,
+    "maxEvents": 0,
+    "filter": "app process: unsatisfiable constraints / unbalanced appearance / presentation attempt / overflow, last two hours"
+  }
+}

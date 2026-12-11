@@ -1,0 +1,662 @@
+{
+  "config": {
+    "argv": [
+      "/usr/local/bin/node",
+      "/Users/linqian/Documents/wemua/h5/node_modules/.bin/playwright",
+      "test",
+      "tests/sky-secrets-business.spec.ts"
+    ],
+    "configFile": "/Users/linqian/Documents/wemua/h5/playwright.config.ts",
+    "rootDir": "/Users/linqian/Documents/wemua/h5/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/Users/linqian/Documents/wemua/h5/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "/Users/linqian/Documents/wemua/h5/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/Users/linqian/Documents/wemua/h5/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "",
+        "testDir": "/Users/linqian/Documents/wemua/h5/tests",
+        "snapshotDir": "/Users/linqian/Documents/wemua/h5/tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "browserName": "webkit",
+          "baseURL": "http://127.0.0.1:4173",
+          "trace": "retain-on-failure"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "test-results/results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.0",
+    "workers": 2,
+    "webServer": {
+      "command": "npm run preview",
+      "url": "http://127.0.0.1:4173",
+      "reuseExistingServer": false
+    }
+  },
+  "suites": [
+    {
+      "title": "sky-secrets-business.spec.ts",
+      "file": "sky-secrets-business.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "explicit observation initializes only missing private finance, with four starter rights and 0/5 collection",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 36,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T13:40:24.739Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2b4ee78222f91006ffd7-21eefea99da9fe7d7d47",
+          "file": "sky-secrets-business.spec.ts",
+          "line": 20,
+          "column": 1
+        },
+        {
+          "title": "all 60 deterministic tickets encode exact 27/27/2/2/2 weights; card slots never affect the result",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 21,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T13:40:24.789Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2b4ee78222f91006ffd7-ed51b1c59f697fd7f44e",
+          "file": "sky-secrets-business.spec.ts",
+          "line": 23,
+          "column": 1
+        },
+        {
+          "title": "secure random uses rejection sampling rather than a biased modulo or Math.random",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 0,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T13:40:24.813Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2b4ee78222f91006ffd7-b1bc75817df4048b01a7",
+          "file": "sky-secrets-business.spec.ts",
+          "line": 28,
+          "column": 1
+        },
+        {
+          "title": "begin/select/cancel and changed card never consume coins, free allowance, grant, or random entropy",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 7,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T13:40:24.818Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2b4ee78222f91006ffd7-673dcdeaff0d9bd91aee",
+          "file": "sky-secrets-business.spec.ts",
+          "line": 33,
+          "column": 1
+        },
+        {
+          "title": "confirm atomically stores one result/count/free use; retries and reveal never re-roll or grant twice",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 3,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"quiet\"\u001b[39m\nReceived: \u001b[31mnull\u001b[39m",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"quiet\"\u001b[39m\nReceived: \u001b[31mnull\u001b[39m\n    at /Users/linqian/Documents/wemua/h5/tests/sky-secrets-business.spec.ts:37:460",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/sky-secrets-business.spec.ts",
+                      "column": 460,
+                      "line": 37
+                    },
+                    "snippet": " \u001b[90m 35 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 36 |\u001b[39m test(\u001b[32m'confirm atomically stores one result/count/free use; retries and reveal never re-roll or grant twice'\u001b[39m\u001b[33m,\u001b[39m\u001b[36masync\u001b[39m()\u001b[33m=>\u001b[39m{\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 37 |\u001b[39m  \u001b[36mconst\u001b[39m s\u001b[33m=\u001b[39m\u001b[36mawait\u001b[39m setup()\u001b[33m,\u001b[39mp\u001b[33m=\u001b[39m\u001b[36mawait\u001b[39m s\u001b[33m.\u001b[39mbegin()\u001b[33m,\u001b[39minitial\u001b[33m=\u001b[39mstructuredClone(s\u001b[33m.\u001b[39mstate()\u001b[33m.\u001b[39maccount)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m s\u001b[33m.\u001b[39mcall(\u001b[32m'secrets.confirm'\u001b[39m\u001b[33m,\u001b[39mp)\u001b[33m;\u001b[39mexpect(s\u001b[33m.\u001b[39mstate()\u001b[33m.\u001b[39mskySecrets)\u001b[33m.\u001b[39mtoMatchObject({discovered\u001b[33m:\u001b[39m\u001b[35m1\u001b[39m\u001b[33m,\u001b[39mtotalOwned\u001b[33m:\u001b[39m\u001b[35m1\u001b[39m\u001b[33m,\u001b[39mfreeAvailable\u001b[33m:\u001b[39m\u001b[36mfalse\u001b[39m\u001b[33m,\u001b[39mdraws\u001b[33m:\u001b[39m[]})\u001b[33m;\u001b[39mexpect(s\u001b[33m.\u001b[39mstate()\u001b[33m.\u001b[39mskySecrets\u001b[33m!\u001b[39m\u001b[33m.\u001b[39mpendingDraw\u001b[33m?.\u001b[39mid)\u001b[33m.\u001b[39mtoBe(p\u001b[33m.\u001b[39mselectionID)\u001b[33m;\u001b[39mexpect(s\u001b[33m.\u001b[39mstate()\u001b[33m.\u001b[39mskySecrets\u001b[33m!\u001b[39m\u001b[33m.\u001b[39mpendingDraw)\u001b[33m.\u001b[39mnot\u001b[33m.\u001b[39mtoHaveProperty(\u001b[32m'characterID'\u001b[39m)\u001b[33m;\u001b[39mexpect(s\u001b[33m.\u001b[39mstate()\u001b[33m.\u001b[39maccount)\u001b[33m.\u001b[39mtoMatchObject({avatarID\u001b[33m:\u001b[39minitial\u001b[33m!\u001b[39m\u001b[33m.\u001b[39mavatarID})\u001b[33m;\u001b[39mexpect(s\u001b[33m.\u001b[39mstate()\u001b[33m.\u001b[39mtodayMood)\u001b[33m.\u001b[39mtoBe(\u001b[32m'quiet'\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m s\u001b[33m.\u001b[39mcall(\u001b[32m'secrets.confirm'\u001b[39m\u001b[33m,\u001b[39mp)\u001b[33m;\u001b[39mexpect(s\u001b[33m.\u001b[39mrolls())\u001b[33m.\u001b[39mtoBe(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m s\u001b[33m.\u001b[39mcall(\u001b[32m'secrets.reveal'\u001b[39m\u001b[33m,\u001b[39m{drawID\u001b[33m:\u001b[39mp\u001b[33m.\u001b[39mselectionID})\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m s\u001b[33m.\u001b[39mcall(\u001b[32m'secrets.reveal'\u001b[39m\u001b[33m,\u001b[39m{drawID\u001b[33m:\u001b[39mp\u001b[33m.\u001b[39mselectionID})\u001b[33m;\u001b[39mexpect(s\u001b[33m.\u001b[39mstate()\u001b[33m.\u001b[39mskySecrets)\u001b[33m.\u001b[39mtoMatchObject({pendingDraw\u001b[33m:\u001b[39m\u001b[36mnull\u001b[39m\u001b[33m,\u001b[39mtotalOwned\u001b[33m:\u001b[39m\u001b[35m1\u001b[39m})\u001b[33m;\u001b[39mexpect(s\u001b[33m.\u001b[39mstate()\u001b[33m.\u001b[39mskySecrets\u001b[33m!\u001b[39m\u001b[33m.\u001b[39mdraws)\u001b[33m.\u001b[39mtoHaveLength(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(s\u001b[33m.\u001b[39mcall(\u001b[32m'secrets.confirm'\u001b[39m\u001b[33m,\u001b[39m{\u001b[33m...\u001b[39mp\u001b[33m,\u001b[39mslot\u001b[33m:\u001b[39m\u001b[35m4\u001b[39m}))\u001b[33m.\u001b[39mrejects\u001b[33m.\u001b[39mtoThrow(\u001b[32m'secrets.conflict'\u001b[39m)\u001b[33m;\u001b[39mexpect(s\u001b[33m.\u001b[39mrolls())\u001b[33m.\u001b[39mtoBe(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                                                                                                                                                                                                                                                                                                                                                                                            \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 38 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 39 |\u001b[39m test(\u001b[32m'paid draws deduct exactly 10 from native credits, free and paid share odds, duplicate counts and NEW are independent'\u001b[39m\u001b[33m,\u001b[39m\u001b[36masync\u001b[39m()\u001b[33m=>\u001b[39m{\n \u001b[90m 40 |\u001b[39m  \u001b[36mconst\u001b[39m s\u001b[33m=\u001b[39m\u001b[36mawait\u001b[39m setup()\u001b[33m;\u001b[39ms\u001b[33m.\u001b[39mgrant(\u001b[35m20\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mconst\u001b[39m first\u001b[33m=\u001b[39m\u001b[36mawait\u001b[39m s\u001b[33m.\u001b[39mbegin()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m s\u001b[33m.\u001b[39mcall(\u001b[32m'secrets.confirm'\u001b[39m\u001b[33m,\u001b[39mfirst)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m s\u001b[33m.\u001b[39mcall(\u001b[32m'secrets.reveal'\u001b[39m\u001b[33m,\u001b[39m{drawID\u001b[33m:\u001b[39mfirst\u001b[33m.\u001b[39mselectionID})\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m s\u001b[33m.\u001b[39mcall(\u001b[32m'secrets.characterViewed'\u001b[39m\u001b[33m,\u001b[39m{characterID\u001b[33m:\u001b[39m\u001b[32m'cloud_friend'\u001b[39m})\u001b[33m;\u001b[39mexpect(s\u001b[33m.\u001b[39mstate()\u001b[33m.\u001b[39mskySecrets\u001b[33m!\u001b[39m\u001b[33m.\u001b[39mcharacters\u001b[33m.\u001b[39mfind(c\u001b[33m=>\u001b[39mc\u001b[33m.\u001b[39mid\u001b[33m===\u001b[39m\u001b[32m'cloud_friend'\u001b[39m)\u001b[33m!\u001b[39m\u001b[33m.\u001b[39mnew)\u001b[33m.\u001b[39mtoBe(\u001b[36mfalse\u001b[39m)\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/sky-secrets-business.spec.ts",
+                        "column": 460,
+                        "line": 37
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"quiet\"\u001b[39m\nReceived: \u001b[31mnull\u001b[39m\n\n  35 | });\n  36 | test('confirm atomically stores one result/count/free use; retries and reveal never re-roll or grant twice',async()=>{\n> 37 |  const s=await setup(),p=await s.begin(),initial=structuredClone(s.state().account);await s.call('secrets.confirm',p);expect(s.state().skySecrets).toMatchObject({discovered:1,totalOwned:1,freeAvailable:false,draws:[]});expect(s.state().skySecrets!.pendingDraw?.id).toBe(p.selectionID);expect(s.state().skySecrets!.pendingDraw).not.toHaveProperty('characterID');expect(s.state().account).toMatchObject({avatarID:initial!.avatarID});expect(s.state().todayMood).toBe('quiet');await s.call('secrets.confirm',p);expect(s.rolls()).toBe(1);await s.call('secrets.reveal',{drawID:p.selectionID});await s.call('secrets.reveal',{drawID:p.selectionID});expect(s.state().skySecrets).toMatchObject({pendingDraw:null,totalOwned:1});expect(s.state().skySecrets!.draws).toHaveLength(1);await expect(s.call('secrets.confirm',{...p,slot:4})).rejects.toThrow('secrets.conflict');expect(s.rolls()).toBe(1);\n     |                                                                                                                                                                                                                                                                                                                                                                                                                                                                            ^\n  38 | });\n  39 | test('paid draws deduct exactly 10 from native credits, free and paid share odds, duplicate counts and NEW are independent',async()=>{\n  40 |  const s=await setup();s.grant(20);const first=await s.begin();await s.call('secrets.confirm',first);await s.call('secrets.reveal',{drawID:first.selectionID});await s.call('secrets.characterViewed',{characterID:'cloud_friend'});expect(s.state().skySecrets!.characters.find(c=>c.id==='cloud_friend')!.new).toBe(false);\n    at /Users/linqian/Documents/wemua/h5/tests/sky-secrets-business.spec.ts:37:460"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T13:40:24.828Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/sky-secrets-business-confi-cbf9f-ever-re-roll-or-grant-twice/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/sky-secrets-business-confi-cbf9f-ever-re-roll-or-grant-twice/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/sky-secrets-business.spec.ts",
+                    "column": 460,
+                    "line": 37
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "2b4ee78222f91006ffd7-b7c0b719de53b77ae28f",
+          "file": "sky-secrets-business.spec.ts",
+          "line": 36,
+          "column": 1
+        },
+        {
+          "title": "paid draws deduct exactly 10 from native credits, free and paid share odds, duplicate counts and NEW are independent",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 22,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"moon_dreamer\"\u001b[39m\nReceived: \u001b[31m\"cloud_friend\"\u001b[39m",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"moon_dreamer\"\u001b[39m\nReceived: \u001b[31m\"cloud_friend\"\u001b[39m\n    at /Users/linqian/Documents/wemua/h5/tests/sky-secrets-business.spec.ts:42:317",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/sky-secrets-business.spec.ts",
+                      "column": 317,
+                      "line": 42
+                    },
+                    "snippet": " \u001b[90m 40 |\u001b[39m  \u001b[36mconst\u001b[39m s\u001b[33m=\u001b[39m\u001b[36mawait\u001b[39m setup()\u001b[33m;\u001b[39ms\u001b[33m.\u001b[39mgrant(\u001b[35m20\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mconst\u001b[39m first\u001b[33m=\u001b[39m\u001b[36mawait\u001b[39m s\u001b[33m.\u001b[39mbegin()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m s\u001b[33m.\u001b[39mcall(\u001b[32m'secrets.confirm'\u001b[39m\u001b[33m,\u001b[39mfirst)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m s\u001b[33m.\u001b[39mcall(\u001b[32m'secrets.reveal'\u001b[39m\u001b[33m,\u001b[39m{drawID\u001b[33m:\u001b[39mfirst\u001b[33m.\u001b[39mselectionID})\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m s\u001b[33m.\u001b[39mcall(\u001b[32m'secrets.characterViewed'\u001b[39m\u001b[33m,\u001b[39m{characterID\u001b[33m:\u001b[39m\u001b[32m'cloud_friend'\u001b[39m})\u001b[33m;\u001b[39mexpect(s\u001b[33m.\u001b[39mstate()\u001b[33m.\u001b[39mskySecrets\u001b[33m!\u001b[39m\u001b[33m.\u001b[39mcharacters\u001b[33m.\u001b[39mfind(c\u001b[33m=>\u001b[39mc\u001b[33m.\u001b[39mid\u001b[33m===\u001b[39m\u001b[32m'cloud_friend'\u001b[39m)\u001b[33m!\u001b[39m\u001b[33m.\u001b[39mnew)\u001b[33m.\u001b[39mtoBe(\u001b[36mfalse\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 41 |\u001b[39m  \u001b[36mconst\u001b[39m second\u001b[33m=\u001b[39m\u001b[36mawait\u001b[39m s\u001b[33m.\u001b[39mbegin(\u001b[32m'coins'\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m s\u001b[33m.\u001b[39mcall(\u001b[32m'secrets.confirm'\u001b[39m\u001b[33m,\u001b[39msecond)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m s\u001b[33m.\u001b[39mcall(\u001b[32m'secrets.reveal'\u001b[39m\u001b[33m,\u001b[39m{drawID\u001b[33m:\u001b[39msecond\u001b[33m.\u001b[39mselectionID})\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m s\u001b[33m.\u001b[39mcall(\u001b[32m'secrets.confirm'\u001b[39m\u001b[33m,\u001b[39msecond)\u001b[33m;\u001b[39mexpect(s\u001b[33m.\u001b[39mstate()\u001b[33m.\u001b[39mskySecrets)\u001b[33m.\u001b[39mtoMatchObject({coins\u001b[33m:\u001b[39m\u001b[35m10\u001b[39m\u001b[33m,\u001b[39mtotalOwned\u001b[33m:\u001b[39m\u001b[35m2\u001b[39m\u001b[33m,\u001b[39mdiscovered\u001b[33m:\u001b[39m\u001b[35m1\u001b[39m})\u001b[33m;\u001b[39mexpect(s\u001b[33m.\u001b[39mstate()\u001b[33m.\u001b[39mskySecrets\u001b[33m!\u001b[39m\u001b[33m.\u001b[39mcharacters\u001b[33m.\u001b[39mfind(c\u001b[33m=>\u001b[39mc\u001b[33m.\u001b[39mid\u001b[33m===\u001b[39m\u001b[32m'cloud_friend'\u001b[39m))\u001b[33m.\u001b[39mtoMatchObject({owned\u001b[33m:\u001b[39m\u001b[35m2\u001b[39m\u001b[33m,\u001b[39m\u001b[36mnew\u001b[39m\u001b[33m:\u001b[39m\u001b[36mfalse\u001b[39m})\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 42 |\u001b[39m  s\u001b[33m.\u001b[39msetTicket(\u001b[35m56\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m s\u001b[33m.\u001b[39mcall(\u001b[32m'secrets.confirm'\u001b[39m\u001b[33m,\u001b[39m\u001b[36mawait\u001b[39m s\u001b[33m.\u001b[39mbegin(\u001b[32m'coins'\u001b[39m))\u001b[33m;\u001b[39mexpect(s\u001b[33m.\u001b[39mstate()\u001b[33m.\u001b[39mskySecrets)\u001b[33m.\u001b[39mtoMatchObject({coins\u001b[33m:\u001b[39m\u001b[35m0\u001b[39m\u001b[33m,\u001b[39mdiscovered\u001b[33m:\u001b[39m\u001b[35m2\u001b[39m\u001b[33m,\u001b[39mhiddenDiscovered\u001b[33m:\u001b[39m\u001b[35m1\u001b[39m\u001b[33m,\u001b[39mtotalOwned\u001b[33m:\u001b[39m\u001b[35m3\u001b[39m})\u001b[33m;\u001b[39mexpect(s\u001b[33m.\u001b[39mstate()\u001b[33m.\u001b[39mskySecrets\u001b[33m!\u001b[39m\u001b[33m.\u001b[39mcharacters\u001b[33m.\u001b[39mfind(c\u001b[33m=>\u001b[39mc\u001b[33m.\u001b[39mid\u001b[33m===\u001b[39m\u001b[32m'aurora_muse'\u001b[39m))\u001b[33m.\u001b[39mtoMatchObject({\u001b[36mnew\u001b[39m\u001b[33m:\u001b[39m\u001b[36mtrue\u001b[39m\u001b[33m,\u001b[39musable\u001b[33m:\u001b[39m\u001b[36mtrue\u001b[39m})\u001b[33m;\u001b[39mexpect(s\u001b[33m.\u001b[39mstate()\u001b[33m.\u001b[39maccount\u001b[33m!\u001b[39m\u001b[33m.\u001b[39mavatarID)\u001b[33m.\u001b[39mtoBe(\u001b[32m'moon_dreamer'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                                                                                                                                                                                                                                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 43 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 44 |\u001b[39m test(\u001b[32m'known write failure retains exact selection and grants nothing, retry and cold restore retain the saved result'\u001b[39m\u001b[33m,\u001b[39m\u001b[36masync\u001b[39m()\u001b[33m=>\u001b[39m{\n \u001b[90m 45 |\u001b[39m  \u001b[36mconst\u001b[39m s\u001b[33m=\u001b[39m\u001b[36mawait\u001b[39m setup()\u001b[33m,\u001b[39mp\u001b[33m=\u001b[39m\u001b[36mawait\u001b[39m s\u001b[33m.\u001b[39mbegin()\u001b[33m;\u001b[39ms\u001b[33m.\u001b[39mplatform\u001b[33m.\u001b[39mfailWrite\u001b[33m=\u001b[39m\u001b[36mtrue\u001b[39m\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(s\u001b[33m.\u001b[39mcall(\u001b[32m'secrets.confirm'\u001b[39m\u001b[33m,\u001b[39mp))\u001b[33m.\u001b[39mrejects\u001b[33m.\u001b[39mtoThrow(\u001b[32m'Injected write failure'\u001b[39m)\u001b[33m;\u001b[39mexpect(s\u001b[33m.\u001b[39mplatform\u001b[33m.\u001b[39mdocument\u001b[33m.\u001b[39mskySecretsByAccount\u001b[33m!\u001b[39m[s\u001b[33m.\u001b[39mowner]\u001b[33m!\u001b[39m\u001b[33m.\u001b[39mselection\u001b[33m!\u001b[39m\u001b[33m.\u001b[39mid)\u001b[33m.\u001b[39mtoBe(p\u001b[33m.\u001b[39mselectionID)\u001b[33m;\u001b[39mexpect(s\u001b[33m.\u001b[39mplatform\u001b[33m.\u001b[39mdocument\u001b[33m.\u001b[39maccounts\u001b[33m.\u001b[39mfind(a\u001b[33m=>\u001b[39ma\u001b[33m.\u001b[39mid\u001b[33m===\u001b[39ms\u001b[33m.\u001b[39mowner)\u001b[33m!\u001b[39m\u001b[33m.\u001b[39mcollectedCharacters)\u001b[33m.\u001b[39mtoEqual({})\u001b[33m;\u001b[39ms\u001b[33m.\u001b[39mplatform\u001b[33m.\u001b[39mfailWrite\u001b[33m=\u001b[39m\u001b[36mfalse\u001b[39m\u001b[33m;\u001b[39ms\u001b[33m.\u001b[39msetTicket(\u001b[35m58\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m s\u001b[33m.\u001b[39mcall(\u001b[32m'secrets.confirm'\u001b[39m\u001b[33m,\u001b[39mp)\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/sky-secrets-business.spec.ts",
+                        "column": 317,
+                        "line": 42
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"moon_dreamer\"\u001b[39m\nReceived: \u001b[31m\"cloud_friend\"\u001b[39m\n\n  40 |  const s=await setup();s.grant(20);const first=await s.begin();await s.call('secrets.confirm',first);await s.call('secrets.reveal',{drawID:first.selectionID});await s.call('secrets.characterViewed',{characterID:'cloud_friend'});expect(s.state().skySecrets!.characters.find(c=>c.id==='cloud_friend')!.new).toBe(false);\n  41 |  const second=await s.begin('coins');await s.call('secrets.confirm',second);await s.call('secrets.reveal',{drawID:second.selectionID});await s.call('secrets.confirm',second);expect(s.state().skySecrets).toMatchObject({coins:10,totalOwned:2,discovered:1});expect(s.state().skySecrets!.characters.find(c=>c.id==='cloud_friend')).toMatchObject({owned:2,new:false});\n> 42 |  s.setTicket(56);await s.call('secrets.confirm',await s.begin('coins'));expect(s.state().skySecrets).toMatchObject({coins:0,discovered:2,hiddenDiscovered:1,totalOwned:3});expect(s.state().skySecrets!.characters.find(c=>c.id==='aurora_muse')).toMatchObject({new:true,usable:true});expect(s.state().account!.avatarID).toBe('moon_dreamer');\n     |                                                                                                                                                                                                                                                                                                                             ^\n  43 | });\n  44 | test('known write failure retains exact selection and grants nothing, retry and cold restore retain the saved result',async()=>{\n  45 |  const s=await setup(),p=await s.begin();s.platform.failWrite=true;await expect(s.call('secrets.confirm',p)).rejects.toThrow('Injected write failure');expect(s.platform.document.skySecretsByAccount![s.owner]!.selection!.id).toBe(p.selectionID);expect(s.platform.document.accounts.find(a=>a.id===s.owner)!.collectedCharacters).toEqual({});s.platform.failWrite=false;s.setTicket(58);await s.call('secrets.confirm',p);\n    at /Users/linqian/Documents/wemua/h5/tests/sky-secrets-business.spec.ts:42:317"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T13:40:25.007Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/sky-secrets-business-paid--7bc65-nts-and-NEW-are-independent/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/sky-secrets-business-paid--7bc65-nts-and-NEW-are-independent/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/sky-secrets-business.spec.ts",
+                    "column": 317,
+                    "line": 42
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "2b4ee78222f91006ffd7-3865b31055989cba5db6",
+          "file": "sky-secrets-business.spec.ts",
+          "line": 39,
+          "column": 1
+        },
+        {
+          "title": "known write failure retains exact selection and grants nothing, retry and cold restore retain the saved result",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 27,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T13:40:25.211Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2b4ee78222f91006ffd7-df983b7ca393a2565513",
+          "file": "sky-secrets-business.spec.ts",
+          "line": 44,
+          "column": 1
+        },
+        {
+          "title": "unrevealed draw must resume first across midnight; old confirm cannot clear the next selection",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 7,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T13:40:25.252Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2b4ee78222f91006ffd7-2fc783001f13c4c05fb9",
+          "file": "sky-secrets-business.spec.ts",
+          "line": 48,
+          "column": 1
+        },
+        {
+          "title": "midnight expires an old quote without silently charging; explicit requote preserves the slot and mode",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T13:40:25.266Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2b4ee78222f91006ffd7-c1cf2d29e5889e1667d0",
+          "file": "sky-secrets-business.spec.ts",
+          "line": 51,
+          "column": 1
+        },
+        {
+          "title": "DST day boundaries use the account calendar, including 23h, 25h and skipped local dates",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T13:40:25.273Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2b4ee78222f91006ffd7-1b77d794168e3e6fc92f",
+          "file": "sky-secrets-business.spec.ts",
+          "line": 54,
+          "column": 1
+        },
+        {
+          "title": "wall clock rollback uses saved observations and running monotonic elapsed time; language/device zone do not reset",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T13:40:25.278Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2b4ee78222f91006ffd7-14056ac1cbbe58662bf1",
+          "file": "sky-secrets-business.spec.ts",
+          "line": 57,
+          "column": 1
+        },
+        {
+          "title": "selection replacements are explicit and conflicting IDs or extra amount/price/result inputs are refused",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T13:40:25.287Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2b4ee78222f91006ffd7-f9bb26762de9117e3d73",
+          "file": "sky-secrets-business.spec.ts",
+          "line": 62,
+          "column": 1
+        },
+        {
+          "title": "invalid randomness cannot grant or consume, and corrupt history fails locally without reseeding on unrelated actions",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T13:40:25.295Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2b4ee78222f91006ffd7-13e02fda2f25ffd67b9b",
+          "file": "sky-secrets-business.spec.ts",
+          "line": 65,
+          "column": 1
+        },
+        {
+          "title": "account removal shares the single ownership manifest and preserves another account finance in primary/backup",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-16T13:40:25.302Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2b4ee78222f91006ffd7-f68c7bdbb465db1e8a43",
+          "file": "sky-secrets-business.spec.ts",
+          "line": 68,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-11-16T13:40:24.027Z",
+    "duration": 1296.396,
+    "expected": 12,
+    "skipped": 0,
+    "unexpected": 2,
+    "flaky": 0
+  }
+}

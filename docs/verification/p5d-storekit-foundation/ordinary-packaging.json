@@ -1,0 +1,10 @@
+{
+  "ordinaryAppHasNoStoreKitTest": true,
+  "ordinaryAppHasNoStoreKitConfiguration": true,
+  "ordinaryAppHasNoTestBundles": true,
+  "systemStoreKitDirectlyLinked": false,
+  "foundationNotWiredToProductionEntry": true,
+  "note": "Initial checker wrongly required a StoreKit dynamic dependency even though the foundation has no ordinary App caller; unused SDK calls may be stripped. No test framework/config is shipped.",
+  "finalExecutableSHA256": "cccf768f38053151be4376573b3885533b6f49564f1c8cba9f8768b945dc3abc",
+  "checkedAfterOwnerNormalization": true
+}

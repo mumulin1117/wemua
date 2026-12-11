@@ -1,0 +1,51 @@
+Application, 0x102117880, pid: 86201, label: '设置' <App element pid: 86201>
+  Window (Main), 0x102132e70, {{0.0, 0.0}, {375.0, 667.0}} <AX element pid: 86201, elementOrHash.elementID: 4324377392.3>
+    Other, 0x1021331b0, {{0.0, 0.0}, {375.0, 667.0}} <AX element pid: 86201, elementOrHash.elementID: 4324383616.4>
+      Other, 0x102133500, {{0.0, 0.0}, {375.0, 667.0}} <AX element pid: 86201, elementOrHash.elementID: 4324385984.5>
+        Other, 0x101f33160, {{0.0, 0.0}, {375.0, 667.0}} <AX element pid: 86201, elementOrHash.elementID: 4323855680.6>
+          Other, 0x101f2e640, {{0.0, 0.0}, {375.0, 667.0}} <AX element pid: 86201, elementOrHash.elementID: 4320217744.7>
+            NavigationBar, 0x101f356d0, {{0.0, 20.0}, {375.0, 44.0}}, identifier: '动态效果' <AX element pid: 86201, elementOrHash.elementID: 4320175792.8>
+              Button, 0x101f357f0, {{0.0, 20.0}, {100.0, 44.0}}, label: '辅助功能' <AX element pid: 86201, elementOrHash.elementID: 105553151132608.10>
+              StaticText, 0x101f35910, {{153.0, 32.0}, {69.5, 20.5}}, label: '动态效果' <AX element pid: 86201, elementOrHash.elementID: 4324421968.11>
+            Other, 0x101f33760, {{0.0, 0.0}, {375.0, 667.0}} <AX element pid: 86201, elementOrHash.elementID: 4323838144.9>
+              Other, 0x101f33880, {{0.0, 0.0}, {375.0, 667.0}} <AX element pid: 86201, elementOrHash.elementID: 4322256560.12>
+                Other, 0x101f339a0, {{0.0, 0.0}, {375.0, 667.0}} <AX element pid: 86201, elementOrHash.elementID: 4323733776.13>
+                  Other, 0x101f33ac0, {{0.0, 0.0}, {375.0, 667.0}} <AX element pid: 86201, elementOrHash.elementID: 4323920528.14>
+                    Other, 0x101f33be0, {{0.0, 0.0}, {375.0, 667.0}} <AX element pid: 86201, elementOrHash.elementID: 4323982864.15>
+                      Other, 0x101f33d00, {{0.0, 0.0}, {375.0, 667.0}} <AX element pid: 86201, elementOrHash.elementID: 4323619712.16>
+                        Table, 0x101f33e20, {{0.0, 0.0}, {375.0, 667.0}} <AX element pid: 86201, elementOrHash.elementID: 4379439104.17>
+                          Other, 0x101f33f40, {{0.0, 64.0}, {375.0, 17.5}} <AX element pid: 86201, elementOrHash.elementID: 105553156410560.18>
+                          Cell, 0x101f34060, {{16.0, 81.5}, {343.0, 44.0}}, label: '减弱动态效果', value: 1 <AX element pid: 86201, elementOrHash.elementID: 105553156412000.19>
+                            StaticText, 0x101f34180, {{32.0, 93.5}, {104.0, 20.5}}, identifier: 'REDUCE_MOTION', label: '减弱动态效果' <AX element pid: 86201, elementOrHash.elementID: 4322339872.36>
+                            Switch, 0x101f342a0, {{292.0, 88.0}, {51.0, 31.0}}, label: '减弱动态效果', value: 1 <AX element pid: 86201, elementOrHash.elementID: 4322369408.37>
+                          Other, 0x101f343c0, {{0.0, 125.5}, {375.0, 30.5}}, identifier: '减弱用户界面的动态效果，包括图标的视差效果。' <AX element pid: 86201, elementOrHash.elementID: 105553156405696.20>
+                            Other, 0x101f344e0, {{0.0, 125.5}, {375.0, 30.5}}, label: '减弱用户界面的动态效果，包括图标的视差效果。' <AX element pid: 86201, elementOrHash.elementID: 105553156385376.69>
+                          Other, 0x101f34600, {{0.0, 156.0}, {375.0, 17.5}} <AX element pid: 86201, elementOrHash.elementID: 105553156396480.21>
+                          Cell, 0x101f34720, {{16.0, 173.5}, {343.0, 44.0}}, label: '首选交叉淡出过渡效果', value: 0 <AX element pid: 86201, elementOrHash.elementID: 105553156397248.22>
+                            StaticText, 0x101f34840, {{32.0, 185.5}, {173.5, 20.5}}, identifier: 'REDUCE_MOTION_REDUCE_SLIDE_ANIMATIONS', label: '首选交叉淡出过渡效果' <AX element pid: 86201, elementOrHash.elementID: 4322378272.39>
+                            Switch, 0x101f34960, {{292.0, 180.0}, {51.0, 31.0}}, label: '首选交叉淡出过渡效果', value: 0 <AX element pid: 86201, elementOrHash.elementID: 4322375040.40>
+                          Other, 0x101f34a80, {{0.0, 217.5}, {375.0, 30.5}}, identifier: '减弱用户界面控制出现和消失时，滑动的动画效果' <AX element pid: 86201, elementOrHash.elementID: 105553156391488.23>
+                            Other, 0x101f34ba0, {{0.0, 217.5}, {375.0, 30.5}}, label: '减弱用户界面控制出现和消失时，滑动的动画效果' <AX element pid: 86201, elementOrHash.elementID: 105553156382976.70>
+                          Other, 0x101f34cc0, {{0.0, 248.0}, {375.0, 17.5}} <AX element pid: 86201, elementOrHash.elementID: 105553156405024.24>
+                          Cell, 0x101f34de0, {{16.0, 265.5}, {343.0, 44.0}}, label: '自动播放信息效果', value: 0 <AX element pid: 86201, elementOrHash.elementID: 105553156396864.25>
+                            StaticText, 0x101f2f410, {{32.0, 277.5}, {139.0, 20.5}}, identifier: 'ReduceMotionAutoplayMessagesEffects', label: '自动播放信息效果' <AX element pid: 86201, elementOrHash.elementID: 4322365680.42>
+                            Switch, 0x101f2f530, {{292.0, 272.0}, {51.0, 31.0}}, label: '自动播放信息效果', value: 0 <AX element pid: 86201, elementOrHash.elementID: 4322397216.43>
+                          Other, 0x101f2f650, {{0.0, 309.5}, {375.0, 30.5}}, identifier: '允许自动播放“信息”App中的全屏幕效果。' <AX element pid: 86201, elementOrHash.elementID: 105553156404352.26>
+                            Other, 0x101f2f770, {{0.0, 309.5}, {375.0, 30.5}}, label: '允许自动播放“信息”App中的全屏幕效果。' <AX element pid: 86201, elementOrHash.elementID: 105553156377696.71>
+                          Other, 0x101f2f890, {{0.0, 340.0}, {375.0, 17.5}} <AX element pid: 86201, elementOrHash.elementID: 105553156395712.27>
+                          Cell, 0x101f2f9b0, {{16.0, 357.5}, {343.0, 44.0}}, label: '自动播放动图', value: 1 <AX element pid: 86201, elementOrHash.elementID: 105553156400416.28>
+                            StaticText, 0x101f2fad0, {{32.0, 369.5}, {104.0, 20.5}}, identifier: '自动播放动图', label: '自动播放动图' <AX element pid: 86201, elementOrHash.elementID: 4322402896.45>
+                            Switch, 0x101f2fbf0, {{292.0, 364.0}, {51.0, 31.0}}, label: '自动播放动图', value: 1 <AX element pid: 86201, elementOrHash.elementID: 4322413856.46>
+                          Other, 0x101f2fd10, {{0.0, 401.5}, {375.0, 30.5}}, identifier: '控制是否在网页和App中呈现动态图像。' <AX element pid: 86201, elementOrHash.elementID: 105553156391776.29>
+                            Other, 0x101f2fe30, {{0.0, 401.5}, {375.0, 30.5}}, label: '控制是否在网页和App中呈现动态图像。' <AX element pid: 86201, elementOrHash.elementID: 105553156389984.72>
+                          Other, 0x101f2ff50, {{0.0, 432.0}, {375.0, 17.5}} <AX element pid: 86201, elementOrHash.elementID: 105553156397440.30>
+                          Cell, 0x101f30070, {{16.0, 449.5}, {343.0, 44.0}}, label: '调暗闪烁光线', value: 0 <AX element pid: 86201, elementOrHash.elementID: 105553156401760.31>
+                            StaticText, 0x101f30190, {{32.0, 461.5}, {104.0, 20.5}}, identifier: 'PHOTOSENSITIVE_MITIGATION', label: '调暗闪烁光线' <AX element pid: 86201, elementOrHash.elementID: 4322431712.48>
+                            Switch, 0x101f302b0, {{292.0, 456.0}, {51.0, 31.0}}, label: '调暗闪烁光线', value: 0 <AX element pid: 86201, elementOrHash.elementID: 4322389136.49>
+                          Other, 0x101f303d0, {{0.0, 493.5}, {375.0, 62.5}}, identifier: '包含反复闪烁或频闪光线的视频内容将自动调暗。受支持媒体的视频时间线将显示内容何时出现闪烁光线。' <AX element pid: 86201, elementOrHash.elementID: 105553156394848.32>
+                            Other, 0x101f35cf0, {{0.0, 493.5}, {375.0, 62.5}}, label: '包含反复闪烁或频闪光线的视频内容将自动调暗。受支持媒体的视频时间线将显示内容何时出现闪烁光线。' <AX element pid: 86201, elementOrHash.elementID: 105553156382688.73>
+                          Other, 0x101f35e10, {{0.0, 556.0}, {375.0, 17.5}} <AX element pid: 86201, elementOrHash.elementID: 105553156402432.33>
+                          Cell, 0x101f35f30, {{16.0, 573.5}, {343.0, 44.0}}, label: '自动播放视频预览', value: 1 <AX element pid: 86201, elementOrHash.elementID: 105553156393792.34>
+                            StaticText, 0x101f36050, {{32.0, 585.5}, {139.0, 20.5}}, identifier: 'REDUCE_MOTION_AUTOPLAY_VIDEO_PREVIEWS', label: '自动播放视频预览' <AX element pid: 86201, elementOrHash.elementID: 4322447520.51>
+                            Switch, 0x101f36170, {{292.0, 580.0}, {51.0, 31.0}}, label: '自动播放视频预览', value: 1 <AX element pid: 86201, elementOrHash.elementID: 4322406720.52>
+                          Other, 0x101f36290, {{0.0, 617.5}, {375.0, 17.5}} <AX element pid: 86201, elementOrHash.elementID: 105553156403776.35>

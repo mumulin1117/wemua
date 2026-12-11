@@ -1,0 +1,512 @@
+{
+  "directory" : {
+    "rooms" : [
+      {
+        "backgroundAsset" : "RoomPurple",
+        "id" : "D2B00000-0000-4000-8000-000000000001",
+        "kind" : "room",
+        "memberIDs" : [
+          "D2000000-0000-4000-8000-000000000001",
+          "D2000000-0000-4000-8000-000000000002"
+        ],
+        "mood" : "sunny",
+        "summary" : {
+          "en" : "Share a bright moment from your day.",
+          "th" : "แบ่งปันช่วงเวลาสดใสในวันนี้"
+        },
+        "title" : {
+          "en" : "A Little Bit of Sunshine",
+          "th" : "แสงแดดอุ่น ๆ เล็กน้อย"
+        },
+        "topicIDs" : [
+          "small_wins"
+        ]
+      },
+      {
+        "backgroundAsset" : "RoomBreeze",
+        "id" : "D2B00000-0000-4000-8000-000000000002",
+        "kind" : "room",
+        "memberIDs" : [
+          "D2000000-0000-4000-8000-000000000001",
+          "D2000000-0000-4000-8000-000000000003"
+        ],
+        "mood" : "rainy",
+        "summary" : {
+          "en" : "A gentle space for cloudy thoughts.",
+          "th" : "พื้นที่อ่อนโยนสำหรับความคิดที่หม่นหมอง"
+        },
+        "title" : {
+          "en" : "When the Sky Feels Blue",
+          "th" : "เมื่อท้องฟ้าหม่นเศร้า"
+        },
+        "topicIDs" : [
+          "quiet_moments"
+        ]
+      },
+      {
+        "backgroundAsset" : "RoomDream",
+        "id" : "D2B00000-0000-4000-8000-000000000003",
+        "kind" : "room",
+        "memberIDs" : [
+          "D2000000-0000-4000-8000-000000000002",
+          "D2000000-0000-4000-8000-000000000003"
+        ],
+        "mood" : "quiet",
+        "summary" : {
+          "en" : "A quiet moment for hopes and dreams.",
+          "th" : "ช่วงเวลาเงียบสงบสำหรับความหวังและความฝัน"
+        },
+        "title" : {
+          "en" : "A Sky Full of Little Dreams",
+          "th" : "ท้องฟ้าที่เต็มไปด้วยความฝันเล็ก ๆ"
+        },
+        "topicIDs" : [
+          "quiet_moments"
+        ]
+      },
+      {
+        "backgroundAsset" : "RoomStars",
+        "id" : "D2B00000-0000-4000-8000-000000000004",
+        "kind" : "room",
+        "memberIDs" : [
+          "D2000000-0000-4000-8000-000000000001",
+          "D2000000-0000-4000-8000-000000000002",
+          "D2000000-0000-4000-8000-000000000003"
+        ],
+        "mood" : "cloudy",
+        "summary" : {
+          "en" : "Find a little understanding together.",
+          "th" : "มาร่วมแบ่งปันความเข้าใจเล็ก ๆ ไปด้วยกัน"
+        },
+        "title" : {
+          "en" : "A Place to Share Your Clouds",
+          "th" : "พื้นที่แบ่งปันเมฆในใจ"
+        },
+        "topicIDs" : [
+          "quiet_moments"
+        ]
+      },
+      {
+        "backgroundAsset" : "GroupPurple",
+        "id" : "D2B00000-0000-4000-8000-000000000005",
+        "kind" : "group",
+        "memberIDs" : [
+          "D2000000-0000-4000-8000-000000000001",
+          "D2000000-0000-4000-8000-000000000002"
+        ],
+        "mood" : "sunny",
+        "summary" : {
+          "en" : "A small win, a kind gesture, a little reason to smile.",
+          "th" : "ความสำเร็จเล็ก ๆ น้ำใจดี ๆ และเหตุผลเล็กน้อยให้ยิ้มได้"
+        },
+        "title" : {
+          "en" : "The good bits",
+          "th" : "เรื่องราวดี ๆ"
+        },
+        "topicIDs" : [
+          "small_wins"
+        ]
+      },
+      {
+        "backgroundAsset" : "GroupBreeze",
+        "id" : "D2B00000-0000-4000-8000-000000000006",
+        "kind" : "group",
+        "memberIDs" : [
+          "D2000000-0000-4000-8000-000000000001",
+          "D2000000-0000-4000-8000-000000000003"
+        ],
+        "mood" : "rainy",
+        "summary" : {
+          "en" : "A quiet corner for busy minds and late-night conversations.",
+          "th" : "มุมสงบสำหรับใจที่ยุ่งวุ่นวายและบทสนทนายามค่ำคืน"
+        },
+        "title" : {
+          "en" : "After-hours thoughts",
+          "th" : "ความคิดหลังเลิกงาน"
+        },
+        "topicIDs" : [
+          "quiet_moments"
+        ]
+      },
+      {
+        "backgroundAsset" : "GroupStars",
+        "id" : "D2B00000-0000-4000-8000-000000000007",
+        "kind" : "group",
+        "memberIDs" : [
+          "D2000000-0000-4000-8000-000000000001",
+          "D2000000-0000-4000-8000-000000000002",
+          "D2000000-0000-4000-8000-000000000003"
+        ],
+        "mood" : "cloudy",
+        "summary" : {
+          "en" : "For days when the little things feel like big things.",
+          "th" : "สำหรับวันที่เรื่องเล็กน้อยกลับดูเป็นเรื่องใหญ่ ค่อย ๆ ก้าวไปด้วยกัน"
+        },
+        "title" : {
+          "en" : "Small steps club",
+          "th" : "ชมรมก้าวเล็ก ๆ"
+        },
+        "topicIDs" : [
+          "small_steps"
+        ]
+      }
+    ],
+    "topics" : [
+      {
+        "id" : "small_steps",
+        "title" : {
+          "en" : "Small steps",
+          "th" : "ก้าวเล็ก ๆ"
+        }
+      },
+      {
+        "id" : "quiet_moments",
+        "title" : {
+          "en" : "Quiet moments",
+          "th" : "ช่วงเวลาเงียบสงบ"
+        }
+      },
+      {
+        "id" : "small_wins",
+        "title" : {
+          "en" : "Small wins",
+          "th" : "ความสำเร็จเล็ก ๆ"
+        }
+      }
+    ],
+    "version" : 1
+  },
+  "metadata" : {
+    "tagsByRoomID" : {
+      "D2B00000-0000-4000-8000-000000000001" : [
+        "small_wins"
+      ],
+      "D2B00000-0000-4000-8000-000000000002" : [
+        "quiet_moments"
+      ],
+      "D2B00000-0000-4000-8000-000000000003" : [
+        "quiet_moments",
+        "at_your_pace"
+      ],
+      "D2B00000-0000-4000-8000-000000000004" : [
+        "thoughtful_talk"
+      ],
+      "D2B00000-0000-4000-8000-000000000005" : [
+        "small_wins"
+      ],
+      "D2B00000-0000-4000-8000-000000000006" : [
+        "thoughtful_talk",
+        "quiet_moments"
+      ],
+      "D2B00000-0000-4000-8000-000000000007" : [
+        "at_your_pace"
+      ]
+    },
+    "version" : 1
+  },
+  "recommendations" : [
+    {
+      "dimension" : "L",
+      "ids" : [
+        "D2B00000-0000-4000-8000-000000000004",
+        "D2B00000-0000-4000-8000-000000000006"
+      ],
+      "interests" : [
+
+      ]
+    },
+    {
+      "dimension" : "L",
+      "ids" : [
+        "D2B00000-0000-4000-8000-000000000004",
+        "D2B00000-0000-4000-8000-000000000006"
+      ],
+      "interests" : [
+        "quiet_moments"
+      ]
+    },
+    {
+      "dimension" : "L",
+      "ids" : [
+        "D2B00000-0000-4000-8000-000000000004",
+        "D2B00000-0000-4000-8000-000000000006"
+      ],
+      "interests" : [
+        "small_wins",
+        "small_steps"
+      ]
+    },
+    {
+      "dimension" : "L",
+      "ids" : [
+        "D2B00000-0000-4000-8000-000000000004",
+        "D2B00000-0000-4000-8000-000000000006"
+      ],
+      "interests" : [
+        "quiet_moments",
+        "quiet_moments"
+      ]
+    },
+    {
+      "dimension" : "Q",
+      "ids" : [
+        "D2B00000-0000-4000-8000-000000000002",
+        "D2B00000-0000-4000-8000-000000000003",
+        "D2B00000-0000-4000-8000-000000000006"
+      ],
+      "interests" : [
+
+      ]
+    },
+    {
+      "dimension" : "Q",
+      "ids" : [
+        "D2B00000-0000-4000-8000-000000000002",
+        "D2B00000-0000-4000-8000-000000000003",
+        "D2B00000-0000-4000-8000-000000000006"
+      ],
+      "interests" : [
+        "quiet_moments"
+      ]
+    },
+    {
+      "dimension" : "Q",
+      "ids" : [
+        "D2B00000-0000-4000-8000-000000000002",
+        "D2B00000-0000-4000-8000-000000000003",
+        "D2B00000-0000-4000-8000-000000000006"
+      ],
+      "interests" : [
+        "small_wins",
+        "small_steps"
+      ]
+    },
+    {
+      "dimension" : "Q",
+      "ids" : [
+        "D2B00000-0000-4000-8000-000000000002",
+        "D2B00000-0000-4000-8000-000000000003",
+        "D2B00000-0000-4000-8000-000000000006"
+      ],
+      "interests" : [
+        "quiet_moments",
+        "quiet_moments"
+      ]
+    },
+    {
+      "dimension" : "S",
+      "ids" : [
+        "D2B00000-0000-4000-8000-000000000001",
+        "D2B00000-0000-4000-8000-000000000005"
+      ],
+      "interests" : [
+
+      ]
+    },
+    {
+      "dimension" : "S",
+      "ids" : [
+        "D2B00000-0000-4000-8000-000000000001",
+        "D2B00000-0000-4000-8000-000000000005"
+      ],
+      "interests" : [
+        "quiet_moments"
+      ]
+    },
+    {
+      "dimension" : "S",
+      "ids" : [
+        "D2B00000-0000-4000-8000-000000000001",
+        "D2B00000-0000-4000-8000-000000000005"
+      ],
+      "interests" : [
+        "small_wins",
+        "small_steps"
+      ]
+    },
+    {
+      "dimension" : "S",
+      "ids" : [
+        "D2B00000-0000-4000-8000-000000000001",
+        "D2B00000-0000-4000-8000-000000000005"
+      ],
+      "interests" : [
+        "quiet_moments",
+        "quiet_moments"
+      ]
+    },
+    {
+      "dimension" : "P",
+      "ids" : [
+        "D2B00000-0000-4000-8000-000000000003",
+        "D2B00000-0000-4000-8000-000000000007"
+      ],
+      "interests" : [
+
+      ]
+    },
+    {
+      "dimension" : "P",
+      "ids" : [
+        "D2B00000-0000-4000-8000-000000000003",
+        "D2B00000-0000-4000-8000-000000000007"
+      ],
+      "interests" : [
+        "quiet_moments"
+      ]
+    },
+    {
+      "dimension" : "P",
+      "ids" : [
+        "D2B00000-0000-4000-8000-000000000007",
+        "D2B00000-0000-4000-8000-000000000003"
+      ],
+      "interests" : [
+        "small_wins",
+        "small_steps"
+      ]
+    },
+    {
+      "dimension" : "P",
+      "ids" : [
+        "D2B00000-0000-4000-8000-000000000003",
+        "D2B00000-0000-4000-8000-000000000007"
+      ],
+      "interests" : [
+        "quiet_moments",
+        "quiet_moments"
+      ]
+    }
+  ],
+  "searches" : [
+    {
+      "ids" : [
+        "D2B00000-0000-4000-8000-000000000007"
+      ],
+      "normalized" : "small steps club",
+      "query" : "  SMALL   STEPS CLUB \n"
+    },
+    {
+      "ids" : [
+        "D2B00000-0000-4000-8000-000000000007"
+      ],
+      "normalized" : "ก้าวเล็ก",
+      "query" : "ก้าวเล็ก"
+    },
+    {
+      "ids" : [
+        "D2B00000-0000-4000-8000-000000000002",
+        "D2B00000-0000-4000-8000-000000000003",
+        "D2B00000-0000-4000-8000-000000000004",
+        "D2B00000-0000-4000-8000-000000000006"
+      ],
+      "normalized" : "quiet moments",
+      "query" : "Quiet moments"
+    },
+    {
+      "ids" : [
+        "D2B00000-0000-4000-8000-000000000002",
+        "D2B00000-0000-4000-8000-000000000003",
+        "D2B00000-0000-4000-8000-000000000004",
+        "D2B00000-0000-4000-8000-000000000006"
+      ],
+      "normalized" : "ช่วงเวลาเงียบสงบ",
+      "query" : "ช่วงเวลาเงียบสงบ"
+    },
+    {
+      "ids" : [
+        "D2B00000-0000-4000-8000-000000000005"
+      ],
+      "normalized" : "kind gesture",
+      "query" : "kind gesture"
+    },
+    {
+      "ids" : [
+
+      ],
+      "normalized" : "",
+      "query" : " \n "
+    },
+    {
+      "ids" : [
+
+      ],
+      "normalized" : "wemua@gmail.com",
+      "query" : "wemua@gmail.com"
+    },
+    {
+      "ids" : [
+
+      ],
+      "normalized" : "soft cloud",
+      "query" : "Soft Cloud"
+    },
+    {
+      "ids" : [
+
+      ],
+      "normalized" : "ไม่ตรงกับห้องใด",
+      "query" : "ไม่ตรงกับห้องใด"
+    },
+    {
+      "ids" : [
+
+      ],
+      "normalized" : "this week felt like",
+      "query" : "This week felt like"
+    },
+    {
+      "ids" : [
+
+      ],
+      "normalized" : "thoughtful_talk",
+      "query" : "thoughtful_talk"
+    },
+    {
+      "ids" : [
+
+      ],
+      "normalized" : "at_your_pace",
+      "query" : "at_your_pace"
+    },
+    {
+      "ids" : [
+        "D2B00000-0000-4000-8000-000000000001"
+      ],
+      "normalized" : "sunshine",
+      "query" : "SUNSHINE"
+    },
+    {
+      "ids" : [
+        "D2B00000-0000-4000-8000-000000000007"
+      ],
+      "normalized" : "small steps",
+      "query" : "small steps"
+    },
+    {
+      "ids" : [
+        "D2B00000-0000-4000-8000-000000000002",
+        "D2B00000-0000-4000-8000-000000000003",
+        "D2B00000-0000-4000-8000-000000000004",
+        "D2B00000-0000-4000-8000-000000000006"
+      ],
+      "normalized" : "quiet moments",
+      "query" : "quietmoments"
+    },
+    {
+      "ids" : [
+
+      ],
+      "normalized" : "﻿small steps",
+      "query" : "﻿small steps"
+    },
+    {
+      "ids" : [
+        "D2B00000-0000-4000-8000-000000000003"
+      ],
+      "normalized" : "a sky full of little dreams",
+      "query" : "A Sky Full of Little Dreams"
+    }
+  ],
+  "source" : "Executed unmodified extracted Swift search and recommendation functions before migration"
+}

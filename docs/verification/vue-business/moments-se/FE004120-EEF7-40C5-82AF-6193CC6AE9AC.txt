@@ -1,0 +1,18 @@
+Attributes: TextField, 0x10b016580, {{55.0, 285.0}, {251.0, 46.0}}, label: 'Write something kind…', placeholderValue: 'Write something kind…', value: Write something ki..., Keyboard Focused
+Element subtree:
+ →TextField, 0x10b016580, {{55.0, 285.0}, {251.0, 46.0}}, label: 'Write something kind…', placeholderValue: 'Write something kind…', value: Write something ki..., Keyboard Focused
+Path to element:
+ →TextField, 0x10b016580, {{55.0, 285.0}, {251.0, 46.0}}, label: 'Write something kind…', placeholderValue: 'Write something kind…', value: Write something ki..., Keyboard Focused
+Query chain:
+ →Find: Target Application 'com.lisBuatoia.WemuanoneBed'
+  Output: {
+    Application, 0x103e72630, pid: 76066, label: 'Wemua'
+  }
+  ↪︎Find: Descendants matching type TextField
+    Output: {
+      TextField, 0x10b118540, {{55.0, 591.0}, {251.0, 46.0}}, label: 'Write something kind…', placeholderValue: 'Write something kind…', value: A quiet draft kept..., Focused
+    }
+    ↪︎Find: Elements matching predicate '"Write something kind…" IN identifiers'
+      Output: {
+        TextField, 0x103d10240, {{55.0, 591.0}, {251.0, 46.0}}, label: 'Write something kind…', placeholderValue: 'Write something kind…', value: A quiet draft kept..., Focused
+      }

@@ -1,0 +1,196 @@
+✓ 3 design(s) using Sketch annotation fallback (标注模式)
+  ⑥ 字体：family、weight、size 三者都必须还原；HTML 还需保留 fallback 顺序
+--- 设计图 1：群聊房间+Ai话题引导 ---
+   ⚠️ DDS Schema 不可用（store_schema_revise 失败: 登录权限校验失败），已使用「设计原图底图 + 真实文字 + CSS 标注」方案生成 HTML。
+     [shapeLayer] Rectangle 3468588: position: absolute; left: 343.8px; top: 556.2px; width: 10.0px; height: 2.0px; background-color: rgba(255,255,255,1)
+     [shapeLayer] Rectangle 3468587: position: absolute; left: 336.8px; top: 554.8px; width: 10.0px; height: 2.0px; background-color: rgba(255,255,255,1)
+     [shapeLayer] Ellipse 2743: position: absolute; left: 332.0px; top: 543.0px; width: 18.0px; height: 18.0px; background-color: rgba(98,98,98,1)
+     [shapeLayer] image 1530: position: absolute; left: 27.0px; top: 548.0px; width: 37.0px; height: 37.0px
+     [textLayer] What’s one little thing that made you smile today?: position: absolute; left: 72.0px; top: 547.0px; width: 173.0px; height: 36.0px; color: rgba(243,241,255,1); font-size: 12.0px; font-family: Poppins; font-weight: 700 | text="What’s one little thing that made you smile today?"
+     [shapeLayer] Vector: position: absolute; left: 15.0px; top: 534.0px; width: 345.5px; height: 63.0px; box-shadow: 0.0px 8.0px 20.0px rgba(0,0,0,0.3); background-color: rgba(34,34,45,1)
+     [textLayer] Just ten minutes, but it helped.: position: absolute; left: 88.0px; top: 456.0px; width: 199.0px; height: 20.0px; color: rgba(243,241,255,1); font-size: 13.0px; font-family: Poppins; font-weight: 400 | text="Just ten minutes, but it helped."
+     [textLayer] I finally went outside for a walk.: position: absolute; left: 88.0px; top: 435.0px; width: 201.0px; height: 20.0px; color: rgba(243,241,255,1); font-size: 13.0px; font-family: Poppins; font-weight: 400 | text="I finally went outside for a walk."
+     [shapeLayer] Vector: position: absolute; left: 73.0px; top: 426.0px; width: 231.0px; height: 61.0px; border: 1.0px solid rgba(54,52,68,1); background-color: rgba(41,38,63,1)
+     [textLayer] You: position: absolute; left: 280.0px; top: 404.0px; width: 24.0px; height: 17.0px; color: rgba(175,156,255,1); font-size: 12.0px; font-family: Poppins; font-weight: 700 | text="You"
+     [textLayer] I made myself a proper lunch.: position: absolute; left: 86.0px; top: 353.0px; width: 194.0px; height: 20.0px; color: rgba(243,241,255,1); font-size: 13.0px; font-family: Poppins; font-weight: 400 | text="I made myself a proper lunch."
+     [textLayer] That absolutely counts.: position: absolute; left: 86.0px; top: 332.0px; width: 151.0px; height: 20.0px; color: rgba(243,241,255,1); font-size: 13.0px; font-family: Poppins; font-weight: 400 | text="That absolutely counts."
+     [shapeLayer] Vector: position: absolute; left: 71.0px; top: 320.0px; width: 234.0px; height: 64.0px; box-shadow: 0.0px 8.0px 20.0px rgba(0,0,0,0.3); background-color: rgba(34,34,45,1)
+     [textLayer] Soft Cloud: position: absolute; left: 74.0px; top: 301.0px; width: 64.0px; height: 17.0px; color: rgba(175,156,255,1); font-size: 12.0px; font-family: Poppins; font-weight: 700 | text="Soft Cloud"
+     [textLayer] for yourself today?: position: absolute; left: 88.0px; top: 250.0px; width: 121.0px; height: 20.0px; color: rgba(243,241,255,1); font-size: 13.0px; font-family: Poppins; font-weight: 400 | text="for yourself today?"
+     [textLayer] What is one small thing you did: position: absolute; left: 88.0px; top: 229.0px; width: 204.0px; height: 20.0px; color: rgba(243,241,255,1); font-size: 13.0px; font-family: Poppins; font-weight: 400 | text="What is one small thing you did"
+     [shapeLayer] Vector: position: absolute; left: 74.0px; top: 217.0px; width: 248.0px; height: 64.0px; box-shadow: 0.0px 8.0px 20.0px rgba(0,0,0,0.3); background-color: rgba(34,34,45,1)
+     [textLayer] Sunny Side: position: absolute; left: 76.0px; top: 197.0px; width: 69.0px; height: 17.0px; color: rgba(175,156,255,1); font-size: 12.0px; font-family: Poppins; font-weight: 700 | text="Sunny Side"
+     [shapeLayer] image 27: position: absolute; left: 315.0px; top: 410.0px; width: 44.0px; height: 40.0px
+     [shapeLayer] Ellipse 2742: position: absolute; left: 314.0px; top: 404.0px; width: 46.0px; height: 46.0px; background-color: rgba(193,180,36,1)
+     [shapeLayer] Ellipse 2741: position: absolute; left: 314.0px; top: 404.0px; width: 46.0px; height: 46.0px; background-color: rgba(255,199,88,1)
+     [shapeLayer] image 24: position: absolute; left: 15.0px; top: 306.0px; width: 46.0px; height: 41.0px
+     [shapeLayer] Ellipse 2742: position: absolute; left: 15.0px; top: 301.0px; width: 46.0px; height: 46.0px; background-color: rgba(104,255,245,1)
+     [shapeLayer] Ellipse 2741: position: absolute; left: 15.0px; top: 301.0px; width: 46.0px; height: 46.0px; background-color: rgba(88,180,255,1)
+     [shapeLayer] image 25: position: absolute; left: 15.0px; top: 202.0px; width: 46.0px; height: 41.0px
+     [shapeLayer] Ellipse 2742: position: absolute; left: 15.0px; top: 197.0px; width: 46.0px; height: 46.0px; background-color: rgba(93,77,198,1)
+     [shapeLayer] Ellipse 2741: position: absolute; left: 15.0px; top: 197.0px; width: 46.0px; height: 46.0px; background-color: rgba(93,77,198,1)
+     [textLayer] Write something kind…: position: absolute; left: 70.0px; top: 733.0px; width: 145.0px; height: 18.0px; color: rgba(165,166,185,1); font-size: 13.0px; font-family: Poppins; font-weight: 400 | text="Write something kind…"
+     [shapeLayer] Rectangle 3468586: position: absolute; left: 56.0px; top: 719.0px; width: 189.0px; height: 45.0px; background-color: rgba(34,34,45,1)
+     [shapeLayer] Vector: position: absolute; left: 269.8px; top: 734.8px; width: 13.4px; height: 13.4px; border: 1.0px solid rgba(221,222,219,1)
+     [shapeLayer] Vector: position: absolute; left: 25.0px; top: 62.0px; width: 5.8px; height: 10.6px; border: 1.0px solid rgba(255,255,255,1)
+     [shapeLayer] Ellipse 3: position: absolute; left: 15.0px; top: 53.0px; width: 28.0px; height: 28.0px; background-color: rgba(5,5,5,0.46)
+     [textLayer] Time: position: absolute; left: 26.9px; top: 13.8px; width: 52.0px; height: 17.0px; color: rgba(255,255,255,1); font-size: 14.4px; font-family: undefined-undefined; font-weight: 590; text-align: center | text="9:41"
+     [shapeLayer] Cellular Connection: position: absolute; left: 290.4px; top: 19.2px; width: 16.3px; height: 10.3px; background-color: rgba(255,255,255,1)
+     [shapeLayer] Wifi: position: absolute; left: 312.5px; top: 19.2px; width: 14.7px; height: 10.6px; background-color: rgba(255,255,255,1)
+     [shapeLayer] Capacity: position: absolute; left: 335.9px; top: 20.5px; width: 17.3px; height: 7.1px; background-color: rgba(255,255,255,1)
+     [shapeLayer] Cap: position: absolute; left: 356.1px; top: 22.1px; width: 1.3px; height: 3.8px; background-color: rgba(255,255,255,1)
+     [shapeLayer] Border: position: absolute; left: 334.0px; top: 18.6px; width: 21.2px; height: 10.9px; border: 1.0px solid rgba(255,255,255,1)
+     [shapeLayer] Vector: position: absolute; left: 124.0px; top: 799.0px; width: 127.0px; height: 4.0px; background-color: rgba(243,241,255,1)
+     [shapeLayer] Vector: position: absolute; left: 323.5px; top: 734.5px; width: 15.0px; height: 15.0px; border: 1.0px solid rgba(255,255,255,1); background-color: rgba(255,255,255,1)
+     [shapeLayer] Vector: position: absolute; left: 309.0px; top: 720.0px; width: 44.0px; height: 44.0px; background-color: rgba(119,86,246,1)
+     [shapeLayer] Vector: position: absolute; left: 26.5px; top: 742.6px; width: 14.0px; height: 10.5px; border: 1.0px solid rgba(184,183,204,1)
+     [shapeLayer] Vector: position: absolute; left: 30.0px; top: 734.8px; width: 7.0px; height: 11.4px; border: 1.0px solid rgba(184,183,204,1)
+     [textLayer] 13:57: position: absolute; left: 174.0px; top: 502.0px; width: 27.0px; height: 17.0px; color: rgba(165,166,185,1); font-size: 11.0px; font-family: Poppins; font-weight: 500; text-align: center | text="13:57"
+     [textLayer] 13:34: position: absolute; left: 174.0px; top: 165.0px; width: 27.0px; height: 17.0px; color: rgba(165,166,185,1); font-size: 11.0px; font-family: Poppins; font-weight: 500; text-align: center | text="13:34"
+     [textLayer] A kind space. Everyone moves at their own pace.: position: absolute; left: 53.0px; top: 129.0px; width: 270.0px; height: 17.0px; color: rgba(175,156,255,1); font-size: 11.0px; font-family: Poppins; font-weight: 500; text-align: center | text="A kind space. Everyone moves at their own pace."
+     [shapeLayer] Vector: position: absolute; left: 37.0px; top: 124.0px; width: 301.0px; height: 26.0px; background-color: rgba(41,38,63,1)
+     [textLayer] 12 here now · Community room: position: absolute; left: 102.5px; top: 84.0px; width: 170.0px; height: 17.0px; color: rgba(175,156,255,1); font-size: 11.0px; font-family: Poppins; font-weight: 400; text-align: center | text="12 here now · Community room"
+     [shapeLayer] Vector: position: absolute; left: 345.5px; top: 66.0px; width: 1.8px; height: 1.8px; border: 1.0px solid rgba(184,183,204,1); background-color: rgba(184,183,204,1)
+     [shapeLayer] Vector: position: absolute; left: 339.1px; top: 66.0px; width: 1.8px; height: 1.8px; border: 1.0px solid rgba(184,183,204,1); background-color: rgba(184,183,204,1)
+     [shapeLayer] Vector: position: absolute; left: 332.7px; top: 66.0px; width: 1.8px; height: 1.8px; border: 1.0px solid rgba(184,183,204,1); background-color: rgba(184,183,204,1)
+     [shapeLayer] Ellipse 3: position: absolute; left: 326.0px; top: 53.0px; width: 28.0px; height: 28.0px; background-color: rgba(5,5,5,0.46)
+     [textLayer] Small steps club: position: absolute; left: 115.5px; top: 52.0px; width: 144.0px; height: 26.0px; color: rgba(243,241,255,1); font-size: 17.0px; font-family: Poppins; font-weight: 700; text-align: center | text="Small steps club"
+     [shapeLayer] Vector: position: absolute; left: 0.0px; top: 0.0px; width: 375.0px; height: 812.0px
+--- 设计图 2：输入 ---
+   ⚠️ DDS Schema 不可用（store_schema_revise 失败: 登录权限校验失败），已使用「设计原图底图 + 真实文字 + CSS 标注」方案生成 HTML。
+     [textLayer] Search: position: absolute; left: 302.5px; top: 709.6px; width: 47.0px; height: 20.0px; color: rgba(255,255,255,1); font-size: 13.0px; font-family: Poppins; font-weight: 600 | text="Search"
+     [shapeLayer] Home Indicator: position: absolute; left: 255.2px; top: 799.6px; width: 134.3px; height: 4.7px; background-color: rgba(255,255,255,1)
+     [shapeLayer] Mic: position: absolute; left: 335.0px; top: 761.6px; width: 17.6px; height: 26.3px; background-color: rgba(255,255,255,1)
+     [shapeLayer] Emoji: position: absolute; left: 18.7px; top: 761.6px; width: 25.1px; height: 25.1px; background-color: rgba(255,255,255,1)
+     [textLayer] Q: position: absolute; left: 348.7px; top: 550.0px; width: 14.0px; height: 27.0px; color: rgba(255,255,255,1); font-size: 23.3px; font-family: SF Pro; font-weight: 400; text-align: center | text="p"
+     [textLayer] Q: position: absolute; left: 312.2px; top: 550.0px; width: 13.0px; height: 27.0px; color: rgba(255,255,255,1); font-size: 23.3px; font-family: SF Pro; font-weight: 400; text-align: center | text="o"
+     [textLayer] Q: position: absolute; left: 277.5px; top: 550.0px; width: 6.0px; height: 27.0px; color: rgba(255,255,255,1); font-size: 23.3px; font-family: SF Pro; font-weight: 400; text-align: center | text="i"
+     [textLayer] Q: position: absolute; left: 237.3px; top: 550.0px; width: 13.0px; height: 27.0px; color: rgba(255,255,255,1); font-size: 23.3px; font-family: SF Pro; font-weight: 400; text-align: center | text="u"
+     [textLayer] Q: position: absolute; left: 200.7px; top: 550.0px; width: 12.0px; height: 27.0px; color: rgba(255,255,255,1); font-size: 23.3px; font-family: SF Pro; font-weight: 400; text-align: center | text="y"
+     [textLayer] Q: position: absolute; left: 164.1px; top: 550.0px; width: 8.0px; height: 27.0px; color: rgba(255,255,255,1); font-size: 23.3px; font-family: SF Pro; font-weight: 400; text-align: center | text="t"
+     [textLayer] Q: position: absolute; left: 126.6px; top: 550.0px; width: 8.0px; height: 27.0px; color: rgba(255,255,255,1); font-size: 23.3px; font-family: SF Pro; font-weight: 400; text-align: center | text="r"
+     [textLayer] Q: position: absolute; left: 87.3px; top: 550.0px; width: 13.0px; height: 27.0px; color: rgba(255,255,255,1); font-size: 23.3px; font-family: SF Pro; font-weight: 400; text-align: center | text="e"
+     [textLayer] Q: position: absolute; left: 47.0px; top: 550.0px; width: 18.0px; height: 27.0px; color: rgba(255,255,255,1); font-size: 23.3px; font-family: SF Pro; font-weight: 400; text-align: center | text="w"
+     [textLayer] Q: position: absolute; left: 11.3px; top: 550.0px; width: 14.0px; height: 27.0px; color: rgba(255,255,255,1); font-size: 23.3px; font-family: SF Pro; font-weight: 400; text-align: center | text="q"
+     [textLayer] Q: position: absolute; left: 333.4px; top: 600.4px; width: 6.0px; height: 27.0px; color: rgba(255,255,255,1); font-size: 23.3px; font-family: SF Pro; font-weight: 400; text-align: center | text="l"
+     [textLayer] Q: position: absolute; left: 294.2px; top: 600.4px; width: 12.0px; height: 27.0px; color: rgba(255,255,255,1); font-size: 23.3px; font-family: SF Pro; font-weight: 400; text-align: center | text="k"
+     [textLayer] Q: position: absolute; left: 258.6px; top: 600.4px; width: 6.0px; height: 27.0px; color: rgba(255,255,255,1); font-size: 23.3px; font-family: SF Pro; font-weight: 400; text-align: center | text="j"
+     [textLayer] Q: position: absolute; left: 218.5px; top: 600.4px; width: 13.0px; height: 27.0px; color: rgba(255,255,255,1); font-size: 23.3px; font-family: SF Pro; font-weight: 400; text-align: center | text="h"
+     [textLayer] Q: position: absolute; left: 180.1px; top: 600.4px; width: 14.0px; height: 27.0px; color: rgba(255,255,255,1); font-size: 23.3px; font-family: SF Pro; font-weight: 400; text-align: center | text="g"
+     [textLayer] Q: position: absolute; left: 145.4px; top: 600.4px; width: 8.0px; height: 27.0px; color: rgba(255,255,255,1); font-size: 23.3px; font-family: SF Pro; font-weight: 400; text-align: center | text="f"
+     [textLayer] Q: position: absolute; left: 105.2px; top: 600.4px; width: 14.0px; height: 27.0px; color: rgba(255,255,255,1); font-size: 23.3px; font-family: SF Pro; font-weight: 400; text-align: center | text="d"
+     [textLayer] Q: position: absolute; left: 68.8px; top: 600.4px; width: 12.0px; height: 27.0px; color: rgba(255,255,255,1); font-size: 23.3px; font-family: SF Pro; font-weight: 400; text-align: center | text="s"
+     [textLayer] Q: position: absolute; left: 32.3px; top: 600.4px; width: 13.0px; height: 27.0px; color: rgba(255,255,255,1); font-size: 23.3px; font-family: SF Pro; font-weight: 400; text-align: center | text="a"
+     [textLayer] 􀆝: position: absolute; left: 11.7px; top: 653.5px; width: 24.0px; height: 27.0px; color: rgba(255,255,255,1); font-size: 18.7px; font-family: SF Pro; font-weight: 400; text-align: center | text="􀆝"
+     [textLayer] Delete: position: absolute; left: 339.0px; top: 653.5px; width: 24.0px; height: 27.0px; color: rgba(255,255,255,1); font-size: 18.7px; font-family: SF Pro; font-weight: 400; text-align: center | text="􀆛"
+     [textLayer] Q: position: absolute; left: 289.6px; top: 650.7px; width: 20.0px; height: 27.0px; color: rgba(255,255,255,1); font-size: 23.3px; font-family: SF Pro; font-weight: 400; text-align: center | text="m"
+     [textLayer] Q: position: absolute; left: 256.0px; top: 650.7px; width: 13.0px; height: 27.0px; color: rgba(255,255,255,1); font-size: 23.3px; font-family: SF Pro; font-weight: 400; text-align: center | text="n"
+     [textLayer] Q: position: absolute; left: 217.5px; top: 650.7px; width: 14.0px; height: 27.0px; color: rgba(255,255,255,1); font-size: 23.3px; font-family: SF Pro; font-weight: 400; text-align: center | text="b"
+     [textLayer] Q: position: absolute; left: 182.0px; top: 650.7px; width: 12.0px; height: 27.0px; color: rgba(255,255,255,1); font-size: 23.3px; font-family: SF Pro; font-weight: 400; text-align: center | text="v"
+     [textLayer] Q: position: absolute; left: 144.5px; top: 650.7px; width: 13.0px; height: 27.0px; color: rgba(255,255,255,1); font-size: 23.3px; font-family: SF Pro; font-weight: 400; text-align: center | text="c"
+     [textLayer] Q: position: absolute; left: 106.0px; top: 650.7px; width: 12.0px; height: 27.0px; color: rgba(255,255,255,1); font-size: 23.3px; font-family: SF Pro; font-weight: 400; text-align: center | text="x"
+     [textLayer] Q: position: absolute; left: 68.6px; top: 650.7px; width: 12.0px; height: 27.0px; color: rgba(255,255,255,1); font-size: 23.3px; font-family: SF Pro; font-weight: 400; text-align: center | text="z"
+     [textLayer] ABC: position: absolute; left: 2.9px; top: 697.4px; width: 88.0px; height: 39.2px; color: rgba(255,255,255,1); font-size: 14.9px; font-family: SF Pro; font-weight: 400; text-align: center | text="ABC"
+     [textLayer] Q: position: absolute; left: 284.4px; top: 697.4px; width: 88.0px; height: 39.2px; color: rgba(255,255,255,1); font-size: 14.9px; font-family: SF Pro; font-weight: 400; text-align: center | text="return"
+     [textLayer] Q: position: absolute; left: 96.4px; top: 697.4px; width: 182.0px; height: 39.2px; color: rgba(255,255,255,1); font-size: 14.9px; font-family: SF Pro; font-weight: 400; text-align: center | text="space"
+     [shapeLayer] Spacer: position: absolute; left: 0.0px; top: 546.1px; width: 375.0px; height: 4.7px
+     [textLayer] to: position: absolute; left: 255.3px; top: 503.2px; width: 118.8px; height: 36.4px; color: rgba(255,255,255,1); font-size: 15.9px; font-family: SF Pro; font-weight: 400; text-align: center | text="to"
+     [shapeLayer] Separator: position: absolute; left: 250.6px; top: 509.8px; width: 0.9px; height: 23.3px; background-color: rgba(255,255,255,1)
+     [textLayer] the: position: absolute; left: 128.1px; top: 503.2px; width: 118.8px; height: 36.4px; color: rgba(255,255,255,1); font-size: 15.9px; font-family: SF Pro; font-weight: 400; text-align: center | text="the"
+     [shapeLayer] Separator: position: absolute; left: 123.4px; top: 509.8px; width: 0.9px; height: 23.3px; background-color: rgba(255,255,255,1)
+     [textLayer] “The”: position: absolute; left: 0.9px; top: 503.2px; width: 118.8px; height: 36.4px; color: rgba(255,255,255,1); font-size: 15.9px; font-family: SF Pro; font-weight: 400; text-align: center | text="“The”"
+     [shapeLayer] image 25: position: absolute; left: 30.0px; top: 268.0px; width: 62.0px; height: 62.0px
+     [textLayer] Group: position: absolute; left: 305.0px; top: 275.0px; width: 35.0px; height: 17.0px; color: rgba(255,255,255,1); font-size: 11.0px; font-family: Poppins; font-weight: 500; text-align: center | text="Group"
+     [shapeLayer] Rectangle 3468487: position: absolute; left: 299.0px; top: 273.0px; width: 46.0px; height: 21.0px; background-color: rgba(0,0,0,0.4)
+     [shapeLayer] Vector: position: absolute; left: 340.0px; top: 351.0px; width: 5.2px; height: 10.5px; border: 1.0px solid rgba(0,0,0,1)
+     [shapeLayer] Vector: position: absolute; left: 122.0px; top: 313.8px; width: 10.1px; height: 5.7px; background-color: rgba(19,20,20,1)
+     [shapeLayer] Vector: position: absolute; left: 123.7px; top: 308.5px; width: 6.6px; height: 6.6px; background-color: rgba(19,20,20,1)
+     [textLayer] 12: position: absolute; left: 104.0px; top: 306.0px; width: 11.0px; height: 18.0px; color: rgba(0,0,0,1); font-size: 12.0px; font-family: Poppins; font-weight: 400; text-align: center | text="12"
+     [textLayer] For days when the little things feel like big things.: position: absolute; left: 30.0px; top: 337.0px; width: 273.0px; height: 36.0px; color: rgba(41,41,41,1); font-size: 12.0px; font-family: Poppins; font-weight: 400 | text="For days when the little things feel like big thin"
+     [textLayer] Small steps club: position: absolute; left: 102.0px; top: 276.0px; width: 135.0px; height: 24.0px; color: rgba(0,0,0,1); font-size: 16.0px; font-family: Poppins; font-weight: 700 | text="Small steps club"
+     [shapeLayer] image 28: position: absolute; left: 15.0px; top: 258.0px; width: 345.0px; height: 126.0px
+     [shapeLayer] image 25: position: absolute; left: 15.0px; top: 258.0px; width: 345.0px; height: 126.0px
+     [shapeLayer] image 24: position: absolute; left: 15.0px; top: 258.0px; width: 345.0px; height: 126.0px
+     [shapeLayer] Rectangle 3468488: position: absolute; left: 15.0px; top: 258.0px; width: 345.0px; height: 126.0px
+     [textLayer] 1 room for “small”: position: absolute; left: 15.0px; top: 224.0px; width: 104.0px; height: 18.0px; color: rgba(165,166,185,1); font-size: 12.0px; font-family: Poppins; font-weight: 400 | text="1 room for “small”"
+     [textLayer] Suggested room: position: absolute; left: 15.0px; top: 184.0px; width: 136.0px; height: 24.0px; color: rgba(243,241,255,1); font-size: 16.0px; font-family: Poppins; font-weight: 700 | text="Suggested room"
+     [textLayer] Cancel: position: absolute; left: 309.0px; top: 122.0px; width: 43.0px; height: 18.0px; color: rgba(175,156,255,1); font-size: 12.0px; font-family: Poppins; font-weight: 500 | text="Cancel"
+     [textLayer] ×: position: absolute; left: 267.5px; top: 116.0px; width: 14.0px; height: 30.0px; color: rgba(165,166,185,1); font-size: 20.0px; font-family: Poppins; font-weight: 500 | text="×"
+     [shapeLayer] Input caret: position: absolute; left: 94.0px; top: 121.5px; width: 1.5px; height: 19.0px; background-color: rgba(175,156,255,1)
+     [textLayer] small: position: absolute; left: 53.0px; top: 122.0px; width: 33.0px; height: 18.0px; color: rgba(243,241,255,1); font-size: 12.0px; font-family: Poppins; font-weight: 400 | text="small"
+     [shapeLayer] Vector: position: absolute; left: 40.2px; top: 133.0px; width: 4.8px; height: 4.8px; border: 1.0px solid rgba(184,183,204,1)
+     [shapeLayer] Vector: position: absolute; left: 31.5px; top: 124.3px; width: 9.5px; height: 9.5px; border: 1.0px solid rgba(184,183,204,1)
+     [textLayer] Search rooms: position: absolute; left: 126.5px; top: 52.0px; width: 122.0px; height: 26.0px; color: rgba(243,241,255,1); font-size: 17.0px; font-family: Poppins; font-weight: 700 | text="Search rooms"
+     [shapeLayer] Vector: position: absolute; left: 25.0px; top: 62.0px; width: 5.8px; height: 10.6px; border: 1.0px solid rgba(255,255,255,1)
+     [shapeLayer] Ellipse 3: position: absolute; left: 15.0px; top: 53.0px; width: 28.0px; height: 28.0px; background-color: rgba(5,5,5,0.46)
+     [textLayer] Time: position: absolute; left: 26.9px; top: 13.8px; width: 52.0px; height: 17.0px; color: rgba(255,255,255,1); font-size: 14.4px; font-family: undefined-undefined; font-weight: 590; text-align: center | text="9:41"
+     [shapeLayer] Cellular Connection: position: absolute; left: 290.4px; top: 19.2px; width: 16.3px; height: 10.3px; background-color: rgba(255,255,255,1)
+     [shapeLayer] Wifi: position: absolute; left: 312.5px; top: 19.2px; width: 14.7px; height: 10.6px; background-color: rgba(255,255,255,1)
+     [shapeLayer] Capacity: position: absolute; left: 335.9px; top: 20.5px; width: 17.3px; height: 7.1px; background-color: rgba(255,255,255,1)
+     [shapeLayer] Cap: position: absolute; left: 356.1px; top: 22.1px; width: 1.3px; height: 3.8px; background-color: rgba(255,255,255,1)
+     [shapeLayer] Border: position: absolute; left: 334.0px; top: 18.6px; width: 21.2px; height: 10.9px; border: 1.0px solid rgba(255,255,255,1)
+     [shapeLayer] Vector: position: absolute; left: 0.0px; top: 0.0px; width: 375.0px; height: 812.0px; background-color: rgba(0,0,0,1)
+--- 设计图 3：群聊房间-加号 ---
+   ⚠️ DDS Schema 不可用（store_schema_revise 失败: 登录权限校验失败），已使用「设计原图底图 + 真实文字 + CSS 标注」方案生成 HTML。
+     [shapeLayer] Vector: position: absolute; left: 345.5px; top: 66.0px; width: 1.8px; height: 1.8px; border: 1.0px solid rgba(184,183,204,1); background-color: rgba(184,183,204,1)
+     [shapeLayer] Vector: position: absolute; left: 339.1px; top: 66.0px; width: 1.8px; height: 1.8px; border: 1.0px solid rgba(184,183,204,1); background-color: rgba(184,183,204,1)
+     [shapeLayer] Vector: position: absolute; left: 332.7px; top: 66.0px; width: 1.8px; height: 1.8px; border: 1.0px solid rgba(184,183,204,1); background-color: rgba(184,183,204,1)
+     [shapeLayer] Ellipse 3: position: absolute; left: 326.0px; top: 53.0px; width: 28.0px; height: 28.0px; background-color: rgba(5,5,5,0.46)
+     [textLayer] Write something kind…: position: absolute; left: 68.5px; top: 627.0px; width: 145.0px; height: 18.0px; color: rgba(165,166,185,1); font-size: 13.0px; font-family: Poppins; font-weight: 400 | text="Write something kind…"
+     [shapeLayer] Rectangle 3468586: position: absolute; left: 54.5px; top: 613.0px; width: 189.0px; height: 45.0px; background-color: rgba(34,34,45,1)
+     [shapeLayer] Vector: position: absolute; left: 266.0px; top: 635.5px; width: 13.4px; height: 13.4px; border: 1.0px solid rgba(0,0,0,1)
+     [shapeLayer] Vector: position: absolute; left: 322.0px; top: 628.5px; width: 15.0px; height: 15.0px; border: 1.0px solid rgba(255,255,255,1); background-color: rgba(255,255,255,1)
+     [shapeLayer] Vector: position: absolute; left: 307.5px; top: 614.0px; width: 44.0px; height: 44.0px; background-color: rgba(119,86,246,1)
+     [shapeLayer] Vector: position: absolute; left: 25.0px; top: 636.6px; width: 14.0px; height: 10.5px; border: 1.0px solid rgba(184,183,204,1)
+     [shapeLayer] Vector: position: absolute; left: 28.5px; top: 628.8px; width: 7.0px; height: 11.4px; border: 1.0px solid rgba(184,183,204,1)
+     [shapeLayer] Home indicator: position: absolute; left: 121.0px; top: 800.0px; width: 133.0px; height: 5.0px; background-color: rgba(255,255,255,1)
+     [shapeLayer] Vector: position: absolute; left: 215.0px; top: 699.0px; width: 26.0px; height: 26.0px; background-color: rgba(255,255,255,1)
+     [shapeLayer] Rectangle 3468567: position: absolute; left: 308.0px; top: 699.0px; width: 26.0px; height: 26.0px
+     [shapeLayer] Icon: position: absolute; left: 312.0px; top: 701.0px; width: 18.0px; height: 22.0px; background-color: rgba(255,255,255,1)
+     [shapeLayer] Rectangle 3468566: position: absolute; left: 217.0px; top: 699.0px; width: 26.0px; height: 26.0px
+     [shapeLayer] Rectangle 3468565: position: absolute; left: 129.0px; top: 699.0px; width: 26.0px; height: 26.0px
+     [shapeLayer] Icon: position: absolute; left: 130.0px; top: 701.0px; width: 24.0px; height: 21.0px; background-color: rgba(255,255,255,1)
+     [shapeLayer] Rectangle 3468565: position: absolute; left: 215.0px; top: 697.0px; width: 26.0px; height: 26.0px
+     [shapeLayer] Rectangle 3468564: position: absolute; left: 40.0px; top: 699.0px; width: 26.0px; height: 26.0px
+     [shapeLayer] Icon: position: absolute; left: 41.0px; top: 702.0px; width: 24.0px; height: 20.0px; background-color: rgba(255,255,255,1)
+     [textLayer] Label: position: absolute; left: 277.0px; top: 740.0px; width: 87.0px; height: 14.0px; color: rgba(211,211,211,1); font-size: 11.0px; font-family: Inter; font-weight: 400; text-align: center | text="Location"
+     [textLayer] Label: position: absolute; left: 99.0px; top: 740.0px; width: 87.0px; height: 14.0px; color: rgba(211,211,211,1); font-size: 11.0px; font-family: Inter; font-weight: 400; text-align: center | text="Camera"
+     [textLayer] Label: position: absolute; left: 10.0px; top: 740.0px; width: 87.0px; height: 14.0px; color: rgba(211,211,211,1); font-size: 11.0px; font-family: Inter; font-weight: 400; text-align: center | text="Photos"
+     [textLayer] Label: position: absolute; left: 184.0px; top: 740.0px; width: 87.0px; height: 14.0px; color: rgba(211,211,211,1); font-size: 11.0px; font-family: Inter; font-weight: 400; text-align: center | text="Expression"
+     [shapeLayer] Home indicator: position: absolute; left: 120.0px; top: 894.0px; width: 133.0px; height: 0.0px; background-color: rgba(255,255,255,1)
+     [textLayer] Just ten minutes, but it helped.: position: absolute; left: 88.0px; top: 456.0px; width: 199.0px; height: 20.0px; color: rgba(243,241,255,1); font-size: 13.0px; font-family: Poppins; font-weight: 400 | text="Just ten minutes, but it helped."
+     [textLayer] I finally went outside for a walk.: position: absolute; left: 88.0px; top: 435.0px; width: 201.0px; height: 20.0px; color: rgba(243,241,255,1); font-size: 13.0px; font-family: Poppins; font-weight: 400 | text="I finally went outside for a walk."
+     [shapeLayer] Vector: position: absolute; left: 73.0px; top: 426.0px; width: 231.0px; height: 61.0px; border: 1.0px solid rgba(54,52,68,1); background-color: rgba(41,38,63,1)
+     [textLayer] You: position: absolute; left: 280.0px; top: 404.0px; width: 24.0px; height: 17.0px; color: rgba(175,156,255,1); font-size: 12.0px; font-family: Poppins; font-weight: 700 | text="You"
+     [textLayer] I made myself a proper lunch.: position: absolute; left: 86.0px; top: 353.0px; width: 194.0px; height: 20.0px; color: rgba(243,241,255,1); font-size: 13.0px; font-family: Poppins; font-weight: 400 | text="I made myself a proper lunch."
+     [textLayer] That absolutely counts.: position: absolute; left: 86.0px; top: 332.0px; width: 151.0px; height: 20.0px; color: rgba(243,241,255,1); font-size: 13.0px; font-family: Poppins; font-weight: 400 | text="That absolutely counts."
+     [shapeLayer] Vector: position: absolute; left: 71.0px; top: 320.0px; width: 234.0px; height: 64.0px; box-shadow: 0.0px 8.0px 20.0px rgba(0,0,0,0.3); background-color: rgba(34,34,45,1)
+     [textLayer] Soft Cloud: position: absolute; left: 74.0px; top: 301.0px; width: 64.0px; height: 17.0px; color: rgba(175,156,255,1); font-size: 12.0px; font-family: Poppins; font-weight: 700 | text="Soft Cloud"
+     [textLayer] for yourself today?: position: absolute; left: 88.0px; top: 250.0px; width: 121.0px; height: 20.0px; color: rgba(243,241,255,1); font-size: 13.0px; font-family: Poppins; font-weight: 400 | text="for yourself today?"
+     [textLayer] What is one small thing you did: position: absolute; left: 88.0px; top: 229.0px; width: 204.0px; height: 20.0px; color: rgba(243,241,255,1); font-size: 13.0px; font-family: Poppins; font-weight: 400 | text="What is one small thing you did"
+     [shapeLayer] Vector: position: absolute; left: 74.0px; top: 217.0px; width: 248.0px; height: 64.0px; box-shadow: 0.0px 8.0px 20.0px rgba(0,0,0,0.3); background-color: rgba(34,34,45,1)
+     [textLayer] Sunny Side: position: absolute; left: 76.0px; top: 197.0px; width: 69.0px; height: 17.0px; color: rgba(175,156,255,1); font-size: 12.0px; font-family: Poppins; font-weight: 700 | text="Sunny Side"
+     [shapeLayer] image 27: position: absolute; left: 315.0px; top: 410.0px; width: 44.0px; height: 40.0px
+     [shapeLayer] Ellipse 2742: position: absolute; left: 314.0px; top: 404.0px; width: 46.0px; height: 46.0px; background-color: rgba(193,180,36,1)
+     [shapeLayer] Ellipse 2741: position: absolute; left: 314.0px; top: 404.0px; width: 46.0px; height: 46.0px; background-color: rgba(255,199,88,1)
+     [shapeLayer] image 24: position: absolute; left: 15.0px; top: 306.0px; width: 46.0px; height: 41.0px
+     [shapeLayer] Ellipse 2742: position: absolute; left: 15.0px; top: 301.0px; width: 46.0px; height: 46.0px; background-color: rgba(104,255,245,1)
+     [shapeLayer] Ellipse 2741: position: absolute; left: 15.0px; top: 301.0px; width: 46.0px; height: 46.0px; background-color: rgba(88,180,255,1)
+     [shapeLayer] image 25: position: absolute; left: 15.0px; top: 202.0px; width: 46.0px; height: 41.0px
+     [shapeLayer] Ellipse 2742: position: absolute; left: 15.0px; top: 197.0px; width: 46.0px; height: 46.0px; background-color: rgba(93,77,198,1)
+     [shapeLayer] Ellipse 2741: position: absolute; left: 15.0px; top: 197.0px; width: 46.0px; height: 46.0px; background-color: rgba(93,77,198,1)
+     [shapeLayer] Vector: position: absolute; left: 25.0px; top: 62.0px; width: 5.8px; height: 10.6px; border: 1.0px solid rgba(255,255,255,1)
+     [shapeLayer] Ellipse 3: position: absolute; left: 15.0px; top: 53.0px; width: 28.0px; height: 28.0px; background-color: rgba(5,5,5,0.46)
+     [textLayer] Time: position: absolute; left: 26.9px; top: 13.8px; width: 52.0px; height: 17.0px; color: rgba(255,255,255,1); font-size: 14.4px; font-family: undefined-undefined; font-weight: 590; text-align: center | text="9:41"
+     [shapeLayer] Cellular Connection: position: absolute; left: 290.4px; top: 19.2px; width: 16.3px; height: 10.3px; background-color: rgba(255,255,255,1)
+     [shapeLayer] Wifi: position: absolute; left: 312.5px; top: 19.2px; width: 14.7px; height: 10.6px; background-color: rgba(255,255,255,1)
+     [shapeLayer] Capacity: position: absolute; left: 335.9px; top: 20.5px; width: 17.3px; height: 7.1px; background-color: rgba(255,255,255,1)
+     [shapeLayer] Cap: position: absolute; left: 356.1px; top: 22.1px; width: 1.3px; height: 3.8px; background-color: rgba(255,255,255,1)
+     [shapeLayer] Border: position: absolute; left: 334.0px; top: 18.6px; width: 21.2px; height: 10.9px; border: 1.0px solid rgba(255,255,255,1)
+     [shapeLayer] Vector: position: absolute; left: 124.0px; top: 799.0px; width: 127.0px; height: 4.0px; background-color: rgba(243,241,255,1)
+     [textLayer] 13:34: position: absolute; left: 174.0px; top: 165.0px; width: 27.0px; height: 17.0px; color: rgba(165,166,185,1); font-size: 11.0px; font-family: Poppins; font-weight: 500; text-align: center | text="13:34"
+     [textLayer] A kind space. Everyone moves at their own pace.: position: absolute; left: 53.0px; top: 129.0px; width: 270.0px; height: 17.0px; color: rgba(175,156,255,1); font-size: 11.0px; font-family: Poppins; font-weight: 500; text-align: center | text="A kind space. Everyone moves at their own pace."
+     [shapeLayer] Vector: position: absolute; left: 37.0px; top: 124.0px; width: 301.0px; height: 26.0px; background-color: rgba(41,38,63,1)
+     [textLayer] 12 here now · Community room: position: absolute; left: 102.5px; top: 84.0px; width: 170.0px; height: 17.0px; color: rgba(175,156,255,1); font-size: 11.0px; font-family: Poppins; font-weight: 400; text-align: center | text="12 here now · Community room"
+     [textLayer] Small steps club: position: absolute; left: 115.5px; top: 52.0px; width: 144.0px; height: 26.0px; color: rgba(243,241,255,1); font-size: 17.0px; font-family: Poppins; font-weight: 700; text-align: center | text="Small steps club"
+     [shapeLayer] Vector: position: absolute; left: 0.0px; top: 0.0px; width: 375.0px; height: 812.0px

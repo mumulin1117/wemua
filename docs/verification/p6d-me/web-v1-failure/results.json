@@ -1,0 +1,551 @@
+{
+  "config": {
+    "argv": [
+      "/usr/local/bin/node",
+      "/Users/linqian/Documents/wemua/h5/node_modules/.bin/playwright",
+      "test",
+      "tests/me-ui.spec.ts"
+    ],
+    "configFile": "/Users/linqian/Documents/wemua/h5/playwright.config.ts",
+    "rootDir": "/Users/linqian/Documents/wemua/h5/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/Users/linqian/Documents/wemua/h5/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "/Users/linqian/Documents/wemua/h5/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/Users/linqian/Documents/wemua/h5/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "",
+        "testDir": "/Users/linqian/Documents/wemua/h5/tests",
+        "snapshotDir": "/Users/linqian/Documents/wemua/h5/tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "browserName": "webkit",
+          "baseURL": "http://127.0.0.1:4173",
+          "trace": "retain-on-failure"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "test-results/results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.0",
+    "workers": 2,
+    "webServer": {
+      "command": "npm run preview",
+      "url": "http://127.0.0.1:4173",
+      "reuseExistingServer": false
+    }
+  },
+  "suites": [
+    {
+      "title": "me-ui.spec.ts",
+      "file": "me-ui.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "L84 320 en: real identity, collection, relation list, own posts and local controls",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1293,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-17T15:59:16.672Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0189cb38f893ec56b473-78c7771d12f3495729db",
+          "file": "me-ui.spec.ts",
+          "line": 10,
+          "column": 72
+        },
+        {
+          "title": "L84 320 th: real identity, collection, relation list, own posts and local controls",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 738,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-17T15:59:18.681Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0189cb38f893ec56b473-022fd924ab6f3def6138",
+          "file": "me-ui.spec.ts",
+          "line": 10,
+          "column": 72
+        },
+        {
+          "title": "L84 375 en: real identity, collection, relation list, own posts and local controls",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 646,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-17T15:59:19.424Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0189cb38f893ec56b473-d38ac9d39b28b18cdf5d",
+          "file": "me-ui.spec.ts",
+          "line": 10,
+          "column": 72
+        },
+        {
+          "title": "L84 375 th: real identity, collection, relation list, own posts and local controls",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 669,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-17T15:59:20.073Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0189cb38f893ec56b473-49cd4565101e5fc1f3cf",
+          "file": "me-ui.spec.ts",
+          "line": 10,
+          "column": 72
+        },
+        {
+          "title": "L84 390 en: real identity, collection, relation list, own posts and local controls",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 627,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-17T15:59:20.746Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0189cb38f893ec56b473-64e36da90cc110e12c47",
+          "file": "me-ui.spec.ts",
+          "line": 10,
+          "column": 72
+        },
+        {
+          "title": "L84 390 th: real identity, collection, relation list, own posts and local controls",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 636,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-17T15:59:21.377Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0189cb38f893ec56b473-e0d2fbe87f782dfcd2e7",
+          "file": "me-ui.spec.ts",
+          "line": 10,
+          "column": 72
+        },
+        {
+          "title": "L84 430 en: real identity, collection, relation list, own posts and local controls",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 655,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-17T15:59:22.016Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0189cb38f893ec56b473-78201788026c224d5a5b",
+          "file": "me-ui.spec.ts",
+          "line": 10,
+          "column": 72
+        },
+        {
+          "title": "L84 430 th: real identity, collection, relation list, own posts and local controls",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 632,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-17T15:59:22.675Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0189cb38f893ec56b473-18fb1d8646109f116853",
+          "file": "me-ui.spec.ts",
+          "line": 10,
+          "column": 72
+        },
+        {
+          "title": "L84 empty is real, private email absent, defaults read without initializing financial state",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 397,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-17T15:59:23.311Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0189cb38f893ec56b473-201af167465e0f8c7ca6",
+          "file": "me-ui.spec.ts",
+          "line": 16,
+          "column": 1
+        },
+        {
+          "title": "L84 known failed Use retains original avatar and retries one desired state",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "timedOut",
+                  "duration": 30086,
+                  "error": {
+                    "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
+                    "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                    },
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/me-ui.spec.ts",
+                        "column": 526,
+                        "line": 17
+                      },
+                      "message": "Error: locator.click: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: 'Try again', exact: true })\u001b[22m\n\n\n  15 | });\n  16 | test('L84 empty is real, private email absent, defaults read without initializing financial state',async({page})=>{await setup(page);const before=await raw(page);await expect(page.getByTestId('me.collection.empty')).toBeVisible();await expect(page.getByTestId('account.collection')).toContainText('0');await expect(page.locator('.me-character')).toHaveCount(0);await expect(page.getByTestId('me.bio')).toHaveText(en['profile.public.noBio']);await expect(page.getByTestId('me.following')).toHaveText('0'+en['profile.following']);await page.getByTestId('me.following').click();await expect(page.getByText(en['me.following.empty'],{exact:true})).toBeVisible();await page.getByTestId('me.people.close').click();await page.getByTestId('me.friends').click();await expect(page.getByText(en['me.friends.empty'],{exact:true})).toBeVisible();await page.getByTestId('me.people.close').click();await page.screenshot({path:`${directory}/375-en-empty.png`});const after=await raw(page);expect(after.accounts).toEqual(before.accounts);expect(after.skySecretsByAccount).toBeUndefined();expect(await page.getByTestId('me.content').innerText()).not.toContain('@');});\n> 17 | test('L84 known failed Use retains original avatar and retries one desired state',async({page})=>{await setup(page,375,'en',true);await page.evaluate(()=>(window as any).chatFail=true);await page.getByTestId('me.use.moon_dreamer').click();await expect(page.getByRole('alert')).toContainText(en['save.failed']);await expect(page.getByTestId('account.avatar').locator('img')).toHaveAttribute('src',/AvatarCloud/);await page.evaluate(()=>(window as any).chatFail=false);await page.getByRole('button',{name:en.retry,exact:true}).click();await expect(page.getByTestId('account.avatar').locator('img')).toHaveAttribute('src',/AvatarMoon/);expect((await raw(page)).accounts[0].collectedCharacters).toEqual({cloud_friend:1,moon_dreamer:2,aurora_muse:1});});\n     |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              ^\n  18 | test('L84 corrupt relation or financial projection displays unknown and retry without resetting data',async({page})=>{await setup(page,320,'th',false,d=>{d.community.follows=[{userID:owner,authorID:42}];d.coinCreditsByAccount={[owner]:[{id:'bad'}]};});await expect(page.getByTestId('me.following')).toBeDisabled();await expect(page.getByTestId('me.following')).toContainText('—');await expect(page.getByTestId('me.balance')).toHaveText('—');await expect(page.locator('.me-read-error')).toBeVisible();await page.locator('.me-read-error button').click();const d=await raw(page);expect(d.community.follows[0].authorID).toBe(42);expect(d.coinCreditsByAccount[owner]).toEqual([{id:'bad'}]);});\n  19 | test('L84 long Thai public fields wrap; pointer drag/cancel does not change avatar',async({page})=>{await setup(page,320,'th',true,d=>{d.accounts[0].nickname='ท้องฟ้าที่มีความรู้สึก';d.accounts[0].publicProfile.bio='ช่วงเวลาเล็ก ๆ ที่ทำให้ท้องฟ้าสดใส '.repeat(5);});const button=page.getByTestId('me.use.moon_dreamer');await button.scrollIntoViewIfNeeded();const r=(await button.boundingBox())!;await page.mouse.move(r.x+8,r.y+8);await page.mouse.down();await page.mouse.move(r.x+60,r.y+8);await page.mouse.up();expect((await raw(page)).accounts[0].avatarID).toBe('cloud_friend');await button.dispatchEvent('pointerdown',{pointerId:9,isPrimary:true,button:0,clientX:r.x+8,clientY:r.y+8});await button.dispatchEvent('pointercancel',{pointerId:9});await button.dispatchEvent('pointerup',{pointerId:9,clientX:r.x+8,clientY:r.y+8});expect((await raw(page)).accounts[0].avatarID).toBe('cloud_friend');expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);await page.screenshot({path:`${directory}/320-th-long.png`});});\n  20 |\n    at /Users/linqian/Documents/wemua/h5/tests/me-ui.spec.ts:17:526"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-17T15:59:23.712Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/me-ui-L84-known-failed-Use-94987-d-retries-one-desired-state/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/me-ui-L84-known-failed-Use-94987-d-retries-one-desired-state/trace.zip"
+                    }
+                  ]
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "0189cb38f893ec56b473-86fd503473195f9f8c0f",
+          "file": "me-ui.spec.ts",
+          "line": 17,
+          "column": 1
+        },
+        {
+          "title": "L84 corrupt relation or financial projection displays unknown and retry without resetting data",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 410,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-17T15:59:54.054Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0189cb38f893ec56b473-4b5b1513d14068e04fef",
+          "file": "me-ui.spec.ts",
+          "line": 18,
+          "column": 1
+        },
+        {
+          "title": "L84 long Thai public fields wrap; pointer drag/cancel does not change avatar",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 334,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-17T15:59:54.600Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0189cb38f893ec56b473-9333a6f3bc1fbe9608af",
+          "file": "me-ui.spec.ts",
+          "line": 19,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-11-17T15:59:16.074Z",
+    "duration": 38893.207,
+    "expected": 11,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}

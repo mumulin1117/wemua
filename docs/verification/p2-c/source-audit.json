@@ -1,0 +1,21 @@
+{
+  "date": "2026-11-03",
+  "source": "Lanhu current 86-design list, original images, fallback layer annotations and independent PNG/SVG exports",
+  "fullSchemaAvailable": false,
+  "logicalCanvas": {"width":375,"height":812},
+  "originalImage": {"width":750,"height":1624},
+  "catalogThumbnail": {"width":187.5,"height":406},
+  "coordinatePolicy": "Use original 375-point annotation geometry, not thumbnails. Replace source status/home bars with system SafeArea; stretch widths, preserve component spacing and grow native text vertically. No flattened page as UI.",
+  "designs": [
+    {"id":"L70","name":"测试主页","designID":"5fa2ccb0-8514-4dc8-a423-30b57b2bc1ec","state":"three native test cards; progress and latest results from current account","checked":["original","fallback annotations","all 6 PNG and SVG slices"],"tokens":{"background":"#000000","heading":17,"title":19,"titleLineHeight":29,"notebookFront":"335x159","notebookExport":"355x196","cardStep":195,"tag":"#82F9FF@0.79","pill":"#F4C5FF@0.76","border":"#691E8E"}},
+    {"id":"L55","name":"题目选择","designID":"af1f4dbd-3774-401d-a5d3-1865f6c20b02","state":"one controller; four questions; disabled/selected/previous/error/retry","checked":["original","fallback annotations","all 8 PNG and SVG slices"],"tokens":{"optionBackground":"#FFFFFF","optionMinHeight":66,"optionLetter":27,"optionFont":13,"optionWeight":"Poppins-SemiBold","optionLineHeight":18,"choiceIcon":26,"optionTextWidthAt375":186,"primaryMinHeight":54}},
+    {"id":"L54","name":"测试结果","designID":"1ad2808b-f233-4cb4-8055-450685db1c47","state":"shared private result sheet for all four outcomes; saved before shown","checked":["original","fallback annotations","all 3 PNG and SVG slices; missing art checked against L16 and L64"],"tokens":{"title":25,"body":12,"bodyColor":"#A5A6B9","reassurance":"#29263F","reassuranceBorder":"#363444"}},
+    {"id":"L45/L44","state":"rechecked original images and fallback annotations; reuse existing RoomCard and EmptyWeather","localSource":"../p2-b/references"}
+  ],
+  "intentionalContentCorrections":["third title everyday_connection","fourth option D","no accuracy/diagnosis claims","three authored product-rule questionnaires","real members only; no match percentages","private previous result and confirmed restart actions","result backdrop returns to list rather than retaining submitted last question"],
+  "recommendationMapping": {
+    "policy":"Independent persisted metadata, never search topic aliases. Existing room IDs/title/summary/member IDs/search topics unchanged.",
+    "thoughtful_talk":[4,6],"quiet_moments":[2,3,6],"small_wins":[1,5],"at_your_pace":[3,7],
+    "sort":"result tag, actual account interest intersections with existing room topicIDs descending, stable roomID; missing interests = 0"
+  }
+}

@@ -1,0 +1,54 @@
+/* 路由容器只在两页交叠时脱离文档流；静止时维持原键盘与安全区参照。 */
+.ios-push-enter-active, .ios-push-leave-active,
+.ios-pop-enter-active, .ios-pop-leave-active,
+.ios-present-enter-active, .ios-present-leave-active,
+.ios-dismiss-enter-active, .ios-dismiss-leave-active {
+  position: absolute !important;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.ios-push-enter-active, .ios-pop-leave-active,
+.ios-present-enter-active, .ios-dismiss-leave-active { z-index: 2; }
+.ios-push-leave-active, .ios-pop-enter-active,
+.ios-present-leave-active, .ios-dismiss-enter-active { z-index: 1; }
+.auth-stage { height: 100%; }
+.legal-text-frame {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+  margin: 0 3px 12px;
+}
+.legal-text-frame > .legal-body { height: 100%; margin: 0; background: #171717; }
+.ios-alert-enter-active > :first-child, .ios-sheet-enter-active > :first-child { pointer-events: none; }
+@media (prefers-reduced-motion: no-preference) {
+  .ios-push-enter-active, .ios-push-leave-active,
+  .ios-pop-enter-active, .ios-pop-leave-active,
+  .ios-present-enter-active, .ios-present-leave-active,
+  .ios-dismiss-enter-active, .ios-dismiss-leave-active {
+    transition: transform 320ms cubic-bezier(.32,.72,0,1), opacity 320ms ease;
+  }
+  .ios-push-enter-from, .ios-pop-leave-to { transform: translate3d(100%,0,0); }
+  .ios-push-leave-to, .ios-pop-enter-from { transform: translate3d(-24%,0,0); opacity: .78; }
+  .ios-present-enter-from, .ios-dismiss-leave-to { transform: translate3d(0,100%,0); }
+  .ios-present-leave-to, .ios-dismiss-enter-from { opacity: .75; }
+
+  /* 单独改变遮罩底色，滑动中的面板始终不透出底页文字。 */
+  .ios-sheet-enter-active, .ios-sheet-leave-active { transition: background-color 230ms ease; }
+  .ios-sheet-enter-from, .ios-sheet-leave-to { background-color: transparent; }
+  .ios-alert-enter-active, .ios-alert-leave-active,
+  .ios-fade-enter-active, .ios-fade-leave-active { transition: opacity 230ms ease; }
+  .ios-sheet-enter-active > :first-child, .ios-sheet-leave-active > :first-child,
+  .ios-alert-enter-active > :first-child, .ios-alert-leave-active > :first-child,
+  .ios-cover-enter-active, .ios-cover-leave-active {
+    transition: transform 230ms cubic-bezier(.32,.72,0,1);
+  }
+  .ios-alert-enter-from, .ios-alert-leave-to,
+  .ios-fade-enter-from, .ios-fade-leave-to { opacity: 0; }
+  .ios-sheet-enter-from > :first-child, .ios-sheet-leave-to > :first-child,
+  .ios-cover-enter-from, .ios-cover-leave-to { transform: translate3d(0,100%,0); }
+  .ios-alert-enter-from > :first-child { transform: scale(1.055); }
+  .ios-alert-leave-to > :first-child { transform: scale(.97); }
+}

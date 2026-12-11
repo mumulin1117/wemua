@@ -1,0 +1,34 @@
+import {BusinessRuntime} from '../../src/business/runtime';
+import {bridgeCall} from '../../src/services/bridge';
+import auth from '../../src/data/local-auth.json' with {type:'json'};
+import accounts from './connections.json' with {type:'json'};
+import f from './direct-messages.json' with {type:'json'};
+import photo from './direct-photos.json' with {type:'json'};
+
+(window as any).runDirectPhotoRuntimeProbe=async(input:{photoID:string;candidateID:string})=>{
+ let runtime=new BusinessRuntime(bridgeCall,auth),state=await runtime.execute('bootstrap');
+ const check=(v:unknown,label:string)=>{if(!v)throw new Error('Direct photo platform QA: '+label);};
+ const call=async(method:string,p:any={})=>state=await runtime.execute(method,p,state.account?.id??null);
+ const thread=()=>state.direct!.conversations.find(c=>c.id===f.conversationAB)!;
+ const login=async(email:string)=>{await call('logout');await call('login',{email,password:accounts.password});};
+ const params={conversationID:f.conversationAB,mediaOperationID:photo.operationID},originalDraft=thread().draft!.text;
+ await call('direct.photo.begin',params);await call('direct.photo.resolve',params);check(thread().photoSelection?.mediaID===input.photoID,'actual native inspection resolves owned operation');
+ runtime=new BusinessRuntime(bridgeCall,auth);state=await runtime.execute('bootstrap');check(thread().photoSelection?.mediaID===input.photoID,'fresh runtime candidate');
+ await call('direct.photo.send',{...params,mediaID:input.photoID});await call('direct.photo.send',{...params,mediaID:input.photoID});
+ check(thread().messages.filter(m=>m.id===photo.operationID).length===1&&thread().draft?.text===originalDraft,'idempotent photo and independent text');
+ const second={conversationID:f.conversationAB,mediaOperationID:photo.secondOperationID};await call('direct.photo.begin',second);await call('direct.photo.resolve',second);
+ check(thread().photoSelection?.mediaID===input.candidateID,'second candidate private');
+ await login(accounts.newEmail);check(thread().photoSelection===null&&thread().draft?.text===f.privateB,'B keeps own draft only');
+ const selected=thread().messages.find(m=>m.id===photo.operationID);check(selected?.kind==='photo'&&selected.photoMediaIDs?.[0]===input.photoID,'B sees selected attachment ID');
+ const get=async(id:string)=>{try{const response=await fetch('wemua-app://bundle/media/'+id+'.jpg');return response.ok?(await response.arrayBuffer()).byteLength:0;}catch{return 0;}};
+ check(await get(input.photoID)>0,'B fetch actual selected JPEG through production origin');check(await get(input.candidateID)===0,'B cannot fetch candidate by guessed ID');
+ const show=async(id:string,claimedAccount:string)=>{const node=new Image();document.body.append(node);const loaded=await new Promise<boolean>(resolve=>{const timer=setTimeout(()=>resolve(false),5000);node.onload=()=>{clearTimeout(timer);resolve(node.naturalWidth>0);};node.onerror=()=>{clearTimeout(timer);resolve(false);};node.src='wemua-app://bundle/media/'+id+'.jpg?view='+crypto.getRandomValues(new Uint32Array(1))[0]+'&account='+claimedAccount+'&attempt=0';});node.remove();return loaded;};
+ check(await show(input.photoID,accounts.accountB),'actual image decoded with ephemeral query');
+ const envelope=await bridgeCall<any>('storage.read',{},state.account!.id);check(!JSON.stringify(envelope.document).includes(input.candidateID),'native DTO omits unsent candidate');
+ const proof=await bridgeCall<any>('media.inspect',{ids:[input.photoID]},state.account!.id);check(proof.items.length===0,'read grant does not confer owner inspection');
+ await call('direct.read',{conversationID:f.conversationAB,messageIDs:[photo.operationID]});check(!thread().messages.some(m=>m.id===photo.operationID&&m.own),'recipient direction stable');
+ await login(f.thirdEmail);check(!state.direct!.conversations.some(c=>c.id===f.conversationAB)&&await get(input.photoID)===0,'C cannot inspect pair or fetch attachment');
+ check(!(await show(input.photoID,accounts.accountB)),'claimed B cache tag cannot authorize actual C session');
+ await call('language',{language:'th'});
+ return {actualCurrentVueRuntime:true,uniqueBridge:true,protectedTemporaryStore:true,actualJPEG:true,coldCandidate:true,idempotentPhoto:true,textDraftPreserved:true,recipientOnlySelectedResource:true,privateCandidateNotExported:true,recipientCannotInspectOwnership:true,thirdPartyResourceDenied:true,explicitPhotoRead:true,languagePreservesIDs:true,nativeImageQueryDecoded:true,queryCannotAuthorizeThirdParty:true};
+};

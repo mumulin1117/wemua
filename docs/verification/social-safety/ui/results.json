@@ -1,0 +1,74 @@
+{
+  "date": "2026-11-12",
+  "scope": [
+    "Post/reply contextual report/block menu",
+    "Reason/details/optional block form",
+    "Saved private receipt and cold restore",
+    "Blacklist cancel/unblock",
+    "Settings entries and modal isolation"
+  ],
+  "fullWebBeforeAnchorCSS": {
+    "file": "verified-web.json",
+    "passed": 471,
+    "skipped": 0,
+    "failed": 0
+  },
+  "finalAffectedWeb": {
+    "file": "anchor-web.json",
+    "passed": 45,
+    "safetyUI": 17,
+    "navigation": 2,
+    "modalOwnership": 11,
+    "voiceUI": 15
+  },
+  "finalReleaseUI": {
+    "se": {
+      "file": "anchor-se-summary.json",
+      "passed": 1,
+      "failed": 0,
+      "device": "iPhone SE (3rd generation)",
+      "os": "17.5"
+    },
+    "max": {
+      "file": "anchor-max-summary.json",
+      "passed": 1,
+      "failed": 0,
+      "device": "iPhone 17 Pro Max",
+      "os": "26.5"
+    }
+  },
+  "buildLogs": [
+    "anchor-build.log",
+    "anchor-sync.log",
+    "anchor-test-build.log",
+    "anchor-release-build.log"
+  ],
+  "bundleAudit": "bundle-check.json",
+  "dataAudit": "data-check.json",
+  "sourceHashes": "source-hashes.json",
+  "screenshots": "SCREENSHOTS.md",
+  "designPreflight": "design-preflight.json",
+  "localFontAudit": "local-font-check.json",
+  "productionNativeCodeChanged": false,
+  "nativeMethodsAdded": 0,
+  "newWebDatabase": false,
+  "reportAndBlacklistUIImplemented": true,
+  "fullVisualMatch": false,
+  "wholeH3Complete": false,
+  "wholeP4Complete": false,
+  "wholeP6Complete": false,
+  "accountDeletionImplemented": false,
+  "physicalDevicesUsed": false,
+  "remaining": [
+    "L7 recoverable account deletion and media cleanup",
+    "User-card and chat report targets",
+    "Real Thai keyboard on the report form",
+    "Full A/B safety UI login matrix",
+    "iOS17.0 boundary",
+    "Manual VoiceOver reading",
+    "Full Schema, L48 TT Norms Pro, precise gradient/radius and character-card crop",
+    "L24 original logout sheet",
+    "Existing auth keyboard-open submit timing",
+    "Remaining messaging, card draws and StoreKit stages"
+  ]
+}

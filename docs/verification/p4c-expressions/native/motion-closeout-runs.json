@@ -1,0 +1,86 @@
+{
+  "checkedAt": "2026-11-13T04:00:28.673067+00:00",
+  "runs": [
+    {
+      "device": "se",
+      "step": "off",
+      "evidence": "closeout-se-off",
+      "summary": "closeout-se-off-summary.json",
+      "result": "Passed",
+      "totalTestCount": 1,
+      "product": "Actual iOS Settings UI",
+      "note": "settings and app run in distinct XCTest processes"
+    },
+    {
+      "device": "se",
+      "step": "normal",
+      "evidence": "closeout-se-normal",
+      "summary": "closeout-se-normal-summary.json",
+      "result": "Passed",
+      "totalTestCount": 1,
+      "product": "Release WKWebView",
+      "note": "settings and app run in distinct XCTest processes"
+    },
+    {
+      "device": "se",
+      "step": "on",
+      "evidence": "closeout-se-on",
+      "summary": "closeout-se-on-summary.json",
+      "result": "Passed",
+      "totalTestCount": 1,
+      "product": "Actual iOS Settings UI",
+      "note": "settings and app run in distinct XCTest processes"
+    },
+    {
+      "device": "se",
+      "step": "reduced",
+      "evidence": "resume-se-reduced",
+      "summary": "resume-se-reduced-summary.json",
+      "result": "Passed",
+      "totalTestCount": 1,
+      "product": "Release WKWebView",
+      "note": "settings and app run in distinct XCTest processes"
+    },
+    {
+      "device": "max",
+      "step": "off",
+      "evidence": "resume-max-off",
+      "summary": "resume-max-off-summary.json",
+      "result": "Passed",
+      "totalTestCount": 1,
+      "product": "Actual iOS Settings UI",
+      "note": "settings and app run in distinct XCTest processes"
+    },
+    {
+      "device": "max",
+      "step": "normal",
+      "evidence": "resume-max-normal",
+      "summary": "resume-max-normal-summary.json",
+      "result": "Passed",
+      "totalTestCount": 1,
+      "product": "Release WKWebView",
+      "note": "settings and app run in distinct XCTest processes"
+    },
+    {
+      "device": "max",
+      "step": "on",
+      "evidence": "resume-max-on",
+      "summary": "resume-max-on-summary.json",
+      "result": "Passed",
+      "totalTestCount": 1,
+      "product": "Actual iOS Settings UI",
+      "note": "settings and app run in distinct XCTest processes"
+    },
+    {
+      "device": "max",
+      "step": "reduced",
+      "evidence": "resume-max-reduced",
+      "summary": "resume-max-reduced-summary.json",
+      "result": "Passed",
+      "totalTestCount": 1,
+      "product": "Release WKWebView",
+      "note": "settings and app run in distinct XCTest processes"
+    }
+  ],
+  "note": "These 8 cases are four Settings and four product cases. They are not 8 separate business flows; earlier failures remain recorded."
+}

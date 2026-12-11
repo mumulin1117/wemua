@@ -1,0 +1,391 @@
+/* L49/L50 original slices. Dynamic MapKit labels and fallback gradient are documented separately. */
+.location-selector {
+  position: absolute;
+  inset: 0;
+  z-index: 45;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  overflow: hidden;
+  background: #101017;
+  padding: max(calc(var(--safe-top) + 15px), 15px) var(--safe-right) 0
+    var(--safe-left);
+}
+.location-map-area {
+  padding-bottom: 20px;
+  position: relative;
+  flex: 1 1 0;
+  min-height: 64px;
+  overflow: hidden;
+  border-radius: 22px 22px 0 0;
+  background: #e7e7e7;
+}
+.location-map {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #e7e7e7;
+  isolation: isolate;
+}
+.location-map.interactive {
+  touch-action: none;
+  cursor: grab;
+}
+.location-map-surface:focus-visible {
+  outline: 3px solid #af9cff;
+  outline-offset: -4px;
+}
+.location-map-image {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  transform-origin: 0 0;
+  pointer-events: none;
+}
+.location-map-pin {
+  position: absolute;
+  width: 38.5px;
+  height: 41.75px;
+  object-fit: contain;
+  transform: translate(-50%, -100%);
+  pointer-events: none;
+  z-index: 2;
+}
+.location-map-pin.preview {
+  height: 47.75px;
+}
+.location-map-halo {
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+  transform: translate(-50%, 2px);
+  pointer-events: none;
+  z-index: 1;
+}
+.location-map-halo.current {
+  transform: translate(-50%, -50%);
+}
+.location-map-status {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 16px;
+  text-align: center;
+  color: #30303b;
+  background: #e7e7e7e6;
+  font-size: 12px;
+  overflow: auto;
+}
+.location-map-status .touch-button {
+  min-height: 44px;
+  color: #5740be;
+}
+.location-controls {
+  position: absolute;
+  inset: 0 0 auto;
+  display: flex;
+  justify-content: space-between;
+  padding: 0 11px;
+  pointer-events: none;
+}
+.location-icon {
+  width: 44px;
+  height: 50px;
+  min-height: 44px;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  background: transparent;
+  border: 0;
+  pointer-events: auto;
+}
+.location-icon img {
+  object-fit: contain;
+  filter: brightness(0) invert(1);
+}
+.location-close img {
+  width: 9.5px;
+  height: 9.5px;
+}
+.location-search img {
+  width: 18px;
+  height: 18px;
+}
+.location-recenter {
+  position: absolute;
+  right: 11px;
+  /* The footer overlaps the map area by 20px; keep its 11px clear gap. */
+  bottom: 31px;
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  background: transparent;
+  border: 0;
+  border-radius: 50%;
+}
+.location-recenter img {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+}
+.location-footer {
+  position: relative;
+  border-radius: 32px 32px 0 0;
+  margin-top: -20px;
+  flex: 0 0 auto;
+  background: #1b1b1b;
+  padding: 5px 24px max(12px, var(--safe-bottom));
+  min-height: 0;
+}
+.location-handle {
+  height: 6px;
+  width: 43px;
+  border-radius: 6px;
+  background: #454545;
+  margin: 0 auto 17px;
+}
+.location-info {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin: 0 -5px 17px;
+  min-height: 38px;
+}
+.location-badge {
+  width: 35px;
+  height: 35px;
+  object-fit: contain;
+  flex: 0 0 35px;
+}
+.location-check {
+  width: 17px;
+  height: 15px;
+  object-fit: contain;
+  flex: 0 0 17px;
+}
+.location-copy {
+  min-width: 0;
+  flex: 1;
+  max-height: 100px;
+  overflow: auto;
+  overflow-wrap: anywhere;
+}
+.location-copy strong {
+  display: block;
+  font:
+    600 10.5px/16px Poppins,
+    sans-serif;
+  color: #fff;
+}
+.location-copy p {
+  font:
+    400 10px/15px Poppins,
+    sans-serif;
+  color: #737373;
+  margin: 5px 0 0;
+  white-space: pre-wrap;
+}
+.location-send {
+  width: 100%;
+  min-height: 54px;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 24px;
+  border-radius: 14px;
+  overflow-wrap: anywhere;
+}
+.location-discard {
+  width: 100%;
+  min-height: 44px;
+  font-size: 12px;
+}
+.location-feedback {
+  flex: 0 1 auto;
+  min-height: 0;
+  max-height: 28%;
+  overflow: auto;
+  padding: 0 24px max(4px, var(--safe-bottom));
+  background: #101017;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+.location-feedback .error {
+  margin: 4px 0;
+}
+.location-feedback .touch-button {
+  min-height: 44px;
+}
+.location-selector.searching .location-map-area {
+  padding-bottom: 20px;
+  display: none;
+}
+.location-search-panel {
+  position: relative;
+  flex: 1 1 0;
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-height: 0;
+  background: #101017;
+  padding: 12px 20px max(12px, var(--safe-bottom));
+}
+.location-search-form {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  flex: 0 0 auto;
+  min-width: 0;
+}
+.location-search-form input {
+  width: 0;
+  min-width: 0;
+  flex: 1;
+  height: 44px;
+  border-radius: 12px;
+  border: 1px solid #737373;
+  background: #22222d;
+  color: #fff;
+  padding: 8px 10px;
+  font-size: 14px;
+  outline: 0;
+}
+.location-search-form input:focus {
+  border-color: #af9cff;
+  box-shadow: 0 0 0 2px #af9cff55;
+}
+.location-search-form input::-webkit-search-cancel-button {
+  display: none;
+}
+.location-search-form .touch-button {
+  padding: 6px;
+  min-height: 44px;
+  min-width: 44px;
+  font-size: 12px;
+  max-width: 85px;
+  overflow-wrap: anywhere;
+}
+.location-search-form img {
+  width: 16px;
+  height: 16px;
+  object-fit: contain;
+}
+.location-search-results {
+  flex: 1 1 0;
+  min-height: 0;
+  overflow: auto;
+  overflow-wrap: anywhere;
+  font-size: 13px;
+  color: #a5a6b9;
+}
+.location-result {
+  display: block;
+  width: 100%;
+  text-align: start;
+  border-bottom: 1px solid #30303b;
+  padding: 12px 0;
+}
+.location-result strong,
+.location-result span {
+  display: block;
+  overflow-wrap: anywhere;
+}
+.location-result strong {
+  font-size: 14px;
+}
+.location-result span {
+  font-size: 12px;
+  color: #a5a6b9;
+  margin-top: 5px;
+}
+
+.chat-message.location.own {
+  gap: 10px;
+}
+.chat-message.location .chat-content {
+  max-width: calc(100% - 56px);
+}
+.chat-message.location .chat-content > strong {
+  margin-bottom: 6px;
+}
+.chat-location-card {
+  display: block;
+  padding: 0;
+  border: 0;
+  width: 266px;
+  max-width: 100%;
+  overflow: hidden;
+  border-radius: 16px;
+  background: #8f6cff;
+  text-align: start;
+}
+.chat-location-card:disabled {
+  opacity: 1;
+}
+.chat-location-card .location-map {
+  height: 150px;
+}
+.chat-location-card .location-map-status {
+  font-size: 10px;
+}
+.chat-location-copy {
+  display: block;
+  min-height: 59px;
+  padding: 9px 12px 13px;
+  overflow-wrap: anywhere;
+  color: white;
+}
+.chat-location-copy strong {
+  font-size: 10px;
+  font-weight: 600;
+  line-height: 14px;
+  color: white;
+  margin: 0 0 9px;
+}
+.chat-location-copy > span {
+  display: block;
+  font-size: 10.5px;
+  line-height: 14px;
+  white-space: pre-wrap;
+}
+.thai .location-copy strong,
+.thai .location-copy p {
+  font-family: "Noto Sans Thai", sans-serif;
+}
+:root[data-keyboard="true"] .location-selector .location-footer {
+  padding-bottom: 8px;
+}
+:root[data-keyboard="true"] .location-handle {
+  margin-bottom: 8px;
+}
+:root[data-keyboard="true"] .location-info {
+  margin-bottom: 8px;
+  max-height: 65px;
+}
+:root[data-keyboard="true"] .location-copy {
+  max-height: 65px;
+}
+:root[data-keyboard="true"] .location-selector .location-feedback {
+  padding-bottom: 4px;
+}
+
+.location-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+.location-map-surface{position:absolute;inset:0;overflow:hidden;}

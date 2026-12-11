@@ -1,0 +1,1955 @@
+{
+  "config": {
+    "argv": [
+      "/usr/local/bin/node",
+      "/Users/linqian/Documents/wemua/h5/node_modules/.bin/playwright",
+      "test",
+      "tests/moment-keyboard.spec.ts",
+      "--output=../docs/verification/h2-moment-keyboard/editing/web"
+    ],
+    "configFile": "/Users/linqian/Documents/wemua/h5/playwright.config.ts",
+    "rootDir": "/Users/linqian/Documents/wemua/h5/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/Users/linqian/Documents/wemua/docs/verification/h2-moment-keyboard/editing/web",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "/Users/linqian/Documents/wemua/h5/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/Users/linqian/Documents/wemua/docs/verification/h2-moment-keyboard/editing/web",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "",
+        "testDir": "/Users/linqian/Documents/wemua/h5/tests",
+        "snapshotDir": "/Users/linqian/Documents/wemua/h5/tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "browserName": "webkit",
+          "baseURL": "http://127.0.0.1:4173",
+          "trace": "retain-on-failure"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "test-results/results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.0",
+    "workers": 2,
+    "webServer": {
+      "command": "npm run preview",
+      "url": "http://127.0.0.1:4173",
+      "reuseExistingServer": false
+    }
+  },
+  "suites": [
+    {
+      "title": "moment-keyboard.spec.ts",
+      "file": "moment-keyboard.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "320 en text: safe detail chrome, keyboard, scroll and editing",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 6433,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('moment.reply')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('moment.reply') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('moment.reply')\u001b[22m\n\u001b[2m    14 × locator resolved to <input id=\"reply-input\" data-testid=\"moment.reply\" placeholder=\"Write something kind…\"/>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('moment.reply')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('moment.reply') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('moment.reply')\u001b[22m\n\u001b[2m    14 × locator resolved to <input id=\"reply-input\" data-testid=\"moment.reply\" placeholder=\"Write something kind…\"/>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n\n    at /Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts:130:29",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts",
+                      "column": 29,
+                      "line": 130
+                    },
+                    "snippet": " \u001b[90m 128 |\u001b[39m         \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mmove(x\u001b[33m,\u001b[39m y \u001b[33m-\u001b[39m \u001b[35m18\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 129 |\u001b[39m         \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mup()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 130 |\u001b[39m         \u001b[36mawait\u001b[39m expect(input)\u001b[33m.\u001b[39mtoBeFocused()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 131 |\u001b[39m         \u001b[36mfor\u001b[39m (\u001b[36mconst\u001b[39m event \u001b[36mof\u001b[39m [\u001b[32m\"pointercancel\"\u001b[39m\u001b[33m,\u001b[39m \u001b[32m\"lostpointercapture\"\u001b[39m]) {\n \u001b[90m 132 |\u001b[39m           \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mmove(x\u001b[33m,\u001b[39m y)\u001b[33m;\u001b[39m\n \u001b[90m 133 |\u001b[39m           \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mdown()\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts",
+                        "column": 29,
+                        "line": 130
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('moment.reply')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('moment.reply') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('moment.reply')\u001b[22m\n\u001b[2m    14 × locator resolved to <input id=\"reply-input\" data-testid=\"moment.reply\" placeholder=\"Write something kind…\"/>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n\n\n  128 |         await page.mouse.move(x, y - 18);\n  129 |         await page.mouse.up();\n> 130 |         await expect(input).toBeFocused();\n      |                             ^\n  131 |         for (const event of [\"pointercancel\", \"lostpointercapture\"]) {\n  132 |           await page.mouse.move(x, y);\n  133 |           await page.mouse.down();\n    at /Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts:130:29"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-11T14:49:39.312Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/docs/verification/h2-moment-keyboard/editing/web/moment-keyboard-320-en-tex-f22a5-keyboard-scroll-and-editing/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/docs/verification/h2-moment-keyboard/editing/web/moment-keyboard-320-en-tex-f22a5-keyboard-scroll-and-editing/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts",
+                    "column": 29,
+                    "line": 130
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "a0ab2a895e3b282d42b4-bd7c29d0f6a55dd7abef",
+          "file": "moment-keyboard.spec.ts",
+          "line": 68,
+          "column": 7
+        },
+        {
+          "title": "320 en photo: safe detail chrome, keyboard, scroll and editing",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 6237,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('moment.reply')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('moment.reply') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('moment.reply')\u001b[22m\n\u001b[2m    14 × locator resolved to <input id=\"reply-input\" data-testid=\"moment.reply\" placeholder=\"Write something kind…\"/>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('moment.reply')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('moment.reply') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('moment.reply')\u001b[22m\n\u001b[2m    14 × locator resolved to <input id=\"reply-input\" data-testid=\"moment.reply\" placeholder=\"Write something kind…\"/>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n\n    at /Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts:130:29",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts",
+                      "column": 29,
+                      "line": 130
+                    },
+                    "snippet": " \u001b[90m 128 |\u001b[39m         \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mmove(x\u001b[33m,\u001b[39m y \u001b[33m-\u001b[39m \u001b[35m18\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 129 |\u001b[39m         \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mup()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 130 |\u001b[39m         \u001b[36mawait\u001b[39m expect(input)\u001b[33m.\u001b[39mtoBeFocused()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 131 |\u001b[39m         \u001b[36mfor\u001b[39m (\u001b[36mconst\u001b[39m event \u001b[36mof\u001b[39m [\u001b[32m\"pointercancel\"\u001b[39m\u001b[33m,\u001b[39m \u001b[32m\"lostpointercapture\"\u001b[39m]) {\n \u001b[90m 132 |\u001b[39m           \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mmove(x\u001b[33m,\u001b[39m y)\u001b[33m;\u001b[39m\n \u001b[90m 133 |\u001b[39m           \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mdown()\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts",
+                        "column": 29,
+                        "line": 130
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('moment.reply')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('moment.reply') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('moment.reply')\u001b[22m\n\u001b[2m    14 × locator resolved to <input id=\"reply-input\" data-testid=\"moment.reply\" placeholder=\"Write something kind…\"/>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n\n\n  128 |         await page.mouse.move(x, y - 18);\n  129 |         await page.mouse.up();\n> 130 |         await expect(input).toBeFocused();\n      |                             ^\n  131 |         for (const event of [\"pointercancel\", \"lostpointercapture\"]) {\n  132 |           await page.mouse.move(x, y);\n  133 |           await page.mouse.down();\n    at /Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts:130:29"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-11T14:49:47.167Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/docs/verification/h2-moment-keyboard/editing/web/moment-keyboard-320-en-pho-6bd95-keyboard-scroll-and-editing/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/docs/verification/h2-moment-keyboard/editing/web/moment-keyboard-320-en-pho-6bd95-keyboard-scroll-and-editing/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts",
+                    "column": 29,
+                    "line": 130
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "a0ab2a895e3b282d42b4-005027926a4c5d8ef1bf",
+          "file": "moment-keyboard.spec.ts",
+          "line": 68,
+          "column": 7
+        },
+        {
+          "title": "320 en poll: safe detail chrome, keyboard, scroll and editing",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 5709,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('moment.reply')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('moment.reply') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('moment.reply')\u001b[22m\n\u001b[2m    14 × locator resolved to <input id=\"reply-input\" data-testid=\"moment.reply\" placeholder=\"Write something kind…\"/>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('moment.reply')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('moment.reply') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('moment.reply')\u001b[22m\n\u001b[2m    14 × locator resolved to <input id=\"reply-input\" data-testid=\"moment.reply\" placeholder=\"Write something kind…\"/>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n\n    at /Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts:130:29",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts",
+                      "column": 29,
+                      "line": 130
+                    },
+                    "snippet": " \u001b[90m 128 |\u001b[39m         \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mmove(x\u001b[33m,\u001b[39m y \u001b[33m-\u001b[39m \u001b[35m18\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 129 |\u001b[39m         \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mup()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 130 |\u001b[39m         \u001b[36mawait\u001b[39m expect(input)\u001b[33m.\u001b[39mtoBeFocused()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 131 |\u001b[39m         \u001b[36mfor\u001b[39m (\u001b[36mconst\u001b[39m event \u001b[36mof\u001b[39m [\u001b[32m\"pointercancel\"\u001b[39m\u001b[33m,\u001b[39m \u001b[32m\"lostpointercapture\"\u001b[39m]) {\n \u001b[90m 132 |\u001b[39m           \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mmove(x\u001b[33m,\u001b[39m y)\u001b[33m;\u001b[39m\n \u001b[90m 133 |\u001b[39m           \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mdown()\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts",
+                        "column": 29,
+                        "line": 130
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('moment.reply')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('moment.reply') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('moment.reply')\u001b[22m\n\u001b[2m    14 × locator resolved to <input id=\"reply-input\" data-testid=\"moment.reply\" placeholder=\"Write something kind…\"/>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n\n\n  128 |         await page.mouse.move(x, y - 18);\n  129 |         await page.mouse.up();\n> 130 |         await expect(input).toBeFocused();\n      |                             ^\n  131 |         for (const event of [\"pointercancel\", \"lostpointercapture\"]) {\n  132 |           await page.mouse.move(x, y);\n  133 |           await page.mouse.down();\n    at /Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts:130:29"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-11T14:49:54.521Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/docs/verification/h2-moment-keyboard/editing/web/moment-keyboard-320-en-pol-7d5c6-keyboard-scroll-and-editing/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/docs/verification/h2-moment-keyboard/editing/web/moment-keyboard-320-en-pol-7d5c6-keyboard-scroll-and-editing/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts",
+                    "column": 29,
+                    "line": 130
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "a0ab2a895e3b282d42b4-019a9c24a026d49697e7",
+          "file": "moment-keyboard.spec.ts",
+          "line": 68,
+          "column": 7
+        },
+        {
+          "title": "320 th text: safe detail chrome, keyboard, scroll and editing",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 5795,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('moment.reply')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('moment.reply') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('moment.reply')\u001b[22m\n\u001b[2m    14 × locator resolved to <input id=\"reply-input\" data-testid=\"moment.reply\" placeholder=\"เขียนข้อความดี ๆ สักหน่อย…\"/>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('moment.reply')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('moment.reply') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('moment.reply')\u001b[22m\n\u001b[2m    14 × locator resolved to <input id=\"reply-input\" data-testid=\"moment.reply\" placeholder=\"เขียนข้อความดี ๆ สักหน่อย…\"/>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n\n    at /Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts:130:29",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts",
+                      "column": 29,
+                      "line": 130
+                    },
+                    "snippet": " \u001b[90m 128 |\u001b[39m         \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mmove(x\u001b[33m,\u001b[39m y \u001b[33m-\u001b[39m \u001b[35m18\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 129 |\u001b[39m         \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mup()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 130 |\u001b[39m         \u001b[36mawait\u001b[39m expect(input)\u001b[33m.\u001b[39mtoBeFocused()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 131 |\u001b[39m         \u001b[36mfor\u001b[39m (\u001b[36mconst\u001b[39m event \u001b[36mof\u001b[39m [\u001b[32m\"pointercancel\"\u001b[39m\u001b[33m,\u001b[39m \u001b[32m\"lostpointercapture\"\u001b[39m]) {\n \u001b[90m 132 |\u001b[39m           \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mmove(x\u001b[33m,\u001b[39m y)\u001b[33m;\u001b[39m\n \u001b[90m 133 |\u001b[39m           \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mdown()\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts",
+                        "column": 29,
+                        "line": 130
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('moment.reply')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('moment.reply') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('moment.reply')\u001b[22m\n\u001b[2m    14 × locator resolved to <input id=\"reply-input\" data-testid=\"moment.reply\" placeholder=\"เขียนข้อความดี ๆ สักหน่อย…\"/>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n\n\n  128 |         await page.mouse.move(x, y - 18);\n  129 |         await page.mouse.up();\n> 130 |         await expect(input).toBeFocused();\n      |                             ^\n  131 |         for (const event of [\"pointercancel\", \"lostpointercapture\"]) {\n  132 |           await page.mouse.move(x, y);\n  133 |           await page.mouse.down();\n    at /Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts:130:29"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-11T14:50:00.800Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/docs/verification/h2-moment-keyboard/editing/web/moment-keyboard-320-th-tex-0d3ab-keyboard-scroll-and-editing/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/docs/verification/h2-moment-keyboard/editing/web/moment-keyboard-320-th-tex-0d3ab-keyboard-scroll-and-editing/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts",
+                    "column": 29,
+                    "line": 130
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "a0ab2a895e3b282d42b4-5857179350bd8f2229db",
+          "file": "moment-keyboard.spec.ts",
+          "line": 68,
+          "column": 7
+        },
+        {
+          "title": "320 th photo: safe detail chrome, keyboard, scroll and editing",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 5565,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('moment.reply')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('moment.reply') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('moment.reply')\u001b[22m\n\u001b[2m    14 × locator resolved to <input id=\"reply-input\" data-testid=\"moment.reply\" placeholder=\"เขียนข้อความดี ๆ สักหน่อย…\"/>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('moment.reply')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('moment.reply') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('moment.reply')\u001b[22m\n\u001b[2m    14 × locator resolved to <input id=\"reply-input\" data-testid=\"moment.reply\" placeholder=\"เขียนข้อความดี ๆ สักหน่อย…\"/>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n\n    at /Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts:130:29",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts",
+                      "column": 29,
+                      "line": 130
+                    },
+                    "snippet": " \u001b[90m 128 |\u001b[39m         \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mmove(x\u001b[33m,\u001b[39m y \u001b[33m-\u001b[39m \u001b[35m18\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 129 |\u001b[39m         \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mup()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 130 |\u001b[39m         \u001b[36mawait\u001b[39m expect(input)\u001b[33m.\u001b[39mtoBeFocused()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 131 |\u001b[39m         \u001b[36mfor\u001b[39m (\u001b[36mconst\u001b[39m event \u001b[36mof\u001b[39m [\u001b[32m\"pointercancel\"\u001b[39m\u001b[33m,\u001b[39m \u001b[32m\"lostpointercapture\"\u001b[39m]) {\n \u001b[90m 132 |\u001b[39m           \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mmove(x\u001b[33m,\u001b[39m y)\u001b[33m;\u001b[39m\n \u001b[90m 133 |\u001b[39m           \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mdown()\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts",
+                        "column": 29,
+                        "line": 130
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('moment.reply')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('moment.reply') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('moment.reply')\u001b[22m\n\u001b[2m    14 × locator resolved to <input id=\"reply-input\" data-testid=\"moment.reply\" placeholder=\"เขียนข้อความดี ๆ สักหน่อย…\"/>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n\n\n  128 |         await page.mouse.move(x, y - 18);\n  129 |         await page.mouse.up();\n> 130 |         await expect(input).toBeFocused();\n      |                             ^\n  131 |         for (const event of [\"pointercancel\", \"lostpointercapture\"]) {\n  132 |           await page.mouse.move(x, y);\n  133 |           await page.mouse.down();\n    at /Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts:130:29"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-11T14:50:07.388Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/docs/verification/h2-moment-keyboard/editing/web/moment-keyboard-320-th-pho-fa9a6-keyboard-scroll-and-editing/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/docs/verification/h2-moment-keyboard/editing/web/moment-keyboard-320-th-pho-fa9a6-keyboard-scroll-and-editing/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts",
+                    "column": 29,
+                    "line": 130
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "a0ab2a895e3b282d42b4-3c698094d0309e7a7931",
+          "file": "moment-keyboard.spec.ts",
+          "line": 68,
+          "column": 7
+        },
+        {
+          "title": "320 th poll: safe detail chrome, keyboard, scroll and editing",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 5536,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('moment.reply')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('moment.reply') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('moment.reply')\u001b[22m\n\u001b[2m    14 × locator resolved to <input id=\"reply-input\" data-testid=\"moment.reply\" placeholder=\"เขียนข้อความดี ๆ สักหน่อย…\"/>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('moment.reply')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('moment.reply') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('moment.reply')\u001b[22m\n\u001b[2m    14 × locator resolved to <input id=\"reply-input\" data-testid=\"moment.reply\" placeholder=\"เขียนข้อความดี ๆ สักหน่อย…\"/>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n\n    at /Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts:130:29",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts",
+                      "column": 29,
+                      "line": 130
+                    },
+                    "snippet": " \u001b[90m 128 |\u001b[39m         \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mmove(x\u001b[33m,\u001b[39m y \u001b[33m-\u001b[39m \u001b[35m18\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 129 |\u001b[39m         \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mup()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 130 |\u001b[39m         \u001b[36mawait\u001b[39m expect(input)\u001b[33m.\u001b[39mtoBeFocused()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 131 |\u001b[39m         \u001b[36mfor\u001b[39m (\u001b[36mconst\u001b[39m event \u001b[36mof\u001b[39m [\u001b[32m\"pointercancel\"\u001b[39m\u001b[33m,\u001b[39m \u001b[32m\"lostpointercapture\"\u001b[39m]) {\n \u001b[90m 132 |\u001b[39m           \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mmove(x\u001b[33m,\u001b[39m y)\u001b[33m;\u001b[39m\n \u001b[90m 133 |\u001b[39m           \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mdown()\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts",
+                        "column": 29,
+                        "line": 130
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('moment.reply')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('moment.reply') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('moment.reply')\u001b[22m\n\u001b[2m    14 × locator resolved to <input id=\"reply-input\" data-testid=\"moment.reply\" placeholder=\"เขียนข้อความดี ๆ สักหน่อย…\"/>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n\n\n  128 |         await page.mouse.move(x, y - 18);\n  129 |         await page.mouse.up();\n> 130 |         await expect(input).toBeFocused();\n      |                             ^\n  131 |         for (const event of [\"pointercancel\", \"lostpointercapture\"]) {\n  132 |           await page.mouse.move(x, y);\n  133 |           await page.mouse.down();\n    at /Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts:130:29"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-11T14:50:13.313Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/docs/verification/h2-moment-keyboard/editing/web/moment-keyboard-320-th-pol-a2fab-keyboard-scroll-and-editing/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/docs/verification/h2-moment-keyboard/editing/web/moment-keyboard-320-th-pol-a2fab-keyboard-scroll-and-editing/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts",
+                    "column": 29,
+                    "line": 130
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "a0ab2a895e3b282d42b4-b57c091fbbf3b2c7b215",
+          "file": "moment-keyboard.spec.ts",
+          "line": 68,
+          "column": 7
+        },
+        {
+          "title": "375 en text: safe detail chrome, keyboard, scroll and editing",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 6,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 5499,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('moment.reply')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('moment.reply') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('moment.reply')\u001b[22m\n\u001b[2m    14 × locator resolved to <input id=\"reply-input\" data-testid=\"moment.reply\" placeholder=\"Write something kind…\"/>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('moment.reply')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('moment.reply') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('moment.reply')\u001b[22m\n\u001b[2m    14 × locator resolved to <input id=\"reply-input\" data-testid=\"moment.reply\" placeholder=\"Write something kind…\"/>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n\n    at /Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts:130:29",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts",
+                      "column": 29,
+                      "line": 130
+                    },
+                    "snippet": " \u001b[90m 128 |\u001b[39m         \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mmove(x\u001b[33m,\u001b[39m y \u001b[33m-\u001b[39m \u001b[35m18\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 129 |\u001b[39m         \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mup()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 130 |\u001b[39m         \u001b[36mawait\u001b[39m expect(input)\u001b[33m.\u001b[39mtoBeFocused()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 131 |\u001b[39m         \u001b[36mfor\u001b[39m (\u001b[36mconst\u001b[39m event \u001b[36mof\u001b[39m [\u001b[32m\"pointercancel\"\u001b[39m\u001b[33m,\u001b[39m \u001b[32m\"lostpointercapture\"\u001b[39m]) {\n \u001b[90m 132 |\u001b[39m           \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mmove(x\u001b[33m,\u001b[39m y)\u001b[33m;\u001b[39m\n \u001b[90m 133 |\u001b[39m           \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mdown()\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts",
+                        "column": 29,
+                        "line": 130
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('moment.reply')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('moment.reply') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('moment.reply')\u001b[22m\n\u001b[2m    14 × locator resolved to <input id=\"reply-input\" data-testid=\"moment.reply\" placeholder=\"Write something kind…\"/>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n\n\n  128 |         await page.mouse.move(x, y - 18);\n  129 |         await page.mouse.up();\n> 130 |         await expect(input).toBeFocused();\n      |                             ^\n  131 |         for (const event of [\"pointercancel\", \"lostpointercapture\"]) {\n  132 |           await page.mouse.move(x, y);\n  133 |           await page.mouse.down();\n    at /Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts:130:29"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-11T14:50:19.201Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/docs/verification/h2-moment-keyboard/editing/web/moment-keyboard-375-en-tex-c1071-keyboard-scroll-and-editing/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/docs/verification/h2-moment-keyboard/editing/web/moment-keyboard-375-en-tex-c1071-keyboard-scroll-and-editing/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts",
+                    "column": 29,
+                    "line": 130
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "a0ab2a895e3b282d42b4-ef7693c1e0ba0410c380",
+          "file": "moment-keyboard.spec.ts",
+          "line": 68,
+          "column": 7
+        },
+        {
+          "title": "375 en photo: safe detail chrome, keyboard, scroll and editing",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 7,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 5516,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('moment.reply')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('moment.reply') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('moment.reply')\u001b[22m\n\u001b[2m    14 × locator resolved to <input id=\"reply-input\" data-testid=\"moment.reply\" placeholder=\"Write something kind…\"/>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('moment.reply')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('moment.reply') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('moment.reply')\u001b[22m\n\u001b[2m    14 × locator resolved to <input id=\"reply-input\" data-testid=\"moment.reply\" placeholder=\"Write something kind…\"/>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n\n    at /Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts:130:29",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts",
+                      "column": 29,
+                      "line": 130
+                    },
+                    "snippet": " \u001b[90m 128 |\u001b[39m         \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mmove(x\u001b[33m,\u001b[39m y \u001b[33m-\u001b[39m \u001b[35m18\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 129 |\u001b[39m         \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mup()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 130 |\u001b[39m         \u001b[36mawait\u001b[39m expect(input)\u001b[33m.\u001b[39mtoBeFocused()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 131 |\u001b[39m         \u001b[36mfor\u001b[39m (\u001b[36mconst\u001b[39m event \u001b[36mof\u001b[39m [\u001b[32m\"pointercancel\"\u001b[39m\u001b[33m,\u001b[39m \u001b[32m\"lostpointercapture\"\u001b[39m]) {\n \u001b[90m 132 |\u001b[39m           \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mmove(x\u001b[33m,\u001b[39m y)\u001b[33m;\u001b[39m\n \u001b[90m 133 |\u001b[39m           \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mdown()\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts",
+                        "column": 29,
+                        "line": 130
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('moment.reply')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('moment.reply') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('moment.reply')\u001b[22m\n\u001b[2m    14 × locator resolved to <input id=\"reply-input\" data-testid=\"moment.reply\" placeholder=\"Write something kind…\"/>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n\n\n  128 |         await page.mouse.move(x, y - 18);\n  129 |         await page.mouse.up();\n> 130 |         await expect(input).toBeFocused();\n      |                             ^\n  131 |         for (const event of [\"pointercancel\", \"lostpointercapture\"]) {\n  132 |           await page.mouse.move(x, y);\n  133 |           await page.mouse.down();\n    at /Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts:130:29"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-11T14:50:25.097Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/docs/verification/h2-moment-keyboard/editing/web/moment-keyboard-375-en-pho-c0da8-keyboard-scroll-and-editing/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/docs/verification/h2-moment-keyboard/editing/web/moment-keyboard-375-en-pho-c0da8-keyboard-scroll-and-editing/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts",
+                    "column": 29,
+                    "line": 130
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "a0ab2a895e3b282d42b4-1a2cba14878b9cc820c6",
+          "file": "moment-keyboard.spec.ts",
+          "line": 68,
+          "column": 7
+        },
+        {
+          "title": "375 en poll: safe detail chrome, keyboard, scroll and editing",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 8,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 5514,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('moment.reply')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('moment.reply') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('moment.reply')\u001b[22m\n\u001b[2m    14 × locator resolved to <input id=\"reply-input\" data-testid=\"moment.reply\" placeholder=\"Write something kind…\"/>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('moment.reply')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('moment.reply') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('moment.reply')\u001b[22m\n\u001b[2m    14 × locator resolved to <input id=\"reply-input\" data-testid=\"moment.reply\" placeholder=\"Write something kind…\"/>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n\n    at /Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts:130:29",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts",
+                      "column": 29,
+                      "line": 130
+                    },
+                    "snippet": " \u001b[90m 128 |\u001b[39m         \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mmove(x\u001b[33m,\u001b[39m y \u001b[33m-\u001b[39m \u001b[35m18\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 129 |\u001b[39m         \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mup()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 130 |\u001b[39m         \u001b[36mawait\u001b[39m expect(input)\u001b[33m.\u001b[39mtoBeFocused()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 131 |\u001b[39m         \u001b[36mfor\u001b[39m (\u001b[36mconst\u001b[39m event \u001b[36mof\u001b[39m [\u001b[32m\"pointercancel\"\u001b[39m\u001b[33m,\u001b[39m \u001b[32m\"lostpointercapture\"\u001b[39m]) {\n \u001b[90m 132 |\u001b[39m           \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mmove(x\u001b[33m,\u001b[39m y)\u001b[33m;\u001b[39m\n \u001b[90m 133 |\u001b[39m           \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mdown()\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts",
+                        "column": 29,
+                        "line": 130
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('moment.reply')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('moment.reply') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('moment.reply')\u001b[22m\n\u001b[2m    14 × locator resolved to <input id=\"reply-input\" data-testid=\"moment.reply\" placeholder=\"Write something kind…\"/>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n\n\n  128 |         await page.mouse.move(x, y - 18);\n  129 |         await page.mouse.up();\n> 130 |         await expect(input).toBeFocused();\n      |                             ^\n  131 |         for (const event of [\"pointercancel\", \"lostpointercapture\"]) {\n  132 |           await page.mouse.move(x, y);\n  133 |           await page.mouse.down();\n    at /Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts:130:29"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-11T14:50:30.993Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/docs/verification/h2-moment-keyboard/editing/web/moment-keyboard-375-en-pol-48933-keyboard-scroll-and-editing/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/docs/verification/h2-moment-keyboard/editing/web/moment-keyboard-375-en-pol-48933-keyboard-scroll-and-editing/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts",
+                    "column": 29,
+                    "line": 130
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "a0ab2a895e3b282d42b4-9e1f85cd891b4fd422f0",
+          "file": "moment-keyboard.spec.ts",
+          "line": 68,
+          "column": 7
+        },
+        {
+          "title": "375 th text: safe detail chrome, keyboard, scroll and editing",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 9,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 5537,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('moment.reply')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('moment.reply') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('moment.reply')\u001b[22m\n\u001b[2m    14 × locator resolved to <input id=\"reply-input\" data-testid=\"moment.reply\" placeholder=\"เขียนข้อความดี ๆ สักหน่อย…\"/>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('moment.reply')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('moment.reply') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('moment.reply')\u001b[22m\n\u001b[2m    14 × locator resolved to <input id=\"reply-input\" data-testid=\"moment.reply\" placeholder=\"เขียนข้อความดี ๆ สักหน่อย…\"/>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n\n    at /Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts:130:29",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts",
+                      "column": 29,
+                      "line": 130
+                    },
+                    "snippet": " \u001b[90m 128 |\u001b[39m         \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mmove(x\u001b[33m,\u001b[39m y \u001b[33m-\u001b[39m \u001b[35m18\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 129 |\u001b[39m         \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mup()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 130 |\u001b[39m         \u001b[36mawait\u001b[39m expect(input)\u001b[33m.\u001b[39mtoBeFocused()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 131 |\u001b[39m         \u001b[36mfor\u001b[39m (\u001b[36mconst\u001b[39m event \u001b[36mof\u001b[39m [\u001b[32m\"pointercancel\"\u001b[39m\u001b[33m,\u001b[39m \u001b[32m\"lostpointercapture\"\u001b[39m]) {\n \u001b[90m 132 |\u001b[39m           \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mmove(x\u001b[33m,\u001b[39m y)\u001b[33m;\u001b[39m\n \u001b[90m 133 |\u001b[39m           \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mdown()\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts",
+                        "column": 29,
+                        "line": 130
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('moment.reply')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('moment.reply') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('moment.reply')\u001b[22m\n\u001b[2m    14 × locator resolved to <input id=\"reply-input\" data-testid=\"moment.reply\" placeholder=\"เขียนข้อความดี ๆ สักหน่อย…\"/>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n\n\n  128 |         await page.mouse.move(x, y - 18);\n  129 |         await page.mouse.up();\n> 130 |         await expect(input).toBeFocused();\n      |                             ^\n  131 |         for (const event of [\"pointercancel\", \"lostpointercapture\"]) {\n  132 |           await page.mouse.move(x, y);\n  133 |           await page.mouse.down();\n    at /Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts:130:29"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-11T14:50:36.916Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/docs/verification/h2-moment-keyboard/editing/web/moment-keyboard-375-th-tex-a9861-keyboard-scroll-and-editing/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/docs/verification/h2-moment-keyboard/editing/web/moment-keyboard-375-th-tex-a9861-keyboard-scroll-and-editing/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts",
+                    "column": 29,
+                    "line": 130
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "a0ab2a895e3b282d42b4-a160b3be58d8b3ce46df",
+          "file": "moment-keyboard.spec.ts",
+          "line": 68,
+          "column": 7
+        },
+        {
+          "title": "375 th photo: safe detail chrome, keyboard, scroll and editing",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 10,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 5530,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('moment.reply')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('moment.reply') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('moment.reply')\u001b[22m\n\u001b[2m    14 × locator resolved to <input id=\"reply-input\" data-testid=\"moment.reply\" placeholder=\"เขียนข้อความดี ๆ สักหน่อย…\"/>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('moment.reply')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('moment.reply') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('moment.reply')\u001b[22m\n\u001b[2m    14 × locator resolved to <input id=\"reply-input\" data-testid=\"moment.reply\" placeholder=\"เขียนข้อความดี ๆ สักหน่อย…\"/>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n\n    at /Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts:130:29",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts",
+                      "column": 29,
+                      "line": 130
+                    },
+                    "snippet": " \u001b[90m 128 |\u001b[39m         \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mmove(x\u001b[33m,\u001b[39m y \u001b[33m-\u001b[39m \u001b[35m18\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 129 |\u001b[39m         \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mup()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 130 |\u001b[39m         \u001b[36mawait\u001b[39m expect(input)\u001b[33m.\u001b[39mtoBeFocused()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 131 |\u001b[39m         \u001b[36mfor\u001b[39m (\u001b[36mconst\u001b[39m event \u001b[36mof\u001b[39m [\u001b[32m\"pointercancel\"\u001b[39m\u001b[33m,\u001b[39m \u001b[32m\"lostpointercapture\"\u001b[39m]) {\n \u001b[90m 132 |\u001b[39m           \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mmove(x\u001b[33m,\u001b[39m y)\u001b[33m;\u001b[39m\n \u001b[90m 133 |\u001b[39m           \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mdown()\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts",
+                        "column": 29,
+                        "line": 130
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('moment.reply')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('moment.reply') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('moment.reply')\u001b[22m\n\u001b[2m    14 × locator resolved to <input id=\"reply-input\" data-testid=\"moment.reply\" placeholder=\"เขียนข้อความดี ๆ สักหน่อย…\"/>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n\n\n  128 |         await page.mouse.move(x, y - 18);\n  129 |         await page.mouse.up();\n> 130 |         await expect(input).toBeFocused();\n      |                             ^\n  131 |         for (const event of [\"pointercancel\", \"lostpointercapture\"]) {\n  132 |           await page.mouse.move(x, y);\n  133 |           await page.mouse.down();\n    at /Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts:130:29"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-11T14:50:42.811Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/docs/verification/h2-moment-keyboard/editing/web/moment-keyboard-375-th-pho-35212-keyboard-scroll-and-editing/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/docs/verification/h2-moment-keyboard/editing/web/moment-keyboard-375-th-pho-35212-keyboard-scroll-and-editing/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts",
+                    "column": 29,
+                    "line": 130
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "a0ab2a895e3b282d42b4-46488229142017804846",
+          "file": "moment-keyboard.spec.ts",
+          "line": 68,
+          "column": 7
+        },
+        {
+          "title": "375 th poll: safe detail chrome, keyboard, scroll and editing",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 11,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 5535,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('moment.reply')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('moment.reply') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('moment.reply')\u001b[22m\n\u001b[2m    14 × locator resolved to <input id=\"reply-input\" data-testid=\"moment.reply\" placeholder=\"เขียนข้อความดี ๆ สักหน่อย…\"/>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('moment.reply')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('moment.reply') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('moment.reply')\u001b[22m\n\u001b[2m    14 × locator resolved to <input id=\"reply-input\" data-testid=\"moment.reply\" placeholder=\"เขียนข้อความดี ๆ สักหน่อย…\"/>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n\n    at /Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts:130:29",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts",
+                      "column": 29,
+                      "line": 130
+                    },
+                    "snippet": " \u001b[90m 128 |\u001b[39m         \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mmove(x\u001b[33m,\u001b[39m y \u001b[33m-\u001b[39m \u001b[35m18\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 129 |\u001b[39m         \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mup()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 130 |\u001b[39m         \u001b[36mawait\u001b[39m expect(input)\u001b[33m.\u001b[39mtoBeFocused()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 131 |\u001b[39m         \u001b[36mfor\u001b[39m (\u001b[36mconst\u001b[39m event \u001b[36mof\u001b[39m [\u001b[32m\"pointercancel\"\u001b[39m\u001b[33m,\u001b[39m \u001b[32m\"lostpointercapture\"\u001b[39m]) {\n \u001b[90m 132 |\u001b[39m           \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mmove(x\u001b[33m,\u001b[39m y)\u001b[33m;\u001b[39m\n \u001b[90m 133 |\u001b[39m           \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mdown()\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts",
+                        "column": 29,
+                        "line": 130
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('moment.reply')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('moment.reply') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('moment.reply')\u001b[22m\n\u001b[2m    14 × locator resolved to <input id=\"reply-input\" data-testid=\"moment.reply\" placeholder=\"เขียนข้อความดี ๆ สักหน่อย…\"/>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n\n\n  128 |         await page.mouse.move(x, y - 18);\n  129 |         await page.mouse.up();\n> 130 |         await expect(input).toBeFocused();\n      |                             ^\n  131 |         for (const event of [\"pointercancel\", \"lostpointercapture\"]) {\n  132 |           await page.mouse.move(x, y);\n  133 |           await page.mouse.down();\n    at /Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts:130:29"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-11T14:50:48.713Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/docs/verification/h2-moment-keyboard/editing/web/moment-keyboard-375-th-pol-abd1c-keyboard-scroll-and-editing/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/docs/verification/h2-moment-keyboard/editing/web/moment-keyboard-375-th-pol-abd1c-keyboard-scroll-and-editing/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts",
+                    "column": 29,
+                    "line": 130
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "a0ab2a895e3b282d42b4-0f7c117cc7d2d66ed16e",
+          "file": "moment-keyboard.spec.ts",
+          "line": 68,
+          "column": 7
+        },
+        {
+          "title": "390 en text: safe detail chrome, keyboard, scroll and editing",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 12,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 5660,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('moment.reply')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('moment.reply') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('moment.reply')\u001b[22m\n\u001b[2m    14 × locator resolved to <input id=\"reply-input\" data-testid=\"moment.reply\" placeholder=\"Write something kind…\"/>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('moment.reply')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('moment.reply') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('moment.reply')\u001b[22m\n\u001b[2m    14 × locator resolved to <input id=\"reply-input\" data-testid=\"moment.reply\" placeholder=\"Write something kind…\"/>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n\n    at /Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts:130:29",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts",
+                      "column": 29,
+                      "line": 130
+                    },
+                    "snippet": " \u001b[90m 128 |\u001b[39m         \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mmove(x\u001b[33m,\u001b[39m y \u001b[33m-\u001b[39m \u001b[35m18\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 129 |\u001b[39m         \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mup()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 130 |\u001b[39m         \u001b[36mawait\u001b[39m expect(input)\u001b[33m.\u001b[39mtoBeFocused()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 131 |\u001b[39m         \u001b[36mfor\u001b[39m (\u001b[36mconst\u001b[39m event \u001b[36mof\u001b[39m [\u001b[32m\"pointercancel\"\u001b[39m\u001b[33m,\u001b[39m \u001b[32m\"lostpointercapture\"\u001b[39m]) {\n \u001b[90m 132 |\u001b[39m           \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mmove(x\u001b[33m,\u001b[39m y)\u001b[33m;\u001b[39m\n \u001b[90m 133 |\u001b[39m           \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mdown()\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts",
+                        "column": 29,
+                        "line": 130
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('moment.reply')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('moment.reply') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('moment.reply')\u001b[22m\n\u001b[2m    14 × locator resolved to <input id=\"reply-input\" data-testid=\"moment.reply\" placeholder=\"Write something kind…\"/>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n\n\n  128 |         await page.mouse.move(x, y - 18);\n  129 |         await page.mouse.up();\n> 130 |         await expect(input).toBeFocused();\n      |                             ^\n  131 |         for (const event of [\"pointercancel\", \"lostpointercapture\"]) {\n  132 |           await page.mouse.move(x, y);\n  133 |           await page.mouse.down();\n    at /Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts:130:29"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-11T14:50:54.617Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/docs/verification/h2-moment-keyboard/editing/web/moment-keyboard-390-en-tex-cd197-keyboard-scroll-and-editing/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/docs/verification/h2-moment-keyboard/editing/web/moment-keyboard-390-en-tex-cd197-keyboard-scroll-and-editing/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts",
+                    "column": 29,
+                    "line": 130
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "a0ab2a895e3b282d42b4-46605548f9d1a75cb304",
+          "file": "moment-keyboard.spec.ts",
+          "line": 68,
+          "column": 7
+        },
+        {
+          "title": "390 en photo: safe detail chrome, keyboard, scroll and editing",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 13,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 5591,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('moment.reply')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('moment.reply') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('moment.reply')\u001b[22m\n\u001b[2m    14 × locator resolved to <input id=\"reply-input\" data-testid=\"moment.reply\" placeholder=\"Write something kind…\"/>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('moment.reply')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('moment.reply') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('moment.reply')\u001b[22m\n\u001b[2m    14 × locator resolved to <input id=\"reply-input\" data-testid=\"moment.reply\" placeholder=\"Write something kind…\"/>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n\n    at /Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts:130:29",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts",
+                      "column": 29,
+                      "line": 130
+                    },
+                    "snippet": " \u001b[90m 128 |\u001b[39m         \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mmove(x\u001b[33m,\u001b[39m y \u001b[33m-\u001b[39m \u001b[35m18\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 129 |\u001b[39m         \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mup()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 130 |\u001b[39m         \u001b[36mawait\u001b[39m expect(input)\u001b[33m.\u001b[39mtoBeFocused()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 131 |\u001b[39m         \u001b[36mfor\u001b[39m (\u001b[36mconst\u001b[39m event \u001b[36mof\u001b[39m [\u001b[32m\"pointercancel\"\u001b[39m\u001b[33m,\u001b[39m \u001b[32m\"lostpointercapture\"\u001b[39m]) {\n \u001b[90m 132 |\u001b[39m           \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mmove(x\u001b[33m,\u001b[39m y)\u001b[33m;\u001b[39m\n \u001b[90m 133 |\u001b[39m           \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mdown()\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts",
+                        "column": 29,
+                        "line": 130
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('moment.reply')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('moment.reply') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('moment.reply')\u001b[22m\n\u001b[2m    14 × locator resolved to <input id=\"reply-input\" data-testid=\"moment.reply\" placeholder=\"Write something kind…\"/>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n\n\n  128 |         await page.mouse.move(x, y - 18);\n  129 |         await page.mouse.up();\n> 130 |         await expect(input).toBeFocused();\n      |                             ^\n  131 |         for (const event of [\"pointercancel\", \"lostpointercapture\"]) {\n  132 |           await page.mouse.move(x, y);\n  133 |           await page.mouse.down();\n    at /Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts:130:29"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-11T14:51:01.078Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/docs/verification/h2-moment-keyboard/editing/web/moment-keyboard-390-en-pho-61bf1-keyboard-scroll-and-editing/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/docs/verification/h2-moment-keyboard/editing/web/moment-keyboard-390-en-pho-61bf1-keyboard-scroll-and-editing/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts",
+                    "column": 29,
+                    "line": 130
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "a0ab2a895e3b282d42b4-eab36e3a7f3a5a7efac2",
+          "file": "moment-keyboard.spec.ts",
+          "line": 68,
+          "column": 7
+        },
+        {
+          "title": "390 en poll: safe detail chrome, keyboard, scroll and editing",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 14,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 5519,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('moment.reply')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('moment.reply') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('moment.reply')\u001b[22m\n\u001b[2m    14 × locator resolved to <input id=\"reply-input\" data-testid=\"moment.reply\" placeholder=\"Write something kind…\"/>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('moment.reply')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('moment.reply') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('moment.reply')\u001b[22m\n\u001b[2m    14 × locator resolved to <input id=\"reply-input\" data-testid=\"moment.reply\" placeholder=\"Write something kind…\"/>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n\n    at /Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts:130:29",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts",
+                      "column": 29,
+                      "line": 130
+                    },
+                    "snippet": " \u001b[90m 128 |\u001b[39m         \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mmove(x\u001b[33m,\u001b[39m y \u001b[33m-\u001b[39m \u001b[35m18\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 129 |\u001b[39m         \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mup()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 130 |\u001b[39m         \u001b[36mawait\u001b[39m expect(input)\u001b[33m.\u001b[39mtoBeFocused()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 131 |\u001b[39m         \u001b[36mfor\u001b[39m (\u001b[36mconst\u001b[39m event \u001b[36mof\u001b[39m [\u001b[32m\"pointercancel\"\u001b[39m\u001b[33m,\u001b[39m \u001b[32m\"lostpointercapture\"\u001b[39m]) {\n \u001b[90m 132 |\u001b[39m           \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mmove(x\u001b[33m,\u001b[39m y)\u001b[33m;\u001b[39m\n \u001b[90m 133 |\u001b[39m           \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mdown()\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts",
+                        "column": 29,
+                        "line": 130
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('moment.reply')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('moment.reply') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('moment.reply')\u001b[22m\n\u001b[2m    14 × locator resolved to <input id=\"reply-input\" data-testid=\"moment.reply\" placeholder=\"Write something kind…\"/>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n\n\n  128 |         await page.mouse.move(x, y - 18);\n  129 |         await page.mouse.up();\n> 130 |         await expect(input).toBeFocused();\n      |                             ^\n  131 |         for (const event of [\"pointercancel\", \"lostpointercapture\"]) {\n  132 |           await page.mouse.move(x, y);\n  133 |           await page.mouse.down();\n    at /Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts:130:29"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-11T14:51:07.159Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/docs/verification/h2-moment-keyboard/editing/web/moment-keyboard-390-en-pol-b8afb-keyboard-scroll-and-editing/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/docs/verification/h2-moment-keyboard/editing/web/moment-keyboard-390-en-pol-b8afb-keyboard-scroll-and-editing/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts",
+                    "column": 29,
+                    "line": 130
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "a0ab2a895e3b282d42b4-310a0ac3dcc1e029502f",
+          "file": "moment-keyboard.spec.ts",
+          "line": 68,
+          "column": 7
+        },
+        {
+          "title": "390 th text: safe detail chrome, keyboard, scroll and editing",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 15,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 6193,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('moment.reply')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('moment.reply') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('moment.reply')\u001b[22m\n\u001b[2m    14 × locator resolved to <input id=\"reply-input\" data-testid=\"moment.reply\" placeholder=\"เขียนข้อความดี ๆ สักหน่อย…\"/>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('moment.reply')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('moment.reply') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('moment.reply')\u001b[22m\n\u001b[2m    14 × locator resolved to <input id=\"reply-input\" data-testid=\"moment.reply\" placeholder=\"เขียนข้อความดี ๆ สักหน่อย…\"/>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n\n    at /Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts:130:29",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts",
+                      "column": 29,
+                      "line": 130
+                    },
+                    "snippet": " \u001b[90m 128 |\u001b[39m         \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mmove(x\u001b[33m,\u001b[39m y \u001b[33m-\u001b[39m \u001b[35m18\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 129 |\u001b[39m         \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mup()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 130 |\u001b[39m         \u001b[36mawait\u001b[39m expect(input)\u001b[33m.\u001b[39mtoBeFocused()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 131 |\u001b[39m         \u001b[36mfor\u001b[39m (\u001b[36mconst\u001b[39m event \u001b[36mof\u001b[39m [\u001b[32m\"pointercancel\"\u001b[39m\u001b[33m,\u001b[39m \u001b[32m\"lostpointercapture\"\u001b[39m]) {\n \u001b[90m 132 |\u001b[39m           \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mmove(x\u001b[33m,\u001b[39m y)\u001b[33m;\u001b[39m\n \u001b[90m 133 |\u001b[39m           \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mdown()\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts",
+                        "column": 29,
+                        "line": 130
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('moment.reply')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('moment.reply') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('moment.reply')\u001b[22m\n\u001b[2m    14 × locator resolved to <input id=\"reply-input\" data-testid=\"moment.reply\" placeholder=\"เขียนข้อความดี ๆ สักหน่อย…\"/>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n\n\n  128 |         await page.mouse.move(x, y - 18);\n  129 |         await page.mouse.up();\n> 130 |         await expect(input).toBeFocused();\n      |                             ^\n  131 |         for (const event of [\"pointercancel\", \"lostpointercapture\"]) {\n  132 |           await page.mouse.move(x, y);\n  133 |           await page.mouse.down();\n    at /Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts:130:29"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-11T14:51:13.088Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/docs/verification/h2-moment-keyboard/editing/web/moment-keyboard-390-th-tex-9e4b1-keyboard-scroll-and-editing/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/docs/verification/h2-moment-keyboard/editing/web/moment-keyboard-390-th-tex-9e4b1-keyboard-scroll-and-editing/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts",
+                    "column": 29,
+                    "line": 130
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "a0ab2a895e3b282d42b4-e48a6b3f7e0dd2fa595e",
+          "file": "moment-keyboard.spec.ts",
+          "line": 68,
+          "column": 7
+        },
+        {
+          "title": "390 th photo: safe detail chrome, keyboard, scroll and editing",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 16,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 8251,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('moment.reply')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('moment.reply') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('moment.reply')\u001b[22m\n\u001b[2m    14 × locator resolved to <input id=\"reply-input\" data-testid=\"moment.reply\" placeholder=\"เขียนข้อความดี ๆ สักหน่อย…\"/>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('moment.reply')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('moment.reply') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('moment.reply')\u001b[22m\n\u001b[2m    14 × locator resolved to <input id=\"reply-input\" data-testid=\"moment.reply\" placeholder=\"เขียนข้อความดี ๆ สักหน่อย…\"/>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n\n    at /Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts:130:29",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts",
+                      "column": 29,
+                      "line": 130
+                    },
+                    "snippet": " \u001b[90m 128 |\u001b[39m         \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mmove(x\u001b[33m,\u001b[39m y \u001b[33m-\u001b[39m \u001b[35m18\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 129 |\u001b[39m         \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mup()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 130 |\u001b[39m         \u001b[36mawait\u001b[39m expect(input)\u001b[33m.\u001b[39mtoBeFocused()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 131 |\u001b[39m         \u001b[36mfor\u001b[39m (\u001b[36mconst\u001b[39m event \u001b[36mof\u001b[39m [\u001b[32m\"pointercancel\"\u001b[39m\u001b[33m,\u001b[39m \u001b[32m\"lostpointercapture\"\u001b[39m]) {\n \u001b[90m 132 |\u001b[39m           \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mmove(x\u001b[33m,\u001b[39m y)\u001b[33m;\u001b[39m\n \u001b[90m 133 |\u001b[39m           \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mdown()\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts",
+                        "column": 29,
+                        "line": 130
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('moment.reply')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('moment.reply') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('moment.reply')\u001b[22m\n\u001b[2m    14 × locator resolved to <input id=\"reply-input\" data-testid=\"moment.reply\" placeholder=\"เขียนข้อความดี ๆ สักหน่อย…\"/>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n\n\n  128 |         await page.mouse.move(x, y - 18);\n  129 |         await page.mouse.up();\n> 130 |         await expect(input).toBeFocused();\n      |                             ^\n  131 |         for (const event of [\"pointercancel\", \"lostpointercapture\"]) {\n  132 |           await page.mouse.move(x, y);\n  133 |           await page.mouse.down();\n    at /Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts:130:29"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-11T14:51:20.636Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/docs/verification/h2-moment-keyboard/editing/web/moment-keyboard-390-th-pho-30a96-keyboard-scroll-and-editing/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/docs/verification/h2-moment-keyboard/editing/web/moment-keyboard-390-th-pho-30a96-keyboard-scroll-and-editing/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts",
+                    "column": 29,
+                    "line": 130
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "a0ab2a895e3b282d42b4-51fbd126e36d4560c31a",
+          "file": "moment-keyboard.spec.ts",
+          "line": 68,
+          "column": 7
+        },
+        {
+          "title": "390 th poll: safe detail chrome, keyboard, scroll and editing",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 17,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 6089,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('moment.reply')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('moment.reply') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('moment.reply')\u001b[22m\n\u001b[2m    14 × locator resolved to <input id=\"reply-input\" data-testid=\"moment.reply\" placeholder=\"เขียนข้อความดี ๆ สักหน่อย…\"/>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('moment.reply')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('moment.reply') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('moment.reply')\u001b[22m\n\u001b[2m    14 × locator resolved to <input id=\"reply-input\" data-testid=\"moment.reply\" placeholder=\"เขียนข้อความดี ๆ สักหน่อย…\"/>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n\n    at /Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts:130:29",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts",
+                      "column": 29,
+                      "line": 130
+                    },
+                    "snippet": " \u001b[90m 128 |\u001b[39m         \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mmove(x\u001b[33m,\u001b[39m y \u001b[33m-\u001b[39m \u001b[35m18\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 129 |\u001b[39m         \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mup()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 130 |\u001b[39m         \u001b[36mawait\u001b[39m expect(input)\u001b[33m.\u001b[39mtoBeFocused()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 131 |\u001b[39m         \u001b[36mfor\u001b[39m (\u001b[36mconst\u001b[39m event \u001b[36mof\u001b[39m [\u001b[32m\"pointercancel\"\u001b[39m\u001b[33m,\u001b[39m \u001b[32m\"lostpointercapture\"\u001b[39m]) {\n \u001b[90m 132 |\u001b[39m           \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mmove(x\u001b[33m,\u001b[39m y)\u001b[33m;\u001b[39m\n \u001b[90m 133 |\u001b[39m           \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mdown()\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts",
+                        "column": 29,
+                        "line": 130
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('moment.reply')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('moment.reply') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('moment.reply')\u001b[22m\n\u001b[2m    14 × locator resolved to <input id=\"reply-input\" data-testid=\"moment.reply\" placeholder=\"เขียนข้อความดี ๆ สักหน่อย…\"/>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n\n\n  128 |         await page.mouse.move(x, y - 18);\n  129 |         await page.mouse.up();\n> 130 |         await expect(input).toBeFocused();\n      |                             ^\n  131 |         for (const event of [\"pointercancel\", \"lostpointercapture\"]) {\n  132 |           await page.mouse.move(x, y);\n  133 |           await page.mouse.down();\n    at /Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts:130:29"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-11T14:51:31.126Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/docs/verification/h2-moment-keyboard/editing/web/moment-keyboard-390-th-pol-13b22-keyboard-scroll-and-editing/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/docs/verification/h2-moment-keyboard/editing/web/moment-keyboard-390-th-pol-13b22-keyboard-scroll-and-editing/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts",
+                    "column": 29,
+                    "line": 130
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "a0ab2a895e3b282d42b4-126a875e59075c0e19f8",
+          "file": "moment-keyboard.spec.ts",
+          "line": 68,
+          "column": 7
+        },
+        {
+          "title": "430 en text: safe detail chrome, keyboard, scroll and editing",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 18,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 5576,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('moment.reply')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('moment.reply') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('moment.reply')\u001b[22m\n\u001b[2m    14 × locator resolved to <input id=\"reply-input\" data-testid=\"moment.reply\" placeholder=\"Write something kind…\"/>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('moment.reply')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('moment.reply') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('moment.reply')\u001b[22m\n\u001b[2m    14 × locator resolved to <input id=\"reply-input\" data-testid=\"moment.reply\" placeholder=\"Write something kind…\"/>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n\n    at /Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts:130:29",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts",
+                      "column": 29,
+                      "line": 130
+                    },
+                    "snippet": " \u001b[90m 128 |\u001b[39m         \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mmove(x\u001b[33m,\u001b[39m y \u001b[33m-\u001b[39m \u001b[35m18\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 129 |\u001b[39m         \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mup()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 130 |\u001b[39m         \u001b[36mawait\u001b[39m expect(input)\u001b[33m.\u001b[39mtoBeFocused()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 131 |\u001b[39m         \u001b[36mfor\u001b[39m (\u001b[36mconst\u001b[39m event \u001b[36mof\u001b[39m [\u001b[32m\"pointercancel\"\u001b[39m\u001b[33m,\u001b[39m \u001b[32m\"lostpointercapture\"\u001b[39m]) {\n \u001b[90m 132 |\u001b[39m           \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mmove(x\u001b[33m,\u001b[39m y)\u001b[33m;\u001b[39m\n \u001b[90m 133 |\u001b[39m           \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mdown()\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts",
+                        "column": 29,
+                        "line": 130
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('moment.reply')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('moment.reply') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('moment.reply')\u001b[22m\n\u001b[2m    14 × locator resolved to <input id=\"reply-input\" data-testid=\"moment.reply\" placeholder=\"Write something kind…\"/>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n\n\n  128 |         await page.mouse.move(x, y - 18);\n  129 |         await page.mouse.up();\n> 130 |         await expect(input).toBeFocused();\n      |                             ^\n  131 |         for (const event of [\"pointercancel\", \"lostpointercapture\"]) {\n  132 |           await page.mouse.move(x, y);\n  133 |           await page.mouse.down();\n    at /Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts:130:29"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-11T14:51:38.276Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/docs/verification/h2-moment-keyboard/editing/web/moment-keyboard-430-en-tex-f1f2d-keyboard-scroll-and-editing/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/docs/verification/h2-moment-keyboard/editing/web/moment-keyboard-430-en-tex-f1f2d-keyboard-scroll-and-editing/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts",
+                    "column": 29,
+                    "line": 130
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "a0ab2a895e3b282d42b4-2f6beede8bfa6376fba1",
+          "file": "moment-keyboard.spec.ts",
+          "line": 68,
+          "column": 7
+        },
+        {
+          "title": "430 en photo: safe detail chrome, keyboard, scroll and editing",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 19,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 5690,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('moment.reply')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('moment.reply') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('moment.reply')\u001b[22m\n\u001b[2m    14 × locator resolved to <input id=\"reply-input\" data-testid=\"moment.reply\" placeholder=\"Write something kind…\"/>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('moment.reply')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('moment.reply') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('moment.reply')\u001b[22m\n\u001b[2m    14 × locator resolved to <input id=\"reply-input\" data-testid=\"moment.reply\" placeholder=\"Write something kind…\"/>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n\n    at /Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts:130:29",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts",
+                      "column": 29,
+                      "line": 130
+                    },
+                    "snippet": " \u001b[90m 128 |\u001b[39m         \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mmove(x\u001b[33m,\u001b[39m y \u001b[33m-\u001b[39m \u001b[35m18\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 129 |\u001b[39m         \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mup()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 130 |\u001b[39m         \u001b[36mawait\u001b[39m expect(input)\u001b[33m.\u001b[39mtoBeFocused()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 131 |\u001b[39m         \u001b[36mfor\u001b[39m (\u001b[36mconst\u001b[39m event \u001b[36mof\u001b[39m [\u001b[32m\"pointercancel\"\u001b[39m\u001b[33m,\u001b[39m \u001b[32m\"lostpointercapture\"\u001b[39m]) {\n \u001b[90m 132 |\u001b[39m           \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mmove(x\u001b[33m,\u001b[39m y)\u001b[33m;\u001b[39m\n \u001b[90m 133 |\u001b[39m           \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mdown()\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts",
+                        "column": 29,
+                        "line": 130
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('moment.reply')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('moment.reply') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('moment.reply')\u001b[22m\n\u001b[2m    14 × locator resolved to <input id=\"reply-input\" data-testid=\"moment.reply\" placeholder=\"Write something kind…\"/>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n\n\n  128 |         await page.mouse.move(x, y - 18);\n  129 |         await page.mouse.up();\n> 130 |         await expect(input).toBeFocused();\n      |                             ^\n  131 |         for (const event of [\"pointercancel\", \"lostpointercapture\"]) {\n  132 |           await page.mouse.move(x, y);\n  133 |           await page.mouse.down();\n    at /Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts:130:29"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-11T14:51:44.623Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/docs/verification/h2-moment-keyboard/editing/web/moment-keyboard-430-en-pho-bc70e-keyboard-scroll-and-editing/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/docs/verification/h2-moment-keyboard/editing/web/moment-keyboard-430-en-pho-bc70e-keyboard-scroll-and-editing/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts",
+                    "column": 29,
+                    "line": 130
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "a0ab2a895e3b282d42b4-70085ce6cba953f59366",
+          "file": "moment-keyboard.spec.ts",
+          "line": 68,
+          "column": 7
+        },
+        {
+          "title": "430 en poll: safe detail chrome, keyboard, scroll and editing",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 20,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 5650,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('moment.reply')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('moment.reply') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('moment.reply')\u001b[22m\n\u001b[2m    14 × locator resolved to <input id=\"reply-input\" data-testid=\"moment.reply\" placeholder=\"Write something kind…\"/>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('moment.reply')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('moment.reply') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('moment.reply')\u001b[22m\n\u001b[2m    14 × locator resolved to <input id=\"reply-input\" data-testid=\"moment.reply\" placeholder=\"Write something kind…\"/>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n\n    at /Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts:130:29",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts",
+                      "column": 29,
+                      "line": 130
+                    },
+                    "snippet": " \u001b[90m 128 |\u001b[39m         \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mmove(x\u001b[33m,\u001b[39m y \u001b[33m-\u001b[39m \u001b[35m18\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 129 |\u001b[39m         \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mup()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 130 |\u001b[39m         \u001b[36mawait\u001b[39m expect(input)\u001b[33m.\u001b[39mtoBeFocused()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 131 |\u001b[39m         \u001b[36mfor\u001b[39m (\u001b[36mconst\u001b[39m event \u001b[36mof\u001b[39m [\u001b[32m\"pointercancel\"\u001b[39m\u001b[33m,\u001b[39m \u001b[32m\"lostpointercapture\"\u001b[39m]) {\n \u001b[90m 132 |\u001b[39m           \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mmove(x\u001b[33m,\u001b[39m y)\u001b[33m;\u001b[39m\n \u001b[90m 133 |\u001b[39m           \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mdown()\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts",
+                        "column": 29,
+                        "line": 130
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('moment.reply')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('moment.reply') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('moment.reply')\u001b[22m\n\u001b[2m    14 × locator resolved to <input id=\"reply-input\" data-testid=\"moment.reply\" placeholder=\"Write something kind…\"/>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n\n\n  128 |         await page.mouse.move(x, y - 18);\n  129 |         await page.mouse.up();\n> 130 |         await expect(input).toBeFocused();\n      |                             ^\n  131 |         for (const event of [\"pointercancel\", \"lostpointercapture\"]) {\n  132 |           await page.mouse.move(x, y);\n  133 |           await page.mouse.down();\n    at /Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts:130:29"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-11T14:51:50.776Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/docs/verification/h2-moment-keyboard/editing/web/moment-keyboard-430-en-pol-7ac5f-keyboard-scroll-and-editing/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/docs/verification/h2-moment-keyboard/editing/web/moment-keyboard-430-en-pol-7ac5f-keyboard-scroll-and-editing/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts",
+                    "column": 29,
+                    "line": 130
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "a0ab2a895e3b282d42b4-56e2019db70a03a756a4",
+          "file": "moment-keyboard.spec.ts",
+          "line": 68,
+          "column": 7
+        },
+        {
+          "title": "430 th text: safe detail chrome, keyboard, scroll and editing",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 21,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 5822,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('moment.reply')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('moment.reply') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('moment.reply')\u001b[22m\n\u001b[2m    14 × locator resolved to <input id=\"reply-input\" data-testid=\"moment.reply\" placeholder=\"เขียนข้อความดี ๆ สักหน่อย…\"/>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('moment.reply')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('moment.reply') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('moment.reply')\u001b[22m\n\u001b[2m    14 × locator resolved to <input id=\"reply-input\" data-testid=\"moment.reply\" placeholder=\"เขียนข้อความดี ๆ สักหน่อย…\"/>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n\n    at /Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts:130:29",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts",
+                      "column": 29,
+                      "line": 130
+                    },
+                    "snippet": " \u001b[90m 128 |\u001b[39m         \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mmove(x\u001b[33m,\u001b[39m y \u001b[33m-\u001b[39m \u001b[35m18\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 129 |\u001b[39m         \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mup()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 130 |\u001b[39m         \u001b[36mawait\u001b[39m expect(input)\u001b[33m.\u001b[39mtoBeFocused()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 131 |\u001b[39m         \u001b[36mfor\u001b[39m (\u001b[36mconst\u001b[39m event \u001b[36mof\u001b[39m [\u001b[32m\"pointercancel\"\u001b[39m\u001b[33m,\u001b[39m \u001b[32m\"lostpointercapture\"\u001b[39m]) {\n \u001b[90m 132 |\u001b[39m           \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mmove(x\u001b[33m,\u001b[39m y)\u001b[33m;\u001b[39m\n \u001b[90m 133 |\u001b[39m           \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mdown()\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts",
+                        "column": 29,
+                        "line": 130
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('moment.reply')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('moment.reply') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('moment.reply')\u001b[22m\n\u001b[2m    14 × locator resolved to <input id=\"reply-input\" data-testid=\"moment.reply\" placeholder=\"เขียนข้อความดี ๆ สักหน่อย…\"/>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n\n\n  128 |         await page.mouse.move(x, y - 18);\n  129 |         await page.mouse.up();\n> 130 |         await expect(input).toBeFocused();\n      |                             ^\n  131 |         for (const event of [\"pointercancel\", \"lostpointercapture\"]) {\n  132 |           await page.mouse.move(x, y);\n  133 |           await page.mouse.down();\n    at /Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts:130:29"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-11T14:51:56.823Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/docs/verification/h2-moment-keyboard/editing/web/moment-keyboard-430-th-tex-21347-keyboard-scroll-and-editing/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/docs/verification/h2-moment-keyboard/editing/web/moment-keyboard-430-th-tex-21347-keyboard-scroll-and-editing/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts",
+                    "column": 29,
+                    "line": 130
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "a0ab2a895e3b282d42b4-990f3bd147d0161a99a3",
+          "file": "moment-keyboard.spec.ts",
+          "line": 68,
+          "column": 7
+        },
+        {
+          "title": "430 th photo: safe detail chrome, keyboard, scroll and editing",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 22,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 6112,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('moment.reply')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('moment.reply') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('moment.reply')\u001b[22m\n\u001b[2m    14 × locator resolved to <input id=\"reply-input\" data-testid=\"moment.reply\" placeholder=\"เขียนข้อความดี ๆ สักหน่อย…\"/>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('moment.reply')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('moment.reply') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('moment.reply')\u001b[22m\n\u001b[2m    14 × locator resolved to <input id=\"reply-input\" data-testid=\"moment.reply\" placeholder=\"เขียนข้อความดี ๆ สักหน่อย…\"/>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n\n    at /Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts:130:29",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts",
+                      "column": 29,
+                      "line": 130
+                    },
+                    "snippet": " \u001b[90m 128 |\u001b[39m         \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mmove(x\u001b[33m,\u001b[39m y \u001b[33m-\u001b[39m \u001b[35m18\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 129 |\u001b[39m         \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mup()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 130 |\u001b[39m         \u001b[36mawait\u001b[39m expect(input)\u001b[33m.\u001b[39mtoBeFocused()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 131 |\u001b[39m         \u001b[36mfor\u001b[39m (\u001b[36mconst\u001b[39m event \u001b[36mof\u001b[39m [\u001b[32m\"pointercancel\"\u001b[39m\u001b[33m,\u001b[39m \u001b[32m\"lostpointercapture\"\u001b[39m]) {\n \u001b[90m 132 |\u001b[39m           \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mmove(x\u001b[33m,\u001b[39m y)\u001b[33m;\u001b[39m\n \u001b[90m 133 |\u001b[39m           \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mdown()\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts",
+                        "column": 29,
+                        "line": 130
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('moment.reply')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('moment.reply') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('moment.reply')\u001b[22m\n\u001b[2m    14 × locator resolved to <input id=\"reply-input\" data-testid=\"moment.reply\" placeholder=\"เขียนข้อความดี ๆ สักหน่อย…\"/>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n\n\n  128 |         await page.mouse.move(x, y - 18);\n  129 |         await page.mouse.up();\n> 130 |         await expect(input).toBeFocused();\n      |                             ^\n  131 |         for (const event of [\"pointercancel\", \"lostpointercapture\"]) {\n  132 |           await page.mouse.move(x, y);\n  133 |           await page.mouse.down();\n    at /Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts:130:29"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-11T14:52:03.308Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/docs/verification/h2-moment-keyboard/editing/web/moment-keyboard-430-th-pho-cac24-keyboard-scroll-and-editing/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/docs/verification/h2-moment-keyboard/editing/web/moment-keyboard-430-th-pho-cac24-keyboard-scroll-and-editing/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts",
+                    "column": 29,
+                    "line": 130
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "a0ab2a895e3b282d42b4-988deaa4702455453ab1",
+          "file": "moment-keyboard.spec.ts",
+          "line": 68,
+          "column": 7
+        },
+        {
+          "title": "430 th poll: safe detail chrome, keyboard, scroll and editing",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 23,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 5571,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('moment.reply')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('moment.reply') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('moment.reply')\u001b[22m\n\u001b[2m    14 × locator resolved to <input id=\"reply-input\" data-testid=\"moment.reply\" placeholder=\"เขียนข้อความดี ๆ สักหน่อย…\"/>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('moment.reply')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('moment.reply') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('moment.reply')\u001b[22m\n\u001b[2m    14 × locator resolved to <input id=\"reply-input\" data-testid=\"moment.reply\" placeholder=\"เขียนข้อความดี ๆ สักหน่อย…\"/>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n\n    at /Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts:130:29",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts",
+                      "column": 29,
+                      "line": 130
+                    },
+                    "snippet": " \u001b[90m 128 |\u001b[39m         \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mmove(x\u001b[33m,\u001b[39m y \u001b[33m-\u001b[39m \u001b[35m18\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 129 |\u001b[39m         \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mup()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 130 |\u001b[39m         \u001b[36mawait\u001b[39m expect(input)\u001b[33m.\u001b[39mtoBeFocused()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 131 |\u001b[39m         \u001b[36mfor\u001b[39m (\u001b[36mconst\u001b[39m event \u001b[36mof\u001b[39m [\u001b[32m\"pointercancel\"\u001b[39m\u001b[33m,\u001b[39m \u001b[32m\"lostpointercapture\"\u001b[39m]) {\n \u001b[90m 132 |\u001b[39m           \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mmove(x\u001b[33m,\u001b[39m y)\u001b[33m;\u001b[39m\n \u001b[90m 133 |\u001b[39m           \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mdown()\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts",
+                        "column": 29,
+                        "line": 130
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('moment.reply')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByTestId('moment.reply') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('moment.reply')\u001b[22m\n\u001b[2m    14 × locator resolved to <input id=\"reply-input\" data-testid=\"moment.reply\" placeholder=\"เขียนข้อความดี ๆ สักหน่อย…\"/>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n\n\n  128 |         await page.mouse.move(x, y - 18);\n  129 |         await page.mouse.up();\n> 130 |         await expect(input).toBeFocused();\n      |                             ^\n  131 |         for (const event of [\"pointercancel\", \"lostpointercapture\"]) {\n  132 |           await page.mouse.move(x, y);\n  133 |           await page.mouse.down();\n    at /Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts:130:29"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-11T14:52:10.292Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/docs/verification/h2-moment-keyboard/editing/web/moment-keyboard-430-th-pol-81013-keyboard-scroll-and-editing/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/docs/verification/h2-moment-keyboard/editing/web/moment-keyboard-430-th-pol-81013-keyboard-scroll-and-editing/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts",
+                    "column": 29,
+                    "line": 130
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "a0ab2a895e3b282d42b4-fd582043a4afd4c3f99e",
+          "file": "moment-keyboard.spec.ts",
+          "line": 68,
+          "column": 7
+        },
+        {
+          "title": "en: leaving a detail cleans up a pending blank gesture before another input opens",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 24,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 538,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-11T14:52:16.306Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a0ab2a895e3b282d42b4-f79a91f8dbf1a6a070e0",
+          "file": "moment-keyboard.spec.ts",
+          "line": 163,
+          "column": 3
+        },
+        {
+          "title": "th: leaving a detail cleans up a pending blank gesture before another input opens",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 24,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 359,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-11T14:52:16.993Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a0ab2a895e3b282d42b4-adb901a76b7832d516b1",
+          "file": "moment-keyboard.spec.ts",
+          "line": 163,
+          "column": 3
+        },
+        {
+          "title": "en: failed reply keeps input and error controls within the safe viewport; retry saves once",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 24,
+                  "parallelIndex": 0,
+                  "status": "timedOut",
+                  "duration": 30079,
+                  "error": {
+                    "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
+                    "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                    },
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts",
+                        "column": 41,
+                        "line": 196
+                      },
+                      "message": "Error: locator.click: Test timeout of 30000ms exceeded.\nBrowser logs:\n\n<launching> /Users/linqian/Library/Caches/ms-playwright/webkit-2388/pw_run.sh --inspector-pipe --headless --no-startup-window\n<launched> pid=57467\n[pid=57467] <gracefully close start>\nCall log:\n\u001b[2m  - waiting for getByTestId('moment.send')\u001b[22m\n\u001b[2m    - locator resolved to <button type=\"button\" id=\"moment.send\" aria-busy=\"false\" aria-label=\"Send reply\" data-testid=\"moment.send\" class=\"touch-button plain send-button\">…</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - performing click action\u001b[22m\n\u001b[2m      - <html lang=\"en\" data-keyboard=\"false\">…</html> intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - performing click action\u001b[22m\n\u001b[2m      - <html lang=\"en\" data-keyboard=\"false\">…</html> intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    54 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is visible, enabled and stable\u001b[22m\n\u001b[2m       - scrolling into view if needed\u001b[22m\n\u001b[2m       - done scrolling\u001b[22m\n\u001b[2m       - performing click action\u001b[22m\n\u001b[2m       - <html lang=\"en\" data-keyboard=\"false\">…</html> intercepts pointer events\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and stable\u001b[22m\n\n\n  194 |     handler.postMessage=async(r:any)=>r.method==='storage.commit'?{id:r.id,ok:false,error:{messageKey:'save.failed'}}:q.originalMomentPlatform(r);\n  195 |   });\n> 196 |   await page.getByTestId('moment.send').click();\n      |                                         ^\n  197 |   await expect(page.getByTestId('task.error').first()).toBeVisible();\n  198 |   await expect(page.getByTestId('moment.reply')).toHaveValue(qa.ui.replyDraft);\n  199 |   const box=(await page.getByTestId('moment.send').boundingBox())!;expect(box.y+box.height).toBeLessThanOrEqual(320);\n    at /Users/linqian/Documents/wemua/h5/tests/moment-keyboard.spec.ts:196:41"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-11T14:52:17.357Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/docs/verification/h2-moment-keyboard/editing/web/moment-keyboard-en-failed--5a65b-e-viewport-retry-saves-once/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/docs/verification/h2-moment-keyboard/editing/web/moment-keyboard-en-failed--5a65b-e-viewport-retry-saves-once/trace.zip"
+                    }
+                  ]
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "a0ab2a895e3b282d42b4-f5817ad8c74d77e8e013",
+          "file": "moment-keyboard.spec.ts",
+          "line": 185,
+          "column": 37
+        },
+        {
+          "title": "th: failed reply keeps input and error controls within the safe viewport; retry saves once",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 25,
+                  "parallelIndex": 0,
+                  "status": "timedOut",
+                  "duration": 30068,
+                  "error": {
+                    "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
+                    "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-11T14:52:47.709Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/docs/verification/h2-moment-keyboard/editing/web/moment-keyboard-th-failed--d2be0-e-viewport-retry-saves-once/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/docs/verification/h2-moment-keyboard/editing/web/moment-keyboard-th-failed--d2be0-e-viewport-retry-saves-once/trace.zip"
+                    }
+                  ]
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "a0ab2a895e3b282d42b4-f6e3366b0f402ca386a5",
+          "file": "moment-keyboard.spec.ts",
+          "line": 185,
+          "column": 37
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-11-11T14:49:38.533Z",
+    "duration": 219568.25199999998,
+    "expected": 2,
+    "skipped": 0,
+    "unexpected": 26,
+    "flaky": 0
+  }
+}

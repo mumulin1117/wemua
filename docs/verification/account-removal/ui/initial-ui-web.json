@@ -1,0 +1,594 @@
+{
+  "config": {
+    "argv": [
+      "/usr/local/bin/node",
+      "/Users/linqian/Documents/wemua/h5/node_modules/.bin/playwright",
+      "test",
+      "tests/account-removal-ui.spec.ts"
+    ],
+    "configFile": "/Users/linqian/Documents/wemua/h5/playwright.config.ts",
+    "rootDir": "/Users/linqian/Documents/wemua/h5/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/Users/linqian/Documents/wemua/h5/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "/Users/linqian/Documents/wemua/h5/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/Users/linqian/Documents/wemua/h5/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "",
+        "testDir": "/Users/linqian/Documents/wemua/h5/tests",
+        "snapshotDir": "/Users/linqian/Documents/wemua/h5/tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "browserName": "webkit",
+          "baseURL": "http://127.0.0.1:4173",
+          "trace": "retain-on-failure"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "test-results/results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.0",
+    "workers": 2,
+    "webServer": {
+      "command": "npm run preview",
+      "url": "http://127.0.0.1:4173",
+      "reuseExistingServer": false
+    }
+  },
+  "suites": [
+    {
+      "title": "account-removal-ui.spec.ts",
+      "file": "account-removal-ui.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "L7 original blocks, password, safe area and failed write 320 en",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2351,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-12T12:53:02.609Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "6987f3583b5fd42e2f47-598ae13787b6250fd620",
+          "file": "account-removal-ui.spec.ts",
+          "line": 9,
+          "column": 68
+        },
+        {
+          "title": "L7 original blocks, password, safe area and failed write 320 th",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 623,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-12T12:53:06.968Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "6987f3583b5fd42e2f47-0cbb5112f6146ac4831d",
+          "file": "account-removal-ui.spec.ts",
+          "line": 9,
+          "column": 68
+        },
+        {
+          "title": "L7 original blocks, password, safe area and failed write 375 en",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 603,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-12T12:53:07.595Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "6987f3583b5fd42e2f47-dfa54046ad666c6cd023",
+          "file": "account-removal-ui.spec.ts",
+          "line": 9,
+          "column": 68
+        },
+        {
+          "title": "L7 original blocks, password, safe area and failed write 375 th",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 624,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-12T12:53:08.204Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "6987f3583b5fd42e2f47-131d0b5ca9d3a89a30c3",
+          "file": "account-removal-ui.spec.ts",
+          "line": 9,
+          "column": 68
+        },
+        {
+          "title": "L7 original blocks, password, safe area and failed write 390 en",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 599,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-12T12:53:08.833Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "6987f3583b5fd42e2f47-fd1cf7820b586cdbda34",
+          "file": "account-removal-ui.spec.ts",
+          "line": 9,
+          "column": 68
+        },
+        {
+          "title": "L7 original blocks, password, safe area and failed write 390 th",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 586,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-12T12:53:09.435Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "6987f3583b5fd42e2f47-e3891d0b212267ddfaf1",
+          "file": "account-removal-ui.spec.ts",
+          "line": 9,
+          "column": 68
+        },
+        {
+          "title": "L7 original blocks, password, safe area and failed write 430 en",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 545,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m193\u001b[39m\nReceived:    \u001b[31m370\u001b[39m",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m193\u001b[39m\nReceived:    \u001b[31m370\u001b[39m\n    at /Users/linqian/Documents/wemua/h5/tests/account-removal-ui.spec.ts:22:119",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/account-removal-ui.spec.ts",
+                      "column": 119,
+                      "line": 22
+                    },
+                    "snippet": " \u001b[90m 20 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39msetViewportSize({width\u001b[33m,\u001b[39mheight\u001b[33m:\u001b[39m\u001b[35m340\u001b[39m})\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'deletion.password'\u001b[39m)\u001b[33m.\u001b[39mfocus()\u001b[33m;\u001b[39m\n \u001b[90m 21 |\u001b[39m  \u001b[36mconst\u001b[39m field\u001b[33m=\u001b[39m(\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'deletion.password'\u001b[39m)\u001b[33m.\u001b[39mboundingBox())\u001b[33m!\u001b[39m\u001b[33m,\u001b[39mbutton\u001b[33m=\u001b[39m(\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'deletion.submit'\u001b[39m)\u001b[33m.\u001b[39mboundingBox())\u001b[33m!\u001b[39m\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 22 |\u001b[39m  expect(field\u001b[33m.\u001b[39my)\u001b[33m.\u001b[39mtoBeGreaterThanOrEqual(width\u001b[33m===\u001b[39m\u001b[35m320\u001b[39m\u001b[33m?\u001b[39m\u001b[35m20\u001b[39m\u001b[33m:\u001b[39mwidth\u001b[33m===\u001b[39m\u001b[35m375\u001b[39m\u001b[33m?\u001b[39m\u001b[35m44\u001b[39m\u001b[33m:\u001b[39mwidth\u001b[33m===\u001b[39m\u001b[35m390\u001b[39m\u001b[33m?\u001b[39m\u001b[35m47\u001b[39m\u001b[33m:\u001b[39m\u001b[35m59\u001b[39m)\u001b[33m;\u001b[39mexpect(field\u001b[33m.\u001b[39my\u001b[33m+\u001b[39mfield\u001b[33m.\u001b[39mheight)\u001b[33m.\u001b[39mtoBeLessThanOrEqual(button\u001b[33m.\u001b[39my\u001b[33m+\u001b[39m\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39mexpect(button\u001b[33m.\u001b[39my\u001b[33m+\u001b[39mbutton\u001b[33m.\u001b[39mheight)\u001b[33m.\u001b[39mtoBeLessThanOrEqual(\u001b[35m340\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                                       \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 23 |\u001b[39m  expect(\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39mdocument\u001b[33m.\u001b[39mdocumentElement\u001b[33m.\u001b[39mscrollWidth\u001b[33m<=\u001b[39minnerWidth))\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mscreenshot({path\u001b[33m:\u001b[39moutput(\u001b[32m`${width}-${lang}-compact-viewport`\u001b[39m)})\u001b[33m;\u001b[39m\n \u001b[90m 24 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39m(window \u001b[36mas\u001b[39m any)\u001b[33m.\u001b[39mremovalFailBegin\u001b[33m=\u001b[39m\u001b[36mfalse\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'deletion.submit'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'deletion.complete'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39mexpect(\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39m(window \u001b[36mas\u001b[39m any)\u001b[33m.\u001b[39mremovalDocument\u001b[33m.\u001b[39maccounts\u001b[33m.\u001b[39mmap((a\u001b[33m:\u001b[39many)\u001b[33m=>\u001b[39ma\u001b[33m.\u001b[39mid)))\u001b[33m.\u001b[39mtoEqual([qa\u001b[33m.\u001b[39mownershipRemoval\u001b[33m.\u001b[39motherID])\u001b[33m;\u001b[39m\n \u001b[90m 25 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'deletion.finish'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'welcome.login'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39mexpect(\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39m(window \u001b[36mas\u001b[39m any)\u001b[33m.\u001b[39mremovalDocument\u001b[33m.\u001b[39mwemuaPreferredLanguage))\u001b[33m.\u001b[39mtoBe(lang)\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/account-removal-ui.spec.ts",
+                        "column": 119,
+                        "line": 22
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m193\u001b[39m\nReceived:    \u001b[31m370\u001b[39m\n\n  20 |  await page.setViewportSize({width,height:340});await page.getByTestId('deletion.password').focus();\n  21 |  const field=(await page.getByTestId('deletion.password').boundingBox())!,button=(await page.getByTestId('deletion.submit').boundingBox())!;\n> 22 |  expect(field.y).toBeGreaterThanOrEqual(width===320?20:width===375?44:width===390?47:59);expect(field.y+field.height).toBeLessThanOrEqual(button.y+1);expect(button.y+button.height).toBeLessThanOrEqual(340);\n     |                                                                                                                       ^\n  23 |  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);await page.screenshot({path:output(`${width}-${lang}-compact-viewport`)});\n  24 |  await page.evaluate(()=>(window as any).removalFailBegin=false);await page.getByTestId('deletion.submit').click();await expect(page.getByTestId('deletion.complete')).toBeVisible();expect(await page.evaluate(()=>(window as any).removalDocument.accounts.map((a:any)=>a.id))).toEqual([qa.ownershipRemoval.otherID]);\n  25 |  await page.getByTestId('deletion.finish').click();await expect(page.getByTestId('welcome.login')).toBeVisible();expect(await page.evaluate(()=>(window as any).removalDocument.wemuaPreferredLanguage)).toBe(lang);\n    at /Users/linqian/Documents/wemua/h5/tests/account-removal-ui.spec.ts:22:119"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-12T12:53:10.025Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/account-removal-ui-L7-orig-91b10-rea-and-failed-write-430-en/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/account-removal-ui-L7-orig-91b10-rea-and-failed-write-430-en/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/account-removal-ui.spec.ts",
+                    "column": 119,
+                    "line": 22
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "6987f3583b5fd42e2f47-d765ba814add368da549",
+          "file": "account-removal-ui.spec.ts",
+          "line": 9,
+          "column": 68
+        },
+        {
+          "title": "L7 original blocks, password, safe area and failed write 430 th",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 663,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m193\u001b[39m\nReceived:    \u001b[31m332\u001b[39m",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m193\u001b[39m\nReceived:    \u001b[31m332\u001b[39m\n    at /Users/linqian/Documents/wemua/h5/tests/account-removal-ui.spec.ts:22:119",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/account-removal-ui.spec.ts",
+                      "column": 119,
+                      "line": 22
+                    },
+                    "snippet": " \u001b[90m 20 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39msetViewportSize({width\u001b[33m,\u001b[39mheight\u001b[33m:\u001b[39m\u001b[35m340\u001b[39m})\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'deletion.password'\u001b[39m)\u001b[33m.\u001b[39mfocus()\u001b[33m;\u001b[39m\n \u001b[90m 21 |\u001b[39m  \u001b[36mconst\u001b[39m field\u001b[33m=\u001b[39m(\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'deletion.password'\u001b[39m)\u001b[33m.\u001b[39mboundingBox())\u001b[33m!\u001b[39m\u001b[33m,\u001b[39mbutton\u001b[33m=\u001b[39m(\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'deletion.submit'\u001b[39m)\u001b[33m.\u001b[39mboundingBox())\u001b[33m!\u001b[39m\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 22 |\u001b[39m  expect(field\u001b[33m.\u001b[39my)\u001b[33m.\u001b[39mtoBeGreaterThanOrEqual(width\u001b[33m===\u001b[39m\u001b[35m320\u001b[39m\u001b[33m?\u001b[39m\u001b[35m20\u001b[39m\u001b[33m:\u001b[39mwidth\u001b[33m===\u001b[39m\u001b[35m375\u001b[39m\u001b[33m?\u001b[39m\u001b[35m44\u001b[39m\u001b[33m:\u001b[39mwidth\u001b[33m===\u001b[39m\u001b[35m390\u001b[39m\u001b[33m?\u001b[39m\u001b[35m47\u001b[39m\u001b[33m:\u001b[39m\u001b[35m59\u001b[39m)\u001b[33m;\u001b[39mexpect(field\u001b[33m.\u001b[39my\u001b[33m+\u001b[39mfield\u001b[33m.\u001b[39mheight)\u001b[33m.\u001b[39mtoBeLessThanOrEqual(button\u001b[33m.\u001b[39my\u001b[33m+\u001b[39m\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39mexpect(button\u001b[33m.\u001b[39my\u001b[33m+\u001b[39mbutton\u001b[33m.\u001b[39mheight)\u001b[33m.\u001b[39mtoBeLessThanOrEqual(\u001b[35m340\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                                       \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 23 |\u001b[39m  expect(\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39mdocument\u001b[33m.\u001b[39mdocumentElement\u001b[33m.\u001b[39mscrollWidth\u001b[33m<=\u001b[39minnerWidth))\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mscreenshot({path\u001b[33m:\u001b[39moutput(\u001b[32m`${width}-${lang}-compact-viewport`\u001b[39m)})\u001b[33m;\u001b[39m\n \u001b[90m 24 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39m(window \u001b[36mas\u001b[39m any)\u001b[33m.\u001b[39mremovalFailBegin\u001b[33m=\u001b[39m\u001b[36mfalse\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'deletion.submit'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'deletion.complete'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39mexpect(\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39m(window \u001b[36mas\u001b[39m any)\u001b[33m.\u001b[39mremovalDocument\u001b[33m.\u001b[39maccounts\u001b[33m.\u001b[39mmap((a\u001b[33m:\u001b[39many)\u001b[33m=>\u001b[39ma\u001b[33m.\u001b[39mid)))\u001b[33m.\u001b[39mtoEqual([qa\u001b[33m.\u001b[39mownershipRemoval\u001b[33m.\u001b[39motherID])\u001b[33m;\u001b[39m\n \u001b[90m 25 |\u001b[39m  \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'deletion.finish'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'welcome.login'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39mexpect(\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39m(window \u001b[36mas\u001b[39m any)\u001b[33m.\u001b[39mremovalDocument\u001b[33m.\u001b[39mwemuaPreferredLanguage))\u001b[33m.\u001b[39mtoBe(lang)\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/account-removal-ui.spec.ts",
+                        "column": 119,
+                        "line": 22
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m193\u001b[39m\nReceived:    \u001b[31m332\u001b[39m\n\n  20 |  await page.setViewportSize({width,height:340});await page.getByTestId('deletion.password').focus();\n  21 |  const field=(await page.getByTestId('deletion.password').boundingBox())!,button=(await page.getByTestId('deletion.submit').boundingBox())!;\n> 22 |  expect(field.y).toBeGreaterThanOrEqual(width===320?20:width===375?44:width===390?47:59);expect(field.y+field.height).toBeLessThanOrEqual(button.y+1);expect(button.y+button.height).toBeLessThanOrEqual(340);\n     |                                                                                                                       ^\n  23 |  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);await page.screenshot({path:output(`${width}-${lang}-compact-viewport`)});\n  24 |  await page.evaluate(()=>(window as any).removalFailBegin=false);await page.getByTestId('deletion.submit').click();await expect(page.getByTestId('deletion.complete')).toBeVisible();expect(await page.evaluate(()=>(window as any).removalDocument.accounts.map((a:any)=>a.id))).toEqual([qa.ownershipRemoval.otherID]);\n  25 |  await page.getByTestId('deletion.finish').click();await expect(page.getByTestId('welcome.login')).toBeVisible();expect(await page.evaluate(()=>(window as any).removalDocument.wemuaPreferredLanguage)).toBe(lang);\n    at /Users/linqian/Documents/wemua/h5/tests/account-removal-ui.spec.ts:22:119"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-12T12:53:10.786Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/account-removal-ui-L7-orig-04aa0-rea-and-failed-write-430-th/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/account-removal-ui-L7-orig-04aa0-rea-and-failed-write-430-th/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/account-removal-ui.spec.ts",
+                    "column": 119,
+                    "line": 22
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "6987f3583b5fd42e2f47-3e04d7a3cca9cdaf45e3",
+          "file": "account-removal-ui.spec.ts",
+          "line": 9,
+          "column": 68
+        },
+        {
+          "title": "Keep account and back preserve data; request uses the same verification flow",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 495,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-12T12:53:11.772Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "6987f3583b5fd42e2f47-0d06c70d9f3489ddc134",
+          "file": "account-removal-ui.spec.ts",
+          "line": 27,
+          "column": 1
+        },
+        {
+          "title": "uncertain dispatched begin reconciles same task without duplicate deletion",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 422,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-12T12:53:12.391Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "6987f3583b5fd42e2f47-543d5eaa328d699d1a47",
+          "file": "account-removal-ui.spec.ts",
+          "line": 30,
+          "column": 1
+        },
+        {
+          "title": "fresh Web view resumes cleanup and complete receipt, preserving language and EULA",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 710,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-12T12:53:12.819Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "6987f3583b5fd42e2f47-203ac0d7f5585eecb904",
+          "file": "account-removal-ui.spec.ts",
+          "line": 34,
+          "column": 1
+        },
+        {
+          "title": "password retains selection, drag/cancel cannot submit and blank tap dismisses only a completed gesture",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 435,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-12T12:53:13.534Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "6987f3583b5fd42e2f47-d13ec17080af414d1af4",
+          "file": "account-removal-ui.spec.ts",
+          "line": 38,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-11-12T12:53:01.989Z",
+    "duration": 12013.889000000001,
+    "expected": 10,
+    "skipped": 0,
+    "unexpected": 2,
+    "flaky": 0
+  }
+}

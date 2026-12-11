@@ -1,0 +1,122 @@
+{
+  "date": "2026-11-11",
+  "probeOnly": true,
+  "productionCodeChanged": false,
+  "productionAudioImplemented": false,
+  "tests": {
+    "se": {
+      "summary": "audio-probe-se-summary.json",
+      "result": "Passed",
+      "passed": 1,
+      "failed": 0,
+      "device": {
+        "architecture": "arm64",
+        "deviceId": "7FFCBDD9-1E75-4A91-AE0A-DEACAEA72D6F",
+        "deviceName": "Wemua H5 Cleanup QA SE",
+        "modelName": "iPhone SE (3rd generation)",
+        "osBuildNumber": "21F79",
+        "osVersion": "17.5",
+        "platform": "iOS Simulator"
+      },
+      "modes": [
+        {
+          "cleaned": true,
+          "duration": 1.5,
+          "ended": true,
+          "mode": "direct",
+          "paused": true,
+          "progress": 0.10029762494377792,
+          "seeked": true,
+          "success": true
+        },
+        {
+          "cleaned": true,
+          "duration": 1.5,
+          "ended": true,
+          "fetchedBytes": 9747,
+          "mime": "audio/x-m4a",
+          "mode": "blob",
+          "paused": true,
+          "progress": 0.10586550005245954,
+          "seeked": true,
+          "success": true
+        }
+      ]
+    },
+    "max": {
+      "summary": "audio-probe-max-summary.json",
+      "result": "Passed",
+      "passed": 1,
+      "failed": 0,
+      "device": {
+        "architecture": "arm64",
+        "deviceId": "6238E15B-1AA1-4A31-8981-C743DD1F2791",
+        "deviceName": "Wemua H5 Cleanup QA Max",
+        "modelName": "iPhone 17 Pro Max",
+        "osBuildNumber": "23F77",
+        "osVersion": "26.5",
+        "platform": "iOS Simulator"
+      },
+      "modes": [
+        {
+          "cleaned": true,
+          "duration": 1.5,
+          "ended": true,
+          "mode": "direct",
+          "paused": true,
+          "progress": 0.11631120834499598,
+          "seeked": true,
+          "success": true
+        },
+        {
+          "cleaned": true,
+          "duration": 1.5,
+          "ended": true,
+          "fetchedBytes": 9747,
+          "mime": "audio/x-m4a",
+          "mode": "blob",
+          "paused": true,
+          "progress": 0.10281020833645016,
+          "seeked": true,
+          "success": true
+        }
+      ]
+    }
+  },
+  "data": {
+    "se": {
+      "businessBytesUnchanged": true,
+      "afterFullPlatformAndRestoreBusinessBytesUnchanged": true,
+      "restoredReleaseExecutableSHA": "2154dc1c70fd5fa92841eeec3926cb77f61fd12e37d98352ac0d95c86d4299be"
+    },
+    "max": {
+      "businessBytesUnchanged": true,
+      "afterFullPlatformAndRestoreBusinessBytesUnchanged": true,
+      "restoredReleaseExecutableSHA": "2154dc1c70fd5fa92841eeec3926cb77f61fd12e37d98352ac0d95c86d4299be"
+    }
+  },
+  "sourceSHA256": {
+    "h5/tests/fixtures/platform.json": "cded6a1c7d39334d6a072b523680d4763c8b83d6e1d0df2b5d3fea452befdff3",
+    "h5/tests/fixtures/audio-probe.html": "51bf7c7604f3339c4308f82345c24f81746fd7ef5e97d93c74150a510184b851",
+    "WemuanoneBed/WemuaStoreTests/WemuaStoreTests.swift": "5876ae70053b4ab5daa16437efae6ff1fcdb5b826d836854fdfd2d76bfe9f309"
+  },
+  "limits": [
+    "gesture requirement disabled only in QA probe to isolate transport; real touch remains unverified",
+    "packaged AAC through the existing handler only; authenticated media route and recording are future gates",
+    "microphone/capture/interruption/disguise/draft/publish/audible quality not verified"
+  ],
+  "platformRegression": {
+    "se": {
+      "result": "Passed",
+      "passed": 15,
+      "failed": 0,
+      "summary": "platform-se-summary.json"
+    },
+    "max": {
+      "result": "Passed",
+      "passed": 15,
+      "failed": 0,
+      "summary": "platform-max-summary.json"
+    }
+  }
+}

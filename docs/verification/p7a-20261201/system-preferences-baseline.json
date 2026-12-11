@@ -1,0 +1,13 @@
+{
+  "devices": [
+    "7FFCBDD9-1E75-4A91-AE0A-DEACAEA72D6F",
+    "7FFAAE90-E053-4A88-A6F1-BA6D8556BD40"
+  ],
+  "reduceMotionOriginalValue": "0",
+  "evidence": "ui-se-accounts-v1.log and ui-max-accounts-v1.log: conditional off-to-on system Switch tap",
+  "intermediateFailure": "XCTest stop-on-failure skipped deferred cleanup; original value must be explicitly restored in final test08",
+  "finalRestoration": {
+    "SE": "ui-se-motion-final/test08 passed full on/search/off and native0",
+    "ProMax": "ui-max-motion-final/test08 passed full on/search/off and native0"
+  }
+}

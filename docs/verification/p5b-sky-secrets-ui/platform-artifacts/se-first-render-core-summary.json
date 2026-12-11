@@ -1,0 +1,53 @@
+{
+  "devicesAndConfigurations" : [
+    {
+      "device" : {
+        "architecture" : "arm64",
+        "deviceId" : "7FFCBDD9-1E75-4A91-AE0A-DEACAEA72D6F",
+        "deviceName" : "Wemua H5 Cleanup QA SE",
+        "modelName" : "iPhone SE (3rd generation)",
+        "osBuildNumber" : "21F79",
+        "osVersion" : "17.5",
+        "platform" : "iOS Simulator"
+      },
+      "expectedFailures" : 0,
+      "failedTests" : 1,
+      "passedTests" : 174,
+      "skippedTests" : 0,
+      "testPlanConfiguration" : {
+        "configurationId" : "1",
+        "configurationName" : "Test Scheme Action"
+      }
+    }
+  ],
+  "environmentDescription" : "WemuaAuthQA · Built with macOS 26.5.1",
+  "expectedFailures" : 0,
+  "failedTests" : 1,
+  "finishTime" : 1794841933.586,
+  "passedTests" : 174,
+  "result" : "Failed",
+  "skippedTests" : 0,
+  "startTime" : 1794841825.45,
+  "statistics" : [
+
+  ],
+  "testFailures" : [
+    {
+      "failureText" : "XCTAssertEqual failed: (\"Optional(240)\") is not equal to (\"Optional(241)\")",
+      "targetName" : "WemuaStoreTests",
+      "testIdentifier" : 150,
+      "testIdentifierString" : "WemuaStoreTests/testSkySecretsCurrentProductionVueUsesOriginalDeckAndPreviewInActualNativeViewport()",
+      "testIdentifierURL" : "test://com.apple.xcode/WemuanoneBed/WemuaStoreTests/WemuaStoreTests/testSkySecretsCurrentProductionVueUsesOriginalDeckAndPreviewInActualNativeViewport",
+      "testName" : "testSkySecretsCurrentProductionVueUsesOriginalDeckAndPreviewInActualNativeViewport()"
+    }
+  ],
+  "title" : "Test - WemuaAuthQA",
+  "topInsights" : [
+    {
+      "category" : "Longest Test Runs",
+      "impact" : "65% of duration",
+      "text" : "1 longest test run with outlier durations exceeding 13.11s (three standard deviations)"
+    }
+  ],
+  "totalTestCount" : 175
+}

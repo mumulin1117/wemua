@@ -1,0 +1,23 @@
+{
+  "preflightExitCode": 0,
+  "fullTestsStarted": true,
+  "exitCode": 0,
+  "stats": {
+    "startTime": "2026-11-11T17:27:33.353Z",
+    "duration": 220327.281,
+    "expected": 401,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "command": [
+    "./node_modules/.bin/playwright",
+    "test",
+    "--workers=1",
+    "--max-failures=1",
+    "--output=/Users/linqian/Documents/wemua/docs/verification/h2-moment-keyboard/editing/awake-verified-run/web"
+  ],
+  "completedUTC": "2026-11-11T17:31:13.700564+00:00",
+  "powerProcessExitCode": -15,
+  "powerCleanupVerified": true
+}

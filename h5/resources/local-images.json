@@ -1,0 +1,566 @@
+[
+  {
+    "id": "MoodPhotoMarket",
+    "source": "h5/resources/mood-photos/market.jpg",
+    "logicalSize": [1200, 900]
+  },
+  {
+    "id": "MoodPhotoBus",
+    "source": "h5/resources/mood-photos/bus.jpg",
+    "logicalSize": [1200, 900]
+  },
+  {
+    "id": "SkyCollectionChevron",
+    "source": "h5/resources/SkyCollectionChevron.png",
+    "logicalSize": [6, 9]
+  },
+  {
+    "id": "DeletionWarning",
+    "source": "h5/resources/images/slices/DeletionWarning.png",
+    "designSource": "docs/verification/social-safety/design/slices/FigmaSlicePNG4111a674d5bc36ee48439842b80b315b.png",
+    "logicalSize": [
+      109,
+      109
+    ]
+  },
+  {
+    "id": "VoiceStart",
+    "source": "h5/resources/images/slices/VoiceStart.png",
+    "designSource": "docs/verification/p3c-voice/slices/FigmaSlicePNG799447c25d631ac0f899ff7c64805fb9.png",
+    "logicalSize": [
+      148,
+      148
+    ]
+  },
+  {
+    "id": "VoicePause",
+    "source": "h5/resources/images/slices/VoicePause.png",
+    "designSource": "docs/verification/p3c-voice/slices/FigmaSlicePNG26f66d49bdb999bdc1570d357cfa85c3.png",
+    "logicalSize": [
+      148,
+      148
+    ]
+  },
+  {
+    "id": "VoicePlay",
+    "source": "h5/resources/images/slices/VoicePlay.png",
+    "designSource": "docs/verification/p3c-voice/slices/FigmaSlicePNG0ff1198accd5b539af16a820f585807e.png",
+    "logicalSize": [
+      148,
+      148
+    ]
+  },
+  {
+    "id": "VoiceCancel",
+    "source": "h5/resources/images/slices/VoiceCancel.png",
+    "designSource": "docs/verification/p3c-voice/slices/FigmaSlicePNG3822875eab8886105c380032c8b4c681.png",
+    "logicalSize": [
+      50,
+      50
+    ]
+  },
+  {
+    "id": "VoiceStop",
+    "source": "h5/resources/images/slices/VoiceStop.png",
+    "designSource": "docs/verification/p3c-voice/slices/FigmaSlicePNG2878977ac4df0b005091912902386343.png",
+    "logicalSize": [
+      68,
+      68
+    ]
+  },
+  {
+    "id": "VoiceWave",
+    "source": "h5/resources/images/slices/VoiceWave.png",
+    "designSource": "docs/verification/p3c-voice/slices/FigmaSlicePNG1cd04cc5f4ed30cb5007fdfce2ad0089.png",
+    "logicalSize": [
+      285,
+      48
+    ]
+  },
+  {
+    "id": "SafetyBack",
+    "source": "h5/resources/images/slices/SafetyBack.png",
+    "designSource": "docs/verification/social-safety/design/slices/FigmaSlicePNG8afc5f1cc680d78a9287a816ab650f88.png",
+    "logicalSize": [
+      28,
+      28
+    ]
+  },
+  {
+    "id": "SettingsNotifications",
+    "source": "h5/resources/images/slices/SettingsNotifications.png",
+    "designSource": "docs/verification/social-safety/design/slices/FigmaSlicePNGc12652fc0dc93a7d5779e8e151deed25.png",
+    "logicalSize": [
+      36,
+      36
+    ]
+  },
+  {
+    "id": "SettingsChevron",
+    "source": "h5/resources/images/slices/SettingsChevron.png",
+    "designSource": "docs/verification/social-safety/design/slices/FigmaSlicePNG9657d7e69683ef5b6e4d60d490a617b5.png",
+    "logicalSize": [
+      4,
+      9
+    ]
+  },
+  {
+    "id": "SettingsPrivacy",
+    "source": "h5/resources/images/slices/SettingsPrivacy.png",
+    "designSource": "docs/verification/social-safety/design/slices/FigmaSlicePNG4083f0d1e27320d8029422ad160d0f12.png",
+    "logicalSize": [
+      36,
+      36
+    ]
+  },
+  {
+    "id": "SettingsBlocked",
+    "source": "h5/resources/images/slices/SettingsBlocked.png",
+    "designSource": "docs/verification/social-safety/design/slices/FigmaSlicePNG4ac007b6102a0d3e169ee9dde033000c.png",
+    "logicalSize": [
+      36,
+      36
+    ]
+  },
+  {
+    "id": "SettingsFeedback",
+    "source": "h5/resources/images/slices/SettingsFeedback.png",
+    "designSource": "docs/verification/social-safety/design/slices/FigmaSlicePNGd5016f93dafcfb5e273cc3580aad48c4.png",
+    "logicalSize": [
+      36,
+      36
+    ]
+  },
+  {
+    "id": "SettingsAgreement",
+    "source": "h5/resources/images/slices/SettingsAgreement.png",
+    "designSource": "docs/verification/social-safety/design/slices/FigmaSlicePNG5543d4cf88aa01196c9dd876420e4c57.png",
+    "logicalSize": [
+      36,
+      36
+    ]
+  },
+  {
+    "id": "SafetyUnblock",
+    "source": "h5/resources/images/slices/SafetyUnblock.png",
+    "designSource": "docs/verification/social-safety/design/slices/FigmaSlicePNGb35f977754d37c1668182918a641c359.png",
+    "logicalSize": [
+      30,
+      30
+    ]
+  },
+  {
+    "id": "SafetyReceived",
+    "source": "h5/resources/images/slices/SafetyReceived.png",
+    "designSource": "docs/verification/social-safety/design/slices/FigmaSlicePNG74fe7d52fbe7833d8d0decab88837d9e.png",
+    "logicalSize": [
+      186,
+      186
+    ]
+  },
+  {
+    "id": "SafetyFlag",
+    "source": "h5/resources/images/slices/SafetyFlag.png",
+    "designSource": "docs/verification/social-safety/design/slices/FigmaSlicePNG9358824b49dc3fb960761abeed699344.png",
+    "logicalSize": [
+      20,
+      20
+    ]
+  },
+  {
+    "id": "SafetyBan",
+    "source": "h5/resources/images/slices/SafetyBan.png",
+    "designSource": "docs/verification/social-safety/design/slices/FigmaSlicePNG1c05cb1f4219685d4adef7be2f6b01bb.png",
+    "logicalSize": [
+      20,
+      20
+    ]
+  },
+  {
+    "id": "SafetyChecked",
+    "source": "h5/resources/images/slices/SafetyChecked.png",
+    "designSource": "docs/verification/social-safety/design/slices/FigmaSlicePNG0895a149eb7d18d3631c8cb29bdddf72.png",
+    "logicalSize": [
+      20,
+      20
+    ]
+  },
+  {
+    "id": "ChatBack",
+    "source": "h5/resources/images/slices/ChatBack.png",
+    "designSource": "docs/verification/p4a-room-chat/design/slices/FigmaSlicePNG8afc5f1cc680d78a9287a816ab650f88.png",
+    "logicalSize": [
+      28,
+      28
+    ]
+  },
+  {
+    "id": "ChatMore",
+    "source": "h5/resources/images/slices/ChatMore.png",
+    "designSource": "docs/verification/p4a-room-chat/design/slices/FigmaSlicePNGaf38c9c7bcfe77ff6c51c854e2c66c12.png",
+    "logicalSize": [
+      28,
+      28
+    ]
+  },
+  {
+    "id": "ChatMic",
+    "source": "h5/resources/images/slices/ChatMic.png",
+    "designSource": "docs/verification/p4a-room-chat/design/slices/FigmaSlicePNG213ecbc72d036a0f3a2760ab8849f018.png",
+    "logicalSize": [
+      14,
+      18
+    ]
+  },
+  {
+    "id": "ChatSend",
+    "source": "h5/resources/images/slices/ChatSend.png",
+    "designSource": "docs/verification/p4a-room-chat/design/slices/FigmaSlicePNG1f72b72bdc70ae06dadbb3624f32d9fc.png",
+    "logicalSize": [
+      44,
+      44
+    ]
+  },
+  {
+    "id": "ChatAdd",
+    "source": "h5/resources/images/slices/ChatAdd.png",
+    "designSource": "docs/verification/p4a-room-chat/design/slices/FigmaSlicePNGdd0c186c217f01114b2206ae42ab46d6.png",
+    "logicalSize": [
+      44,
+      44
+    ]
+  },
+  {
+    "id": "ChatRobot",
+    "source": "h5/resources/images/slices/ChatRobot.png",
+    "designSource": "docs/verification/p4a-room-chat/design/slices/FigmaSlicePNGb68837462bb1b58f86347ce367ffc61a.png",
+    "logicalSize": [
+      37,
+      37
+    ]
+  },
+  {
+    "id": "ChatPromptClose",
+    "source": "h5/resources/images/slices/ChatPromptClose.png",
+    "designSource": "docs/verification/p4a-room-chat/design/slices/FigmaSlicePNG36c186b9806fba7473d8faaf4943c773.png",
+    "logicalSize": [
+      18,
+      18
+    ]
+  },
+  {
+    "id": "ChatTrayClose",
+    "source": "h5/resources/images/slices/ChatTrayClose.png",
+    "designSource": "docs/verification/p4a-room-chat/design/slices/FigmaSlicePNGb237140dadb7746aa62d1bb08ec932d7.png",
+    "logicalSize": [
+      44,
+      44
+    ]
+  },
+  {
+    "id": "ChatPhotos",
+    "source": "h5/resources/images/slices/ChatPhotos.png",
+    "designSource": "docs/verification/p4a-room-chat/design/slices/FigmaSlicePNG695d33a5f52d19c1f134c349a45ac3ca.png",
+    "logicalSize": [
+      26,
+      26
+    ]
+  },
+  {
+    "id": "ChatCamera",
+    "source": "h5/resources/images/slices/ChatCamera.png",
+    "designSource": "docs/verification/p4a-room-chat/design/slices/FigmaSlicePNG15f88e90684fe9a98bcae93d6203b1d6.png",
+    "logicalSize": [
+      26,
+      26
+    ]
+  },
+  {
+    "id": "ChatExpression",
+    "source": "h5/resources/images/slices/ChatExpression.png",
+    "designSource": "docs/verification/p4a-room-chat/design/slices/FigmaSlicePNGb1440586718f7c5986751ddfd2ba31cd.png",
+    "logicalSize": [
+      26,
+      26
+    ]
+  },
+  {
+    "id": "ChatLocation",
+    "source": "h5/resources/images/slices/ChatLocation.png",
+    "designSource": "docs/verification/p4a-room-chat/design/slices/FigmaSlicePNG96257d3322e9aede3a6625c8dfbc7524.png",
+    "logicalSize": [
+      26,
+      26
+    ]
+  },
+  {
+    "id": "LocationPin",
+    "source": "h5/resources/images/slices/LocationPin.png",
+    "designSource": "docs/verification/p4d-location/design/slices/LocationPin.png",
+    "logicalSize": [
+      38.5,
+      41.75
+    ]
+  },
+  {
+    "id": "LocationHalo",
+    "source": "h5/resources/images/slices/LocationHalo.png",
+    "designSource": "docs/verification/p4d-location/design/slices/LocationHalo.png",
+    "logicalSize": [
+      24,
+      24
+    ]
+  },
+  {
+    "id": "LocationBadge",
+    "source": "h5/resources/images/slices/LocationBadge.png",
+    "designSource": "docs/verification/p4d-location/design/slices/LocationBadge.png",
+    "logicalSize": [
+      35,
+      35
+    ]
+  },
+  {
+    "id": "LocationRecenter",
+    "source": "h5/resources/images/slices/LocationRecenter.png",
+    "designSource": "docs/verification/p4d-location/design/slices/LocationRecenter.png",
+    "logicalSize": [
+      48,
+      48
+    ]
+  },
+  {
+    "id": "LocationCheck",
+    "source": "h5/resources/images/slices/LocationCheck.png",
+    "designSource": "docs/verification/p4d-location/design/slices/LocationCheck.png",
+    "logicalSize": [
+      17,
+      15
+    ]
+  },
+  {
+    "id": "LocationMessagePin",
+    "source": "h5/resources/images/slices/LocationMessagePin.png",
+    "designSource": "docs/verification/p4d-location/design/slices/LocationMessagePin.png",
+    "logicalSize": [
+      38.5,
+      47.75
+    ]
+  },
+  {
+    "id": "ProfileSunnyHero",
+    "source": "h5/resources/images/slices/ProfileSunnyHero.png",
+    "designSource": "docs/verification/p4f-connections/ui/design/slices/FigmaSlicePNGee6ac0ac571063b4913da9d0f2abcc43.png",
+    "logicalSize": [
+      345,
+      262
+    ]
+  },
+  {
+    "id": "ProfileRainHero",
+    "source": "h5/resources/images/slices/ProfileRainHero.png",
+    "designSource": "docs/verification/p4f-connections/ui/design/slices/FigmaSlicePNGe1dee16ad35ee5e30ffdbee2f88edf84.png",
+    "logicalSize": [
+      345,
+      269
+    ]
+  },
+  {
+    "id": "ProfileMoonHero",
+    "source": "h5/resources/images/slices/ProfileMoonHero.png",
+    "designSource": "docs/verification/p4f-connections/ui/design/slices/FigmaSlicePNG2f8acb4214bbbbe57e252622b78c4e4d.png",
+    "logicalSize": [
+      345,
+      265
+    ]
+  },
+  {
+    "id": "ProfileCloudHero",
+    "source": "h5/resources/images/slices/ProfileCloudHero.png",
+    "designSource": "docs/verification/p4f-connections/ui/design/slices/FigmaSlicePNG0f6d69dd841111f7adb83ca29e361ef3.png",
+    "logicalSize": [
+      345,
+      289
+    ]
+  },
+  {
+    "id": "ProfileMutualBell",
+    "source": "h5/resources/images/slices/ProfileMutualBell.png",
+    "designSource": "docs/verification/p4f-connections/foundation/design/slices/FigmaSlicePNG9dca25edce9d3376ac8e5b1d56644941.png",
+    "logicalSize": [
+      171,
+      171
+    ]
+  },
+  {
+    "id": "VideoMic",
+    "source": "h5/resources/images/slices/VideoMic.png",
+    "designSource": "docs/verification/p4k-local-video/foundation/design/MicControl.png",
+    "logicalSize": [
+      54,
+      54
+    ]
+  },
+  {
+    "id": "VideoCamera",
+    "source": "h5/resources/images/slices/VideoCamera.png",
+    "designSource": "docs/verification/p4k-local-video/foundation/design/CameraControl.png",
+    "logicalSize": [
+      54,
+      54
+    ]
+  },
+  {
+    "id": "VideoEnd",
+    "source": "h5/resources/images/slices/VideoEnd.png",
+    "designSource": "docs/verification/p4k-local-video/foundation/design/EndControl.png",
+    "logicalSize": [
+      54,
+      54
+    ]
+  },
+  {
+    "id": "SkySunnyArt",
+    "source": "h5/resources/images/slices/SkySunnyArt.png",
+    "designSource": "docs/verification/p5b-sky-secrets-ui/design/Sunny-original-embedded.png",
+    "logicalSize": [
+      240,
+      360
+    ]
+  },
+  {
+    "id": "SkyRainArt",
+    "source": "h5/resources/images/slices/SkyRainArt.png",
+    "designSource": "docs/verification/p5b-sky-secrets-ui/design/Rain-original-embedded.png",
+    "logicalSize": [
+      240,
+      360
+    ]
+  },
+  {
+    "id": "SkyMoonArt",
+    "source": "h5/resources/images/slices/SkyMoonArt.png",
+    "designSource": "docs/verification/p5b-sky-secrets-ui/design/Moon-original-embedded.png",
+    "logicalSize": [
+      240,
+      360
+    ]
+  },
+  {
+    "id": "SkyCloudArt",
+    "source": "h5/resources/images/slices/SkyCloudArt.png",
+    "designSource": "docs/verification/p5b-sky-secrets-ui/design/Cloud-original-embedded.png",
+    "logicalSize": [
+      240,
+      360
+    ]
+  },
+  {
+    "id": "SkyAuroraArt",
+    "source": "h5/resources/images/slices/SkyAuroraArt.png",
+    "designSource": "docs/verification/p5a-sky-secrets/foundation/design/slices/L67-4-embedded-0.png",
+    "logicalSize": [
+      240,
+      360
+    ]
+  },
+  {
+    "id": "SkyEclipseArt",
+    "source": "h5/resources/images/slices/SkyEclipseArt.png",
+    "designSource": "docs/verification/p5a-sky-secrets/foundation/design/slices/L67-4-embedded-1.png",
+    "logicalSize": [
+      240,
+      360
+    ]
+  },
+  {
+    "id": "SkyFrostArt",
+    "source": "h5/resources/images/slices/SkyFrostArt.png",
+    "designSource": "docs/verification/p5a-sky-secrets/foundation/design/slices/L67-4-embedded-2.png",
+    "logicalSize": [
+      240,
+      360
+    ]
+  },
+  {
+    "id": "SkyCoin",
+    "source": "h5/resources/images/slices/SkyCoin.png",
+    "designSource": "docs/verification/p5a-sky-secrets/foundation/design/slices/L67-1.png",
+    "logicalSize": [
+      17,
+      17
+    ]
+  },
+  {
+    "id": "SkyBack",
+    "source": "h5/resources/images/slices/SkyBack.png",
+    "designSource": "docs/verification/p5a-sky-secrets/foundation/design/slices/L67-0.png",
+    "logicalSize": [
+      28,
+      28
+    ]
+  },
+  {
+    "id": "SkyHiddenPreview",
+    "source": "h5/resources/images/slices/SkyHiddenPreview.png",
+    "designSource": "docs/verification/p5a-sky-secrets/foundation/design/slices/L67-4.png",
+    "logicalSize": [
+      234,
+      72
+    ]
+  },
+  {
+    "id": "WalletBalanceCoin",
+    "source": "h5/resources/images/slices/WalletBalanceCoin.png",
+    "designSource": "docs/verification/p5d-storekit-foundation/design/L23-balance-82.png",
+    "logicalSize": [
+      82,
+      82
+    ]
+  },
+  {
+    "id": "WalletPackCoin",
+    "source": "h5/resources/images/slices/WalletPackCoin.png",
+    "designSource": "docs/verification/p5d-storekit-foundation/design/L23-pack-37.png",
+    "logicalSize": [
+      37,
+      37
+    ]
+  },
+  {
+    "id": "MeCloudArt",
+    "source": "h5/resources/images/slices/MeCloudArt.png",
+    "designSource": "docs/verification/p6d-me/design/slices/FigmaSlicePNGe39ad6b4f4df8e4cc21f22aa9df23446.png",
+    "logicalSize": [
+      87,
+      104
+    ]
+  },
+  {
+    "id": "MeMoonArt",
+    "source": "h5/resources/images/slices/MeMoonArt.png",
+    "designSource": "docs/verification/p6d-me/design/slices/FigmaSlicePNGfdefae309071a7c529c15fef9e862ecd.png",
+    "logicalSize": [
+      87,
+      104
+    ]
+  },
+  {
+    "id": "MeAuroraArt",
+    "source": "h5/resources/images/slices/MeAuroraArt.png",
+    "designSource": "docs/verification/p6d-me/design/slices/FigmaSlicePNG8256657121b92680f4b467c4dcb2868f.png",
+    "logicalSize": [
+      87,
+      104
+    ]
+  },
+  {
+    "id": "MeAuroraPortrait",
+    "source": "h5/resources/images/slices/MeAuroraPortrait.png",
+    "designSource": "docs/verification/p6d-me/design/slices/FigmaSlicePNG8300fd70b28ee420a2ec1a398e2c5ee0.png",
+    "logicalSize": [
+      70,
+      70
+    ]
+  }
+]

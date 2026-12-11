@@ -1,0 +1,103 @@
+{
+  "date": "2026-11-12",
+  "scope": "P3-C Vue recorder/preview/selected voice/main draft/idempotent publish; partial hardware acceptance",
+  "productionBuild": "modal-production-build.log",
+  "syncIOS": "modal-sync-ios.log",
+  "finalNativeRelease": "denial-fixed-release-build.log",
+  "finalNativeTestBuild": "cleanup-test-build.log",
+  "web": {
+    "result": "Passed",
+    "passed": 90,
+    "failed": 0,
+    "skipped": 0,
+    "report": "modal-web.json",
+    "captureDriver": "fixture; not system microphone",
+    "groups": {
+      "business.spec.ts": 23,
+      "photos-business.spec.ts": 5,
+      "photos-ui.spec.ts": 15,
+      "publishing-business.spec.ts": 7,
+      "publishing-ui.spec.ts": 10,
+      "voice-business.spec.ts": 7,
+      "voice-session.spec.ts": 8,
+      "voice-ui.spec.ts": 15
+    }
+  },
+  "nativePlatform": {
+    "se": {
+      "result": "Passed",
+      "passed": 48,
+      "failed": 0,
+      "skipped": 0,
+      "report": "denial-fixed-platform-se-summary.json",
+      "productionVueInput": "fixture driver; real bridge/store/files/DSP"
+    },
+    "max": {
+      "result": "Passed",
+      "passed": 48,
+      "failed": 0,
+      "skipped": 0,
+      "report": "denial-fixed-platform-max-summary.json",
+      "productionVueInput": "fixture driver; real bridge/store/files/DSP"
+    }
+  },
+  "releaseUI": {
+    "se": {
+      "permissionDenial": {
+        "result": "Passed",
+        "passed": 1,
+        "failed": 0,
+        "report": "visible-feedback-se-summary.json",
+        "languages": [
+          "en",
+          "th"
+        ]
+      },
+      "inputUnavailable": {
+        "result": "Passed",
+        "passed": 1,
+        "failed": 0,
+        "report": "modal-noinput-se-summary.json",
+        "nativeBuildNote": "Before permission-denial guard reorder; grant path unchanged"
+      },
+      "recordingSuccess": "Not verified; no host input device"
+    },
+    "max": {
+      "permissionDenial": {
+        "result": "Passed",
+        "passed": 1,
+        "failed": 0,
+        "report": "denial-fixed-ui-max-summary.json",
+        "languages": [
+          "en",
+          "th"
+        ]
+      },
+      "inputUnavailable": {
+        "result": "Passed",
+        "passed": 1,
+        "failed": 0,
+        "report": "modal-noinput-max-summary.json",
+        "nativeBuildNote": "Before permission-denial guard reorder; grant path unchanged"
+      },
+      "recordingSuccess": "Not verified; no host input device"
+    }
+  },
+  "systemCaptureSuccessVerified": false,
+  "hostAudioInputAvailable": false,
+  "realSpeechQualityVerified": false,
+  "fullDesignSchemaAvailable": false,
+  "physicalDevicesUsed": false,
+  "iOS17BoundaryVerified": false,
+  "completeP3C": false,
+  "completeH3": false,
+  "completeH2": false,
+  "interruptedRun": {
+    "report": "visible-feedback-max.log",
+    "passed": false,
+    "reason": "Repeated XCTest 60s animation-idle waits; explicitly interrupted redundant run; completed same-binary Max denial flow retained. Cleanup-only new session passed."
+  },
+  "bundleAudit": "bundle-check.json",
+  "dataAudit": "data-check.json",
+  "sourceHashes": "source-hashes.json"
+}

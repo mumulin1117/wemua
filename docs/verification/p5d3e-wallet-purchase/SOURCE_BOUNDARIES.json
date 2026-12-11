@@ -1,0 +1,117 @@
+{
+  "date": "2026-11-17",
+  "schema": 1,
+  "handler": "wemua",
+  "bridgeMethods": 26,
+  "productionEnabled": false,
+  "purchaseUIEnabled": "native verified Xcode/build policy only",
+  "noNewBusinessDatabaseOrNativeBusinessPages": true,
+  "sourceSHA256": {
+    "WemuanoneBed/WemuanoneBed/NativeStore.swift": "4de39c63bfa36a6b8592be67cb824ab9ee7590be6d5cabeef6ca310e5e693215",
+    "WemuanoneBed/WemuanoneBed/NativeStoreKitFoundation.swift": "f3f2b5c4f8fe133c6a40799a22c60cdaa426158906726c2d3381fc1656d208a1",
+    "WemuanoneBed/WemuanoneBed/NativePurchaseCoordinator.swift": "a0e290b3b56175ba4b8e38e05a364999329d075209d0da8edf6dcf76e487d5e7",
+    "WemuanoneBed/WemuanoneBed/H5ContainerController.swift": "b1db410addaaee683e8ee8ca4064a8438e1a604b3387226bd00db34907d1cbd2",
+    "WemuanoneBed/WemuanoneBed/SceneDelegate.swift": "a60e4284b0c04d59630603e6ba82da88129fb2368dbfff2ebaf13d769d59da49",
+    "WemuanoneBed/WemuaStoreTests/WemuaStoreTests.swift": "bc33ec86eeb1438bf11fb7b654061a4cc80c128307e49760c5adf57bcdd39744",
+    "h5/src/business/purchases.ts": "1117ef58876721e27ad403cc4c722b5d624a25573172e46b68e8d1f8d3c7802f",
+    "h5/src/business/runtime.ts": "64ec519b7a21fb699e3482fcaf717f9da91e71917d8bfd2be2972b68b404ce09",
+    "h5/src/services/purchases.ts": "d62dae240eb67064075e1737b1f3fa600213b1b46b3caba0f6d3f68b54fc6433",
+    "h5/src/services/bridge.ts": "486b8c58e09ae17cc18c5bebd5245730e9579678c3bbc60106383a35671880d7",
+    "h5/src/components/WalletPage.vue": "c7c8608705d060036e8629d6d13626851cf6a21e994f68660ae56f1ab979de7a",
+    "h5/src/components/PurchaseReview.vue": "3da78ff45adab7aea9d6f69cec34ca5e3f652872b05c484ecb7ba8f7c4b6001d",
+    "h5/src/styles/wallet.css": "c073b89a0c3d81719114f9a8eedbea5aae0199300ea61c6d17d707d2fbc6f31f",
+    "h5/src/locales/en.json": "eae1a87b5dedcdf598ffc736f84bccbaad5ede8663a5ad84dc855738f404511c",
+    "h5/src/locales/th.json": "f51e74f9d6efe7b6c9f68a6fcc8ae4a1df86b287f5aa4367d75440eb413c0836",
+    "h5/src/generated/iap-products.json": "bdb68b700331840b7ea888d8f13c1af9d01435b390feb3050799d4ae4d5a5f58",
+    "h5/tests/purchase-client.spec.ts": "fd56059b33dfd72834922a71af507f2542f08691e997cd459cb596c16e55b542",
+    "h5/tests/wallet-purchase-ui.spec.ts": "141b44e4b16168358d80dad26bc8812628263afcdb1f4e302a0c9d1af5a9eced",
+    "h5/tests/wallet-ui.spec.ts": "8ed70e90faca6061cb2efd0c0a6a78f5a4e351a2c77c49badda8bb1caacc4b92",
+    "h5/tests/fixtures/purchase-runtime-probe.ts": "e1f79540824677f386c7122f4dadb7552747971b34e0fd9435605250114457f5",
+    "h5/tests/fixtures/generate-purchase-intent-probe.mjs": "d5c7ae60a88aa2ef7fee9f2f1f4bc5126ba62226f1879c56eee181d033d0a84f",
+    "h5/tests/fixtures/platform.json": "fba854ef17e9fbf279fa0bb0548aac92101a35810b95b7857ef3ae679e67938c",
+    "docs/h5-migration/contracts.json": "4a754a198a52c16987c700f94c0944b979aa4bd453dbe9ce47b75430108a77c0",
+    "docs/h5-migration/iap-product-catalog.json": "602e5530ca2f88770c4cf6d89cb5ca9dc6d0cc7455997abef8f505748c7341f8",
+    "h5/scripts/verify-wallet-catalog.py": "c76e64267b128bee0fb93de07cb0519948c7091e0be6a513a6945b40fc4c1ce3"
+  },
+  "relatedWebPassed": 348,
+  "webIsNotFullSuite": true,
+  "UIWebDriverCases": 19,
+  "purchaseClientCases": 10,
+  "fullSelectedNative": {
+    "se": {
+      "passed": 215,
+      "failed": 0,
+      "resultBundle": "/tmp/wemua-p5d3e-se-final-core.xcresult",
+      "excluded": [
+        "testLocationActualSimulatorOneShotWithExplicitSetup",
+        "testLocationSystemMapSearchReverseUseActualProviderAndLeaveBusinessUntouched",
+        "testStoreKitClaimSDKPostCreditRevocationRemainsUnresolvedWithoutClawbackOrFalseFinish"
+      ],
+      "finalFourSDKUI": {
+        "passed": 4,
+        "failed": 0,
+        "resultBundle": "/tmp/wemua-p5d3e-se-pixel-sdk-ui.xcresult"
+      }
+    },
+    "max17": {
+      "passed": 215,
+      "failed": 0,
+      "resultBundle": "/tmp/wemua-p5d3e-max17-final-core.xcresult",
+      "excluded": [
+        "testLocationActualSimulatorOneShotWithExplicitSetup",
+        "testLocationSystemMapSearchReverseUseActualProviderAndLeaveBusinessUntouched",
+        "testStoreKitClaimSDKPostCreditRevocationRemainsUnresolvedWithoutClawbackOrFalseFinish"
+      ],
+      "finalFourSDKUI": {
+        "passed": 4,
+        "failed": 0,
+        "resultBundle": "/tmp/wemua-p5d3e-max17-pixel-sdk-ui.xcresult"
+      }
+    },
+    "max26": {
+      "passed": 197,
+      "failed": 0,
+      "resultBundle": "/tmp/wemua-p5d3e-max26-final-core.xcresult",
+      "excluded": [
+        "testLocationActualSimulatorOneShotWithExplicitSetup",
+        "testLocationSystemMapSearchReverseUseActualProviderAndLeaveBusinessUntouched",
+        "testStoreKitLocalSevenProductsVerifiedAtomicCreditsRecoveryAndDeletedOwnerReplay",
+        "testStoreKitSDKLoadFailureCancellationPendingApprovalAndDeclinePreserveAtomicWallet",
+        "testStoreKitSDKVerificationFailureQuantityTwoWrongBundleAndRevokedBeforeGrant",
+        "testStoreKitCatalogActualSDKThroughUniqueBridgeReadOnlyWalletENAndTH",
+        "testStoreKitClaimSDKDispatchOnceUsesVerifiedXcodeGateAndCurrentSystemQuote",
+        "testStoreKitClaimSDKUserCancellationIsDurableAndDoesNotReplaySystemPurchase",
+        "testStoreKitClaimSDKPendingApprovalAfterAccountSwitchCreditsOriginalOwnerOnly",
+        "testStoreKitClaimSDKAtomicFailureLeavesUnfinishedAndColdRecoveryNeverRepurchases",
+        "testStoreKitClaimSDKUnverifiedDenialColdNoReplayAndRecoveryFollowsSystemVerdict",
+        "testStoreKitClaimSDKRejectsQuantityTwoWithoutGrantOrCompletingRequest",
+        "testStoreKitClaimSDKPreGrantRevocationTombstoneRejectsColdStaleVerifiedCallback",
+        "testStoreKitClaimSDKPostCreditRevocationRemainsUnresolvedWithoutClawbackOrFalseFinish",
+        "testStoreKitClaimSDKDurableCreditBeforeFinishRevocationKeepsLedgerAndRejectsStaleReplay",
+        "testStoreKitClaimSDKDeletedOwnerAndUnclaimedTransactionsCannotRebindToActiveAccount",
+        "testStoreKitPurchaseCoordinatorActualColdPendingUpdatesOwnerOnlyResultsAndNoRepurchase",
+        "testStoreKitWalletVueProductUIENAndTHActualSDKVerifiedCreditAndNoReplay",
+        "testStoreKitWalletVueProductUIRealSystemCancellationNeverCreditsOrReplays",
+        "testStoreKitWalletVueProductUIRealPendingNeverCreditsOrReplays",
+        "testStoreKitWalletVueProductUIRealCreditWriteFailureKeepsUnknownThenRecoversWithoutRepurchase"
+      ]
+    }
+  },
+  "currentTestSourceBoundary": "Full selected core before test-only idle and actual UIKit pixel predicates. Production source unchanged. Current test SHA matches final four SDK UI cases on each 17.5 simulator; never sum these as extra unique core cases.",
+  "finalProductionAudit": "final-pixel-data-install-audit.json",
+  "previousProductionAudit": "final-data-install-audit.json",
+  "actualUIKitPixelGates": 14,
+  "SDKDialogsDisabled": true,
+  "DOMDriverNotPhysicalTouch": true,
+  "coldContainerNotOSProcessKill": true,
+  "noPhysicalDevicesOrLanhuLogin": true,
+  "remaining": [
+    "actual pointer/system Reduce Motion/cold OS process product UI matrix",
+    "real payment confirmation sheet",
+    "Sandbox/live product ownership and storefront prices",
+    "finished consumable refund delivery and post-credit policy",
+    "known 26.5 product SDK",
+    "minimum iOS17.0/physical devices",
+    "precise DDS/font/gradient and historical keyboard/title/startup gates"
+  ]
+}

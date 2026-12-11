@@ -1,0 +1,57 @@
+{
+  "date": "2026-11-17",
+  "sourceSHA256": {
+    "WemuanoneBed/WemuanoneBed/NativeStoreKitFoundation.swift": "43b8a428f85610f65ecf40223ee7cddd112726131ef55f697c2457176c10fe08",
+    "WemuanoneBed/WemuanoneBed/NativeStore.swift": "8f9e57166f40b6c1d8ef5af1f0ffcf1655bfedabb7fbdd562324139158c0c579",
+    "WemuanoneBed/WemuaStoreTests/WemuaStoreTests.swift": "44987cb23f42f491e9aeae8262497094866650ebfc0ad3c1dd5b2e1c9ee7bcfa",
+    "WemuanoneBed/WemuanoneBed.xcodeproj/project.pbxproj": "36ced9beaf0e19aa39ee7066cd9b0944ace92ad92cf811895e9aa9e20110466e",
+    "WemuanoneBed/WemuanoneBed.xcodeproj/xcshareddata/xcschemes/WemuaStoreKitQA.xcscheme": "af4f9902d6ece5f8091abf2c7a46004bb979b39147b3469f68241a6ce2d5d6d3",
+    "h5/scripts/prepare-resources.py": "b012b4a27975e0e3dab15f5254b2c6f701874764d00405d9e59e5d8c33127c8b",
+    "h5/tests/fixtures/generate-iap-foundation.mjs": "dc06d0df0464865e0d157810c49762d30ef7f462c1be96e693896b3cea89764c",
+    "h5/tests/fixtures/WemuaIAP.storekit": "7be44ba5508d0715ffa051d5844ebf60b5bea23edacb0c743856129dccbcfd1a",
+    "h5/tests/fixtures/platform.json": "0651e7c64c117117b8de6d36f0df65e1fbd263dcd778ecd31a1a07ed6b00a29c",
+    "docs/h5-migration/iap-product-catalog.json": "8e2984c40570df5b98904cbdb1cbc85be1dce787a6ca97993e28502a82d8d6c4",
+    "h5/public/iap-products.json": "734bdc2c4e6396d1a977cc328b00af9c86cccf7b6191aa0e5ee392dac1a91c47"
+  },
+  "finalCoreSE": {
+    "passed": 181,
+    "excluded": [
+      "testLocationActualSimulatorOneShotWithExplicitSetup",
+      "testLocationSystemMapSearchReverseUseActualProviderAndLeaveBusinessUntouched"
+    ]
+  },
+  "finalCoreMax17": {
+    "passed": 181,
+    "newDedicatedDevice": "7FFAAE90-E053-4A88-A6F1-BA6D8556BD40",
+    "doesNotReplace26_5Gate": true,
+    "sameExclusionsAsSE": true
+  },
+  "finalCoreMax26": {
+    "passed": 178,
+    "excluded": [
+      "testLocationActualSimulatorOneShotWithExplicitSetup",
+      "testLocationSystemMapSearchReverseUseActualProviderAndLeaveBusinessUntouched",
+      "testStoreKitLocalSevenProductsVerifiedAtomicCreditsRecoveryAndDeletedOwnerReplay",
+      "testStoreKitSDKLoadFailureCancellationPendingApprovalAndDeclinePreserveAtomicWallet",
+      "testStoreKitSDKVerificationFailureQuantityTwoWrongBundleAndRevokedBeforeGrant"
+    ]
+  },
+  "SDKFourTestsAreSubsetOf181": true,
+  "productionBridgeMethodCount": 20,
+  "schemaVersion": 1,
+  "productionPurchaseEntryEnabled": false,
+  "finalOwnerNormalization": {
+    "canonicalUUIDHash": true,
+    "newAccountCanonicalUUIDRequired": true,
+    "retiredLowercaseRejected": true,
+    "freshLowercaseRejected": true,
+    "freshCanonicalAccepted": true,
+    "threeDevicesAllSelectedCoreRerun": true,
+    "preFixEvidence": "before-owner-normalization",
+    "resultBundles": {
+      "se": "/tmp/wemua-p5d-se-owner-final.xcresult",
+      "max17": "/tmp/wemua-p5d-max17-owner-final.xcresult",
+      "max26": "/tmp/wemua-p5d-max26-owner-final.xcresult"
+    }
+  }
+}

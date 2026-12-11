@@ -1,0 +1,133 @@
+{
+  "date": "2026-11-11",
+  "scope": "H2 Vue-first room search and recommendation computation; no completion claim for full H2 or P2/P4",
+  "defaultRenderer": "bundled Vue in WKWebView",
+  "transport": "existing wemua / version 1; no second bridge",
+  "businessSchema": 1,
+  "businessIDsPreserved": true,
+  "webPersistentBusinessStorage": false,
+  "otherSimulatorDataModified": false,
+  "compile": {
+    "vueTypecheckProductionBuildAndSync": "passed",
+    "debugBuildForTesting": "passed",
+    "releaseSimulatorBuild": "passed",
+    "releaseInstalledOrRun": false,
+    "packagedFiles": 101,
+    "bundleConsistency": {
+      "synced": true,
+      "Debug": true,
+      "Release": true
+    },
+    "remainingWarning": "AppIntents metadata extraction skipped; no AppIntents dependency"
+  },
+  "interaction": {
+    "webkit": {
+      "startTime": "2026-11-11T02:39:30.385Z",
+      "duration": 209054.348,
+      "expected": 254,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "nativeBatches": {
+      "se": {
+        "totalTestCount": 47,
+        "passedTests": 47,
+        "failedTests": 0,
+        "skippedTests": 0
+      },
+      "max": {
+        "totalTestCount": 47,
+        "passedTests": 47,
+        "failedTests": 0,
+        "skippedTests": 0
+      },
+      "se-acceptance": {
+        "totalTestCount": 45,
+        "passedTests": 45,
+        "failedTests": 0,
+        "skippedTests": 0
+      },
+      "max-acceptance": {
+        "totalTestCount": 45,
+        "passedTests": 45,
+        "failedTests": 0,
+        "skippedTests": 0
+      }
+    },
+    "fullRegressionNote": "se/max: 44 service tests + 3 actual UI flows; after the final native read-error message refinement, se-acceptance/max-acceptance repeat all 44 service tests and the complete room-search UI flow without uninstalling existing QA accounts. Counts are separate batches, not unique tests to sum.",
+    "swiftOracleSearchCases": 17,
+    "swiftOracleRecommendationCases": 16
+  },
+  "devices": {
+    "se": {
+      "id": "7FFCBDD9-1E75-4A91-AE0A-DEACAEA72D6F",
+      "runtime": "iOS 17.5",
+      "widthPoints": 375
+    },
+    "max": {
+      "id": "6238E15B-1AA1-4A31-8981-C743DD1F2791",
+      "runtime": "iOS 26.5",
+      "widthPoints": 440
+    }
+  },
+  "layout": {
+    "webkitWidths": [
+      320,
+      375,
+      390,
+      430
+    ],
+    "languages": [
+      "en",
+      "th"
+    ],
+    "mainCSSMatchesBeforeHash": true,
+    "sourceImagesAndFontsReplaced": false
+  },
+  "visual": {
+    "status": "partial; existing visual gaps remain",
+    "lanhuReopened": [
+      "L44",
+      "L45",
+      "L46",
+      "L53",
+      "L54"
+    ],
+    "sliceVersion": "版本2",
+    "fullSchemaAvailable": false,
+    "screenshotIndex": "SCREENSHOTS.md",
+    "knownDifferences": [
+      "L45 Try another feeling area incomplete; card type/spacing/crop differences remain",
+      "default blue input focus ring coexists with purple design border",
+      "SE no-results bottom Clear search needs scroll or keyboard dismissal; field clear and header cancel remain accessible",
+      "L54 illustration/leaves, L55 gradient stops and exact font versions remain unconfirmed"
+    ]
+  },
+  "notVerified": [
+    "physical iPhone",
+    "iOS 17.0 boundary",
+    "full system Reduce Motion run",
+    "all H5 business/failure/account-switch UI matrices",
+    "native media permissions, social safety, draw, StoreKit and Sandbox",
+    "exact Lanhu visual acceptance across all pages"
+  ],
+  "excludedExploration": [
+    "Initial Max batch: 46/47, logout modal button selected before the modal appeared; test harness now waits for modal and welcome success",
+    "Subsequent Max run interrupted after repeated system animation-idle waits; only this QA simulator rebooted; completed reboot run is max-summary.json"
+  ],
+  "artifacts": {
+    "debugBuildLog": "debug-build.log",
+    "releaseBuildLog": "release-build.log",
+    "webBuildLog": "web-build.log",
+    "webResults": "web-results.json",
+    "fullRegressionBundles": [
+      "/tmp/wemua-vue-rooms-se-final.xcresult",
+      "/tmp/wemua-vue-rooms-max-final2.xcresult"
+    ],
+    "finalAcceptanceBundles": [
+      "/tmp/wemua-vue-rooms-se-acceptance.xcresult",
+      "/tmp/wemua-vue-rooms-max-acceptance.xcresult"
+    ]
+  }
+}

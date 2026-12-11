@@ -1,0 +1,107 @@
+{
+  "passed": true,
+  "runs": [
+    {
+      "headless": true,
+      "requested": {
+        "down": {
+          "x": 80,
+          "y": 90
+        },
+        "up": {
+          "x": 80,
+          "y": 70
+        }
+      },
+      "observed": {
+        "events": [
+          {
+            "type": "pointermove",
+            "x": 80,
+            "y": 90,
+            "target": "P"
+          },
+          {
+            "type": "pointerdown",
+            "x": 80,
+            "y": 90,
+            "target": "P"
+          },
+          {
+            "type": "pointermove",
+            "x": 80,
+            "y": 70,
+            "target": "P"
+          },
+          {
+            "type": "pointerup",
+            "x": 80,
+            "y": 70,
+            "target": "P"
+          }
+        ],
+        "viewport": {
+          "width": 320,
+          "height": 568,
+          "scale": 1
+        },
+        "screen": {
+          "x": -10000,
+          "y": -9848
+        }
+      },
+      "passed": true
+    },
+    {
+      "headless": false,
+      "requested": {
+        "down": {
+          "x": 80,
+          "y": 90
+        },
+        "up": {
+          "x": 80,
+          "y": 70
+        }
+      },
+      "observed": {
+        "events": [
+          {
+            "type": "pointermove",
+            "x": 80,
+            "y": 89.64067387580872,
+            "target": "P"
+          },
+          {
+            "type": "pointerdown",
+            "x": 80,
+            "y": 90.3581777215004,
+            "target": "P"
+          },
+          {
+            "type": "pointermove",
+            "x": 80,
+            "y": 70.38952618837357,
+            "target": "P"
+          },
+          {
+            "type": "pointerup",
+            "x": 80,
+            "y": 70.38952618837357,
+            "target": "P"
+          }
+        ],
+        "viewport": {
+          "width": 320,
+          "height": 568,
+          "scale": 1
+        },
+        "screen": {
+          "x": 517,
+          "y": 302
+        }
+      },
+      "passed": true
+    }
+  ]
+}

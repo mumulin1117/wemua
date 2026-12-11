@@ -1,0 +1,90 @@
+{
+  "date": "2026-11-11",
+  "scope": [
+    "L10",
+    "L17",
+    "L18",
+    "shared reply editor"
+  ],
+  "productionBuild": true,
+  "resourceAuditLocalFiles": 114,
+  "syncIOS": true,
+  "packageFilesIncludingManifest": 115,
+  "bundleEvidence": "final-bundle-consistency.json",
+  "runtimeConfiguration": "Release app / Debug XCTest runner; installed executable SHA verified",
+  "webDetail": {
+    "passed": 26,
+    "failed": 0,
+    "results": "final-detail-web/results.json",
+    "widths": [
+      320,
+      375,
+      390,
+      430
+    ],
+    "languages": [
+      "en",
+      "th"
+    ]
+  },
+  "sameSourceFullWebRegression": {
+    "passed": 359,
+    "log": "../p3b-photos/body-final-web-tests.log",
+    "notAddedToDetailCount": true
+  },
+  "batches": [
+    {
+      "summary": "release-se-summary.json",
+      "result": "Passed",
+      "passed": 2,
+      "failed": 0,
+      "total": 2
+    },
+    {
+      "summary": "release-max-interrupted-summary.json",
+      "result": "Failed",
+      "passed": 0,
+      "failed": 1,
+      "total": 1
+    },
+    {
+      "summary": "release-max-keyboard-summary.json",
+      "result": "Failed",
+      "passed": 1,
+      "failed": 1,
+      "total": 2
+    },
+    {
+      "summary": "release-max-photo-diagnostic-summary.json",
+      "result": "Passed",
+      "passed": 1,
+      "failed": 0,
+      "total": 1
+    }
+  ],
+  "effectiveInteractions": {
+    "SE": "release-se: test05/test06 2/2",
+    "Max": "test05 passed in release-max-keyboard; test06 passed independently in release-max-photo-diagnostic; original failures retained"
+  },
+  "systemReduceMotion": {
+    "SE": 1,
+    "Max": 1
+  },
+  "dataEvidence": "final-data-integrity.json",
+  "sourceEvidence": "final-source-hashes.json",
+  "screenshots": "FINAL_SCREENSHOTS.md",
+  "closed": [
+    "detail header and back no longer scroll into status area",
+    "single theme focus with input editing preserved",
+    "blank tap versus drag/cancel and scoped listener cleanup",
+    "reply retry and persisted draft/route restoration evidence"
+  ],
+  "pending": [
+    "Pro Max full software keyboard layout including cold restart: current screenshots show accessory bar only; Mac locked, manual Simulator keyboard control unavailable",
+    "mixed Max batch photo-entry failure not reproduced in independent diagnostic run; root cause not established",
+    "native copy/paste menu operation",
+    "physical iPhone and iOS17.0 boundary",
+    "exact font version, gradients, full Schema and independent L17 slice"
+  ],
+  "wholeH2Complete": false
+}

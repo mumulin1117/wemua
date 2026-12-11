@@ -1,0 +1,11 @@
+import fs from 'node:fs';
+import {fileURLToPath} from 'node:url';
+import {build} from 'vite';
+const here=new URL('./',import.meta.url),path=new URL('platform.json',here),fixture=JSON.parse(fs.readFileSync(path,'utf8'));
+const e=JSON.parse(fs.readFileSync(new URL('direct-expressions.json',here),'utf8')),f=JSON.parse(fs.readFileSync(new URL('direct-messages.json',here),'utf8'));
+const built=await build({configFile:false,root:fileURLToPath(new URL('../../',here)),publicDir:false,logLevel:'silent',build:{write:false,minify:true,target:'es2022',lib:{entry:fileURLToPath(new URL('direct-expression-runtime-probe.ts',here)),name:'WemuaPrivateExpressionQA',formats:['iife']}}});
+const chunk=(Array.isArray(built)?built[0]:built).output.find(x=>x.type==='chunk');if(!chunk)throw Error('Missing expression probe');
+fixture.directExpressionPlatform={...e,messageTemplate:{id:e.submissionID,conversationID:f.conversationAB,authorID:fixture.accountA,kind:'expression',emojiID:e.emojiID,createdAt:820000300},runtimeJavascript:chunk.code,expectedFlags:['actualCurrentVue','uniqueBridge','temporaryProtectedStore','coldPrivateCandidate','draftPreserved','noAutomaticMessage','explicitSingleSend','idempotentReplay','recipientCandidateIndependent','thirdPartyExcluded','languageIDsStable','typedExpressionPayload','blockedSendDenied','ownDiscardAllowed']};
+const photo=fixture.directPhotoProductUI,spec={emailA:photo.emailA,emailB:photo.emailB,nameA:photo.nameA,nameB:photo.nameB,draft:'QA private expression draft.',emojiID:e.emojiID};
+for(const [lang,suffix] of [['en','EN'],['th','TH']]){const words=JSON.parse(fs.readFileSync(new URL(`../../src/locales/${lang}.json`,here),'utf8'));for(const key of ['back','close','settings','tab.me','tab.messages','chat.placeholder','chat.attachments','chat.expression','expression.pending','expression.send','expression.discard','chat.photo.keep',e.emojiID,e.otherEmojiID])spec[key+suffix]=words[key];spec['replayLabel'+suffix]=words['expression.replay'].replace('%@',words[e.emojiID]);spec['playFailed'+suffix]=words['expression.playFailed'];}
+fixture.directExpressionProductUI=spec;fs.writeFileSync(path,JSON.stringify(fixture,null,2)+'\n');console.log('Generated current Vue private expression probe and H5-owned product labels');

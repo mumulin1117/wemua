@@ -1,0 +1,58 @@
+{
+  "date": "2026-11-12",
+  "scope": "Real offline DSP platform; no Vue recorder/selection/voice publishing implementation",
+  "uniqueNativeTestsPerDevice": 44,
+  "native": {
+    "se": {
+      "result": "Passed",
+      "passedTests": 44,
+      "failedTests": 0,
+      "skippedTests": 0
+    },
+    "max": {
+      "result": "Passed",
+      "passedTests": 44,
+      "failedTests": 0,
+      "skippedTests": 0
+    }
+  },
+  "releaseUI": {
+    "se": {
+      "result": "Passed",
+      "passedTests": 1,
+      "failedTests": 0,
+      "skippedTests": 0
+    },
+    "max": {
+      "result": "Passed",
+      "passedTests": 1,
+      "failedTests": 0,
+      "skippedTests": 0
+    }
+  },
+  "web": {
+    "startTime": "2026-11-12T06:36:30.118Z",
+    "duration": 1669.968,
+    "expected": 28,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "build": "actor-fixed-test-build.log",
+  "releaseBuild": "actor-fixed-release-build.log",
+  "bundle": "bundle-check.json",
+  "data": "data-check.json",
+  "source": "source-hashes.json",
+  "systemMicrophoneVerified": false,
+  "nativeRecorderUsesFixture": true,
+  "productionPlayerTouchVerified": false,
+  "humanSpeechQualityVerified": false,
+  "fullDesignSchemaDeferred": true,
+  "physicalDevicesUsed": false,
+  "wholeP3CComplete": false,
+  "wholeH3Complete": false,
+  "wholeH2Complete": false,
+  "earlierBatches": "Initial42, pre-pin43 and pinned44 results remain historical. Added source-pin protection and pure-constant actor isolation; do not sum repeated cases.",
+  "compiledSourceMatchesTestedBuild": true,
+  "documentationAfterBuild": "Contract status/receipt explanation clarified after build; method signature/code unchanged."
+}

@@ -1,0 +1,31 @@
+{
+  "h5FilesIncludingManifest": 121,
+  "payloadFiles": 120,
+  "bundles": {
+    "synced": {
+      "matchesDist": true,
+      "files": 121
+    },
+    "Debug": {
+      "matchesDist": true,
+      "files": 121
+    },
+    "Release": {
+      "matchesDist": true,
+      "files": 121
+    }
+  },
+  "qaResourceNamesInRelease": [],
+  "devices": {
+    "se": {
+      "h5MatchesDist": true,
+      "executableMatchesRelease": true,
+      "reduceMotion": "1"
+    },
+    "max": {
+      "h5MatchesDist": true,
+      "executableMatchesRelease": true,
+      "reduceMotion": "1"
+    }
+  }
+}

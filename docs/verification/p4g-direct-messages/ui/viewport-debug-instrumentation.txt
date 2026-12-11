@@ -1,0 +1,7 @@
+        #if DEBUG
+        DispatchQueue.main.asyncAfter(deadline:.now()+0.5) { [weak self] in
+            self?.web?.evaluateJavaScript("JSON.stringify({active:document.activeElement?.id,scale:visualViewport?.scale,height:visualViewport?.height,top:visualViewport?.offsetTop,scroll:[scrollX,scrollY],safeTop:getComputedStyle(document.documentElement).getPropertyValue('--safe-top'),nodes:[...document.querySelectorAll('.app-viewport,.direct-page,.direct-header')].map(e=>({class:e.className,y:e.getBoundingClientRect().y,scroll:e.scrollTop,paddingTop:getComputedStyle(e).paddingTop})),inputs:[...document.querySelectorAll('input')].map(e=>({id:e.id,y:e.getBoundingClientRect().y,height:e.getBoundingClientRect().height}))})") {value,_ in
+                if let value = value as? String {NSLog("WEMUA_H5_KEYBOARD_LAYOUT %@ outer=%@",value,String(describing:self?.web?.scrollView.contentOffset))}
+            }
+        }
+        #endif

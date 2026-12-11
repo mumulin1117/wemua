@@ -1,0 +1,101 @@
+{
+  "passed": false,
+  "runs": [
+    {
+      "headless": true,
+      "requested": {
+        "down": {
+          "x": 80,
+          "y": 90
+        },
+        "up": {
+          "x": 80,
+          "y": 70
+        }
+      },
+      "observed": {
+        "events": [
+          {
+            "type": "pointerdown",
+            "x": -1164.4454040527344,
+            "y": 1211.1116075515747,
+            "target": "HTML"
+          },
+          {
+            "type": "pointermove",
+            "x": -1164.4454040527344,
+            "y": 1188.8893842697144,
+            "target": "HTML"
+          },
+          {
+            "type": "pointerup",
+            "x": -1164.4454040527344,
+            "y": 1188.8893842697144,
+            "target": "HTML"
+          }
+        ],
+        "viewport": {
+          "width": 320,
+          "height": 568,
+          "scale": 1
+        },
+        "screen": {
+          "x": -10000,
+          "y": -9848
+        }
+      },
+      "passed": false
+    },
+    {
+      "headless": false,
+      "requested": {
+        "down": {
+          "x": 80,
+          "y": 90
+        },
+        "up": {
+          "x": 80,
+          "y": 70
+        }
+      },
+      "observed": {
+        "events": [
+          {
+            "type": "pointermove",
+            "x": 4.111135959625244,
+            "y": 63.88883829116821,
+            "target": "HTML"
+          },
+          {
+            "type": "pointerdown",
+            "x": 4.111135959625244,
+            "y": 63.88883829116821,
+            "target": "HTML"
+          },
+          {
+            "type": "pointermove",
+            "x": 4.111135959625244,
+            "y": 41.66661500930786,
+            "target": "HTML"
+          },
+          {
+            "type": "pointerup",
+            "x": 4.111135959625244,
+            "y": 41.66661500930786,
+            "target": "HTML"
+          }
+        ],
+        "viewport": {
+          "width": 320,
+          "height": 568,
+          "scale": 1
+        },
+        "screen": {
+          "x": 517,
+          "y": 408
+        }
+      },
+      "passed": false
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "checkedAt": "2026-11-02",
+  "scope": [
+    "L65",
+    "L13",
+    "L82",
+    "L64",
+    "L62",
+    "L63",
+    "L12"
+  ],
+  "wholeP1Complete": false,
+  "debugBuild": "passed-and-actually-run-on-both-simulators",
+  "releaseSimulatorBuild": {
+    "result": "passed",
+    "log": "/tmp/wemua-p1-registration-release-final.log",
+    "runInReleaseConfiguration": false
+  },
+  "interaction": {
+    "result": "passed",
+    "totalTests": 28,
+    "failedTests": 0,
+    "coverage": [
+      "both-registration-entrances",
+      "normalized-email-and-duplicate",
+      "seven-character-password-rejected",
+      "exactly-eight-character-password-accepted-on-SE",
+      "code-empty-and-backspace",
+      "incorrect-code",
+      "six-digit-native-paste",
+      "60-second-real-time-resend",
+      "600-second-model-clock-boundary",
+      "expired-code-UI-via-host-fixture",
+      "email-switch-restores-own-code-draft-and-deadlines",
+      "verified-login-resumes-onboarding",
+      "role-and-nickname-cold-restore",
+      "selected-role-remains-fully-visible",
+      "independent-adult-declaration",
+      "required-single-mood",
+      "weather-cold-restore",
+      "registration-finish-logout-and-relogin",
+      "second-account-isolation",
+      "original-test-account-unchanged",
+      "English-and-Thai",
+      "atomic-write-failure-retry",
+      "legacy-state-decode"
+    ]
+  },
+  "visual": {
+    "result": "reviewed-with-known-differences",
+    "method": "Individual Lanhu originals and CSS; compare in logical points accounting for SafeArea and responsive width; no whole-page screenshot UI",
+    "sourceStateExamples": [
+      "R03-code-empty-cooldown.png",
+      "R05-resend-ready-after-real-wait.png",
+      "R09-profile-cloud.png",
+      "R10a-cloudy-source-state.png",
+      "R15-thai-profile-moon.png"
+    ],
+    "remaining": [
+      "Original onboarding background and CTA gradient stops unavailable; documented native fallback",
+      "L63/L82 independent slice exports unresolved due same-name API behavior; individual previews and CSS inspected",
+      "Font version parity unavailable; native text line boxes can introduce a few points of cumulative vertical difference",
+      "Legal declaration wraps naturally and has actionable underlined links rather than source fixed line split",
+      "Thai has no supplied design and is not reviewed by a native speaker"
+    ]
+  },
+  "runs": [
+    {
+      "name": "se",
+      "device": {
+        "architecture": "arm64",
+        "deviceId": "97431E12-0FF9-4ED5-8B31-C61085BBEC38",
+        "deviceName": "Wemua P1 QA SE",
+        "modelName": "iPhone SE (3rd generation)",
+        "osBuildNumber": "21F79",
+        "osVersion": "17.5",
+        "platform": "iOS Simulator"
+      },
+      "compile": "passed-Debug-through-xcodebuild-test",
+      "interaction": "passed",
+      "totalTests": 14,
+      "modelAndFontTests": 11,
+      "existingAuthUITests": 2,
+      "registrationUITests": 1,
+      "failedTests": 0,
+      "exactlyEightCharacterRegistrationPassword": "passed-in-second-account",
+      "rawResultBundle": "/tmp/wemua-registration-se-release-candidate/Tests.xcresult",
+      "rawLog": "/tmp/wemua-registration-se-release-candidate/test.log",
+      "screenshotDirectory": "docs/verification/p1-registration/se",
+      "screenshotPixels": [
+        750,
+        1334
+      ],
+      "screenshotCount": 36,
+      "visual": "reviewed-with-known-differences",
+      "expiryFixture": "docs/verification/p1-registration/se/fixtures.json"
+    },
+    {
+      "name": "max",
+      "device": {
+        "architecture": "arm64",
+        "deviceId": "55DB7B41-4D50-49CF-8F1E-3ADC8266DB9A",
+        "deviceName": "Wemua P1 QA Max",
+        "modelName": "iPhone 17 Pro Max",
+        "osBuildNumber": "23F77",
+        "osVersion": "26.5",
+        "platform": "iOS Simulator"
+      },
+      "compile": "passed-Debug-through-xcodebuild-test",
+      "interaction": "passed",
+      "totalTests": 14,
+      "modelAndFontTests": 11,
+      "existingAuthUITests": 2,
+      "registrationUITests": 1,
+      "failedTests": 0,
+      "exactlyEightCharacterRegistrationPassword": "not-separately-tested-in-this-run",
+      "rawResultBundle": "/tmp/wemua-registration-max-final/Tests.xcresult",
+      "rawLog": "/tmp/wemua-registration-max-final/test.log",
+      "screenshotDirectory": "docs/verification/p1-registration/max",
+      "screenshotPixels": [
+        1320,
+        2868
+      ],
+      "screenshotCount": 36,
+      "visual": "reviewed-with-known-differences",
+      "expiryFixture": "docs/verification/p1-registration/max/fixtures.json"
+    }
+  ],
+  "notVerified": [
+    "physical-iPhone",
+    "exact-iOS-17.0-runtime",
+    "full-VoiceOver-and-largest-accessibility-text",
+    "real-disk-full-UI",
+    "full-home-and-Tab-out-of-scope",
+    "real-backend-email-communication-payments-out-of-scope"
+  ],
+  "nicknameRule": {
+    "value": "2–20 visible characters; duplicates allowed; trim surrounding whitespace; reject control characters",
+    "status": "user-confirmed",
+    "confirmedAt": "2026-11-03",
+    "confirmationScope": "2–20 user-visible characters; duplicates allowed; trim surrounding whitespace"
+  },
+  "nativeAssetsManifest": "asset-manifest.json",
+  "stateMapping": "design-state-map.json",
+  "annotations": "source-annotations.json"
+}

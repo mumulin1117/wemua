@@ -1,0 +1,35 @@
+// Test-only actual production BusinessRuntime + unique Bridge + protected store.
+import { BusinessRuntime } from '../../src/business/runtime';
+import { bridgeCall } from '../../src/services/bridge';
+import auth from '../../src/data/local-auth.json' with {type:'json'};
+import qa from './connections.json' with {type:'json'};
+(window as any).runConnectionsRuntimeProbe = async () => {
+  let runtime=new BusinessRuntime(bridgeCall,auth),state=await runtime.execute('bootstrap').catch(e=>{throw new Error('initial bootstrap: '+e.message);});
+  const call=async(method:string,p:any={})=>state=await runtime.execute(method,p,state.account?.id??null).catch(e=>{throw Object.assign(new Error(method+': '+e.message),{key:e.key});});
+  const check=(v:unknown,m:string)=>{if(!v)throw new Error('Connections native QA: '+m);};
+  const profile=(id:string)=>state.profiles!.find(p=>p.id===id);
+  const login=async(id:string)=>{await call('logout');await call('login',id===qa.accountA?auth:{email:qa.newEmail,password:qa.password});};
+  const follow=(id:string,following=true)=>call('connections.follow',{userID:id,following});
+  check(state.account?.id===qa.accountA,'initial account');
+  const normalize=(v:any):any=>Array.isArray(v)?v.map(normalize):v&&typeof v==='object'?Object.fromEntries(Object.keys(v).sort().map(k=>[k,normalize(v[k])])):v;
+  const stable=(v:unknown)=>JSON.stringify(normalize(v));
+  const before=stable(state.roomChat),room=stable(state.rooms),rawRoom=JSON.stringify(state.rooms);
+  await follow(qa.accountB);await follow(qa.accountB);
+  check(profile(qa.accountB)?.following&&!profile(qa.accountB)?.mutual,'one-way saved without reverse');
+  runtime=new BusinessRuntime(bridgeCall,auth);state=await runtime.execute('bootstrap');
+  check(profile(qa.accountB)?.following,'fresh runtime reads saved relation');
+  check(stable(state.roomChat)===before&&stable(state.rooms)===room,'follow cannot join or generate room messages');
+  const serializedKeyOrderChanged=rawRoom!==JSON.stringify(state.rooms);
+  await login(qa.accountB);check(profile(qa.accountA)?.followedBy&&!profile(qa.accountA)?.following,'B correct direction');
+  await follow(qa.accountA);check(profile(qa.accountA)?.mutual,'mutual from two real edges');
+  await follow(qa.accountA,false);check(!profile(qa.accountA)?.mutual&&profile(qa.accountA)?.followedBy,'only own edge removed');
+  await follow(qa.accountA);await call('safety.block',{userID:qa.accountA});check(!profile(qa.accountA),'block hides identity');
+  await login(qa.accountA);check(!profile(qa.accountB),'reverse restriction');
+  let refused='';try{await follow(qa.accountB);}catch(e:any){refused=e.key??e.message;}check(refused==='connections.unavailable','blocked follow rejected by service');
+  await login(qa.accountB);await call('safety.unblock',{userID:qa.accountA});check(!profile(qa.accountA)?.following&&!profile(qa.accountA)?.followedBy,'unblock does not restore');
+  await login(qa.accountA);await follow(qa.accountB);const ids=state.profiles!.map(p=>p.id);await call('language',{language:'th'});
+  check(JSON.stringify(ids)===JSON.stringify(state.profiles!.map(p=>p.id))&&profile(qa.accountB)?.following,'language display only');
+  const dto=JSON.stringify(state.profiles);
+  for(const key of ['credentialRef','email','passwordHash','salt','token','mindRecords','firstMood','timeZoneID','starterCharacterIDs'])check(!dto.includes('"'+key+'"'),'no private DTO '+key);
+  return {actualVueBusinessRuntime:true,singleBridge:true,protectedStore:true,reloaded:true,oneWay:true,actualMutual:true,unfollowOwnOnly:true,bidirectionalBlock:true,unblockNeverRestores:true,languageStableIDs:true,privateDTOExcluded:true,roomDataUnchanged:true,semanticRoomEquality:true,serializedKeyOrderChanged};
+};

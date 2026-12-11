@@ -1,0 +1,57 @@
+{
+  "reviewDate": "2026-11-02",
+  "fullDDSAvailable": false,
+  "source": "Lanhu individually inspected previews and fallback layer annotations; P0 source SVG and slice metadata",
+  "designs": [
+    {
+      "index": 86,
+      "id": "1c6bfb63-94b3-44b4-8548-78fe16ad8b42",
+      "page": "WelcomeController",
+      "states": [
+        "initial",
+        "consent accepted",
+        "consent revoked",
+        "registration unavailable"
+      ],
+      "implementation": "implemented within auth scope"
+    },
+    {
+      "index": 14,
+      "id": "f1949d1e-3d17-4b59-9bc8-8fc23955b26d",
+      "page": "EULAController",
+      "states": [
+        "open",
+        "scrolling legal body",
+        "cancel",
+        "close",
+        "agree",
+        "save failure"
+      ],
+      "implementation": "one reusable overlay; welcome on first entry"
+    },
+    {
+      "index": 15,
+      "id": "1799f683-57f9-4c5b-a02c-5768ba29190f",
+      "page": "LoginController",
+      "variant": "grey legal notice",
+      "implementation": "merged; not a separate screen"
+    },
+    {
+      "index": 83,
+      "id": "3fffe853-bd7b-4575-bb5e-84c058b1c71f",
+      "page": "LoginController",
+      "variant": "white legal notice, chosen baseline",
+      "states": [
+        "empty",
+        "input",
+        "validation error",
+        "account missing",
+        "incorrect password",
+        "submitting",
+        "write failure",
+        "success"
+      ],
+      "implementation": "implemented; independent same-name slice export remains unverified"
+    }
+  ]
+}

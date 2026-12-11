@@ -1,0 +1,47 @@
+{
+  "date": "2026-11-17",
+  "shippingProductionCodeUnchangedFromD3E": true,
+  "D3ESourcePathsWithDifferentBytes": [
+    "h5/tests/fixtures/platform.json"
+  ],
+  "sourceSHA256": {
+    "WemuanoneBed/WemuaAuthUITests/WemuaH5UITests.swift": "cc6bf529271b58dae8ca56cf503f556efe49d7b267bafe5b4a21456fb38f8679",
+    "h5/tests/fixtures/platform.json": "f2d426cd0d4385f3a4d5724e6a0cb44c1790565017384033897b8df396983cdb",
+    "h5/tests/fixtures/generate-purchase-touch-ui.mjs": "435742f8a657e69658c7577c36692528d114290a1276078ea5660594a521b55e",
+    "h5/scripts/prepare-purchase-touch-run.py": "6db276030e0d82b701ef7172d74d8c4d59554c859973b67deb171d57171183b6",
+    "h5/scripts/verify-purchase-touch-qa.py": "60d4304da797bcf5fe0a9e75bc3800a7c8dd8b2fda1bc052da37131e3976851d"
+  },
+  "schema": 1,
+  "bridgeHandler": "wemua",
+  "bridgeMethods": 26,
+  "productionEnabled": false,
+  "H5Files": 328,
+  "relatedWebPassed": 43,
+  "webNotFullSuite": true,
+  "finalSelectedUITests": {
+    "SE17.5": "1/1",
+    "430ProMax17.5": "1/1"
+  },
+  "OSProcessRestartsPerFinalRun": 4,
+  "realSystemReduceMotionOnAndRestored": true,
+  "systemSynthesizedXCUITestTouchesNotDOMDriver": true,
+  "SDKDialogsDisabled": true,
+  "askToBuyApprovalByLocalSKTestSession": true,
+  "noRealMoneyOrSandboxPurchase": true,
+  "isolatedBundleID": "com.lisBuatoia.WemuaPurchaseQAHarness",
+  "allOriginalProtectedFilesByteIdentical": true,
+  "actualOriginalNewCreditsOrDraws": 0,
+  "isolatedLocalVerifiedCreditsPerDevice": 3,
+  "isolatedLocalCoinsPerDevice": 1500,
+  "priorFailedRunsNotErased": [
+    "se-v1",
+    "se-v3",
+    "se-v4",
+    "se-v5",
+    "max17-v5",
+    "se-v6"
+  ],
+  "priorPassingMax17v6NotAddedAsIndependentFinalCoverage": true,
+  "nativeFullCoreNotRerunThisTestOnlyBatch": true,
+  "physicalDevicesNotUsed": true
+}

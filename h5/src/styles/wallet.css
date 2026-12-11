@@ -1,0 +1,53 @@
+/* 按 750×1624 钱包稿换算成 375×812 逻辑尺寸。 */
+.wallet-page {
+  height: 100%;
+  min-width: 0;
+  padding-top: var(--safe-top);
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(180deg, #1e1735, #13121d 27%, #111118 34%);
+  color: #f3f1ff;
+}
+.wallet-toolbar{position:relative;min-height:44px;display:flex;align-items:center;margin-inline:max(7px,var(--safe-left)) max(20px,var(--safe-right));flex-shrink:0}
+.wallet-toolbar>.touch-button{width:44px;height:44px;flex-shrink:0;padding:8px}.wallet-toolbar img{width:28px;height:28px}.wallet-toolbar h1{margin:0;position:absolute;inset-inline:51px 38px;text-align:center;pointer-events:none;font-size:17px;line-height:26px;font-weight:700;overflow-wrap:anywhere}
+.wallet-scroll{flex:1;min-height:0;overflow:auto;overscroll-behavior:contain;padding:22px max(20px,var(--safe-right)) 24px max(20px,var(--safe-left))}
+.wallet-balance{padding:16px;background:rgba(34,34,45,1);border-radius:16px;min-height:168px}.wallet-balance h2{font-size:11px;font-weight:600;line-height:17px;margin:0;color:rgba(165,166,185,1)}
+.wallet-amount{display:flex;align-items:center;gap:8px;margin-top:10px;min-width:0}.wallet-amount img{width:82px;height:82px;flex-shrink:0;object-fit:contain}.wallet-amount strong{font-size:32px;font-weight:700;line-height:48px;color:rgba(255,214,125,1);overflow-wrap:anywhere;min-width:0}
+.wallet-balance p{margin:10px 0 0;font-size:11px;line-height:17px;color:rgba(165,166,185,1);overflow-wrap:anywhere}.wallet-pack-title{margin:3px 0 0;font-size:16px;line-height:24px;font-weight:700}.wallet-subtitle{margin:4px 0 20px;font-size:11px;line-height:17px;color:rgba(165,166,185,1)}
+.wallet-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:13px;row-gap:12px}.wallet-pack{min-width:0;min-height:116px;border-radius:16px;border:1px solid rgba(54,54,69,1);background:rgba(34,34,45,1);display:flex;flex-direction:column;align-items:center;justify-content:flex-start;padding:8px 4px 12px;gap:0;text-align:center;touch-action:pan-y}.wallet-pack img{width:37px;height:37px;object-fit:contain}.wallet-pack strong{font-size:18px;line-height:27px;font-weight:700;margin-top:0;max-width:100%;overflow-wrap:anywhere}.wallet-pack span{font-size:12px;font-weight:500;line-height:18px;color:rgba(165,166,185,1);margin-top:5px;max-width:100%;overflow-wrap:anywhere}
+.wallet-pack[aria-pressed="true"] {
+  border-color: #7756f6;
+  box-shadow: inset 0 0 0 1px #7756f6;
+}
+.wallet-page .touch-button:focus-visible{outline:2px solid rgba(119,86,246,1);outline-offset:3px}.wallet-pack:disabled{opacity:.7}
+.wallet-purchase-notes {
+  margin-top: 50px;
+  text-align: center;
+  color: #a5a6b9;
+  font-size: 12px;
+  line-height: 17px;
+}
+.wallet-purchase-notes p{margin:0 0 5px;overflow-wrap:anywhere}
+.wallet-footer {
+  flex-shrink: 0;
+  padding: 8px max(22px, var(--safe-right)) calc(var(--safe-bottom) + 11px) max(22px, var(--safe-left));
+}
+.wallet-continue {
+  width: 100%;
+  min-height: 54px;
+  border-radius: 12px;
+  padding: 12px;
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 700;
+  background: linear-gradient(90deg, #9589ff, #8a58ff 41.8269%, #325bff);
+  color: white;
+  overflow-wrap: anywhere;
+}
+.wallet-read-state{font-size:12px;line-height:18px;margin:0 0 14px}.wallet-read-state .touch-button{min-height:44px;min-width:44px;color:rgba(243,241,255,1);text-decoration:underline}
+.wallet-recovery{margin:12px 0 0;text-align:center}
+@media(max-height:600px){.wallet-footer{padding-bottom:calc(var(--safe-bottom) + 8px)}}
+.wallet-review-mask{padding:max(20px,var(--safe-top)) max(16px,var(--safe-right)) max(20px,var(--safe-bottom)) max(16px,var(--safe-left));overflow:auto}
+.wallet-review-dialog{width:min(100%,331px);max-height:100%;overflow:auto;background:rgba(34,34,45,1);border:1px solid rgba(54,54,69,1);border-radius:20px;padding:24px 20px;text-align:center;color:rgba(243,241,255,1);margin:auto}
+.wallet-review-dialog>img{width:37px;height:37px;object-fit:contain}.wallet-review-dialog h2{font-size:20px;line-height:28px;margin:12px 0}.wallet-review-dialog p{font-size:13px;line-height:20px;color:rgba(165,166,185,1);overflow-wrap:anywhere}.wallet-review-dialog .wallet-review-amount{font-size:18px;line-height:27px;color:rgba(243,241,255,1);font-weight:700}.wallet-review-dialog>.touch-button{width:100%;min-height:44px;margin-top:12px}.wallet-review-dialog>.touch-button:focus-visible{outline:2px solid rgba(119,86,246,1);outline-offset:3px}
+.wallet-review-dialog>.wallet-continue{min-height:54px}

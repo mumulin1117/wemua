@@ -1,0 +1,279 @@
+--- before/h5/src/components/MainPage.vue
++++ after/h5/src/components/MainPage.vue
+@@ -12,6 +12,7 @@
+   type Tab,
+ } from "../services/state";
+ import { useTask } from "../composables/task";
++import { useBlankTapDismiss } from "../composables/blankTapDismiss";
+ import { requestID } from "../services/bridge";
+ import TouchButton from "./TouchButton.vue";
+ import TaskStatus from "./TaskStatus.vue";
+@@ -40,6 +41,14 @@
+ }>();
+ const { busy, error, uncertain, run, cancel } = useTask();
+ const page = ref<HTMLElement>();
++const momentScroll = ref<HTMLElement>();
++const blankTap = useBlankTapDismiss();
++function momentPointer(event: PointerEvent) {
++  if (props.route.page !== "moment") return;
++  // A native scroll gesture must not dismiss the editor on pointerdown.
++  event.stopPropagation();
++  blankTap(event);
++}
+ const roomPage = ref<InstanceType<typeof RoomsPage>>();
+ const data = computed(() => snapshot.value!);
+ const mood = ref<Mood | null>(data.value.todayMood ?? null),
+@@ -72,11 +81,17 @@
+   emit("open", { page, id });
+ }
+ function scrollTop() {
+-  return roomPage.value?.scrollTop() ?? page.value?.scrollTop ?? 0;
++  return (
++    roomPage.value?.scrollTop() ??
++    momentScroll.value?.scrollTop ??
++    page.value?.scrollTop ??
++    0
++  );
+ }
+ function restore() {
+   const offset = props.navigation.offsets[props.routeKey] ?? 0;
+   if (roomPage.value) roomPage.value.restore(offset);
++  else if (momentScroll.value) momentScroll.value.scrollTop = offset;
+   else if (page.value) page.value.scrollTop = offset;
+ }
+ defineExpose({ scrollTop, restore });
+@@ -135,6 +150,7 @@
+ </script>
+ <template>
+   <section
++    @pointerdown="momentPointer"
+     @scroll.passive="$emit('scrolling')"
+     ref="page"
+     class="page main-page"
+@@ -143,7 +159,9 @@
+       'black-page': ['search', 'mindTests', 'mindRooms'].includes(route.page),
+       'question-page': route.page === 'mindQuestions',
+       'rooms-page': ['search', 'mindRooms'].includes(route.page),
++      'moment-page': route.page === 'moment',
+     }"
++    :data-keyboard-contained="route.page === 'moment' ? '' : undefined"
+     :data-testid="route.page + '.screen'"
+   >
+     <template v-if="route.page === 'home'">
+@@ -495,24 +513,31 @@
+         :busy="busy || navigationBusy"
+         @back="$emit('back')"
+       /><template v-if="post"
+-        ><MomentCard
+-          :post="post"
+-          detail
+-          @notice="$emit('notice', $event)"
+-          @photo="photo = $event" />
+-        <div class="replies-title">
+-          <h2>{{ t("moment.support") }}</h2>
+-          <span>{{ t("moment.replies", post.replies.length) }}</span>
+-        </div>
+-        <div class="replies">
+-          <article v-for="r in post.replies" :key="r.id" class="reply">
+-            <img :src="image(r.avatar)" alt="" />
+-            <div>
+-              <strong>{{ r.authorName }}</strong>
+-              <p>{{ local(r.body) }}</p>
+-            </div>
+-          </article>
+-          <p v-if="!post.replies.length">{{ t("moment.noReplies") }}</p>
++        ><div
++          ref="momentScroll"
++          class="moment-scroll"
++          @scroll.passive="$emit('scrolling')"
++        >
++          <MomentCard
++            :post="post"
++            detail
++            @notice="$emit('notice', $event)"
++            @photo="photo = $event"
++          />
++          <div class="replies-title">
++            <h2>{{ t("moment.support") }}</h2>
++            <span>{{ t("moment.replies", post.replies.length) }}</span>
++          </div>
++          <div class="replies">
++            <article v-for="r in post.replies" :key="r.id" class="reply">
++              <img :src="image(r.avatar)" alt="" />
++              <div>
++                <strong>{{ r.authorName }}</strong>
++                <p>{{ local(r.body) }}</p>
++              </div>
++            </article>
++            <p v-if="!post.replies.length">{{ t("moment.noReplies") }}</p>
++          </div>
+         </div>
+         <form class="reply-editor" @submit.prevent="send">
+           <TouchButton
+--- before/h5/src/styles/main.css
++++ after/h5/src/styles/main.css
+@@ -642,6 +642,46 @@
+   height: 46px;
+   font-size: 11px;
+ }
++/* L10/L17/L18 share a detail viewport: safe-area chrome does not scroll with replies.
++   Keep existing header, card and editor metrics; only the body consumes spare height. */
++.page.main-page.moment-page {
++  display: flex;
++  flex-direction: column;
++  overflow: hidden;
++}
++.moment-page > .page-header {
++  flex: 0 0 auto;
++}
++.moment-scroll {
++  flex: 1 1 0;
++  min-height: 0;
++  overflow-y: auto;
++  overflow-x: hidden;
++  overscroll-behavior-y: contain;
++  -webkit-overflow-scrolling: touch;
++  scrollbar-width: none;
++  scroll-padding-block: 12px;
++}
++.moment-scroll::-webkit-scrollbar {
++  display: none;
++}
++.moment-page > .reply-editor {
++  position: static;
++  flex: 0 0 auto;
++}
++.moment-page .reply-editor input {
++  outline: none;
++  -webkit-appearance: none;
++  caret-color: var(--purple);
++}
++.moment-page .reply-editor input:focus {
++  outline: 1.5px solid var(--purple);
++  outline-offset: 0;
++}
++.moment-page button:focus-visible {
++  outline: 2px solid var(--purple);
++  outline-offset: 2px;
++}
+ .send-button {
+   border-radius: 50%;
+   background: #7756f6;
+--- before/h5/src/composables/viewport.ts
++++ after/h5/src/composables/viewport.ts
+@@ -28,6 +28,9 @@
+         focused instanceof HTMLElement &&
+         focused.matches('input,textarea,[contenteditable="true"]')
+       ) {
++        // Its header/editor are outside the inner scroller. Scrolling the outer
++        // overflow-hidden page here moves the navigation into the status area.
++        if (focused.closest("[data-keyboard-contained]")) return;
+         const box = focused.getBoundingClientRect(),
+           top = viewport?.offsetTop ?? 0,
+           bottom = top + (viewport?.height ?? innerHeight);
+--- before/WemuanoneBed/WemuaAuthUITests/WemuaH5UITests.swift
++++ after/WemuanoneBed/WemuaAuthUITests/WemuaH5UITests.swift
+@@ -93,6 +93,12 @@
+         app.activate()
+         let root = app.webViews.firstMatch
+         XCTAssertTrue(root.waitForExistence(timeout:20))
++        let rendered = XCTNSPredicateExpectation(predicate: NSPredicate { _,_ in
++            MainActor.assumeIsolated {
++                root.buttons["Already have an account? Log in"].exists || root.buttons["Me"].exists || root.buttons["ฉัน"].exists || root.buttons["Back"].exists || root.buttons["กลับ"].exists
++            }
++        }, object:root)
++        XCTAssertEqual(XCTWaiter.wait(for:[rendered],timeout:20),.completed,"Wait for Vue route, not just the empty WKWebView")
+         if !element("welcome.login").exists {
+             for _ in 0..<6 {
+                 if root.buttons["Me"].exists || root.buttons["ฉัน"].exists {break}
+@@ -230,4 +236,73 @@
+         tap("navigation.back");tap("tab.me");tap("account.settings");tap("settings.logout");tap("logout.confirm")
+     }
+ 
++    func test05MomentKeyboardSafeAreaEnglishThaiTextAndPoll() throws {
++        prepareEnglishWelcome();tap("welcome.login");field("auth-email",qa["email"]!);field("auth-password",qa["password"]!,secure:true);tap("login.submit")
++        let root = app.webViews.firstMatch
++        let safeTop:CGFloat = app.frame.width < 390 ? 20 : 62
++        for thai in [false,true] {
++            if thai {tap("tab.me");tap("account.settings");tap("language.th");let back=root.buttons["กลับ"];XCTAssertTrue(back.waitForExistence(timeout:10));back.coordinate(withNormalizedOffset:CGVector(dx:0.5,dy:0.5)).tap()}
++            let plaza=root.buttons[thai ? "ลานสนทนา" : "Plaza"].firstMatch
++            // Thai label is read from the same Settings-selected interface.
++            if thai && !plaza.exists {print("MOMENT_THAI_TABS",app.debugDescription)}
++            XCTAssertTrue(plaza.waitForExistence(timeout:10));plaza.coordinate(withNormalizedOffset:CGVector(dx:0.5,dy:0.5)).tap()
++            for poll in [false,true] {
++                let key = poll ? (thai ? "pollBodyTH" : "pollBody") : (thai ? "postBodyTH" : "postBody")
++                let body=root.buttons[qa[key]!].firstMatch;XCTAssertTrue(body.waitForExistence(timeout:10));reveal(body);body.coordinate(withNormalizedOffset:CGVector(dx:0.5,dy:0.5)).tap()
++                let input=app.textFields[thai ? "เขียนข้อความดี ๆ สักหน่อย…" : "Write something kind…"].firstMatch
++                XCTAssertTrue(input.waitForExistence(timeout:10));shot("K-initial-\(thai ? "th" : "en")-\(poll ? "poll" : "text")")
++                input.coordinate(withNormalizedOffset:CGVector(dx:0.5,dy:0.5)).tap();XCTAssertTrue(app.keyboards.firstMatch.waitForExistence(timeout:8))
++                let text=qa[thai ? "momentDraftTH" : "replyDraft"]!
++                let current=input.value as? String ?? ""
++                if current.isEmpty || current == (thai ? "เขียนข้อความดี ๆ สักหน่อย…" : "Write something kind…") {input.typeText(text);let typed=XCTNSPredicateExpectation(predicate:NSPredicate(format:"value == %@",text),object:input);XCTAssertEqual(XCTWaiter.wait(for:[typed],timeout:8),.completed)}
++                let saved=input.value as! String
++                func checkChrome(_ name:String) {
++                    let back=root.buttons[thai ? "กลับ" : "Back"].firstMatch
++                    XCTAssertGreaterThanOrEqual(back.frame.minY,safeTop)
++                    let title=root.staticTexts[thai ? "ช่วงเวลา" : "Moment"].firstMatch
++                    XCTAssertTrue(title.exists);XCTAssertGreaterThanOrEqual(title.frame.minY,safeTop)
++                    let send=root.buttons[thai ? "ส่งข้อความตอบกลับ" : "Send reply"].firstMatch
++                    let ready=XCTNSPredicateExpectation(predicate:NSPredicate(format:"enabled == true AND hittable == true"),object:send)
++                    XCTAssertEqual(XCTWaiter.wait(for:[ready],timeout:8),.completed)
++                    XCTAssertLessThanOrEqual(input.frame.maxY,root.frame.maxY);XCTAssertLessThanOrEqual(send.frame.maxY,root.frame.maxY)
++                    if app.keyboards.firstMatch.exists {XCTAssertLessThanOrEqual(send.frame.maxY,app.keyboards.firstMatch.frame.minY)}
++                    shot(name)
++                }
++                checkChrome("K-keyboard-\(thai ? "th" : "en")-\(poll ? "poll" : "text")")
++                let start=app.coordinate(withNormalizedOffset:CGVector(dx:0.5,dy:(safeTop+160)/app.frame.height)),end=app.coordinate(withNormalizedOffset:CGVector(dx:0.5,dy:(safeTop+85)/app.frame.height))
++                start.press(forDuration:0.01,thenDragTo:end);XCTAssertTrue(app.keyboards.firstMatch.exists);checkChrome("K-scrolled-\(thai ? "th" : "en")-\(poll ? "poll" : "text")")
++                root.staticTexts[thai ? "ช่วงเวลา" : "Moment"].coordinate(withNormalizedOffset:CGVector(dx:0.5,dy:0.5)).tap()
++                let gone=XCTNSPredicateExpectation(predicate:NSPredicate(format:"exists == false"),object:app.keyboards.firstMatch);XCTAssertEqual(XCTWaiter.wait(for:[gone],timeout:5),.completed)
++                input.tap();XCTAssertTrue(app.keyboards.firstMatch.waitForExistence(timeout:8));checkChrome("K-refocused-\(thai ? "th" : "en")-\(poll ? "poll" : "text")")
++                Thread.sleep(forTimeInterval:1.2);app.terminate();app.launch();XCTAssertTrue(input.waitForExistence(timeout:20));XCTAssertEqual(input.value as? String,saved)
++                input.tap();XCTAssertTrue(app.keyboards.firstMatch.waitForExistence(timeout:8));checkChrome("K-cold-\(thai ? "th" : "en")-\(poll ? "poll" : "text")")
++                let send=root.buttons[thai ? "ส่งข้อความตอบกลับ" : "Send reply"].firstMatch;send.coordinate(withNormalizedOffset:CGVector(dx:0.5,dy:0.5)).tap()
++                let empty=XCTNSPredicateExpectation(predicate:NSPredicate(format:"value == %@ OR value == %@", "",thai ? "เขียนข้อความดี ๆ สักหน่อย…" : "Write something kind…"),object:input);XCTAssertEqual(XCTWaiter.wait(for:[empty],timeout:10),.completed)
++                shot("K-sent-\(thai ? "th" : "en")-\(poll ? "poll" : "text")")
++                let back=root.buttons[thai ? "กลับ" : "Back"].firstMatch;back.coordinate(withNormalizedOffset:CGVector(dx:0.5,dy:0.5)).tap();XCTAssertTrue(body.waitForExistence(timeout:10))
++            }
++        }
++        let me=root.buttons["ฉัน"];me.coordinate(withNormalizedOffset:CGVector(dx:0.5,dy:0.5)).tap();let settings=root.buttons["การตั้งค่า"];settings.coordinate(withNormalizedOffset:CGVector(dx:0.5,dy:0.5)).tap();tap("language.en");tap("settings.logout");tap("logout.confirm")
++    }
++
++    func test06PhotoDetailKeyboardAndViewerEnglishThai() throws {
++        prepareEnglishWelcome();tap("welcome.login");field("auth-email",qa["email"]!);field("auth-password",qa["password"]!,secure:true);tap("login.submit")
++        let root=app.webViews.firstMatch,safeTop:CGFloat=app.frame.width < 390 ? 20 : 62
++        for thai in [false,true] {
++            if thai {tap("tab.me");tap("account.settings");tap("language.th");root.buttons["กลับ"].coordinate(withNormalizedOffset:CGVector(dx:0.5,dy:0.5)).tap()}
++            root.buttons[thai ? "ลานสนทนา" : "Plaza"].coordinate(withNormalizedOffset:CGVector(dx:0.5,dy:0.5)).tap()
++            let body=root.buttons[qa[thai ? "photoBodyTH" : "photoBody"]!].firstMatch;XCTAssertTrue(body.waitForExistence(timeout:10));reveal(body);body.coordinate(withNormalizedOffset:CGVector(dx:0.5,dy:0.5)).tap()
++            let input=app.textFields[thai ? "เขียนข้อความดี ๆ สักหน่อย…" : "Write something kind…"].firstMatch;XCTAssertTrue(input.waitForExistence(timeout:10));shot("P-initial-\(thai ? "th" : "en")")
++            input.tap();XCTAssertTrue(app.keyboards.firstMatch.waitForExistence(timeout:8))
++            let text=qa[thai ? "momentDraftTH" : "replyDraft"]!,value=input.value as? String ?? ""
++            if value.isEmpty || value == (thai ? "เขียนข้อความดี ๆ สักหน่อย…" : "Write something kind…") {input.typeText(text);let typed=XCTNSPredicateExpectation(predicate:NSPredicate(format:"value == %@",text),object:input);XCTAssertEqual(XCTWaiter.wait(for:[typed],timeout:8),.completed)}
++            let back=root.buttons[thai ? "กลับ" : "Back"].firstMatch,send=root.buttons[thai ? "ส่งข้อความตอบกลับ" : "Send reply"].firstMatch
++            XCTAssertGreaterThanOrEqual(back.frame.minY,safeTop);XCTAssertTrue(send.isHittable);XCTAssertLessThanOrEqual(send.frame.maxY,root.frame.maxY);shot("P-keyboard-\(thai ? "th" : "en")")
++            root.staticTexts[thai ? "ช่วงเวลา" : "Moment"].coordinate(withNormalizedOffset:CGVector(dx:0.5,dy:0.5)).tap();let gone=XCTNSPredicateExpectation(predicate:NSPredicate(format:"exists == false"),object:app.keyboards.firstMatch);XCTAssertEqual(XCTWaiter.wait(for:[gone],timeout:5),.completed)
++            let photo=root.buttons[thai ? "ดูภาพ" : "View image"].firstMatch;XCTAssertTrue(photo.waitForExistence(timeout:10));reveal(photo);photo.coordinate(withNormalizedOffset:CGVector(dx:0.5,dy:0.5)).tap();let close=root.buttons[thai ? "ปิด" : "Close"].firstMatch;XCTAssertTrue(close.waitForExistence(timeout:10));shot("P-viewer-\(thai ? "th" : "en")");close.coordinate(withNormalizedOffset:CGVector(dx:0.5,dy:0.5)).tap()
++            back.coordinate(withNormalizedOffset:CGVector(dx:0.5,dy:0.5)).tap();XCTAssertTrue(body.waitForExistence(timeout:10))
++        }
++        root.buttons["ฉัน"].coordinate(withNormalizedOffset:CGVector(dx:0.5,dy:0.5)).tap();root.buttons["การตั้งค่า"].coordinate(withNormalizedOffset:CGVector(dx:0.5,dy:0.5)).tap();tap("language.en");tap("settings.logout");tap("logout.confirm")
++    }
++
+ }
+--- before/h5/tests/fixtures/platform.json
++++ after/h5/tests/fixtures/platform.json
+@@ -117,7 +117,13 @@
+     "thaiQuery": "ช่วงเวลาเงียบสงบ",
+     "postBody": "Some days, getting through the day is enough. Anyone else feeling this?",
+     "replyText": "A little sunshine from Vue migration QA.",
+-    "replyDraft": "A quiet draft kept after restarting."
++    "replyDraft": "A quiet draft kept after restarting.",
++    "postBodyTH": "บางวัน แค่ผ่านวันนี้ไปได้ก็เพียงพอแล้ว มีใครรู้สึกเหมือนกันไหม?",
++    "pollBody": "A little time for myself.",
++    "pollBodyTH": "ขอเวลาเล็กน้อยให้ตัวเอง",
++    "momentDraftTH": "วันนี้ค่อย ๆ ทำทีละนิด ใต้ท้องฟ้าเดียวกัน",
++    "photoBody": "A little sky worth keeping. A weather illustration for a quiet moment.",
++    "photoBodyTH": "ท้องฟ้าเล็ก ๆ ที่อยากเก็บไว้ ภาพวาดอากาศสำหรับช่วงเวลาเงียบสงบ"
+   },
+   "retiredMethods": [
+     "bootstrap",

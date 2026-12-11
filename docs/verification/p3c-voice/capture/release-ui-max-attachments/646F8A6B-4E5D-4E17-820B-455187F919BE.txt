@@ -1,0 +1,7 @@
+Query chain:
+ →Find: Target Application 'com.lisBuatoia.WemuanoneBed'
+  ↪︎Find: Descendants matching type WebView
+    ↪︎Find: First Match
+      ↪︎Find: Descendants matching type Switch
+        ↪︎Find: Elements matching predicate 'label BEGINSWITH "ไทย"'
+          ↪︎Find: First Match

@@ -1,0 +1,102 @@
+{
+  "date": "2026-11-11",
+  "scope": [
+    "L10",
+    "L17",
+    "L18",
+    "shared reply editor"
+  ],
+  "productionBuild": true,
+  "resourceAudit": true,
+  "syncIOS": true,
+  "debugBuild": true,
+  "releaseBuild": true,
+  "bundleFilesIncludingManifest": 115,
+  "bundleConsistency": "current-bundle-consistency.json",
+  "web": {
+    "tests": 299,
+    "passed": 299,
+    "failed": 0,
+    "widths": [
+      320,
+      375,
+      390,
+      430
+    ],
+    "languages": [
+      "en",
+      "th"
+    ],
+    "results": "current-web/results.json"
+  },
+  "batches": [
+    {
+      "summary": "current-se-summary.json",
+      "result": "Failed",
+      "passed": 1,
+      "failed": 1,
+      "total": 2
+    },
+    {
+      "summary": "current-max-summary.json",
+      "result": "Failed",
+      "passed": 1,
+      "failed": 1,
+      "total": 2
+    },
+    {
+      "summary": "current-photo-se-summary.json",
+      "result": "Failed",
+      "passed": 0,
+      "failed": 1,
+      "total": 1
+    },
+    {
+      "summary": "current-photo-max-summary.json",
+      "result": "Passed",
+      "passed": 1,
+      "failed": 0,
+      "total": 1
+    },
+    {
+      "summary": "current-final-se-summary.json",
+      "result": "Passed",
+      "passed": 2,
+      "failed": 0,
+      "total": 2
+    },
+    {
+      "summary": "current-final-max-summary.json",
+      "result": "Failed",
+      "passed": 1,
+      "failed": 1,
+      "total": 2
+    },
+    {
+      "summary": "current-final-max-fresh-runner-summary.json",
+      "result": "Failed",
+      "passed": 1,
+      "failed": 1,
+      "total": 2
+    }
+  ],
+  "effectiveDeviceCases": {
+    "SE": "current-final-se: test05 and test06 passed (2/2)",
+    "ProMax": "test05 passed in current-final-max-fresh-runner; test06 passed independently in current-photo-max. Not a single all-green 2-case batch."
+  },
+  "dataIntegrity": "current-data-integrity.json",
+  "closed": [
+    "header/back safe-area overlap while detail body scrolls",
+    "UA blue focus ring replaced by one theme outline",
+    "scoped blank tap versus drag/cancel gesture handling"
+  ],
+  "pending": [
+    "Pro Max cold restart: some screenshots show accessory bar only; actual full software keyboard requires further manual simulator verification. AX keyboard geometry does not prove rendered keys. Mac is locked; automatic unlock failed.",
+    "Physical iPhone and iOS17.0 boundary",
+    "Release UI runtime",
+    "Native copy/paste menu separately",
+    "Exact font version, gradient parameters, full DDS Schema, L17 independent slices and design photo asset remain unresolved"
+  ],
+  "repeatedRunNotPassed": "current-final-max-fresh-runner repeated test06 was interrupted after XCTest animation notification waits; xcodebuild exited 73 during teardown. Preserve raw log and summary; do not count as passed.",
+  "fullH2Complete": false
+}

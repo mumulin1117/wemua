@@ -1,0 +1,292 @@
+{
+  "date": "2026-11-12",
+  "scope": [
+    "L10",
+    "L17",
+    "L18",
+    "shared reply editor"
+  ],
+  "wholeH2Complete": false,
+  "architecture": "Vue BusinessRuntime; native product sources, single Bridge and schema1 unchanged",
+  "compile": {
+    "productionBuild": true,
+    "resourceAuditFiles": 114,
+    "syncIOS": true,
+    "Debug": true,
+    "Release": true,
+    "bundleFilesIncludingManifest": 115,
+    "bundleCheck": "installed-bundle-check.json",
+    "sources": "source-hashes.json",
+    "latestTestRunnerBuild": "../resumed-cold60/test-build.log",
+    "latestTestRunnerBuildPassed": true
+  },
+  "webBatches": [
+    {
+      "name": "baseline-final-web",
+      "passed": 60,
+      "failed": 0,
+      "skipped": 0,
+      "results": "baseline-final-web/results.json"
+    },
+    {
+      "name": "current-crosspage",
+      "passed": 202,
+      "failed": 4,
+      "skipped": 0,
+      "results": "current-crosspage/results.json"
+    },
+    {
+      "name": "current-gesture",
+      "passed": 0,
+      "failed": 1,
+      "skipped": 37,
+      "results": "current-gesture/results.json"
+    },
+    {
+      "name": "resume-gesture",
+      "passed": 42,
+      "failed": 0,
+      "skipped": 0,
+      "results": "resume-gesture/results.json",
+      "note": "38 original detail cases plus four previously failed shared interaction checks; one worker; source unchanged. Earlier failures retained."
+    },
+    {
+      "name": "resume-full",
+      "passed": 224,
+      "failed": 1,
+      "skipped": 176,
+      "results": "resume-full/results.json",
+      "note": "401 selected; max-failures=1 stopped after pointer test. One worker did not eliminate intermittent host input fault. Not a full pass."
+    },
+    {
+      "name": "serial-shards",
+      "passed": 266,
+      "failed": 4,
+      "skipped": 131,
+      "coverage": "serial-shards/coverage.json",
+      "selectedUniqueIDs": 401,
+      "overallPassed": false,
+      "note": "Eight fresh processes sequentially; all selected IDs present without duplicates. Failures and not-run retained."
+    },
+    {
+      "name": "awake-verified-run",
+      "passed": 401,
+      "failed": 0,
+      "skipped": 0,
+      "results": "awake-verified-run/web/results.json",
+      "coverage": "awake-verified-run/coverage.json",
+      "note": "All 401 manifest IDs matched, each expected passed once, no retry. Temporary display-awake assertion held for this single-worker run and released afterward. Cause of earlier host failures still unproven."
+    }
+  ],
+  "webCountsAreNotAdditive": true,
+  "inputDriver": {
+    "singleProbePassed": true,
+    "singleProbe": "final-input-preflight.json",
+    "subsequentMultiContextProbePassed": false,
+    "subsequentMultiContextProbe": "context-input-preflight.json",
+    "note": "401-case single-process regression passed with a verified temporary display-awake assertion; prior failed and interrupted runs retained. No product coordinate workaround. Root cause unproven.",
+    "latestMultiContextProbe": "resume-input-preflight.json",
+    "latestMultiContextProbePassed": true,
+    "latestActualGestureCasesPassed": 42,
+    "expandedProbe": "resize-input-preflight.json",
+    "expandedProbePassed": false,
+    "expandedCases": 40,
+    "expandedCasesPassed": 0,
+    "latestSuccessfulFullRun": "awake-verified-run/web/results.json",
+    "temporaryDisplayCondition": "awake-verified-run/power-assertion.json",
+    "cleanupVerified": true
+  },
+  "actualWKWebView": [
+    {
+      "device": "se",
+      "runtime": "Release",
+      "passed": 4,
+      "failed": 0,
+      "summary": "se-baseline-summary.json",
+      "attachments": "se-baseline/manifest.json",
+      "visibleKeyboard": "Full including cold focus"
+    },
+    {
+      "device": "max",
+      "runtime": "Release",
+      "passed": 4,
+      "failed": 0,
+      "summary": "max-baseline-summary.json",
+      "attachments": "max-baseline/manifest.json",
+      "visibleKeyboard": "EN/TH paste has full keys; ordinary and cold focus accessory-only"
+    },
+    {
+      "device": "max",
+      "runtime": "Release",
+      "passed": 1,
+      "failed": 0,
+      "summary": "awake-max/summary.json",
+      "visibleKeyboard": "Normal EN/TH full software keyboard verified; four cold states accessory-only",
+      "sameCaseAsEarlierBatch": true
+    },
+    {
+      "device": "max",
+      "runtime": "Release",
+      "passed": 1,
+      "failed": 0,
+      "summary": "manual-cold/summary.json",
+      "visibleKeyboard": "All four cold states accessory-only after opt-in 30-second inspection windows; Mac locked during intended menu interaction",
+      "testHarness": "Optional inspection pause only; default zero; no assertions removed",
+      "sameCaseAsEarlierBatch": true
+    },
+    {
+      "device": "max",
+      "runtime": "Release",
+      "passed": 1,
+      "failed": 0,
+      "summary": "../resumed-cold/summary.json",
+      "attachments": "../resumed-cold/attachments/manifest.json",
+      "inspectionSeconds": 30,
+      "sameCaseAsEarlierBatch": true,
+      "visibleKeyboard": "Diagnostic inspection batch; do not use as final cold keyboard proof"
+    },
+    {
+      "device": "max",
+      "runtime": "Release",
+      "passed": 1,
+      "failed": 0,
+      "summary": "../resumed-cold60/summary.json",
+      "attachments": "../resumed-cold60/attachments/manifest.json",
+      "inspectionSeconds": 60,
+      "sameCaseAsEarlierBatch": true,
+      "visibleKeyboard": "Diagnostic inspection batch; do not use as final cold keyboard proof"
+    },
+    {
+      "device": "max",
+      "runtime": "Release",
+      "passed": 1,
+      "failed": 0,
+      "summary": "../resumed-final-max/summary.json",
+      "attachments": "../resumed-final-max/attachments/manifest.json",
+      "inspectionSeconds": 0,
+      "sameCaseAsEarlierBatch": true,
+      "visibleKeyboard": "All four EN/TH text/poll cold states have full rendered keys; individually reviewed"
+    }
+  ],
+  "systemReduceMotion": "system-motion.json",
+  "data": "data-integrity.json",
+  "screenshots": "SCREENSHOTS.md",
+  "assets": "asset-integrity.json",
+  "closed": [
+    "header safe area and contained scroller",
+    "single purple editable focus",
+    "reply x57/y722/244x47 and send x316/y724/44x44 at 375x812 safe44/34",
+    "latest draft flush before navigation; error retains source",
+    "uncertain write reconciliation without blind replay",
+    "feedback cannot cover input/send",
+    "actual EN/TH UI Copy/Paste on both devices",
+    "42 original detail and shared interaction cases passed on resumed run",
+    "Full 401-case WebKit regression passed once under recorded temporary display-awake condition; exact ID coverage verified",
+    "Pro Max four EN/TH text/poll cold states show full rendered software keyboard in final zero-pause actual run"
+  ],
+  "pending": [
+    "Physical iPhone and iOS17.0",
+    "Font version, gradients, full DDS Schema and independent L17 slices",
+    "Earlier Max photo Back failure root cause unknown; current batch passes"
+  ],
+  "outOfScope": [
+    "publishing",
+    "chat",
+    "draw",
+    "IAP"
+  ],
+  "requirementsAudit": [
+    {
+      "requirement": "Safe-area title/back under keyboard, scroll and cold restore",
+      "status": "proven",
+      "evidence": [
+        "../before/SE-reply-keyboard.png",
+        "se-baseline/manifest.json",
+        "max-baseline/manifest.json",
+        "../resumed-final-max/summary.json",
+        "../resumed-final-max/visual-review.json"
+      ]
+    },
+    {
+      "requirement": "Theme focus with accessible editing",
+      "status": "proven",
+      "evidence": [
+        "baseline-final-web/results.json",
+        "resume-gesture/results.json",
+        "se-baseline-summary.json",
+        "max-baseline-summary.json"
+      ]
+    },
+    {
+      "requirement": "One keyboard avoidance; visible input/send; blank tap versus drag; copy/paste",
+      "status": "proven",
+      "evidence": [
+        "resume-gesture/results.json",
+        "se-baseline-summary.json",
+        "max-baseline-summary.json",
+        "../resumed-final-max/summary.json",
+        "../resumed-final-max/visual-review.json"
+      ]
+    },
+    {
+      "requirement": "Vue business, unique Bridge, account isolation, durable drafts, idempotency/retry",
+      "status": "proven",
+      "evidence": [
+        "baseline-final-web/results.json",
+        "resume-gesture/results.json",
+        "data-integrity.json",
+        "source-hashes.json"
+      ]
+    },
+    {
+      "requirement": "Shared auth, registration and search regression",
+      "status": "proven",
+      "evidence": [
+        "awake-verified-run/web/results.json",
+        "awake-verified-run/coverage.json"
+      ],
+      "note": "Complete 401-case set passed once under recorded display condition. Real iOS keyboard gate remains separate."
+    },
+    {
+      "requirement": "EN/TH at 320/375/390/430 and actual SE/Max, Reduce Motion",
+      "status": "proven",
+      "evidence": [
+        "baseline-final-web/results.json",
+        "system-motion.json",
+        "se-baseline-summary.json",
+        "max-baseline-summary.json",
+        "../resumed-final-max/summary.json",
+        "../resumed-final-max/visual-review.json"
+      ]
+    },
+    {
+      "requirement": "Production build, resource audit, sync and iOS build",
+      "status": "proven",
+      "evidence": [
+        "baseline-production-build.log",
+        "baseline-sync-ios.log",
+        "baseline-debug-build.log",
+        "baseline-release-build.log",
+        "installed-bundle-check.json"
+      ]
+    },
+    {
+      "requirement": "Before/after screenshots and design comparison, preserve missing resource parameters",
+      "status": "proven with recorded gaps",
+      "evidence": [
+        "SCREENSHOTS.md",
+        "../lanhu-annotations.txt",
+        "asset-integrity.json"
+      ],
+      "remaining": "Exact font version, gradients, full schema, independent L17 slices"
+    }
+  ],
+  "currentSources": "../resumed-final-max/source-hashes.json",
+  "currentData": "../resumed-final-max/data-integrity.json",
+  "currentBundle": "../resumed-final-max/bundle-check.json",
+  "blockerAudit": "blocked-audit.json",
+  "latestRecord": "../resumed-final-max/README.md",
+  "latestScreenshots": "../resumed-final-max/SCREENSHOTS.md",
+  "currentExternalKeyboardBlocker": false,
+  "scopedFunctionalAndKeyboardChecksClosed": true
+}

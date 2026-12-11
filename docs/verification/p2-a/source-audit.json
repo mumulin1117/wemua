@@ -1,0 +1,36 @@
+{
+  "date": "2026-11-03",
+  "pageCount": 6,
+  "fullSchemaAvailable": false,
+  "fallbackAnnotationPages": [
+    10,
+    17,
+    18,
+    11,
+    56,
+    43
+  ],
+  "independentSliceLists": [
+    10,
+    18,
+    11,
+    56,
+    43
+  ],
+  "sliceCaveat": "Requesting L17 by duplicate name returned L10 design_id despite image_id; L17 independent slice export unverified. Shared assets from L10 are used.",
+  "pageRelations": {
+    "L10": "Photo Moment detail",
+    "L17": "Text/topic Moment detail",
+    "L18": "Poll Moment detail and result state",
+    "L11/L56": "Shared Home container, Room/Group state",
+    "L43": "Plaza list"
+  },
+  "unitConversion": "Original 375pt logical width / 750px 2x references, not catalogue 187.5 width. Native safe areas, 15pt horizontal insets, source fonts and independently scrolling UI.",
+  "missing": [
+    "Independent source model photo",
+    "Exact outer Home card gradient parameters",
+    "Existing dark onboarding gradient exact parameters and central compose glow",
+    "Thai native proofreading and original font version matching"
+  ],
+  "runtimeUIUsesPageScreenshots": false
+}

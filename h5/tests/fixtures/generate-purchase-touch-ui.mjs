@@ -1,0 +1,13 @@
+import fs from 'node:fs';
+const here=new URL('./',import.meta.url),path=new URL('platform.json',here),fixture=JSON.parse(fs.readFileSync(path,'utf8'));
+const keys=['agree','existing','login','cancel','back','tab.home','tab.plaza','tab.me','settings','skySecrets','secrets.balance','wallet.title','wallet.continuePrice','purchase.reviewTitle','purchase.confirm','purchase.pending','purchase.credited','purchase.savedReview','purchase.checkStatus','purchase.cancelled','purchase.systemCancelled','purchase.processing','purchase.unknown','logout','logout.confirm','signin','email','password','register.send','verify.codeLabel','verify.submit','verified.profile','profile.nickname','profile.declaration','character.moon_dreamer','next','mood.quiet','mood.quiet.detail','mood.enter'];
+keys.push('profile.edit.bioPlaceholder','profile.nav','profile.edit.title','profile.edit.nickname','profile.edit.bio','profile.edit.save','profile.edit.avatar','profile.edit.add','profile.edit.remove','profile.edit.discard','profile.edit.discardTitle','done');
+keys.push('settings.notifications','notifications.intro','notifications.push.title','notifications.messages.title','notifications.repliesMentions.title','notifications.roomUpdates.title','notifications.productUpdates.title','notifications.localOnly');
+keys.push('settings.feedback','feedback.title','feedback.email','feedback.body','feedback.placeholder','feedback.save','feedback.later','feedback.draftSaved','feedback.savedTitle','feedback.notSent');
+keys.push('profile.following','profile.stat.friends','profile.stat.moments','h5.myMoments','me.following.empty','me.friends.empty','close','profile.public.noBio');
+keys.push('home.feed.empty');
+const labels=Object.fromEntries(['en','th'].map(lang=>{const source=JSON.parse(fs.readFileSync(new URL('../../src/locales/'+lang+'.json',here),'utf8'));return [lang,Object.fromEntries(keys.map(key=>{if(!source[key])throw new Error(key);return[key,source[key]];}))];}));
+fixture.profileEditQA=JSON.parse(fs.readFileSync(new URL('profile-edit.json',here),'utf8'));
+fixture.purchaseTouchUI={isolatedBundleID:'com.lisBuatoia.WemuaPurchaseQAHarness',labels,email:fixture.ui.email,primaryNickname:JSON.parse(fs.readFileSync(new URL('legacy-seed.json',here),'utf8')).accounts[0].nickname,password:fixture.ui.password,productID:'zww_1',coins:500,originalAppMustRemainUntouched:true,sheetEmail:'payment-sheet-b@example.com',sheetNickname:'Payment Sky',verificationCode:fixture.ui.verificationCode};
+fs.writeFileSync(path,JSON.stringify(fixture,null,2)+'\n');
+console.log('Generated H5-owned EN/TH labels for isolated purchase touch tests; production resources unchanged');

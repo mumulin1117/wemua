@@ -1,0 +1,187 @@
+{
+  "config": {
+    "argv": [
+      "/usr/local/bin/node",
+      "/Users/linqian/Documents/wemua/h5/node_modules/.bin/playwright",
+      "test",
+      "tests/me-ui.spec.ts",
+      "-g",
+      "fresh WebView"
+    ],
+    "configFile": "/Users/linqian/Documents/wemua/h5/playwright.config.ts",
+    "rootDir": "/Users/linqian/Documents/wemua/h5/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/Users/linqian/Documents/wemua/h5/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "/Users/linqian/Documents/wemua/h5/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/Users/linqian/Documents/wemua/h5/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "",
+        "testDir": "/Users/linqian/Documents/wemua/h5/tests",
+        "snapshotDir": "/Users/linqian/Documents/wemua/h5/tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "browserName": "webkit",
+          "baseURL": "http://127.0.0.1:4173",
+          "trace": "retain-on-failure"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "test-results/results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.0",
+    "workers": 2,
+    "webServer": {
+      "command": "npm run preview",
+      "url": "http://127.0.0.1:4173",
+      "reuseExistingServer": false
+    }
+  },
+  "suites": [
+    {
+      "title": "me-ui.spec.ts",
+      "file": "me-ui.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "L84 fresh WebView restores saved avatar and source offset; another account has independent identity and zero collection",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 6482,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeCloseTo\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m, \u001b[22mprecision\u001b[2m)\u001b[22m\n\nExpected: \u001b[32m1319\u001b[39m\nReceived: \u001b[31m1313\u001b[39m\n\nExpected precision:    0\nExpected difference: < \u001b[32m0.5\u001b[39m\nReceived difference:   \u001b[31m6\u001b[39m\n\nCall Log:\n- Timeout 5000ms exceeded while waiting on the predicate",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeCloseTo\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m, \u001b[22mprecision\u001b[2m)\u001b[22m\n\nExpected: \u001b[32m1319\u001b[39m\nReceived: \u001b[31m1313\u001b[39m\n\nExpected precision:    0\nExpected difference: < \u001b[32m0.5\u001b[39m\nReceived difference:   \u001b[31m6\u001b[39m\n\nCall Log:\n- Timeout 5000ms exceeded while waiting on the predicate\n    at /Users/linqian/Documents/wemua/h5/tests/me-ui.spec.ts:21:1357",
+                    "location": {
+                      "file": "/Users/linqian/Documents/wemua/h5/tests/me-ui.spec.ts",
+                      "column": 1357,
+                      "line": 21
+                    },
+                    "snippet": " \u001b[90m 19 |\u001b[39m test(\u001b[32m'L84 corrupt relation or financial projection displays unknown and retry without resetting data'\u001b[39m\u001b[33m,\u001b[39m\u001b[36masync\u001b[39m({page})\u001b[33m=>\u001b[39m{\u001b[36mawait\u001b[39m setup(page\u001b[33m,\u001b[39m\u001b[35m320\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'th'\u001b[39m\u001b[33m,\u001b[39m\u001b[36mfalse\u001b[39m\u001b[33m,\u001b[39md\u001b[33m=>\u001b[39m{d\u001b[33m.\u001b[39mcommunity\u001b[33m.\u001b[39mfollows\u001b[33m=\u001b[39m[{userID\u001b[33m:\u001b[39mowner\u001b[33m,\u001b[39mauthorID\u001b[33m:\u001b[39m\u001b[35m42\u001b[39m}]\u001b[33m;\u001b[39md\u001b[33m.\u001b[39mcoinCreditsByAccount\u001b[33m=\u001b[39m{[owner]\u001b[33m:\u001b[39m[{id\u001b[33m:\u001b[39m\u001b[32m'bad'\u001b[39m}]}\u001b[33m;\u001b[39m})\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'me.following'\u001b[39m))\u001b[33m.\u001b[39mtoBeDisabled()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'me.following'\u001b[39m))\u001b[33m.\u001b[39mtoContainText(\u001b[32m'—'\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'me.balance'\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(\u001b[32m'—'\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'.me-read-error'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'.me-read-error button'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mconst\u001b[39m d\u001b[33m=\u001b[39m\u001b[36mawait\u001b[39m raw(page)\u001b[33m;\u001b[39mexpect(d\u001b[33m.\u001b[39mcommunity\u001b[33m.\u001b[39mfollows[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mauthorID)\u001b[33m.\u001b[39mtoBe(\u001b[35m42\u001b[39m)\u001b[33m;\u001b[39mexpect(d\u001b[33m.\u001b[39mcoinCreditsByAccount[owner])\u001b[33m.\u001b[39mtoEqual([{id\u001b[33m:\u001b[39m\u001b[32m'bad'\u001b[39m}])\u001b[33m;\u001b[39m})\u001b[33m;\u001b[39m\n \u001b[90m 20 |\u001b[39m test(\u001b[32m'L84 long Thai public fields wrap; pointer drag/cancel does not change avatar'\u001b[39m\u001b[33m,\u001b[39m\u001b[36masync\u001b[39m({page})\u001b[33m=>\u001b[39m{\u001b[36mawait\u001b[39m setup(page\u001b[33m,\u001b[39m\u001b[35m320\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'th'\u001b[39m\u001b[33m,\u001b[39m\u001b[36mtrue\u001b[39m\u001b[33m,\u001b[39md\u001b[33m=>\u001b[39m{d\u001b[33m.\u001b[39maccounts[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mnickname\u001b[33m=\u001b[39m\u001b[32m'ท้องฟ้าที่มีความรู้สึก'\u001b[39m\u001b[33m;\u001b[39md\u001b[33m.\u001b[39maccounts[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mpublicProfile\u001b[33m.\u001b[39mbio\u001b[33m=\u001b[39m\u001b[32m'ช่วงเวลาเล็ก ๆ ที่ทำให้ท้องฟ้าสดใส '\u001b[39m\u001b[33m.\u001b[39mrepeat(\u001b[35m5\u001b[39m)\u001b[33m;\u001b[39m})\u001b[33m;\u001b[39m\u001b[36mconst\u001b[39m button\u001b[33m=\u001b[39mpage\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'me.use.moon_dreamer'\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m button\u001b[33m.\u001b[39mscrollIntoViewIfNeeded()\u001b[33m;\u001b[39m\u001b[36mconst\u001b[39m r\u001b[33m=\u001b[39m(\u001b[36mawait\u001b[39m button\u001b[33m.\u001b[39mboundingBox())\u001b[33m!\u001b[39m\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mmove(r\u001b[33m.\u001b[39mx\u001b[33m+\u001b[39m\u001b[35m8\u001b[39m\u001b[33m,\u001b[39mr\u001b[33m.\u001b[39my\u001b[33m+\u001b[39m\u001b[35m8\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mdown()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mmove(r\u001b[33m.\u001b[39mx\u001b[33m+\u001b[39m\u001b[35m60\u001b[39m\u001b[33m,\u001b[39mr\u001b[33m.\u001b[39my\u001b[33m+\u001b[39m\u001b[35m8\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mmouse\u001b[33m.\u001b[39mup()\u001b[33m;\u001b[39mexpect((\u001b[36mawait\u001b[39m raw(page))\u001b[33m.\u001b[39maccounts[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mavatarID)\u001b[33m.\u001b[39mtoBe(\u001b[32m'cloud_friend'\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m button\u001b[33m.\u001b[39mdispatchEvent(\u001b[32m'pointerdown'\u001b[39m\u001b[33m,\u001b[39m{pointerId\u001b[33m:\u001b[39m\u001b[35m9\u001b[39m\u001b[33m,\u001b[39misPrimary\u001b[33m:\u001b[39m\u001b[36mtrue\u001b[39m\u001b[33m,\u001b[39mbutton\u001b[33m:\u001b[39m\u001b[35m0\u001b[39m\u001b[33m,\u001b[39mclientX\u001b[33m:\u001b[39mr\u001b[33m.\u001b[39mx\u001b[33m+\u001b[39m\u001b[35m8\u001b[39m\u001b[33m,\u001b[39mclientY\u001b[33m:\u001b[39mr\u001b[33m.\u001b[39my\u001b[33m+\u001b[39m\u001b[35m8\u001b[39m})\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m button\u001b[33m.\u001b[39mdispatchEvent(\u001b[32m'pointercancel'\u001b[39m\u001b[33m,\u001b[39m{pointerId\u001b[33m:\u001b[39m\u001b[35m9\u001b[39m})\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m button\u001b[33m.\u001b[39mdispatchEvent(\u001b[32m'pointerup'\u001b[39m\u001b[33m,\u001b[39m{pointerId\u001b[33m:\u001b[39m\u001b[35m9\u001b[39m\u001b[33m,\u001b[39mclientX\u001b[33m:\u001b[39mr\u001b[33m.\u001b[39mx\u001b[33m+\u001b[39m\u001b[35m8\u001b[39m\u001b[33m,\u001b[39mclientY\u001b[33m:\u001b[39mr\u001b[33m.\u001b[39my\u001b[33m+\u001b[39m\u001b[35m8\u001b[39m})\u001b[33m;\u001b[39mexpect((\u001b[36mawait\u001b[39m raw(page))\u001b[33m.\u001b[39maccounts[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mavatarID)\u001b[33m.\u001b[39mtoBe(\u001b[32m'cloud_friend'\u001b[39m)\u001b[33m;\u001b[39mexpect(\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39mdocument\u001b[33m.\u001b[39mdocumentElement\u001b[33m.\u001b[39mscrollWidth\u001b[33m<=\u001b[39minnerWidth))\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mscreenshot({path\u001b[33m:\u001b[39m\u001b[32m`${directory}/320-th-long.png`\u001b[39m})\u001b[33m;\u001b[39m})\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 21 |\u001b[39m test(\u001b[32m'L84 fresh WebView restores saved avatar and source offset; another account has independent identity and zero collection'\u001b[39m\u001b[33m,\u001b[39m\u001b[36masync\u001b[39m({page\u001b[33m,\u001b[39mcontext})\u001b[33m=>\u001b[39m{\u001b[36mawait\u001b[39m setup(page\u001b[33m,\u001b[39m\u001b[35m320\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m,\u001b[39m\u001b[36mtrue\u001b[39m\u001b[33m,\u001b[39md\u001b[33m=>\u001b[39m{\u001b[36mfor\u001b[39m(\u001b[36mconst\u001b[39m p \u001b[36mof\u001b[39m d\u001b[33m.\u001b[39mcommunity\u001b[33m.\u001b[39mposts)p\u001b[33m.\u001b[39mauthorID\u001b[33m=\u001b[39mowner\u001b[33m;\u001b[39m})\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'me.use.moon_dreamer'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'me.use.moon_dreamer'\u001b[39m))\u001b[33m.\u001b[39mtoBeDisabled()\u001b[33m;\u001b[39m\u001b[36mconst\u001b[39m card\u001b[33m=\u001b[39mpage\u001b[33m.\u001b[39mlocator(\u001b[32m'.me-moments .moment-card'\u001b[39m)\u001b[33m.\u001b[39mlast()\u001b[33m;\u001b[39m\u001b[36mconst\u001b[39m opener\u001b[33m=\u001b[39mcard\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'moment.open.'\u001b[39m\u001b[33m+\u001b[39mseed\u001b[33m.\u001b[39mcommunity\u001b[33m.\u001b[39mposts\u001b[33m.\u001b[39mat(\u001b[33m-\u001b[39m\u001b[35m1\u001b[39m)\u001b[33m!\u001b[39m\u001b[33m.\u001b[39mid)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m opener\u001b[33m.\u001b[39mscrollIntoViewIfNeeded()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39mwindow\u001b[33m.\u001b[39maddEventListener(\u001b[32m'pointerup'\u001b[39m\u001b[33m,\u001b[39m()\u001b[33m=>\u001b[39m{(window \u001b[36mas\u001b[39m any)\u001b[33m.\u001b[39mmeTouchEndOffset\u001b[33m=\u001b[39mdocument\u001b[33m.\u001b[39mquerySelector(\u001b[32m'[data-testid=\"me.screen\"]'\u001b[39m)\u001b[33m!\u001b[39m\u001b[33m.\u001b[39mscrollTop\u001b[33m;\u001b[39m}\u001b[33m,\u001b[39m{capture\u001b[33m:\u001b[39m\u001b[36mtrue\u001b[39m\u001b[33m,\u001b[39monce\u001b[33m:\u001b[39m\u001b[36mtrue\u001b[39m}))\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m opener\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mconst\u001b[39m offset\u001b[33m=\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39m(window \u001b[36mas\u001b[39m any)\u001b[33m.\u001b[39mmeTouchEndOffset)\u001b[33m;\u001b[39mexpect(offset)\u001b[33m.\u001b[39mtoBeGreaterThan(\u001b[35m20\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'navigation.back'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39mpoll(()\u001b[33m=>\u001b[39mpage\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'me.screen'\u001b[39m)\u001b[33m.\u001b[39mevaluate(e\u001b[33m=>\u001b[39me\u001b[33m.\u001b[39mscrollTop))\u001b[33m.\u001b[39mtoBeCloseTo(offset\u001b[33m,\u001b[39m\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'tab.home'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mconst\u001b[39m saved\u001b[33m=\u001b[39m\u001b[36mawait\u001b[39m raw(page)\u001b[33m;\u001b[39msaved\u001b[33m.\u001b[39mh5NavigationByAccount[owner]\u001b[33m.\u001b[39mselectedTab\u001b[33m=\u001b[39m\u001b[32m'me'\u001b[39m\u001b[33m;\u001b[39m\u001b[36mconst\u001b[39m fresh\u001b[33m=\u001b[39m\u001b[36mawait\u001b[39m context\u001b[33m.\u001b[39mnewPage()\u001b[33m;\u001b[39m\u001b[36mtry\u001b[39m{\u001b[36mawait\u001b[39m chatFixture(fresh\u001b[33m,\u001b[39m\u001b[35m320\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'th'\u001b[39m\u001b[33m,\u001b[39msaved)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(fresh\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'me.use.moon_dreamer'\u001b[39m))\u001b[33m.\u001b[39mtoBeDisabled()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39mpoll(()\u001b[33m=>\u001b[39mfresh\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'me.screen'\u001b[39m)\u001b[33m.\u001b[39mevaluate(e\u001b[33m=>\u001b[39me\u001b[33m.\u001b[39mscrollTop))\u001b[33m.\u001b[39mtoBeCloseTo(offset\u001b[33m,\u001b[39m\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m}\u001b[36mfinally\u001b[39m{\u001b[36mawait\u001b[39m fresh\u001b[33m.\u001b[39mclose()\u001b[33m;\u001b[39m}\u001b[36mconst\u001b[39m b\u001b[33m=\u001b[39mstructuredClone(saved\u001b[33m.\u001b[39maccounts[\u001b[35m0\u001b[39m])\u001b[33m;\u001b[39mb\u001b[33m.\u001b[39mid\u001b[33m=\u001b[39m\u001b[32m'E6D00000-0000-4000-8000-000000000002'\u001b[39m\u001b[33m;\u001b[39mb\u001b[33m.\u001b[39mnickname\u001b[33m=\u001b[39m\u001b[32m'Independent Sky'\u001b[39m\u001b[33m;\u001b[39mb\u001b[33m.\u001b[39memail\u001b[33m=\u001b[39m\u001b[32m'independent-sky@example.com'\u001b[39m\u001b[33m;\u001b[39mb\u001b[33m.\u001b[39mavatarID\u001b[33m=\u001b[39m\u001b[32m'sunny'\u001b[39m\u001b[33m;\u001b[39mb\u001b[33m.\u001b[39mcollectedCharacters\u001b[33m=\u001b[39m{}\u001b[33m;\u001b[39m\u001b[36mdelete\u001b[39m b\u001b[33m.\u001b[39mpublicProfile\u001b[33m;\u001b[39msaved\u001b[33m.\u001b[39maccounts\u001b[33m.\u001b[39munshift(b)\u001b[33m;\u001b[39msaved\u001b[33m.\u001b[39mh5NavigationByAccount[b\u001b[33m.\u001b[39mid]\u001b[33m=\u001b[39m{selectedTab\u001b[33m:\u001b[39m\u001b[32m'me'\u001b[39m\u001b[33m,\u001b[39mdirectory\u001b[33m:\u001b[39m\u001b[32m'room'\u001b[39m\u001b[33m,\u001b[39mfeed\u001b[33m:\u001b[39m\u001b[32m'forYou'\u001b[39m\u001b[33m,\u001b[39mstacks\u001b[33m:\u001b[39m{}\u001b[33m,\u001b[39moffsets\u001b[33m:\u001b[39m{}\u001b[33m,\u001b[39msearch\u001b[33m:\u001b[39m{}}\u001b[33m;\u001b[39m\u001b[36mconst\u001b[39m other\u001b[33m=\u001b[39m\u001b[36mawait\u001b[39m context\u001b[33m.\u001b[39mnewPage()\u001b[33m;\u001b[39m\u001b[36mtry\u001b[39m{\u001b[36mawait\u001b[39m chatFixture(other\u001b[33m,\u001b[39m\u001b[35m320\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m,\u001b[39msaved)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(other\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'me.name'\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(b\u001b[33m.\u001b[39mnickname)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(other\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'account.collection'\u001b[39m))\u001b[33m.\u001b[39mtoContainText(\u001b[32m'0'\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(other\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'me.bio'\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(en[\u001b[32m'profile.public.noBio'\u001b[39m])\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(other\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'me.following'\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(\u001b[32m'0'\u001b[39m\u001b[33m+\u001b[39men[\u001b[32m'profile.following'\u001b[39m])\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(other\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'me.moments'\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(\u001b[32m'0'\u001b[39m\u001b[33m+\u001b[39men[\u001b[32m'profile.stat.moments'\u001b[39m])\u001b[33m;\u001b[39m}\u001b[36mfinally\u001b[39m{\u001b[36mawait\u001b[39m other\u001b[33m.\u001b[39mclose()\u001b[33m;\u001b[39m}})\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 22 |\u001b[39m test(\u001b[32m'L84 cancelled avatar wait reconciles a late save without a second mutation'\u001b[39m\u001b[33m,\u001b[39m\u001b[36masync\u001b[39m({page})\u001b[33m=>\u001b[39m{\u001b[36mawait\u001b[39m setup(page\u001b[33m,\u001b[39m\u001b[35m375\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'en'\u001b[39m\u001b[33m,\u001b[39m\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39m{\u001b[36mconst\u001b[39m w\u001b[33m=\u001b[39mwindow \u001b[36mas\u001b[39m any\u001b[33m,\u001b[39mbase\u001b[33m=\u001b[39mw\u001b[33m.\u001b[39mwebkit\u001b[33m.\u001b[39mmessageHandlers\u001b[33m.\u001b[39mwemua\u001b[33m.\u001b[39mpostMessage\u001b[33m;\u001b[39mw\u001b[33m.\u001b[39mavatarWrites\u001b[33m=\u001b[39m\u001b[35m0\u001b[39m\u001b[33m;\u001b[39mw\u001b[33m.\u001b[39mwebkit\u001b[33m.\u001b[39mmessageHandlers\u001b[33m.\u001b[39mwemua\u001b[33m.\u001b[39mpostMessage\u001b[33m=\u001b[39m(r\u001b[33m:\u001b[39many)\u001b[33m=>\u001b[39m{\u001b[36mif\u001b[39m(r\u001b[33m.\u001b[39mmethod\u001b[33m===\u001b[39m\u001b[32m'storage.commit'\u001b[39m\u001b[33m&&\u001b[39mr\u001b[33m.\u001b[39mparams\u001b[33m.\u001b[39mdocument\u001b[33m.\u001b[39maccounts[\u001b[35m0\u001b[39m]\u001b[33m.\u001b[39mavatarID\u001b[33m===\u001b[39m\u001b[32m'moon_dreamer'\u001b[39m){w\u001b[33m.\u001b[39mavatarWrites\u001b[33m++\u001b[39m\u001b[33m;\u001b[39m\u001b[36mif\u001b[39m(w\u001b[33m.\u001b[39mavatarWrites\u001b[33m===\u001b[39m\u001b[35m1\u001b[39m)\u001b[36mreturn\u001b[39m \u001b[36mnew\u001b[39m \u001b[33mPromise\u001b[39m(resolve\u001b[33m=>\u001b[39mw\u001b[33m.\u001b[39mfinishAvatarSave\u001b[33m=\u001b[39m\u001b[36masync\u001b[39m()\u001b[33m=>\u001b[39mresolve(\u001b[36mawait\u001b[39m base(r)))\u001b[33m;\u001b[39m}\u001b[36mreturn\u001b[39m base(r)\u001b[33m;\u001b[39m}\u001b[33m;\u001b[39m})\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'me.use.moon_dreamer'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'.me-content .cancel-task'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'me.use.moon_dreamer'\u001b[39m))\u001b[33m.\u001b[39mtoBeDisabled()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39m(window \u001b[36mas\u001b[39m any)\u001b[33m.\u001b[39mfinishAvatarSave())\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m{name\u001b[33m:\u001b[39men\u001b[33m.\u001b[39mretry\u001b[33m,\u001b[39mexact\u001b[33m:\u001b[39m\u001b[36mtrue\u001b[39m})\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'me.use.moon_dreamer'\u001b[39m))\u001b[33m.\u001b[39mtoBeDisabled()\u001b[33m;\u001b[39m\u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'account.avatar'\u001b[39m)\u001b[33m.\u001b[39mlocator(\u001b[32m'img'\u001b[39m))\u001b[33m.\u001b[39mtoHaveAttribute(\u001b[32m'src'\u001b[39m\u001b[33m,\u001b[39m\u001b[35m/AvatarMoon/\u001b[39m)\u001b[33m;\u001b[39mexpect(\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(()\u001b[33m=>\u001b[39m(window \u001b[36mas\u001b[39m any)\u001b[33m.\u001b[39mavatarWrites))\u001b[33m.\u001b[39mtoBe(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m})\u001b[33m;\u001b[39m\n \u001b[90m 23 |\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/linqian/Documents/wemua/h5/tests/me-ui.spec.ts",
+                        "column": 1357,
+                        "line": 21
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeCloseTo\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m, \u001b[22mprecision\u001b[2m)\u001b[22m\n\nExpected: \u001b[32m1319\u001b[39m\nReceived: \u001b[31m1313\u001b[39m\n\nExpected precision:    0\nExpected difference: < \u001b[32m0.5\u001b[39m\nReceived difference:   \u001b[31m6\u001b[39m\n\nCall Log:\n- Timeout 5000ms exceeded while waiting on the predicate\n\n  19 | test('L84 corrupt relation or financial projection displays unknown and retry without resetting data',async({page})=>{await setup(page,320,'th',false,d=>{d.community.follows=[{userID:owner,authorID:42}];d.coinCreditsByAccount={[owner]:[{id:'bad'}]};});await expect(page.getByTestId('me.following')).toBeDisabled();await expect(page.getByTestId('me.following')).toContainText('—');await expect(page.getByTestId('me.balance')).toHaveText('—');await expect(page.locator('.me-read-error')).toBeVisible();await page.locator('.me-read-error button').click();const d=await raw(page);expect(d.community.follows[0].authorID).toBe(42);expect(d.coinCreditsByAccount[owner]).toEqual([{id:'bad'}]);});\n  20 | test('L84 long Thai public fields wrap; pointer drag/cancel does not change avatar',async({page})=>{await setup(page,320,'th',true,d=>{d.accounts[0].nickname='ท้องฟ้าที่มีความรู้สึก';d.accounts[0].publicProfile.bio='ช่วงเวลาเล็ก ๆ ที่ทำให้ท้องฟ้าสดใส '.repeat(5);});const button=page.getByTestId('me.use.moon_dreamer');await button.scrollIntoViewIfNeeded();const r=(await button.boundingBox())!;await page.mouse.move(r.x+8,r.y+8);await page.mouse.down();await page.mouse.move(r.x+60,r.y+8);await page.mouse.up();expect((await raw(page)).accounts[0].avatarID).toBe('cloud_friend');await button.dispatchEvent('pointerdown',{pointerId:9,isPrimary:true,button:0,clientX:r.x+8,clientY:r.y+8});await button.dispatchEvent('pointercancel',{pointerId:9});await button.dispatchEvent('pointerup',{pointerId:9,clientX:r.x+8,clientY:r.y+8});expect((await raw(page)).accounts[0].avatarID).toBe('cloud_friend');expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);await page.screenshot({path:`${directory}/320-th-long.png`});});\n> 21 | test('L84 fresh WebView restores saved avatar and source offset; another account has independent identity and zero collection',async({page,context})=>{await setup(page,320,'en',true,d=>{for(const p of d.community.posts)p.authorID=owner;});await page.getByTestId('me.use.moon_dreamer').click();await expect(page.getByTestId('me.use.moon_dreamer')).toBeDisabled();const card=page.locator('.me-moments .moment-card').last();const opener=card.getByTestId('moment.open.'+seed.community.posts.at(-1)!.id);await opener.scrollIntoViewIfNeeded();await page.evaluate(()=>window.addEventListener('pointerup',()=>{(window as any).meTouchEndOffset=document.querySelector('[data-testid=\"me.screen\"]')!.scrollTop;},{capture:true,once:true}));await opener.click();const offset=await page.evaluate(()=>(window as any).meTouchEndOffset);expect(offset).toBeGreaterThan(20);await page.getByTestId('navigation.back').click();await expect.poll(()=>page.getByTestId('me.screen').evaluate(e=>e.scrollTop)).toBeCloseTo(offset,0);await page.getByTestId('tab.home').click();const saved=await raw(page);saved.h5NavigationByAccount[owner].selectedTab='me';const fresh=await context.newPage();try{await chatFixture(fresh,320,'th',saved);await expect(fresh.getByTestId('me.use.moon_dreamer')).toBeDisabled();await expect.poll(()=>fresh.getByTestId('me.screen').evaluate(e=>e.scrollTop)).toBeCloseTo(offset,0);}finally{await fresh.close();}const b=structuredClone(saved.accounts[0]);b.id='E6D00000-0000-4000-8000-000000000002';b.nickname='Independent Sky';b.email='independent-sky@example.com';b.avatarID='sunny';b.collectedCharacters={};delete b.publicProfile;saved.accounts.unshift(b);saved.h5NavigationByAccount[b.id]={selectedTab:'me',directory:'room',feed:'forYou',stacks:{},offsets:{},search:{}};const other=await context.newPage();try{await chatFixture(other,320,'en',saved);await expect(other.getByTestId('me.name')).toHaveText(b.nickname);await expect(other.getByTestId('account.collection')).toContainText('0');await expect(other.getByTestId('me.bio')).toHaveText(en['profile.public.noBio']);await expect(other.getByTestId('me.following')).toHaveText('0'+en['profile.following']);await expect(other.getByTestId('me.moments')).toHaveText('0'+en['profile.stat.moments']);}finally{await other.close();}});\n     |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             ^\n  22 | test('L84 cancelled avatar wait reconciles a late save without a second mutation',async({page})=>{await setup(page,375,'en',true);await page.evaluate(()=>{const w=window as any,base=w.webkit.messageHandlers.wemua.postMessage;w.avatarWrites=0;w.webkit.messageHandlers.wemua.postMessage=(r:any)=>{if(r.method==='storage.commit'&&r.params.document.accounts[0].avatarID==='moon_dreamer'){w.avatarWrites++;if(w.avatarWrites===1)return new Promise(resolve=>w.finishAvatarSave=async()=>resolve(await base(r)));}return base(r);};});await page.getByTestId('me.use.moon_dreamer').click();await page.locator('.me-content .cancel-task').click();await expect(page.getByTestId('me.use.moon_dreamer')).toBeDisabled();await page.evaluate(()=>(window as any).finishAvatarSave());await page.getByRole('button',{name:en.retry,exact:true}).click();await expect(page.getByTestId('me.use.moon_dreamer')).toBeDisabled();await expect(page.getByTestId('account.avatar').locator('img')).toHaveAttribute('src',/AvatarMoon/);expect(await page.evaluate(()=>(window as any).avatarWrites)).toBe(1);});\n  23 |\n    at /Users/linqian/Documents/wemua/h5/tests/me-ui.spec.ts:21:1357"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-17T16:13:10.032Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/me-ui-L84-fresh-WebView-re-f3eb1-dentity-and-zero-collection/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/Users/linqian/Documents/wemua/h5/test-results/me-ui-L84-fresh-WebView-re-f3eb1-dentity-and-zero-collection/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/linqian/Documents/wemua/h5/tests/me-ui.spec.ts",
+                    "column": 1357,
+                    "line": 21
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "0189cb38f893ec56b473-a0830d89dc4f4a9a70f0",
+          "file": "me-ui.spec.ts",
+          "line": 21,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-11-17T16:13:09.412Z",
+    "duration": 7856.36,
+    "expected": 0,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}

@@ -1,0 +1,15 @@
+import fs from 'node:fs';
+import {fileURLToPath} from 'node:url';
+import {createHash} from 'node:crypto';
+import {build} from 'vite';
+const here=new URL('./',import.meta.url),path=new URL('platform.json',here),fixture=JSON.parse(fs.readFileSync(path,'utf8')),spec=JSON.parse(fs.readFileSync(new URL('sky-secrets.json',here),'utf8'));
+const date=(Date.parse(spec.clockISO)-978307200000)/1000,account=fixture.directPlatform.document.accounts.find(a=>a.id===fixture.accountA);
+const book={version:1,zone:account.timeZoneID,baseCollection:{...account.collectedCharacters},observedAt:date,draws:[],unseen:[]};
+const dayKey=new Intl.DateTimeFormat('en-CA',{timeZone:account.timeZoneID,calendar:'gregory',numberingSystem:'latn',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date(spec.clockISO));
+const draw={id:spec.drawID,mode:'free',slot:spec.slot,quoteDay:dayKey,dayKey,confirmedAt:date,cost:0,characterID:'cloud_friend'};
+const credit={id:spec.creditID,transactionID:spec.transactionID,productID:spec.productID,coins:spec.coins,createdAt:date};
+const built=await build({configFile:false,root:fileURLToPath(new URL('../../',here)),publicDir:false,logLevel:'silent',build:{write:false,minify:true,target:'es2022',lib:{entry:fileURLToPath(new URL('sky-secrets-runtime-probe.ts',here)),name:'WemuaSkySecretsQA',formats:['iife']}}});
+const chunk=(Array.isArray(built)?built[0]:built).output.find(x=>x.type==='chunk');if(!chunk)throw Error('Missing Sky Secrets probe');
+const sourceSHA256={};for(const name of ['../../src/business/skySecrets.ts','../../src/business/runtime.ts','../../src/business/characters.ts','../../src/business/connections.ts','../../src/data/character-catalog.json','../../src/data/ownership-schema-v1.json','sky-secrets-runtime-probe.ts'])sourceSHA256[name]=createHash('sha256').update(fs.readFileSync(new URL(name,here))).digest('hex');
+fixture.skySecretsPlatform={...spec,book,draw,credit,runtimeJavascript:chunk.code,sourceSHA256,expectedFlags:['actualVueBusinessRuntime','uniqueBridge','protectedStore','nativeFixtureCreditsOnly','notStoreKit','selectionPersisted','confirmBeforeReveal','noDoubleGrant','paidDebitOnce','privateFinancialDTO','unrelatedBSaveBeforeBook','coldVueRuntimeReplayed','initialRightsIndependent','avatarWeatherUnchanged','languageStableIDs','viewedFlagIndependent','explicitHiddenCharacterUse','coldPublicPortraitSynchronized']};
+fs.writeFileSync(path,JSON.stringify(fixture,null,2)+'\n');console.log('Generated H5-owned finance fixtures and actual current Vue runtime probe');

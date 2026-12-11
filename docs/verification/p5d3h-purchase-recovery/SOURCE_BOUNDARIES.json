@@ -1,0 +1,58 @@
+{
+  "date": "2026-11-17",
+  "productionChange": "EN/TH claimed status text only; no financial rules or native production source changes",
+  "productionNativeExecutableByteIdenticalToD3G": true,
+  "handler": "wemua",
+  "bridgeMethods": 26,
+  "schema": 1,
+  "productionEnabled": false,
+  "localXcodeOnlyNoRealMoney": true,
+  "finalRelatedWebPassed": 51,
+  "notFullWebSuite": true,
+  "actualPlatformFilesystemProbe": {
+    "se": "1/1",
+    "max17": "1/1",
+    "temporaryStoresOnly": true
+  },
+  "actualProductIOAndProcessRecovery": {
+    "se": "EN 1/1",
+    "max17": "TH 1/1",
+    "errno": 13,
+    "fileModeWhileDenied": "0400",
+    "directoryModeWhileDenied": "0500",
+    "fileModeRestored": "0644",
+    "directoryModeRestored": "0755",
+    "twoActualProcessRestartsPerDevice": true,
+    "SDKPaymentWhileBytesAndBalanceUnchanged": true,
+    "oneRecoveredCreditAfterHostStoppedAndModesRestored": true
+  },
+  "cleanupAfterInitialControllerError": "Same existing payment-host PID and actual system cancellation on each device 1/1; no credit or data rollback. Temporary deployment anchor artifact only, no project target or second Bridge, then uninstalled.",
+  "failedAttemptsRetained": [
+    "v1 stale container path after reinstall; before any chmod or Buy",
+    "UseDestinationArtifacts refused by simulator: physical device only",
+    "UI runner without UITargetAppPath rejected",
+    "Mac desktop locked: CUA unused; headless XCTest continued"
+  ],
+  "initialWebEvidencePathNote": "Initial wallet-catalog images used old default D2 path; no new historical byte-consistency claim is made for those browser images. Defaults now test-results; final run uses unique web-final for both suites.",
+  "allOriginalProtectedFilesByteIdentical": true,
+  "isolatedAccountsPerDevice": 2,
+  "oldQA_A_Coins": 1500,
+  "QA_B_Before": 1000,
+  "QA_B_After": 1500,
+  "isolatedCreditAndReceiptRowsPerDevice": 6,
+  "SEPriorNoResultClaimRetained": true,
+  "nativeFullCoreNotRerun": true,
+  "physicalDevicesNotUsed": true,
+  "sourceSHA256": {
+    "h5/src/locales/en.json": "fefa7eac3cbf71e4f31972d7ae43313481abf005c58807e4cb7b112123a939bf",
+    "h5/src/locales/th.json": "2002f552602f2b6eae833581fa0a0b678dafc97fa9c43db0fae4f949d35845c5",
+    "h5/tests/wallet-ui.spec.ts": "45e89f09cfe3d8bcfcf12317a076b2d0185eb319e90ad35e38654652be197b55",
+    "h5/tests/wallet-purchase-ui.spec.ts": "e39d328c07804287caa9c254bd7084a4faaeeac53f3e6383b4e942e3c5031a5e",
+    "h5/tests/fixtures/platform.json": "99ccb8a9e79880b8c647710c72f52692fdcd021b49a93f1ddbf3ff35c45c23b6",
+    "h5/scripts/run-purchase-io-qa.py": "f63a1071d50c5c5f8ec0ed2bb077f265f48d975e40a4ca2efb950d0003559861",
+    "h5/scripts/verify-purchase-io-qa.py": "411370f57b5ba21d10592d99e2bfe1e163a9e07a2c26d47d647f146b3d4f332d",
+    "h5/scripts/prepare-purchase-touch-run.py": "f57555480c78f0add05b5371dc09fa1733a17f50ef5f5b71af9b35ccae25ffe7",
+    "WemuanoneBed/WemuaAuthUITests/WemuaH5UITests.swift": "720099974280c6c3f0abb96d5bec133cd09cbd0e43f3b2a8dd0acd696b3edbc8",
+    "WemuanoneBed/WemuaStoreTests/WemuaStoreTests.swift": "dcf8fe222b5a020bc2a24bd64e40e3affc2b400aa18f9bf3ddb5b0b5d27ec63d"
+  }
+}

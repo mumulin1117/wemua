@@ -1,0 +1,89 @@
+{
+  "date": "2026-11-16",
+  "catalogCount": 86,
+  "designs": {
+    "L26": {
+      "originalFile": "L26-original.png",
+      "sha256": "be8ed44700a8f91a8b552114147785b83d67c6b9572f8b33f41356873275c1ab",
+      "sourcePixels": [
+        750,
+        1624
+      ],
+      "logicalSize": [
+        375,
+        812
+      ],
+      "catalogThumbnailSize": [
+        187.5,
+        406
+      ],
+      "sliceCatalogVersion": 1,
+      "sliceCount": 3,
+      "fullDDSAvailable": false
+    },
+    "L49": {
+      "originalFile": "L49-original.png",
+      "sha256": "b609150dfd463391447a214a6083982b7f0014effa6d5162a79f93974883d854",
+      "sourcePixels": [
+        750,
+        1624
+      ],
+      "logicalSize": [
+        375,
+        812
+      ],
+      "catalogThumbnailSize": [
+        187.5,
+        406
+      ],
+      "sliceCatalogVersion": 2,
+      "sliceCount": 7,
+      "fullDDSAvailable": false
+    },
+    "L50": {
+      "originalFile": "L50-original.png",
+      "sha256": "1dc76ef1eea7648ab9ec2c2a495e844a855284bf8015e5a68767b1a7327c671f",
+      "sourcePixels": [
+        750,
+        1624
+      ],
+      "logicalSize": [
+        375,
+        812
+      ],
+      "catalogThumbnailSize": [
+        187.5,
+        406
+      ],
+      "sliceCatalogVersion": 2,
+      "sliceCount": 7,
+      "fullDDSAvailable": false
+    },
+    "L51": {
+      "originalFile": "L51-original.png",
+      "sha256": "4af681b1ad652d4536afabb278e035f1aa3bb071dbacc0b2f22a10bba9743d4f",
+      "sourcePixels": [
+        750,
+        1624
+      ],
+      "logicalSize": [
+        375,
+        812
+      ],
+      "catalogThumbnailSize": [
+        187.5,
+        406
+      ],
+      "sliceCatalogVersion": 2,
+      "sliceCount": 8,
+      "fullDDSAvailable": false
+    }
+  },
+  "review": "Original image/state and slice metadata reviewed. No full DDS or newly authenticated browser inspection. Shared local map pin/glow/badge/check/recenter, chat icons and fonts reused. Map is actual MapKit output, not the screenshot map. L49/L50 example geography and labels disagree; selected actual point/real provider result only. L51 system prompt uses correct Wemua brand. Logical design geometry is source pixels /2, with safe-area and shrinkable/scrollable content for 320-430. Private send confirmation is necessary state using existing modal style, not a new claimed Lanhu draft.",
+  "open": [
+    "Exact DDS layers/font versions/root gradient",
+    "Real provider positive place search/reverse",
+    "Physical device and camera/microphone",
+    "Max full cold software keyboard matrix/header shift"
+  ]
+}

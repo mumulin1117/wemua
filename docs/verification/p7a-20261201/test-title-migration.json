@@ -1,0 +1,37 @@
+[
+  {
+    "file": "direct-expressions-ui.spec.ts",
+    "before": "cancel after durable private send requires reconciliation and never resends or clears independent text",
+    "after": "timeout after durable private send requires reconciliation and never resends or clears independent text"
+  },
+  {
+    "file": "direct-locations-ui.spec.ts",
+    "before": "cancel after durable private location send reconciles without another message or losing the independent text",
+    "after": "timeout after durable private location send reconciles without another message or losing the independent text"
+  },
+  {
+    "file": "direct-locations-ui.spec.ts",
+    "before": "pointer cancellation and lost capture never select; cancelled draft wait never opens a late selector",
+    "after": "pointer cancellation and lost capture never select; timed-out draft wait never opens a late selector"
+  },
+  {
+    "file": "direct-voice-ui.spec.ts",
+    "before": "cancel pending text save prevents a late recorder and cancel pending capture-start prevents native acquisition",
+    "after": "timed-out text save requires reconciliation before explicit recorder cancellation"
+  },
+  {
+    "file": "photos-ui.spec.ts",
+    "before": "cancelled committed attachment save reconciles actual photos without restoring old poll",
+    "after": "timed-out committed attachment save reconciles actual photos without restoring old poll"
+  },
+  {
+    "file": "photos-ui.spec.ts",
+    "before": "cancelling native picker cleans up and leaves the original moment intact",
+    "after": "native picker timeout cleans up and leaves the original moment intact"
+  },
+  {
+    "file": "room-photos-ui.spec.ts",
+    "before": "begin failure never opens the picker; cancelling a busy picker recovers without a phantom photo",
+    "after": "begin failure never opens the picker; timing out a busy picker recovers without a phantom photo"
+  }
+]
