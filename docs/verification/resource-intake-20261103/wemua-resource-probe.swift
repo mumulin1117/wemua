@@ -56,4 +56,3 @@ sheet.unlockFocus()
 let bitmap=NSBitmapImageRep(data:sheet.tiffRepresentation!)!
 try bitmap.representation(using:.png,properties:[:])!.write(to:output.appendingPathComponent("contact-sheet.png"))
 try JSONSerialization.data(withJSONObject:report,options:[.prettyPrinted,.sortedKeys]).write(to:output.appendingPathComponent("probe.json"))
-print("Decoded \(frames.count) PNGs; inspected \(report.count-frames.count) videos; wrote contact-sheet.png, probe.json")

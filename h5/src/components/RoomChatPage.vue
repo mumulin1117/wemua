@@ -13,6 +13,7 @@ import {
   request,
   t,
   image,
+  local,
   originalText,
   language,
   type Route,
@@ -457,7 +458,7 @@ onBeforeUnmount(() => {
         ><img :src="image('ChatBack')" alt=""
       /></TouchButton>
       <div class="chat-heading">
-        <h1>{{ room ? originalText(room.title) : t("rooms.room") }}</h1>
+        <h1>{{ room ? local(room.title) || originalText(room.title) : t("rooms.room") }}</h1>
         <p v-if="room">
           {{ t("rooms.members", room.members) }} ·
           {{ t("directory." + room.kind) }}

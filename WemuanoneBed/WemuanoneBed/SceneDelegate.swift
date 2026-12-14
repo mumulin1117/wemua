@@ -34,9 +34,9 @@ import UIKit
             let warmFrontalAscentSchematic = Bundle(path: Bundle.main.path(forResource: weekendLocaleConvention, ofType: "lproj")!)!
             let isothermCrossingFinder = UILabel()
             isothermCrossingFinder.textColor = .white; isothermCrossingFinder.numberOfLines = 0
-            isothermCrossingFinder.text = warmFrontalAscentSchematic.localizedString(forKey: "load.failed", value: nil, table: nil)
+            isothermCrossingFinder.text = warmFrontalAscentSchematic.localizedString(forKey: mindfulnessFocusRitual("lWqogpauqdBn.ErfRfa2JiOSluuelvdZI"), value: nil, table: nil)
             let costumeTurntablePoses = UIButton(type: .system)
-            costumeTurntablePoses.setTitle(warmFrontalAscentSchematic.localizedString(forKey: "retry", value: nil, table: nil), for: .normal)
+            costumeTurntablePoses.setTitle(warmFrontalAscentSchematic.localizedString(forKey: mindfulnessFocusRitual("rHzef6t1yrheyiV"), value: nil, table: nil), for: .normal)
             costumeTurntablePoses.addAction(UIAction { [weak self] _ in self?.intortusFiberLattice() }, for: .touchUpInside)
             magnetarBurstEnvelope.addArrangedSubview(isothermCrossingFinder); magnetarBurstEnvelope.addArrangedSubview(costumeTurntablePoses); julianDateCalculation.view.addSubview(magnetarBurstEnvelope)
             NSLayoutConstraint.activate([

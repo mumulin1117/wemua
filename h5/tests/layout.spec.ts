@@ -703,6 +703,17 @@ test("unified feedback loading remains centered in a short viewport without an e
   await expect(page.getByTestId("weather.save")).toBeVisible();
 });
 
+for (const { language, placeholder } of [
+  { language: "en", placeholder: "you@example.com" },
+  { language: "th", placeholder: "กรอกอีเมลของคุณ" },
+  { language: "zh-Hans", placeholder: "请输入邮箱地址" },
+]) {
+  test(`注册邮箱占位符随语言显示 ${language}`, async ({ page }) => {
+    await fixture(page, language, "form");
+    await expect(page.getByTestId("register.email")).toHaveAttribute("placeholder", placeholder);
+  });
+}
+
 for (const language of ["en", "th"]) {
   test(`EULA registration guard ${language}: accept saves before opening form`, async ({ page }) => {
     await fixture(page, language, "eula");

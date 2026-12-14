@@ -109,6 +109,7 @@ onBeforeUnmount(()=>{purchaseRefresh.abort();window.removeEventListener('wemua-p
     class="app-viewport"
     :lang="language"
     :class="{ thai: language === 'th' }"
+    :data-startup-ready="Boolean(snapshot || restoringPage || error)"
   >
     <div v-if="!snapshot" class="boot-state">
       <TabSkeleton v-if="restoringPage && restoringPage !== 'moment'" :tab="restoringPage" :started-at="initialSkeleton?.startedAt" />

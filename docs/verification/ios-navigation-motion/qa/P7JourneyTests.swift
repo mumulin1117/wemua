@@ -23,7 +23,6 @@ final class P7JourneyTests: XCTestCase {
   }
   XCTAssertTrue(element.isHittable)
   XCTAssertEqual(XCTWaiter.wait(for: [XCTNSPredicateExpectation(predicate: NSPredicate(format: "enabled == true"), object: element)], timeout: 10), .completed)
-  // WK 在系统设置切回前台后可能短暂返回空的 AX 矩形。
   let visible = XCTNSPredicateExpectation(predicate: NSPredicate { [self] _,_ in
    guard element.exists && element.isHittable else { return false }
    let f=element.frame
@@ -42,7 +41,6 @@ final class P7JourneyTests: XCTestCase {
 
  func setMotion(_ preferences:XCUIApplication,_ control:XCUIElement,_ value:String){
   if control.value as? String != value {
-   // 按系统开关实际坐标触摸并等待读回，不把发出点击当成恢复成功。
    let frame=control.frame
    preferences.coordinate(withNormalizedOffset:.zero).withOffset(CGVector(dx:frame.maxX-28,dy:frame.midY)).tap()
   }
@@ -91,7 +89,6 @@ final class P7JourneyTests: XCTestCase {
 
  func testNavigationMotion() {
   let preferences=XCUIApplication(bundleIdentifier:"com.apple.Preferences")
-  // 首次记录双机原始值均为关；包括上次中断的设备也按原值恢复。
   let initial=openMotionSettings(preferences)
   setMotion(preferences,initial,"0")
   addTeardownBlock { [self] in

@@ -23,4 +23,4 @@ for folder in ["表情资源","动画完成"] {
 let sheet=NSImage(size:NSSize(width:720,height:1280));sheet.lockFocus();NSColor.darkGray.setFill();NSRect(x:0,y:0,width:720,height:1280).fill()
 for (i,s) in samples.enumerated(){let x=i%3*240,y=(3-i/3)*320;NSImage(cgImage:s.1,size:NSSize(width:750,height:1334)).draw(in:NSRect(x:x+35,y:y+25,width:170,height:290));(s.0 as NSString).draw(at:NSPoint(x:x+15,y:y+5),withAttributes:[.foregroundColor:NSColor.white,.font:NSFont.systemFont(ofSize:13)])};sheet.unlockFocus()
 try NSBitmapImageRep(data:sheet.tiffRepresentation!)!.representation(using:.png,properties:[:])!.write(to:out.appendingPathComponent("completion-samples.png"))
-try JSONSerialization.data(withJSONObject:records,options:[.prettyPrinted,.sortedKeys]).write(to:out.appendingPathComponent("video-decode.json")); print("Video validation: \(records.count) files")
+try JSONSerialization.data(withJSONObject:records,options:[.prettyPrinted,.sortedKeys]).write(to:out.appendingPathComponent("video-decode.json"))

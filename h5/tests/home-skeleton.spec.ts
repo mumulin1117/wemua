@@ -90,12 +90,44 @@ test("慢冷启动先显示首页骨架，账号快照就绪后直接交付",asy
   await page.clock.runFor(180);
   const skeleton=page.getByTestId("home.skeleton");
   await expect(skeleton).toBeVisible();
+  await expect(page.locator(".app-viewport")).toHaveAttribute("data-startup-ready", "true");
   await expect(page.getByTestId("home.screen")).toHaveCount(0);
   await expect(page.getByTestId("feedback.loading")).toHaveCount(0);
   await page.clock.runFor(1050);
   await page.evaluate(()=>(window as any).releaseHomeRead());
   await expect(page.getByTestId("home.weather")).toBeVisible();
   await expect(skeleton).toHaveCount(0);
+});
+
+test("未登录冷启动等欢迎页就绪后才交接启动图", async ({ page }) => {
+  await page.addInitScript(installNativeFixture);
+  await page.addInitScript(seedDocument => {
+    const qa = window as any;
+    const document = structuredClone(seedDocument);
+    delete (document as { session?: unknown }).session;
+    document.wemuaEULAAccepted = true;
+    qa.installNativeFixture({ document, language: "en", route: "welcome", consent: true, appLaunch: true, rooms: [], posts: [] });
+    const bridge = qa.webkit.messageHandlers.wemua;
+    const send = bridge.postMessage;
+    let firstRead = true;
+    bridge.postMessage = async (request: { method: string }) => {
+      if (firstRead && request.method === "storage.read") {
+        firstRead = false;
+        await new Promise<void>(resolve => { qa.releaseStartupRead = resolve; });
+      }
+      return send(request);
+    };
+  }, seed);
+  await page.goto("/");
+  await page.waitForFunction(() => typeof (window as any).releaseStartupRead === "function");
+
+  const viewport = page.locator(".app-viewport");
+  await expect(viewport).toHaveAttribute("data-startup-ready", "false");
+  await expect(page.getByTestId("welcome.login")).toHaveCount(0);
+  await page.evaluate(() => (window as any).releaseStartupRead());
+  await expect(viewport).toHaveAttribute("data-startup-ready", "true");
+  await page.getByTestId("welcome.login").click();
+  await expect(page.getByTestId("login.email")).toBeVisible();
 });
 
 test("骨架展示时可点真实 Tab 离开，返回不再等待",async ({page})=>{

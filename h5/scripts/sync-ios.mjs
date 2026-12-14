@@ -11,8 +11,14 @@ const maxFileBytes = 32 * 1024 * 1024;
 const maxPackageBytes = 256 * 1024 * 1024;
 
 const source = await readFile(resolve(nativeRoot, name + ".swift"), "utf8");
-const keyBase64 = source.match(/private static let systemMotionPreferenceToggle = "([A-Za-z0-9+/]{43}=)"/)?.[1];
-const key = Buffer.from(keyBase64 ?? "", "base64");
+const encodedKey = source.match(
+  /private\s+static\s+let\s+systemMotionPreferenceToggle\s*=\s*mindfulnessFocusRitual\(\s*"([A-Za-z0-9+/=]{132})"\s*\)/,
+)?.[1] ?? "";
+let keyBase64 = "";
+for (let index = 0; index < encodedKey.length; index += 3) {
+  keyBase64 += encodedKey[index];
+}
+const key = Buffer.from(keyBase64, "base64");
 if (key.length !== 32 || key.toString("base64") !== keyBase64) {
   throw new Error("Expected the native resource key to contain exactly 32 random bytes");
 }

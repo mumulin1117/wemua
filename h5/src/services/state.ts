@@ -290,13 +290,15 @@ export async function request(
       showToast("feedback.voteSuccess", "success");
     } else if (method === "moment.reply") {
       showToast("moment.replyPosted", "success");
+    } else if (method === "moment.delete" || method === "moment.deleteReply") {
+      showToast(method === "moment.delete" ? "moment.postDeleted" : "moment.replyDeleted", "success");
     } else if (method === "safety.report") {
       showToast("safety.submitted", "success");
     } else if (["weather.save", "profile.save", "notifications.set", "characters.use", "publishing.submit"].includes(method)) {
       showToast("feedback.saved", "success");
     }
 
-    if (afterBlock || ["bootstrap", "safety.report", "publishing.leave", "publishing.finish"].includes(method))
+    if (afterBlock || ["bootstrap", "moment.delete", "safety.report", "publishing.leave", "publishing.finish"].includes(method))
       navigationRefresh.value = {afterBlock};
   }
   return next;

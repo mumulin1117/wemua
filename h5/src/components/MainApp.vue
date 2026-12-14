@@ -255,6 +255,7 @@ function search(q: string) {
 function save() {
   if (!snapshot.value?.account || busy.value || subject.value || route.value.page === "report" || route.value.page === "compose")
     return;
+  if (route.value.page === 'moment' && !snapshot.value.posts.some(post => post.id === route.value.id)) return;
   const source = nav.value;
   const next = navigationAfterScroll();
   void request("navigation.save", next).then(() => {
@@ -286,9 +287,13 @@ watch(navigationRefresh, update => {
     }
     return;
   }
-  const returningFromReport = route.value.page === 'report';
+  const returning = route.value.page === 'report' || (
+    route.value.page === 'moment' && !snapshot.value.posts.some(post => post.id === route.value.id)
+  );
+  const previousScreen = screenKey.value;
   applyNavigation(next);
-  if (returningFromReport && route.value.page !== 'report') {
+  if (returning && previousScreen !== screenKey.value) {
+    clearTimeout(scrollTimer);
     const destination = routeKey.value;
     void nextTick(() => {
       if (routeKey.value === destination) activeView()?.restore(next.offsets[destination] ?? 0);

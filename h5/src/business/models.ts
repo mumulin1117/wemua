@@ -101,6 +101,7 @@ export type RawReply = {
   authorID: string;
   body: LocalText;
   createdAt: number;
+  deleted?: true;
 };
 export type Community = {
   feedAuthorsInstalled?: boolean;

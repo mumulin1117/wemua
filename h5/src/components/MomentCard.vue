@@ -28,6 +28,7 @@ const emit = defineEmits<{
   profile: [string];
   notice: [string];
   safety: [SafetySubject];
+  delete: [string];
 }>();
 const { busy, error, uncertain, run, cancel } = useTask();
 const photos=computed(()=>[...props.post.photoAssets,...(props.post.photoMediaIDs??[]).map(id=>'media:'+id)]);
@@ -228,6 +229,14 @@ function vote(option: number) {
         @activate="$emit('safety', {kind:'post',id:post.id,userID:post.authorID,name:post.authorName})"
         ><img :src="image('MomentMore')" alt=""
       /></TouchButton>
+      <TouchButton
+        v-else
+        class="post-delete"
+        :disabled="busy || uncertain"
+        :aria-label="t('moment.deletePost')"
+        :data-testid="'moment.delete.' + post.id"
+        @activate="$emit('delete', post.id)"
+      >{{ t('moment.delete') }}</TouchButton>
     </footer>
     <TaskStatus
       :busy="busy"

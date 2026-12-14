@@ -62,7 +62,6 @@ final class P7JourneyTests: XCTestCase {
    let keyboard = app.keyboards.firstMatch.frame
    XCTAssertLessThanOrEqual(frame.maxY, keyboard.minY + 1)
    capture(code + "-text-keyboard")
-   // 仅聚焦检查布局，不填写或发送内容；轻点标题收起键盘。
    tap(app.staticTexts[title].firstMatch)
    XCTAssertFalse(app.keyboards.firstMatch.exists)
    tap(control("back"))

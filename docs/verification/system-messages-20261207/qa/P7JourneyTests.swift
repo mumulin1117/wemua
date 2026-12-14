@@ -48,7 +48,6 @@ final class P7JourneyTests: XCTestCase {
    language = code
    tap(control("back"))
    tap(control("tab.home"))
-   // 首页只有底栏一个个人中心入口，右上只保留通知。
    XCTAssertEqual(app.buttons.matching(NSPredicate(format: "label == %@", labels[code]!["tab.me"]!)).count, 1)
    capture(code + "-home-header")
    tap(control("notifications"))
@@ -56,7 +55,6 @@ final class P7JourneyTests: XCTestCase {
    XCTAssertTrue(app.staticTexts[labels[code]!["systemMessages.empty"]!].exists)
    XCTAssertFalse(control("tab.home").exists)
    capture(code + "-system-messages")
-   // 使用真实进程终止与重新启动验证新路由保存，而非仅重载DOM。
    app.terminate()
    app.launch()
    XCTAssertTrue(app.staticTexts[labels[code]!["systemMessages.title"]!].waitForExistence(timeout: 20))

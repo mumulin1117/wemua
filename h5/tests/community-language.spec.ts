@@ -9,11 +9,12 @@ import zhHansCatalog from '../src/locales/zh-Hans-catalog.json' with { type: 'js
 import { installNativeFixture } from './native-fixture';
 import type { Document } from '../src/business/models';
 
-test('首页语聊房和群组卡片随 Settings 切换三种语言', async ({page}) => {
+const translations: Record<string, string> = zhHansCatalog;
+
+test('首页语聊房和群组的卡片与详情标题随 Settings 切换三种语言', async ({page}) => {
   const doc = structuredClone(seed) as unknown as Document;
   const owner = doc.accounts[0]!;
   const directory = doc.roomDirectory!;
-  const translations: Record<string, string> = zhHansCatalog;
   doc.h5NavigationByAccount = {
     [owner.id]: { selectedTab: 'home', directory: 'room', feed: 'forYou', stacks: {}, offsets: {}, search: {} },
   };
@@ -34,7 +35,7 @@ test('首页语聊房和群组卡片随 Settings 切换三种语言', async ({pa
       await expect(toggle).toHaveAttribute('aria-pressed', 'true');
       const rooms = directory.rooms.filter(room => room.kind === kind);
       await expect(page.locator('.home-directory .room-card')).toHaveCount(rooms.length);
-      for (const room of rooms) {
+      for (const [index, room] of rooms.entries()) {
         const card = page.getByTestId('room.' + room.id);
         const title = language === 'zh-Hans' ? translations[room.title.en] : room.title[language];
         expect(title).toBeTruthy();
@@ -44,13 +45,19 @@ test('首页语聊房和群组卡片随 Settings 切换三种语言', async ({pa
           expect(summary).toBeTruthy();
           await expect(card.locator('.room-summary')).toHaveText(summary!);
         }
+        if (index === 0) {
+          await card.click();
+          const chat = page.getByTestId('room.screen');
+          await expect(chat.getByRole('heading')).toHaveText(title!);
+          await chat.getByTestId('navigation.back').click();
+        }
       }
     }
   }
   expect(await page.evaluate(() => (window as any).chatDocument.roomDirectory)).toEqual(directory);
 });
 
-test('从 Settings 切换语言，群聊、消息预览、作者、评论、投票和资料保留原文', async ({page}) => {
+test('从 Settings 切换语言，群组标题本地化，消息和用户内容保留原文', async ({page}) => {
   const doc = structuredClone(seed) as unknown as Document;
   const owner = doc.accounts[0]!;
   owner.nickname = 'เมฆของฉัน ☁️';
@@ -70,7 +77,10 @@ test('从 Settings 切换语言，群聊、消息预览、作者、评论、投�
   const back = page.getByRole('button', {name: /^(Back|กลับ|返回)$/});
   const detail = page.locator('.moment-page');
   const reply = 'ฝนมาแล้ว 🌧️';
-  for (const [code, ui] of Object.entries({en, th, 'zh-Hans':zhHans})) {
+  const dictionaries = {en, th, 'zh-Hans':zhHans};
+  for (const code of ['en', 'th', 'zh-Hans'] as const) {
+    const ui = dictionaries[code];
+    const roomTitle = code === 'zh-Hans' ? translations[room.title.en]! : room.title[code];
     if (code !== 'en') {
       await page.getByTestId('tab.me').click();
       await page.getByTestId('account.settings').click();
@@ -81,7 +91,7 @@ test('从 Settings 切换语言，群聊、消息预览、作者、评论、投�
     }
     const roomCard = page.getByTestId('room.' + room.id);
     await roomCard.click();
-    await expect(page.locator('.chat-heading h1')).toHaveText(room.title.en);
+    await expect(page.locator('.chat-heading h1')).toHaveText(roomTitle);
     await expect(page.getByTestId('chat.input')).toHaveAttribute('placeholder', ui['chat.placeholder']);
     for (const m of messages) {
       const row = page.getByTestId('chat.message.' + m.id);
@@ -91,8 +101,11 @@ test('从 Settings 切换语言，群聊、消息预览、作者、评论、投�
     await back.click();
     await page.getByTestId('tab.messages').click();
     const preview = page.getByTestId('conversation.' + room.id);
-    await expect(preview).toContainText(room.title.en);
+    await expect(preview.locator('.conversation-copy strong')).toHaveText(roomTitle);
     await expect(preview).toContainText(messages[1]!.body.en);
+    await preview.click();
+    await expect(page.getByTestId('room.screen').getByRole('heading')).toHaveText(roomTitle);
+    await back.click();
     await page.getByTestId('tab.plaza').click();
     await expect(page.getByTestId('moment.author.' + post.id)).toHaveAccessibleName(nickname);
     await page.getByTestId('moment.open.' + post.id).click();

@@ -41,7 +41,6 @@ import UIKit
             document["socialSafetyByAccount"] = [blocker: ["blocks": [["userID": blocked, "createdAt": 100]], "reports": []]]
             try save()
             XCTAssertThrowsError(try store.readMediaResource(photo.id))
-            // 同一文件在解除后能重新读取，验证屏蔽没有连带删除媒体。
             document["socialSafetyByAccount"] = [:]
             try save()
             XCTAssertEqual(try store.readMedia(photo.id), bytes)

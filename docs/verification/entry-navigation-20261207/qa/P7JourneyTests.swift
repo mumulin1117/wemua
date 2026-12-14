@@ -37,7 +37,6 @@ final class P7JourneyTests: XCTestCase {
  func testEntryNavigation() {
   app.launch()
   XCTAssertTrue(app.webViews.firstMatch.waitForExistence(timeout: 20))
-  // 兼容已有QA账号停留在设置或二级页，不重置账号或导航文件。
   if app.buttons[labels["th"]!["back"]!].exists || app.buttons[labels["th"]!["tab.home"]!].exists { language = "th" }
   let originalLanguage = language
   for _ in 0..<5 {
@@ -57,7 +56,6 @@ final class P7JourneyTests: XCTestCase {
    XCTAssertTrue(app.staticTexts[labels[code]!["plaza.heading"]!].waitForExistence(timeout: 10))
    capture(code + "-circle")
    tap(control("tab.messages"))
-   // 横幅包含标题和说明，按标题查找整个真实按钮。
    tap(app.buttons.matching(NSPredicate(format: "label CONTAINS %@", labels[code]!["question.title"]!)).firstMatch)
    XCTAssertTrue(control("mind.restart").waitForExistence(timeout: 10))
    XCTAssertFalse(control("tab.messages").exists)
@@ -67,7 +65,6 @@ final class P7JourneyTests: XCTestCase {
    XCTAssertTrue(control("tab.messages").exists)
    capture(code + "-connection-return")
   }
-  // 恢复安装级语言偏好；仅来源导航状态按实际点击保存。
   tap(control("tab.me"))
   tap(control("settings"))
   let originalLabel = originalLanguage == "en" ? "English" : "ไทย"

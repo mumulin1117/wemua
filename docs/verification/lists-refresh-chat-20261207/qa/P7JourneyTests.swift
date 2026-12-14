@@ -57,7 +57,6 @@ final class P7JourneyTests: XCTestCase {
    tap(app.switches.matching(NSPredicate(format:"label BEGINSWITH %@",code == "en" ? "English" : "ไทย")).firstMatch)
    language=code;tap(control("back"));tap(control("tab.plaza"))
    toTop(labels[code]!["plaza.heading"]!)
-   // 该夹具的两条本人动态没有关注按钮，16 条广场演示动态可关注。
    let firstFollowCount = app.buttons.matching(identifier:labels[code]!["moment.follow"]!).count
    XCTAssertTrue((1...8).contains(firstFollowCount))
    capture(code+"-circle-first-eight")

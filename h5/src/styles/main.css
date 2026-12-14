@@ -621,6 +621,19 @@
   margin-left: auto;
   width: 32px;
 }
+.moment-actions .post-delete,
+.reply .reply-delete {
+  min-width: 44px;
+  padding-inline: 4px;
+  color: var(--account-link);
+}
+.moment-actions .post-delete {
+  margin-inline-start: auto;
+}
+.reply .reply-delete {
+  align-self: flex-start;
+  flex: none;
+}
 .post-more img {
   height: 3px;
   width: 15px;
@@ -1017,6 +1030,9 @@
 .notice-dialog > p {
   font-size: 14px;
   line-height: 22px;
+}
+.notice-dialog .delete-confirm {
+  background: #993956;
 }
 .navigation-status {
   position: absolute;

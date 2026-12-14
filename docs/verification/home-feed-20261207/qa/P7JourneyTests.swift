@@ -14,7 +14,6 @@ final class P7JourneyTests: XCTestCase {
  }
 
  func control(_ key: String) -> XCUIElement {
-  // 带按下状态的H5分类按钮由iOS辅助功能映射为开关。
   if key == "feed.forYou" || key == "feed.following" {
    return app.switches[labels[language]![key]!].firstMatch
   }
@@ -65,7 +64,6 @@ final class P7JourneyTests: XCTestCase {
    tap(control("tab.home"))
    XCTAssertFalse(app.staticTexts[labels[code]!["moment.followingEmpty"]!].exists)
    capture(code + "-following-real-posts")
-   // 恢复本批QA初始的空关注关系，再验证已选分类立即刷新。
    tap(control("tab.plaza"))
    tap(control("profile.public.followed"))
    tap(control("tab.home"))

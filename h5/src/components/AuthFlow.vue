@@ -328,7 +328,7 @@ async function resend() {
             autocomplete="username"
             autocapitalize="none"
             :spellcheck="false"
-            :placeholder="page === 'login' ? t('login.emailPlaceholder') : 'you@example.com'"
+            :placeholder="t(page === 'login' ? 'login.emailPlaceholder' : 'register.emailPlaceholder')"
             :data-testid="page === 'login' ? 'login.email' : 'register.email'"
             @input="page === 'form' && draft('registration.email', { email })"
             @keydown.enter.prevent="

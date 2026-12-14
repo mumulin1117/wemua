@@ -7,6 +7,7 @@ import {
   t,
   image,
   characterPortrait,
+  local,
   originalText,
   language,
   type Route,
@@ -58,6 +59,9 @@ const emit = defineEmits<{
 }>();
 const { busy, error, uncertain, run, cancel } = useTask();
 const page = ref<HTMLElement>();
+const deleteDialog = ref<HTMLElement>();
+const deleteTarget = ref<{ postID: string; replyID?: string }>();
+useModalIsolation(deleteDialog);
 const feedbackSheet=ref<InstanceType<typeof FeedbackSheet>>();
 const momentScroll = ref<HTMLElement>();
 const blankTap = useBlankTapDismiss();
@@ -178,7 +182,7 @@ const conversations=computed(()=>{
  const rooms=(data.value.roomChat?.conversations??[]).flatMap(c=>{
   const room=data.value.rooms.find(r=>r.id===c.roomID);if(!room)return [];
   const message=data.value.roomChat?.messages.find(m=>m.id===c.latestID&&!m.hidden);
-  return [{id:c.roomID,page:'room',title:originalText(room.title),avatar:room.weatherAsset,updatedAt:c.updatedAt,unread:c.unread,preview:message?(message.kind==='voice'?t('voice.note'):message.kind==='location'?t('chat.location.label'):message.kind==='photo'?t('chat.photo.label'):message.kind==='expression'?t('expression.label'):originalText(message.body)):t('chat.noPreview')}];
+  return [{id:c.roomID,page:'room',title:local(room.title) || originalText(room.title),avatar:room.weatherAsset,updatedAt:c.updatedAt,unread:c.unread,preview:message?(message.kind==='voice'?t('voice.note'):message.kind==='location'?t('chat.location.label'):message.kind==='photo'?t('chat.photo.label'):message.kind==='expression'?t('expression.label'):originalText(message.body)):t('chat.noPreview')}];
  });
  const direct=(data.value.direct?.conversations??[]).filter(c=>c.messages.length).map(c=>{
   const person=c.available?data.value.profiles?.find(p=>p.id===c.userID):undefined,last=c.messages.at(-1)!;
@@ -304,6 +308,37 @@ async function send() {
       submissionAttemptID = undefined;
     }
   });
+}
+function promptDelete(postID: string, replyID?: string) {
+  if (busy.value || props.navigationBusy || uncertain.value || deleteTarget.value) return;
+  const selectedPost = data.value.posts.find(item => item.id === postID);
+  const authorID = replyID ? selectedPost?.replies.find(item => item.id === replyID)?.authorID : selectedPost?.authorID;
+  if (!authorID || authorID !== data.value.account?.id) return;
+  error.value = "";
+  deleteTarget.value = { postID, replyID };
+}
+function closeDelete() {
+  if (busy.value || uncertain.value) return;
+  deleteTarget.value = undefined;
+}
+async function confirmDelete() {
+  const target = deleteTarget.value;
+  if (!target || busy.value || uncertain.value) return;
+  const { postID, replyID } = target;
+  const result = await run(signal => replyID
+    ? request("moment.deleteReply", { postID, replyID }, signal)
+    : request("moment.delete", { postID }, signal));
+  if (result) deleteTarget.value = undefined;
+}
+async function checkDeletion() {
+  const target = deleteTarget.value;
+  const result = await reload();
+  if (!result || !target) return;
+  const selectedPost = result.posts.find(item => item.id === target.postID);
+  if (!selectedPost || (target.replyID && !selectedPost.replies.some(reply => reply.id === target.replyID))) {
+    deleteTarget.value = undefined;
+    showToast(target.replyID ? 'moment.replyDeleted' : 'moment.postDeleted', 'success');
+  }
 }
 async function saveWeather() {
   if (!mood.value) return;
@@ -513,6 +548,7 @@ function reload() {
           @photo="photo = $event"
           @notice="$emit('notice', $event)"
           @safety="$emit('safety', $event)"
+          @delete="promptDelete"
         />
       </div>
       <div class="list-footer" data-testid="circle.pagination" :aria-busy="listPhase === 'more'">
@@ -549,7 +585,7 @@ function reload() {
         <p>{{ t("messages.empty") }}</p>
       </div></template
     >
-    <MeContent v-else-if="route.page === 'me'" :navigation-busy="navigationBusy" @open="$emit('open',$event)" @home="$emit('tab','home')" @photo="photo=$event" @notice="$emit('notice',$event)" @safety="$emit('safety',$event)"/>
+    <MeContent v-else-if="route.page === 'me'" :navigation-busy="navigationBusy" @open="$emit('open',$event)" @home="$emit('tab','home')" @photo="photo=$event" @notice="$emit('notice',$event)" @safety="$emit('safety',$event)" @delete="promptDelete"/>
     <PeopleList v-else-if="route.page === 'myFollowing' || route.page === 'myFollowers' || route.page === 'myFriends'"
       ref="peopleList" :kind="route.page" :navigation-busy="navigationBusy" @back="$emit('back')"
       @profile="open('profile',$event)" @scrolling="$emit('scrolling')" />
@@ -576,6 +612,7 @@ function reload() {
           @photo="photo = $event"
           @notice="$emit('notice', $event)"
           @safety="$emit('safety', $event)"
+          @delete="promptDelete"
         />
       </div>
       <p
@@ -671,7 +708,8 @@ function reload() {
             detail
             @profile="open('profile',$event)"
             @notice="$emit('notice', $event)"
-          @safety="$emit('safety', $event)"
+            @safety="$emit('safety', $event)"
+            @delete="promptDelete"
             @photo="photo = $event"
           />
           <div class="replies-title">
@@ -686,6 +724,14 @@ function reload() {
                 <p>{{ originalText(r.body) }}</p>
               </div>
               <TouchButton v-if="r.authorID!==data.account?.id" class="reply-more" :aria-label="t('moment.more')" :data-testid="'reply.more.'+r.id" @activate="$emit('safety',{kind:'reply',id:r.id,userID:r.authorID,name:r.authorName})"><img :src="image('MomentMore')" alt=""/></TouchButton>
+              <TouchButton
+                v-else
+                class="reply-delete"
+                :disabled="busy || navigationBusy || uncertain"
+                :aria-label="t('moment.deleteReply')"
+                :data-testid="'reply.delete.' + r.id"
+                @activate="promptDelete(post!.id, r.id)"
+              >{{ t('moment.delete') }}</TouchButton>
             </article>
             <p v-if="!post.replies.length">{{ t("moment.noReplies") }}</p>
           </div>
@@ -740,7 +786,7 @@ function reload() {
       <p>{{ t("h5.invalidRoute") }}</p></template
     >
     <TaskStatus
-      v-if="!confirmLogout"
+      v-if="!confirmLogout && !deleteTarget"
       :busy="busy"
       :error="error"
       :uncertain="uncertain"
@@ -752,6 +798,25 @@ function reload() {
     </ScreenTransition></Teleport>
     <ScreenTransition kind="fade">
       <PhotoViewer v-if="photo" :reference="photo" @close="photo=''"/>
+    </ScreenTransition>
+    <ScreenTransition kind="alert">
+      <div v-if="deleteTarget" ref="deleteDialog" class="modal-mask notice-mask" @keydown.esc.stop.prevent="closeDelete">
+        <section
+          class="notice-dialog"
+          role="alertdialog"
+          aria-modal="true"
+          aria-labelledby="moment-delete-title"
+          data-testid="moment.deleteDialog"
+        >
+          <h2 id="moment-delete-title">{{ t(deleteTarget.replyID ? 'moment.deleteReply' : 'moment.deletePost') }}</h2>
+          <p v-if="!deleteTarget.replyID">{{ t('moment.deletePostDetails') }}</p>
+          <TaskStatus :busy="busy" :error="error" :uncertain="uncertain" @cancel="cancel" @reload="checkDeletion" />
+          <div class="sheet-actions logout-actions">
+            <TouchButton :disabled="busy || uncertain" data-testid="moment.deleteCancel" @activate="closeDelete">{{ t('cancel') }}</TouchButton>
+            <TouchButton kind="primary" class="delete-confirm" :busy="busy" :disabled="uncertain" data-testid="moment.deleteConfirm" @activate="confirmDelete">{{ t('moment.delete') }}</TouchButton>
+          </div>
+        </section>
+      </div>
     </ScreenTransition>
     <ScreenTransition kind="alert">
       <div v-if="confirmLogout" ref="logoutDialog" class="modal-mask notice-mask">

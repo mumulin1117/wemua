@@ -9,7 +9,7 @@ import MomentCard from './MomentCard.vue';
 import TaskStatus from './TaskStatus.vue';
 import {useTask} from '../composables/task';
 const props=defineProps<{navigationBusy:boolean}>();
-const emit=defineEmits<{open:[Route];home:[];photo:[string];notice:[string];safety:[SafetySubject]}>();
+const emit=defineEmits<{open:[Route];home:[];photo:[string];notice:[string];safety:[SafetySubject];delete:[string]}>();
 const data=computed(()=>snapshot.value!),account=computed(()=>data.value.account!);
 const posts=computed(()=>data.value.posts.filter(p=>p.authorID===account.value.id));
 const own=computed(()=>data.value.profiles?.find(p=>p.own));
@@ -54,7 +54,7 @@ async function reload(){const saved=await run(s=>request('bootstrap',{},s));if(s
    <TaskStatus v-if="busy||error" :busy="busy" :error="error" :uncertain="uncertain" @cancel="cancel" @reload="uncertain||!wanted?reload():use(wanted)"/>
    <TouchButton v-if="error&&!uncertain&&!busy" @activate="wanted?use(wanted):reload()">{{t('retry')}}</TouchButton>
   </section>
-  <section class="me-moments"><div class="me-section-heading"><h3>{{t('h5.myMoments')}}</h3></div><div v-if="posts.length" class="post-list"><MomentCard v-for="p in posts" :key="p.id" :post="p" @open="open('moment',$event)" @profile="open('profile',$event)" @photo="$emit('photo',$event)" @notice="$emit('notice',$event)" @safety="$emit('safety',$event)"/></div><p v-else class="me-no-moments" data-testid="me.moments.empty">{{t('home.feed.empty')}}</p></section>
+  <section class="me-moments"><div class="me-section-heading"><h3>{{t('h5.myMoments')}}</h3></div><div v-if="posts.length" class="post-list"><MomentCard v-for="p in posts" :key="p.id" :post="p" @open="open('moment',$event)" @profile="open('profile',$event)" @photo="$emit('photo',$event)" @notice="$emit('notice',$event)" @safety="$emit('safety',$event)" @delete="$emit('delete',$event)"/></div><p v-else class="me-no-moments" data-testid="me.moments.empty">{{t('home.feed.empty')}}</p></section>
 
  </div>
 </template>

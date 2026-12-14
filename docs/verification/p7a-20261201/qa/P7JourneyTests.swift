@@ -11,7 +11,7 @@ final class P7JourneyTests: XCTestCase {
    labels[language]=try JSONSerialization.jsonObject(with:Data(contentsOf:url)) as? [String:String]
   }
  }
- override func tearDownWithError() throws { if app.state != .runningForeground {app.activate()}; print("P7_FINAL_AX\n"+app.debugDescription); capture("final-"+lang) }
+ override func tearDownWithError() throws { if app.state != .runningForeground {app.activate()}; capture("final-"+lang) }
  func text(_ key:String)->String { labels[lang]![key] ?? key }
  func button(_ key:String)->XCUIElement { app.buttons[text(key)].firstMatch }
  func tap(_ key:String) { tapElement(button(key)) }
@@ -71,7 +71,6 @@ final class P7JourneyTests: XCTestCase {
   XCTAssertTrue(button("tab.me").waitForExistence(timeout:20));capture("09-home")
   tap("tab.me");capture("10-me-real-data")
   tap("settings");capture("11-settings-en")
-  print("P7_SETTINGS_AX\n"+app.debugDescription)
  }
  func test02EnglishThaiContinuity() {
   app.launch()
@@ -107,7 +106,6 @@ final class P7JourneyTests: XCTestCase {
    tapElement(room)
    XCTAssertTrue(button("chat.send").waitForExistence(timeout:15))
    capture("16-room-"+lang)
-   print("P7_ROOM_AX_"+lang+"\n"+app.debugDescription)
    back();tap("cancel");tap("tab.me");tap("settings")
   }
  }
@@ -279,14 +277,11 @@ final class P7JourneyTests: XCTestCase {
   guard motion.waitForExistence(timeout:10) else {XCTFail("Motion settings unavailable");return};motion.tap()
   let reduce=preferences.switches.matching(NSPredicate(format:"label IN %@",["Reduce Motion","减弱动态效果"])).firstMatch
   guard reduce.waitForExistence(timeout:10) else {XCTFail("Reduce Motion unavailable");return}
-  // 本轮首个失败批次在两台专用设备均从0切到1，收尾必须恢复该原始值。
   setMotion(preferences,reduce,"1")
   let on=XCTAttachment(screenshot:preferences.screenshot());on.name="38-system-reduce-motion-on";on.lifetime = .keepAlways;add(on)
   defer {
-   // 恢复前重新启动系统设置，重新取得开关的位置和状态。
    preferences.launch()
    _ = reduce.waitForExistence(timeout:10)
-   print("P7_RESTORE_PREFERENCES_AX\n"+preferences.debugDescription)
    setMotion(preferences,reduce,"0")
    let off=XCTAttachment(screenshot:preferences.screenshot());off.name="40-system-reduce-motion-restored-off";off.lifetime = .keepAlways;add(off)
    app.activate()
@@ -307,7 +302,6 @@ final class P7JourneyTests: XCTestCase {
 
  func setMotion(_ preferences:XCUIApplication,_ control:XCUIElement,_ value:String){
   if control.value as? String != value {
-   // 按系统开关实际坐标触摸并等待读回，不把发出点击当成恢复成功。
    let frame=control.frame
    preferences.coordinate(withNormalizedOffset:.zero).withOffset(CGVector(dx:frame.maxX-28,dy:frame.midY)).tap()
   }
@@ -318,7 +312,6 @@ final class P7JourneyTests: XCTestCase {
  func test09RestoreSystemMotion(){
   continueAfterFailure=true
   let preferences=XCUIApplication(bundleIdentifier:"com.apple.Preferences");preferences.launch()
-  print("P7_PREFERENCES_AX\n"+preferences.debugDescription)
   let reduce=preferences.switches.matching(NSPredicate(format:"label IN %@",["Reduce Motion","减弱动态效果"])).firstMatch
   guard reduce.waitForExistence(timeout:10) else {XCTFail("Motion switch not at known QA source");return}
   setMotion(preferences,reduce,"0")

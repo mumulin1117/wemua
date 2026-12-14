@@ -45,7 +45,6 @@ final class P7JourneyTests: XCTestCase {
  func testPublishAfterPoll() {
   app.launch()
   XCTAssertTrue(app.webViews.firstMatch.waitForExistence(timeout: 20))
-  // 只清理首轮脚本误填的本批QA草稿；运行前已确认该隔离账号原本没有草稿。
   if control("publish.continue").waitForExistence(timeout: 5) {
    tap(control("publish.startNew"))
    tap(control("publish.discard"))
@@ -88,7 +87,6 @@ final class P7JourneyTests: XCTestCase {
    XCTAssertTrue(control("publish.submit").isEnabled)
    tap(control("publish.submit"))
    tap(quiet)
-   // 选择情绪不自动发布，仍由下一次明确分享完成保存。
    XCTAssertTrue(control("publish.submit").waitForExistence(timeout: 15))
    tap(control("publish.submit"))
    XCTAssertTrue(app.staticTexts[labels[code]!["publish.successNav"]!].waitForExistence(timeout: 15))

@@ -27,7 +27,7 @@ function target(doc:Document,value:any):SafetyTarget{
   requireRule(directory.rooms.some(room=>room.id===id),'safety.unavailable');
   return {kind:'room',id};
  }
- const reply=value.kind==='reply'?doc.community?.replies.find(r=>r.id===id):undefined;
+ const reply=value.kind==='reply'?doc.community?.replies.find(r=>r.id===id&&!r.deleted):undefined;
  const userID=value.kind==='user'?id:value.kind==='post'?doc.community?.posts.find(p=>p.id===id)?.authorID:reply?.authorID;
  requireRule(userID&&known(doc,userID),'safety.unavailable');
  if(value.kind==='reply')requireRule(reply&&doc.community?.posts.some(p=>p.id===reply.postID),'safety.unavailable');

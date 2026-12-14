@@ -4,7 +4,7 @@ import seed from './fixtures/legacy-seed.json' with {type:'json'};
 import en from '../src/locales/en.json' with {type:'json'};
 import th from '../src/locales/th.json' with {type:'json'};
 
-for (const language of ['en','th']) {
+for (const language of ['en','th'] as const) {
  for (const [width, kind] of [[320,'group'], [375,'room'], [390,'group'], [430,'room']] as const) {
   test(`${language} ${width} ${kind} 直接举报并返回原聊天室`, async ({page},info) => {
    const doc: any = structuredClone(seed);
@@ -45,7 +45,7 @@ for (const language of ['en','th']) {
    expect(saved.socialSafetyByAccount[owner].blocks).toEqual([]);
    await page.screenshot({path:info.outputPath('submitted.png')});
    await expect(open).toBeVisible();
-   await expect(page.locator('.chat-heading h1')).toHaveText(room.title.en);
+   await expect(page.locator('.chat-heading h1')).toHaveText(room.title[language]);
   });
  }
 }

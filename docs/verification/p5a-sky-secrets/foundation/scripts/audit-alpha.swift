@@ -16,4 +16,5 @@ for name in CommandLine.arguments.dropFirst() {
     }
     rows.append(result)
 }
-let data=try JSONSerialization.data(withJSONObject:rows,options:[.prettyPrinted,.sortedKeys]);print(String(data:data,encoding:.utf8)!)
+let data=try JSONSerialization.data(withJSONObject:rows,options:[.prettyPrinted,.sortedKeys])
+FileHandle.standardOutput.write(data + Data([0x0A]))

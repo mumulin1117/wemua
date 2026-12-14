@@ -67,7 +67,6 @@ final class P7JourneyTests: XCTestCase {
    tap(control("chat.voice"))
    XCTAssertTrue(control("voice.start").waitForExistence(timeout: 15))
    capture(code + "-audio-room-recorder-idle")
-   // 只打开并取消空录音编辑器，不申请录音权限、不采集或发送。
    tap(control("back"))
    XCTAssertTrue(control("chat.voice").waitForExistence(timeout: 15))
    tap(control("back"))

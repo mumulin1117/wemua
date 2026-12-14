@@ -41,7 +41,6 @@ final class P7JourneyTests: XCTestCase {
   for round in 1...2 {
    for tab in ["plaza", "messages", "me", "home"] {
     control("tab." + tab).tap()
-    // WKWebView 可能仍在提交导航；取点击后的中间帧，并另验最终可操作控件。
     Thread.sleep(forTimeInterval: 0.32)
     let shot = XCTAttachment(screenshot: XCUIScreen.main.screenshot())
     shot.name = [language, "round" + String(round), tab].joined(separator: "-")
@@ -82,7 +81,6 @@ final class P7JourneyTests: XCTestCase {
 
  func setMotion(_ preferences:XCUIApplication,_ control:XCUIElement,_ value:String){
   if control.value as? String != value {
-   // 按系统开关实际坐标触摸并等待读回，不把发出点击当成恢复成功。
    let frame=control.frame
    preferences.coordinate(withNormalizedOffset:.zero).withOffset(CGVector(dx:frame.maxX-28,dy:frame.midY)).tap()
   }
@@ -105,7 +103,6 @@ final class P7JourneyTests: XCTestCase {
   image.name = "00-motion-enabled"; image.lifetime = .keepAlways; add(image)
   app.launch()
   if app.buttons[labels["th"]!["tab.me"]!].waitForExistence(timeout:2) { language = "th" }
-  // 复跑时使用专用测试包的正常退出入口，保留上次注册进度与业务数据。
   if control("tab.me").waitForExistence(timeout:3) {
    tap(control("tab.me"))
    tap(control("settings"))
@@ -195,7 +192,6 @@ final class P7JourneyTests: XCTestCase {
   XCTAssertTrue(app.staticTexts[labels[language]!["password.incorrect"]!].firstMatch.waitForExistence(timeout:4))
   capture("07-"+language+"-login-error")
   XCTAssertEqual(email.value as? String, labels["en"]!["qa.email"]!)
-  // 清除刚输入的测试密码，检查同一张表单能够纠错并重试。
   tap(password)
   password.typeText(String(repeating: XCUIKeyboardKey.delete.rawValue, count:"incorrect-qa-password".count))
   password.typeText(labels["en"]!["qa.password"]!)

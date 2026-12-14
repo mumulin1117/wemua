@@ -965,6 +965,38 @@ export class BusinessRuntime {
       const community = d.community!,
         postID = id("postID"),
         post = community.posts.find((p) => p.id === postID);
+      if (method === "moment.delete") {
+        if (!post) return;
+        requireRule(post.authorID === user.id, "moment.missing");
+        community.posts = community.posts.filter(item => item.id !== postID);
+        community.replies = community.replies.filter(reply => reply.postID !== postID);
+        community.likes = community.likes.filter(like => like.postID !== postID);
+        community.votes = community.votes.filter(vote => vote.postID !== postID);
+        for (const key of Object.keys(community.replyDrafts)) {
+          if (key.endsWith(":" + postID)) delete community.replyDrafts[key];
+        }
+        const publishing = d.publishingByAccount?.[user.id];
+        if (publishing?.receipt?.postID === postID) delete publishing.receipt;
+        const navigation = d.h5NavigationByAccount?.[user.id] ?? legacyNavigation(d.navigationByAccount?.[user.id]);
+        for (const tab of Object.keys(navigation.stacks) as (keyof Navigation["stacks"])[]) {
+          const stack = navigation.stacks[tab];
+          if (!stack?.some(route => route.page === "moment" && route.id === postID)) continue;
+          navigation.stacks[tab] = stack.filter(route => route.page !== "moment" || route.id !== postID);
+          (d.h5NavigationByAccount ??= {})[user.id] = navigation;
+        }
+        return;
+      }
+      if (method === "moment.deleteReply") {
+        const replyID = id("replyID");
+        const reply = community.replies.find(item => item.id === replyID);
+        if (!reply) return;
+        requireRule(reply.authorID === user.id && reply.postID === postID, "moment.missing");
+        if (reply.deleted) return;
+        // 清除实际正文，并保留提交 ID，防止迟到的发送重试恢复评论。
+        reply.body = { en: "", th: "" };
+        reply.deleted = true;
+        return;
+      }
       requireRule(post);
       requireRule(
         !restrictedUserIDs(d, user.id, this.envelope.unavailableUserIDs).has(
@@ -997,6 +1029,7 @@ export class BusinessRuntime {
             previous.authorID === user.id && previous.postID === postID,
             "moment.replyInvalid",
           );
+          requireRule(!previous.deleted, "moment.missing");
           return;
         }
         const body = trimInput(text("text", 5000));
@@ -1285,7 +1318,7 @@ export class BusinessRuntime {
           percentages: total ? [first, 100 - first] : [0, 0],
           following: result.profiles?.find(profile => profile.id === p.authorID)?.following ?? false,
           replies: c.replies
-            .filter((r) => r.postID === p.id && !restricted.has(r.authorID))
+            .filter((r) => r.postID === p.id && !r.deleted && !restricted.has(r.authorID))
             .sort((a, b) => a.createdAt - b.createdAt)
             .map((r) => ({
               ...r,

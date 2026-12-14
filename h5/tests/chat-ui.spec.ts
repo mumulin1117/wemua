@@ -314,6 +314,7 @@ for (const [language, width] of [["en", 375], ["th", 430]] as const) {
     await chatFixture(page, width, language);
     const room = page.getByTestId("room.screen");
     const before = await page.evaluate(() => (window as any).chatDocument);
+    const roomTitle = before.roomDirectory.rooms.find((item: { id: string }) => item.id === chatRoomID).title[language];
     const buttons = room.locator(".chat-avatar:enabled");
     const draft = "เก็บไว้ในแชต ☁️";
     await page.getByTestId("chat.input").fill(draft);
@@ -329,7 +330,7 @@ for (const [language, width] of [["en", 375], ["th", 430]] as const) {
       expect(saved.h5NavigationByAccount[saved.session.userID].stacks.home.at(-1)).toEqual({page:"profile",id:senderID});
       await profile.getByTestId("navigation.back").click();
       await expect(room.getByTestId("chat.input")).toHaveValue(draft);
-      await expect(room.locator(".chat-heading h1")).toHaveText(before.roomDirectory.rooms.find((r:{id:string})=>r.id===chatRoomID).title.en);
+      await expect(room.locator(".chat-heading h1")).toHaveText(roomTitle);
     }
     const after = await page.evaluate(() => (window as any).chatDocument);
     expect(after.community.follows).toEqual(before.community.follows);

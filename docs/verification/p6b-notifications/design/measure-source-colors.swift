@@ -15,4 +15,4 @@ for (name,x,y) in [("card",100,300),("track",610,330),("thumb",650,330),("root",
  let i=(y*w+x)*4;values[name]=["x":x,"y":y,"rgba":Array(bytes[i..<i+4])]
 }
 let data=try JSONSerialization.data(withJSONObject:["source":"L5.png","width":w,"height":h,"space":"ImageIO to sRGB RGBA8","samples":values],options:[.prettyPrinted,.sortedKeys])
-print(String(data:data,encoding:.utf8)!)
+FileHandle.standardOutput.write(data + Data([0x0A]))
