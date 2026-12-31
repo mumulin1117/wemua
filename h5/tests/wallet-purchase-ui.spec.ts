@@ -36,9 +36,9 @@ async function setup(page:Page,width=375,language='en',mode='credited',saved?:an
   };
  },{catalog,mode,nativeStates}));
  if(Object.values(nativeStates).some(s=>['pending','claimed','unknown'].includes(s)))await expect(page.getByTestId('wallet.checkStatus')).toBeVisible();
- else await expect(page.getByTestId('wallet.pack.zww_1')).toBeEnabled();
+ else await expect(page.getByTestId('wallet.pack.dgmsnsdctldxaiiv')).toBeEnabled();
 }
-const pack = (page: Page, productID = 'zww_1') => page.getByTestId('wallet.pack.' + productID);
+const pack = (page: Page, productID = 'dgmsnsdctldxaiiv') => page.getByTestId('wallet.pack.' + productID);
 const continuePurchase = (page: Page) => page.getByTestId('wallet.continue').click();
 const calls = (page: Page) => page.evaluate(() => (window as any).payCalls);
 const document = (page: Page) => page.evaluate(() => (window as any).chatDocument);
@@ -99,7 +99,7 @@ test('checking an unconfirmed purchase restores Continue without retrying or can
  const checkStatus = page.getByTestId('wallet.checkStatus');
  await expect(checkStatus).toBeInViewport();
  await page.evaluate(() => { (window as any).releaseOnCheck = true; });
- await pack(page, 'zww_2').click();
+ await pack(page, 'nvhavygfiyyzzgkv').click();
  await checkStatus.click();
  await expect(page.getByTestId('wallet.continue')).toHaveText('Continue · $1.99');
  await expect(resultToast(page)).toHaveCount(0);
@@ -112,7 +112,7 @@ test('checking an unconfirmed purchase restores Continue without retrying or can
  expect(first).toEqual(original);
  expect(second.intentID).not.toBe(first.intentID);
  const saved = await document(page);
- expect(saved.purchaseIntentsByAccount[saved.session.userID].intents.map((intent: any) => intent.productID)).toEqual(['zww_1', 'zww_2']);
+ expect(saved.purchaseIntentsByAccount[saved.session.userID].intents.map((intent: any) => intent.productID)).toEqual(['dgmsnsdctldxaiiv', 'nvhavygfiyyzzgkv']);
 });
 test('an unavailable App Store product is surfaced and another pack can be tried', async ({page}) => {
   await setup(page, 375, 'en', 'unavailable');
@@ -122,11 +122,11 @@ test('an unavailable App Store product is surfaced and another pack can be tried
   await expect(page.getByTestId('wallet.balance')).toHaveText('0');
   expect(await calls(page)).toHaveLength(1);
   await page.evaluate(() => { (window as any).payMode = 'credited'; });
-  await pack(page, 'zww_2').click();
+  await pack(page, 'nvhavygfiyyzzgkv').click();
   await continuePurchase(page);
   await expect(page.getByTestId('wallet.balance')).toHaveText('900');
   const saved = await document(page);
-  expect(saved.purchaseIntentsByAccount[saved.session.userID].intents.map((intent: any) => intent.productID)).toEqual(['zww_1', 'zww_2']);
+  expect(saved.purchaseIntentsByAccount[saved.session.userID].intents.map((intent: any) => intent.productID)).toEqual(['dgmsnsdctldxaiiv', 'nvhavygfiyyzzgkv']);
   expect(await calls(page)).toHaveLength(2);
 });
 test('returning from Sky Secrets during a system purchase never dispatches a second purchase', async ({page}) => {
@@ -204,7 +204,7 @@ test('a stored intent never opens a purchase automatically and explicit taps dis
  const saved: any = structuredClone(seed);
  const owner = saved.accounts[0].id;
  const intentID = '93E845B0-2AA4-4622-9942-DBA73E49F104';
- saved.purchaseIntentsByAccount = {[owner]: {version:1, intents:[{id:intentID, productID:'zww_1', displayPrice:'', createdAt:820000000}]}};
+ saved.purchaseIntentsByAccount = {[owner]: {version:1, intents:[{id:intentID, productID:'dgmsnsdctldxaiiv', displayPrice:'', createdAt:820000000}]}};
  await setup(page, 375, 'en', 'waiting', saved);
  expect(await calls(page)).toEqual([]);
  await page.getByTestId('wallet.continue').evaluate(element => { element.click(); element.click(); });

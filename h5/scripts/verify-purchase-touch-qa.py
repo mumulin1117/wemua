@@ -21,15 +21,15 @@ for name,udid in {'se':'7FFCBDD9-1E75-4A91-AE0A-DEACAEA72D6F','max17':'7FFAAE90-
     assert doc['schemaVersion']==1 and len(doc['accounts'])==1 and doc['wemuaPreferredLanguage']=='th'
     owner=doc['accounts'][0]['id'];credits=doc['coinCreditsByAccount'][owner]
     assert set(doc['coinCreditsByAccount'])=={owner} and len(credits)==args.expected_credits
-    assert all(c['coins']==500 and c['productID']=='zww_1' and c['transactionID'].startswith('Xcode:') for c in credits)
+    assert all(c['coins']==500 and c['productID']=='dgmsnsdctldxaiiv' and c['transactionID'].startswith('Xcode:') for c in credits)
     assert len({c['id'] for c in credits})==len({c['transactionID'] for c in credits})==len(credits)
     claims=list(doc['nativePurchaseClaims']['requests'].values())
-    assert len(claims)==len(credits) and all(c['phase']=='credited' and c['productID']=='zww_1' for c in claims)
+    assert len(claims)==len(credits) and all(c['phase']=='credited' and c['productID']=='dgmsnsdctldxaiiv' for c in claims)
     assert len(doc['nativePurchaseProtection']['receipts'])==len(credits)
     intents=doc['purchaseIntentsByAccount'][owner]['intents']
     confirmed=[i for i in intents if 'confirmedAt' in i]
     assert len(confirmed)==len(credits) and len({i['id'] for i in intents})==len(intents)
-    assert all(i['productID']=='zww_1' for i in intents)
+    assert all(i['productID']=='dgmsnsdctldxaiiv' for i in intents)
     assert not doc['skySecretsByAccount'][owner]['draws']
     installed=container('app')
     assert tree(installed/'H5')==tree(args.isolated_app/'H5')

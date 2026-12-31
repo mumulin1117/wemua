@@ -8,7 +8,7 @@ async function setup(page: Page, width = 375, language = 'en', credit = 0) {
  const doc: any = structuredClone(seed);
  const owner = doc.accounts[0].id;
  doc.h5NavigationByAccount = {[owner]: {selectedTab:'plaza',directory:'room',feed:'forYou',stacks:{plaza:[{page:'skySecrets'},{page:'wallet'}]},offsets:{},search:{}}};
- if (credit) doc.coinCreditsByAccount = {[owner]: [{id:'D5D20000-0000-4000-8000-000000000001',transactionID:'explicit-wallet-browser-fixture',productID:'zww_5',coins:credit,createdAt:820000000}]};
+ if (credit) doc.coinCreditsByAccount = {[owner]: [{id:'D5D20000-0000-4000-8000-000000000001',transactionID:'explicit-wallet-browser-fixture',productID:'trtjmjawopamatxt',coins:credit,createdAt:820000000}]};
  await chatFixture(page, width, language, doc, async () => page.addInitScript(() => {
   const w = window as any, base = w.webkit.messageHandlers.wemua.postMessage;
   w.iapCalls = [];
@@ -31,7 +31,7 @@ test('375 point layout follows the wallet reference and the seventh pack is reac
  await expect(notes).not.toBeInViewport();
  const expected = [
   ['.wallet-balance', {x:20, y:110, width:335, height:168}],
-  ['[data-testid="wallet.pack.zww_1"]', {x:20, y:346, width:103, height:116}],
+  ['[data-testid="wallet.pack.dgmsnsdctldxaiiv"]', {x:20, y:346, width:103, height:116}],
   ['[data-testid="wallet.continue"]', {x:22, y:713, width:331, height:54}],
  ] as const;
  for (const [selector, target] of expected) {
@@ -41,8 +41,8 @@ test('375 point layout follows the wallet reference and the seventh pack is reac
   }
  }
  await page.screenshot({path:`${directory}/375-en-reference.png`});
- const last = page.getByTestId('wallet.pack.zww_7');
- const first = page.getByTestId('wallet.pack.zww_1');
+ const last = page.getByTestId('wallet.pack.iuqwnfdfkhqmzhju');
+ const first = page.getByTestId('wallet.pack.dgmsnsdctldxaiiv');
  await expect(first).toHaveCSS('border-top-color', 'rgb(119, 86, 246)');
  await expect(last).toHaveCSS('border-top-color', 'rgb(54, 54, 69)');
  await last.scrollIntoViewIfNeeded();
@@ -76,7 +76,7 @@ for (const width of [320, 375, 390, 430]) for (const language of ['en', 'th', 'z
   await page.getByTestId('navigation.back').click();
   await expect(page.getByTestId('sky.page')).toHaveAttribute('data-screen','home');
   await page.getByTestId('sky.balance').click();
-  await expect(page.getByTestId('wallet.pack.zww_1')).toBeEnabled();
+  await expect(page.getByTestId('wallet.pack.dgmsnsdctldxaiiv')).toBeEnabled();
   expect(await iapCalls(page)).toEqual([]);
  });
 }

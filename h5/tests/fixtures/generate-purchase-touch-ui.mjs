@@ -8,6 +8,6 @@ keys.push('profile.following','profile.stat.friends','profile.stat.moments','h5.
 keys.push('home.feed.empty');
 const labels=Object.fromEntries(['en','th'].map(lang=>{const source=JSON.parse(fs.readFileSync(new URL('../../src/locales/'+lang+'.json',here),'utf8'));return [lang,Object.fromEntries(keys.map(key=>{if(!source[key])throw new Error(key);return[key,source[key]];}))];}));
 fixture.profileEditQA=JSON.parse(fs.readFileSync(new URL('profile-edit.json',here),'utf8'));
-fixture.purchaseTouchUI={isolatedBundleID:'com.lisBuatoia.WemuaPurchaseQAHarness',labels,email:fixture.ui.email,primaryNickname:JSON.parse(fs.readFileSync(new URL('legacy-seed.json',here),'utf8')).accounts[0].nickname,password:fixture.ui.password,productID:'zww_1',coins:500,originalAppMustRemainUntouched:true,sheetEmail:'payment-sheet-b@example.com',sheetNickname:'Payment Sky',verificationCode:fixture.ui.verificationCode};
+fixture.purchaseTouchUI={isolatedBundleID:'com.lisBuatoia.WemuaPurchaseQAHarness',labels,email:fixture.ui.email,primaryNickname:JSON.parse(fs.readFileSync(new URL('legacy-seed.json',here),'utf8')).accounts[0].nickname,password:fixture.ui.password,productID:'dgmsnsdctldxaiiv',coins:500,originalAppMustRemainUntouched:true,sheetEmail:'payment-sheet-b@example.com',sheetNickname:'Payment Sky',verificationCode:fixture.ui.verificationCode};
 fs.writeFileSync(path,JSON.stringify(fixture,null,2)+'\n');
 console.log('Generated H5-owned EN/TH labels for isolated purchase touch tests; production resources unchanged');
